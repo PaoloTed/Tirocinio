@@ -1,0 +1,51 @@
+File: 2023-10-16_11:08:57_2430eaddee456be384e56b1bb98477473e9cca6d.json
+Totale: 586 | OK: 0 | Falliti: 48 | Flaky: 0 | Skippati: 538
+Test falliti:
+  - [chromium] card-behaviour.test.js > Card behaviour > CLICKS > click selects card
+  - [chromium] cards/audio-card.test.js > Audio card > can import serialized audio card nodes
+  - [chromium] cards/bookmark-card.test.js > Bookmark card > can import serialized bookmark card nodes
+  - [chromium] cards/button-card.test.js > Button Card > can import serialized button card nodes
+  - [chromium] cards/callout-card.test.js > Callout Card > can import serialized callout card nodes
+  - [chromium] cards/code-block-card.test.js > Code Block card > can import serialized code block card nodes
+  - [chromium] cards/collection-card.test.js > Collection card > can import serialized collection card nodes
+  - [chromium] cards/email-card.test.js > Email card > can import serialized email card nodes
+  - [chromium] cards/email-cta-card.test.js > Email card > import JSON > can import a email CTA card node
+  - [chromium] cards/embed-card.test.js > Embed card > can import serialized embed card nodes
+  - [chromium] cards/file-card.test.js > File card > can import serialized file card nodes
+  - [chromium] cards/gallery-card.test.js > Gallery card > can import serialized gallery card nodes
+  - [chromium] cards/header-card.test.js > Header card V1 > can import serialized header card nodes
+  - [chromium] cards/header-card.test.js > Header card V2 > can import serialized header card nodes
+  - [chromium] cards/html-card.test.js > Html card > can import serialized html card nodes
+  - [chromium] cards/image-card.test.js > Image card > can import serialized image card nodes
+  - [chromium] cards/markdown-card.test.js > Markdown card > can import serialized markdown card node
+  - [chromium] cards/paywall-card.test.js > Paywall card > can import serialized paywall card nodes
+  - [chromium] cards/product-card.test.js > Product card > can import serialized product card nodes
+  - [chromium] cards/signup-card.test.js > Signup card > can import serialized signup card nodes
+  - [chromium] cards/toggle-card.test.js > Toggle card > can import serialized toggle card nodes
+  - [chromium] editors/basic-editor.test.js > Koening Editor with basic nodes > caret does not appear on empty editor
+  - [chromium] editors/minimal-editor.test.js > Koening Editor with minimal nodes > can add basic text
+  - [chromium] floating-toolbar.test.js > Floating format toolbar > appears on text selection
+  - [chromium] format-shortcuts.test.js > Editor keyboard shortcuts > text formatting shortcuts > bold
+  - [chromium] list-behaviour.test.js > List behaviour > BACKSPACE > at beginning of populated list item after paragraph
+  - [chromium] modals/UnsplashSelector.test.js > Modals > can close modal with escape key
+  - [chromium] node-transforms.test.js > Node transforms > nested elements in paragraph nodes 1
+  - [chromium] paste-behaviour.test.js > Paste behaviour > Text > converts line breaks to paragraphs
+  - [chromium] plugins/DragDropPastePlugin.test.js > Drag Drop Paste Plugin > can drag and drop an image on the editor
+  - [chromium] plugins/DragDropReorderPlugin.test.js > Drag Drop Reorder Plugin > can drag and drop a card between two other nodes
+  - [chromium] plugins/HtmlOutputPlugin.test.js > Html Output Plugin > can render html to editor
+  - [chromium] plugins/MobiledocCopyPlugin.test.js > Mobiledoc Copy Plugin > adds mobiledoc to clipboard when copying
+  - [chromium] plugins/RestrictContentPlugin.test.js > Restrict Content Plugin > restricted content editor accepts input
+  - [chromium] plugins/WordCountPlugin.test.js > Word Count Plugin > counts words in editor
+  - [chromium] plus-button.test.js > Plus button > with caret > appears on empty editor
+  - [chromium] selection.test.js > Selection behaviour > can create range selection covering a card
+  - [chromium] slash-menu.test.js > Slash menu > open/close > opens with / on blank paragraph
+  - [chromium] text-transforms/code-block.test.js > Renders code block node > renders code block node in edit mode
+  - [chromium] text-transforms/emdash-endash.test.js > Renders horizontal line rule > emdash > renders with text and space on either side
+  - [chromium] text-transforms/headings.test.js > Text transforms > Headings > on blank paragraph > #  -> heading
+  - [chromium] text-transforms/horizontal-line-rule.test.js > Renders horizontal line rule > renders horizontal line rule
+  - [chromium] text-transforms/links.test.js > Links > converts selected text to link on url paste
+  - [chromium] text-transforms/markdown.test.js > Markdown > converts markdown img to html
+  - [chromium] title-behaviour.test.js > Title behaviour (ExternalControlPlugin) > in title > ENTER > moves cursor to blank editor
+  - [chromium] utils/getImageDimensions.test.js > Image card > can get image height and width
+  - [firefox] cards/video-card.firefox.test.js > Video card > can import serialized video card nodes
+  - [firefox] plugins/DragDropPastePlugin.firefox.test.js > Drag Drop Paste Plugin Firefox > can drag and drop a video file on the editor

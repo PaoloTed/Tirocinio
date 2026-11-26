@@ -1,57 +1,44 @@
 #!/usr/bin/env python3
-import glob
+from collections import Counter
 import json
-import os
+from pathlib import Path
 import sys
 
 
 def analyze(path):
-    with open(path) as f:
-        data = json.load(f)
-
-    passed = failed = flaky = skipped = 0
-    failed_names = []
+    data = json.loads(path.read_text())
+    counts = Counter()
+    failed = []
 
     def walk(suites, parents=()):
-        nonlocal passed, failed, flaky, skipped
         for s in suites:
-            title = s.get("title", "")
-            path_titles = parents + ((title,) if title else ())
+            titles = (*parents, s["title"])
             for spec in s.get("specs", []):
-                full_name = " > ".join(path_titles + (spec.get("title", ""),))
-                for t in spec.get("tests", []):
-                    st = t.get("status")
-                    if st == "expected":
-                        passed += 1
-                    elif st == "unexpected":
-                        failed += 1
-                        failed_names.append(f"[{t.get('projectName', '')}] {full_name}")
-                    elif st == "flaky":
-                        flaky += 1
-                    elif st == "skipped":
-                        skipped += 1
-            walk(s.get("suites", []), path_titles)
+                name = " > ".join((*titles, spec["title"]))
+                for t in spec["tests"]:
+                    status = t["status"]
+                    counts[status] += 1
+                    if status == "unexpected":
+                        failed.append(f"[{t['projectName']}] {name}")
+            walk(s.get("suites", []), titles)
 
-    walk(data.get("suites", []))
-    total = passed + failed + flaky + skipped
+    walk(data["suites"])
 
     lines = [
-        f"File: {os.path.basename(path)}",
-        f"Totale: {total} | OK: {passed} | Falliti: {failed} | Flaky: {flaky} | Skippati: {skipped}",
+        f"File: {path.name}",
+        f"Totale: {sum(counts.values())} | OK: {counts['expected']} | Falliti: {counts['unexpected']} | Flaky: {counts['flaky']} | Skippati: {counts['skipped']}",
     ]
-    if failed_names:
+    if failed:
         lines.append("Test falliti:")
-        for name in failed_names:
-            lines.append(f"  - {name}")
+        lines.extend(f"  - {name}" for name in failed)
 
-    out_path = os.path.splitext(path)[0] + ".txt"
-    with open(out_path, "w") as out:
-        out.write("\n".join(lines) + "\n")
-    print(f"Creato: {out_path}")
+    out = path.with_suffix(".txt")
+    out.write_text("\n".join(lines) + "\n")
+    print(f"Creato: {out}")
 
 
-target = sys.argv[1]
-files = sorted(glob.glob(f"{target}/*.json")) if os.path.isdir(target) else [target]
+target = Path(sys.argv[1])
+files = sorted(target.glob("*.json")) if target.is_dir() else [target]
 for p in files:
     analyze(p)
 

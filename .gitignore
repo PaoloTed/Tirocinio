@@ -12,6 +12,8 @@ repositories/**/repo/
 .DS_Store
 __MACOSX/
 02-E2EGit-TestE2E/data/IST2025_Zenodo/E2E-Miner-IST/clone/
+02-E2EGit-TestE2E/repositories/nodejs/playwright/playwright-browsers/
+**/results/commits/*.json
 
 # Python cache e bytecode
 __pycache__/

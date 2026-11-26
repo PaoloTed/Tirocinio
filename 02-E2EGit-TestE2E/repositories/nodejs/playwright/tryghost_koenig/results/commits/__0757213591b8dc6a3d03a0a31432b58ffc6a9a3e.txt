@@ -1,0 +1,4 @@
+File: __0757213591b8dc6a3d03a0a31432b58ffc6a9a3e.json
+Totale: 585 | OK: 564 | Falliti: 1 | Flaky: 1 | Skippati: 19
+Test falliti:
+  - [chromium] card-behaviour.test.js > Card behaviour > UP > moving through paragraph to card

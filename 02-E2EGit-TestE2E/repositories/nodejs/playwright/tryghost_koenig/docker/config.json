@@ -2,7 +2,7 @@
   "repo_name": "tryghost_koenig",
   "image": "IMAGE_tryghost_koenig",
   "container": "CONTAINER_tryghost_koenig",
-  "install_cmd": "yarn install --frozen-lockfile",
+  "install_cmd": "yarn install --frozen-lockfile && PLAYWRIGHT_SKIP_BROWSER_GC=1 npx playwright install",
   "build_cmd": "yarn lerna run build",
   "app_start_cmd": "",
   "app_url": "",
