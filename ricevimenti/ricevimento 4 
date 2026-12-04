@@ -19,3 +19,22 @@ report lunghezza delle finestre di commit, analizzare queste finestre quanto son
 vedere se ci sono correlazioni, ad esempio se ci sono correlazioni tra lunghezza della finestra e probabilità di falliemtno di test.
 vedere se le finestre spno troppo lunghe la possibilida idi eseguire una "esecuzione binaria" 
 della finestra di commit, per ridurre il numero di commit da testare.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Andare ad eseguire i test, in ordine inverso ordine e/o casuale e vedere dipedenze dai test, in ceh punto vengono introodtte, cercare di unire i test che dipendono tra di loro e  cercare di separarli, l'obiettivo è avere una serie di test che siano il più possibiili indipendneti tra di loro.
+Analizzare se c'è una correlazione tra la lunghezza della finestra e la probabilità di fallimento dei test.
