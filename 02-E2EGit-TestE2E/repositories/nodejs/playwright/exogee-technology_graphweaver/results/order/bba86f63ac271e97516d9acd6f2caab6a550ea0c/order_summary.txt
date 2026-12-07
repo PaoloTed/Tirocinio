@@ -1,0 +1,32 @@
+=== Analisi Ordine: bba86f63ac271e97516d9acd6f2caab6a550ea0c ===
+Run: 14 | Test unici: 54 | OD Rate: 24.07%
+
+  - CLEAN        : 36
+  - ALWAYS_FAIL  : 3
+  - NOD_FLAKY    : 0
+  - OD_VICTIM    : 13
+  - OD_BRITTLE   : 0
+  - OD_CANDIDATE : 0
+  - OTHER        : 2
+
+[OD_VICTIM] (13):
+  * [chromium] components/selectbox.test.ts :: components/selectbox.test.ts > Check Select field shows correct number of selected items after adding additional item to selection | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chromium] components/selectbox.test.ts :: components/selectbox.test.ts > Check adding additional item to OneToMany field and saving functions as expected | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chromium] components/selectbox.test.ts :: issues/gh192.test.ts > ensure toast is displayed with the name of the item after creation | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chromium] issues/gh192.test.ts :: issues/gh192.test.ts > ensure toast is displayed with the name of the item after creation | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] issues/gh218.test.ts :: components/selectbox.test.ts > Check Select field shows correct number of selected items after adding additional item to selection | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] issues/gh218.test.ts :: components/selectbox.test.ts > Check adding additional item to OneToMany field and saving functions as expected | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] issues/gh218.test.ts :: issues/gh192.test.ts > ensure toast is displayed with the name of the item after creation | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] issues/gh249.test.ts :: components/selectbox.test.ts > Check Select field shows correct number of selected items after adding additional item to selection | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] issues/gh249.test.ts :: components/selectbox.test.ts > Check adding additional item to OneToMany field and saving functions as expected | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] issues/gh249.test.ts :: issues/gh192.test.ts > ensure toast is displayed with the name of the item after creation | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] issues/gh270.test.ts :: components/selectbox.test.ts > Check Select field shows correct number of selected items after adding additional item to selection | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] issues/gh270.test.ts :: components/selectbox.test.ts > Check adding additional item to OneToMany field and saving functions as expected | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] issues/gh270.test.ts :: issues/gh192.test.ts > ensure toast is displayed with the name of the item after creation | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+
+File candidati OD:
+  - components/selectbox.test.ts
+  - issues/gh192.test.ts
+  - issues/gh218.test.ts
+  - issues/gh249.test.ts
+  - issues/gh270.test.ts

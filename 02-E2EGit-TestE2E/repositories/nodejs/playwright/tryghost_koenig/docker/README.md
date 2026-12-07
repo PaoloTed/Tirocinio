@@ -15,16 +15,16 @@ docker build \
   -t e2e-koenig:t0 .
 ```
 
-## 2. Avvio del container (con volume su `results/` e cache browser condivisa)
+## 2. Avvio del container (con volume su `scripts/interfaccia/` e `results/`)
 
 ```bash
-docker run -it --name e2e-koenig --ipc=host \
+docker run -it --init --name e2e-koenig --ipc=host \
+  -v "$PWD/scripts/interfaccia:/opt/e2e/interfaccia:ro" \
   -v "$PWD/repositories/nodejs/playwright/tryghost_koenig/results:/opt/e2e/results" \
-  -v "$PWD/repositories/nodejs/playwright/playwright-browsers:/ms-playwright" \
   e2e-koenig:t0
 ```
 
-*(La cartella `repositories/nodejs/playwright/playwright-browsers/` è condivisa tra tutte le repository Playwright. Grazie a `PLAYWRIGHT_SKIP_BROWSER_GC=1` — impostata in `Dockerfile` e in `config.json` — `npx playwright install` non cancella i browser delle versioni precedenti, quindi ogni versione viene scaricata una sola volta. Per rientrare nel container dopo essere uscito con `exit`:)*
+*(Montando `scripts/interfaccia` come volume `:ro`, ogni modifica agli script è subito disponibile dentro **qualsiasi** container senza rifare `docker build`. Nota: aggiungi `-v "$PWD/repositories/nodejs/playwright/playwright-browsers:/ms-playwright"` **solo** se la cartella è già stata popolata con `npx playwright install`, altrimenti da vuota nasconde i browser preinstallati nell'immagine Docker! Per rientrare nel container dopo `exit`:)*
 
 ```bash
 docker start -ai e2e-koenig
@@ -35,22 +35,26 @@ docker start -ai e2e-koenig
 Una volta dentro il container ti trovi già in `/opt/e2e`:
 
 ```bash
-python3 menu.py
+python3 /opt/e2e/interfaccia/menu.py
 ```
 
 *(Oppure per avviare subito il menu al `docker run` e rimuovere il container alla chiusura:)*
 
 ```bash
-docker run --rm -it --name e2e-koenig --ipc=host \
+docker run --rm -it --init --name e2e-koenig --ipc=host \
+  -v "$PWD/scripts/interfaccia:/opt/e2e/interfaccia:ro" \
   -v "$PWD/repositories/nodejs/playwright/tryghost_koenig/results:/opt/e2e/results" \
-  -v "$PWD/repositories/nodejs/playwright/playwright-browsers:/ms-playwright" \
-  e2e-koenig:t0 python3 menu.py
+  e2e-koenig:t0 python3 /opt/e2e/interfaccia/menu.py
 ```
 
-## 4. Analisi dei report JSON (sull'host)
+## 4. Analisi dei report (sull'host)
 
 ```bash
+# Report commit classici (opzioni 4-5)
 python3 scripts/interfaccia/analizza_risultati.py repositories/nodejs/playwright/tryghost_koenig/results/commits
+
+# Report esecuzione non ordinata (opzioni 7-8)
+python3 scripts/interfaccia/ordine/analyzer.py repositories/nodejs/playwright/tryghost_koenig/results/order/<COMMIT_SHA>
 ```
 
 ## 5. Eliminare container e immagine (prima di ricrearli)

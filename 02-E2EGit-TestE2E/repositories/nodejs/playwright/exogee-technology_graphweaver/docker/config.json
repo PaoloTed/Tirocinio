@@ -1,0 +1,13 @@
+{
+  "repo_name": "exogee-technology_graphweaver",
+  "image": "e2e-graphweaver",
+  "container": "e2e-graphweaver",
+  "install_cmd": "cd /app/src && pnpm i && cd /app/src/packages/end-to-end && PLAYWRIGHT_SKIP_BROWSER_GC=1 pnpm exec playwright install chromium",
+  "build_cmd": "cd /app/src && pnpm build && cd /app/src/packages/end-to-end && pnpm import-database-sqlite",
+  "app_start_cmd": "pnpm start-server",
+  "app_url": "http://localhost:9000",
+  "test_workdir": "/app/src/packages/end-to-end",
+  "_comment_test_cmd": "Preso da .github/workflows/sqlite-end-to-end-tests.yml (script 'test-ui' in src/packages/end-to-end/package.json).",
+  "test_cmd": "pnpm exec playwright test ./components ./issues"
+}
+

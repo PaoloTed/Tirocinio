@@ -1,0 +1,12 @@
+{
+  "repo_name": "arnog_mathlive",
+  "image": "e2e-mathlive",
+  "container": "e2e-mathlive",
+  "install_cmd": "npm ci && PLAYWRIGHT_SKIP_BROWSER_GC=1 npx playwright install",
+  "build_cmd": "",
+  "app_start_cmd": "npm run start",
+  "app_url": "http://127.0.0.1:9029",
+  "test_workdir": "/app",
+  "_comment_test_cmd": "Preso da .github/workflows/playwright.yml; playwright.config.ts gestisce automaticamente webServer (npm run start su http://127.0.0.1:9029).",
+  "test_cmd": "npx playwright test"
+}

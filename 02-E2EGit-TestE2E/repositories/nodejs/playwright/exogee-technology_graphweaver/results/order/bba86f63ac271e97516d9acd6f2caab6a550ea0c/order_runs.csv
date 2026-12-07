@@ -1,0 +1,15 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261207_172513_NORMAL_2,exogee-technology_graphweaver,bba86f63ac271e97516d9acd6f2caab6a550ea0c,NORMAL,,54,39,15,0,273385
+20261207_172513_NORMAL_1,exogee-technology_graphweaver,bba86f63ac271e97516d9acd6f2caab6a550ea0c,NORMAL,,54,39,15,0,277182
+20261207_172513_NORMAL_3,exogee-technology_graphweaver,bba86f63ac271e97516d9acd6f2caab6a550ea0c,NORMAL,,54,39,15,0,277800
+20261207_172953_RANDOM_2_s102,exogee-technology_graphweaver,bba86f63ac271e97516d9acd6f2caab6a550ea0c,RANDOM,102,54,40,14,0,214066
+20261207_172949_REVERSE,exogee-technology_graphweaver,bba86f63ac271e97516d9acd6f2caab6a550ea0c,REVERSE,,54,39,15,0,269293
+20261207_172953_RANDOM_1_s101,exogee-technology_graphweaver,bba86f63ac271e97516d9acd6f2caab6a550ea0c,RANDOM,101,54,39,15,0,269712
+20261207_173329_RANDOM_3_s103,exogee-technology_graphweaver,bba86f63ac271e97516d9acd6f2caab6a550ea0c,RANDOM,103,54,39,15,0,267818
+20261207_173421_RANDOM_4_s104,exogee-technology_graphweaver,bba86f63ac271e97516d9acd6f2caab6a550ea0c,RANDOM,104,54,39,15,0,268615
+20261207_173425_RANDOM_5_s105,exogee-technology_graphweaver,bba86f63ac271e97516d9acd6f2caab6a550ea0c,RANDOM,105,54,39,15,0,267718
+20261207_173854_ISOLATED_issues_gh218.test.ts,exogee-technology_graphweaver,bba86f63ac271e97516d9acd6f2caab6a550ea0c,ISOLATED,,9,9,0,0,17997
+20261207_173854_ISOLATED_components_selectbox.test.ts,exogee-technology_graphweaver,bba86f63ac271e97516d9acd6f2caab6a550ea0c,ISOLATED,,9,9,0,0,18319
+20261207_173854_ISOLATED_issues_gh192.test.ts,exogee-technology_graphweaver,bba86f63ac271e97516d9acd6f2caab6a550ea0c,ISOLATED,,9,9,0,0,18735
+20261207_173916_ISOLATED_issues_gh270.test.ts,exogee-technology_graphweaver,bba86f63ac271e97516d9acd6f2caab6a550ea0c,ISOLATED,,9,9,0,0,17622
+20261207_173916_ISOLATED_issues_gh249.test.ts,exogee-technology_graphweaver,bba86f63ac271e97516d9acd6f2caab6a550ea0c,ISOLATED,,9,9,0,0,18199

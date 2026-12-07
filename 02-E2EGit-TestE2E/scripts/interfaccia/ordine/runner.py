@@ -1,0 +1,320 @@
+"""Runner universale Inter-file per test Node.js + Playwright (NORMAL, REVERSE, RANDOM, ISOLATED)."""
+import csv
+from datetime import datetime
+import fcntl
+import json
+import os
+from pathlib import Path
+import random
+import re
+import shlex
+import signal
+import subprocess
+import tempfile
+import time
+import urllib.error
+import urllib.request
+
+from .analyzer import analyze_dir, is_fail, is_pass
+
+STRATEGIES = ("NORMAL", "REVERSE", "RANDOM")
+RUNS_FIELDS = ["run_id", "repo", "commit_sha", "strategy", "seed", "total_tests", "passed", "failed", "skipped", "duration_ms"]
+RESULTS_FIELDS = ["run_id", "test_id", "file", "project", "requested_rank", "start_time", "status", "duration_ms", "error_summary"]
+
+
+def _chmod(path, mode):
+    try:
+        os.chmod(path, mode)
+    except OSError:
+        pass
+
+
+def _pw_cmd(test_cmd, extra_args):
+    base = test_cmd.strip()
+    args = " ".join(extra_args)
+    if re.search(r"(^|\s|&&|;)npm\s+(run|test)\b", base) and not re.search(r"\s--\s*$", base):
+        return f"{base} -- {args}"
+    return f"{base} {args}"
+
+
+def _pw_env(extra=None, reuse_server=False):
+    env = os.environ.copy()
+    if reuse_server:
+        env.pop("CI", None)
+    if extra:
+        env.update(extra)
+    return env
+
+
+def _load_json(tmp_path, stdout):
+    if tmp_path.exists() and tmp_path.stat().st_size > 0:
+        return json.loads(tmp_path.read_text(encoding="utf-8"))
+    s, e = stdout.find("{"), stdout.rfind("}")
+    if s != -1 and e > s:
+        try:
+            return json.loads(stdout[s:e + 1])
+        except json.JSONDecodeError:
+            pass
+    return None
+
+
+class AppServer:
+    """Server opzionale: attivo solo se app_start_cmd e app_url sono in config.json."""
+
+    def __init__(self, start_cmd, url, cwd, timeout_s=45):
+        self.start_cmd = (start_cmd or "").strip()
+        self.url = (url or "").strip()
+        self.cwd = cwd
+        self.timeout_s = timeout_s
+        self.proc = None
+        self._log = None
+
+    @property
+    def enabled(self):
+        return bool(self.start_cmd and self.url)
+
+    def _ready(self):
+        urls = [self.url]
+        if "://localhost" in self.url:
+            urls += [self.url.replace("://localhost", h, 1) for h in ("://127.0.0.1", "://[::1]")]
+        for u in urls:
+            try:
+                with urllib.request.urlopen(u, timeout=2) as r:
+                    if r.status < 500:
+                        return True
+            except urllib.error.HTTPError as e:
+                if e.code < 500:
+                    return True
+            except Exception:
+                pass
+        return False
+
+    def __enter__(self):
+        if not self.enabled:
+            return self
+        print(f"[Server] Avvio: {self.start_cmd} ({self.url})...", flush=True)
+        self._log = tempfile.NamedTemporaryFile(mode="w+", suffix=".log", delete=False)
+        self.proc = subprocess.Popen(
+            self.start_cmd, shell=True, cwd=self.cwd,
+            stdout=self._log, stderr=subprocess.STDOUT, start_new_session=True,
+        )
+        deadline = time.time() + self.timeout_s
+        while time.time() < deadline:
+            if self.proc.poll() is not None:
+                tail = Path(self._log.name).read_text(errors="replace")[-400:]
+                self.__exit__(None, None, None)
+                raise RuntimeError(f"Server terminato (exit={self.proc.returncode}):\n{tail}")
+            if self._ready():
+                print(f"[Server] Pronto su {self.url}", flush=True)
+                return self
+            time.sleep(0.5)
+        tail = Path(self._log.name).read_text(errors="replace")[-400:]
+        self.__exit__(None, None, None)
+        raise TimeoutError(f"Server non raggiungibile su {self.url} entro {self.timeout_s}s.\n{tail}")
+
+    def __exit__(self, *args):
+        if self.proc and self.proc.poll() is None:
+            print("[Server] Arresto server...", flush=True)
+            try:
+                os.killpg(os.getpgid(self.proc.pid), signal.SIGTERM)
+                self.proc.wait(timeout=5)
+            except Exception:
+                try:
+                    os.killpg(os.getpgid(self.proc.pid), signal.SIGKILL)
+                except Exception:
+                    pass
+        if self._log:
+            self._log.close()
+            Path(self._log.name).unlink(missing_ok=True)
+            self._log = None
+
+
+def _extra_pw_args(cfg):
+    raw = (cfg.get("pw_args") or "").strip()
+    return shlex.split(raw) if raw else []
+
+
+def discover_files(cfg, test_dir):
+    """Restituisce i file di test nell'ordine nativo di Playwright (--list --reporter=json)."""
+    with tempfile.NamedTemporaryFile(suffix=".json", delete=False) as tf:
+        tmp = Path(tf.name)
+    try:
+        cmd = _pw_cmd(cfg["test_cmd"], [*_extra_pw_args(cfg), "--list", "--reporter=json"])
+        res = subprocess.run(cmd, shell=True, cwd=test_dir, env=_pw_env({"PLAYWRIGHT_JSON_OUTPUT_NAME": str(tmp)}), capture_output=True, text=True)
+        data = _load_json(tmp, res.stdout)
+        if not data:
+            raise RuntimeError(f"Discovery fallito (exit={res.returncode}): {(res.stderr or res.stdout)[-400:]}")
+        files, seen = [], set()
+
+        def collect(suites):
+            for s in suites:
+                f = s.get("file")
+                if f and f not in seen:
+                    seen.add(f)
+                    files.append(f)
+                collect(s.get("suites", []))
+
+        collect(data.get("suites", []))
+        return files
+    finally:
+        tmp.unlink(missing_ok=True)
+
+
+def build_order(files, strategy, seed=None):
+    out = list(files)
+    s = strategy.upper()
+    if s == "NORMAL":
+        return out
+    if s == "REVERSE":
+        return list(reversed(out))
+    if s == "RANDOM":
+        random.Random(seed).shuffle(out)
+        return out
+    raise ValueError(f"Strategia non valida: {strategy}")
+
+
+def _extract_rows(data, run_id, file_name, rank):
+    rows = []
+
+    def walk(suites, parents=()):
+        for s in suites:
+            titles = (*parents, s["title"]) if s.get("title") else parents
+            for sp in s.get("specs", []):
+                tid = " > ".join((*titles, sp.get("title", "")))
+                for t in sp.get("tests", []):
+                    r = (t.get("results") or [{}])[0]
+                    raw_err = ((r.get("error") or {}).get("message") or "").splitlines()[:1]
+                    err = re.sub(r"\x1b\[[0-9;]*m", "", raw_err[0])[:240] if raw_err else ""
+                    rows.append({
+                        "run_id": run_id, "test_id": tid, "file": file_name,
+                        "project": t.get("projectName", ""), "requested_rank": rank,
+                        "start_time": r.get("startTime", ""), "status": r.get("status", t.get("status", "skipped")),
+                        "duration_ms": r.get("duration", 0), "error_summary": err,
+                    })
+            walk(s.get("suites", []), titles)
+
+    walk(data.get("suites", []))
+    return rows
+
+
+def _append_csv(path, fields, rows):
+    with path.open("a+", newline="", encoding="utf-8") as f:
+        fcntl.flock(f, fcntl.LOCK_EX)
+        f.seek(0, os.SEEK_END)
+        w = csv.DictWriter(f, fieldnames=fields)
+        if f.tell() == 0:
+            w.writeheader()
+        w.writerows(rows)
+        f.flush()
+    _chmod(path, 0o666)
+
+
+def run_ordered_suite(cfg, test_dir, results_root, commit_sha, file_list, strategy, seed="", run_tag=None):
+    """Esegue file_list esattamente nell'ordine dato e appende i risultati nei CSV."""
+    root = Path(results_root)
+    out_dir = root / commit_sha
+    out_dir.mkdir(parents=True, exist_ok=True)
+    _chmod(root, 0o777)
+    _chmod(out_dir, 0o777)
+
+    tag = run_tag or (f"{strategy.upper()}_s{seed}" if seed != "" else strategy.upper())
+    run_id = f"{datetime.now().strftime('%Y%m%d_%H%M%S')}_{tag}"
+    reset_cmd = (cfg.get("reset_cmd") or "").strip()
+    file_timeout = int(cfg.get("file_timeout_s") or 900)
+    extra_args = _extra_pw_args(cfg)
+    server = AppServer(cfg.get("app_start_cmd"), cfg.get("app_url"), test_dir)
+    all_rows, t0 = [], time.time()
+
+    print(f"\n>>> Run [{run_id}] | {strategy.upper()} | file={len(file_list)} | server_esterno={server.enabled}", flush=True)
+    if reset_cmd:
+        print(f"[Reset] {reset_cmd}", flush=True)
+        subprocess.run(reset_cmd, shell=True, cwd=test_dir, check=False)
+
+    with server:
+        for rank, fname in enumerate(file_list, start=1):
+            print(f"  [{rank:2d}/{len(file_list)}] {fname}", flush=True)
+            with tempfile.NamedTemporaryFile(suffix=".json", delete=False) as tf:
+                tmp = Path(tf.name)
+            try:
+                pattern = f"(?:^|/){re.escape(fname.replace(chr(92), '/').lstrip('./'))}$"
+                cmd = _pw_cmd(cfg["test_cmd"], [*extra_args, shlex.quote(pattern), "--workers=1", "--retries=0", "--reporter=json"])
+                res = subprocess.run(
+                    cmd, shell=True, cwd=test_dir,
+                    env=_pw_env({"PLAYWRIGHT_JSON_OUTPUT_NAME": str(tmp)}, server.enabled),
+                    capture_output=True, text=True, timeout=file_timeout,
+                )
+                data = _load_json(tmp, res.stdout)
+                if data:
+                    all_rows.extend(_extract_rows(data, run_id, fname, rank))
+                else:
+                    print(f"      [WARN] nessun JSON per {fname} (exit={res.returncode})", flush=True)
+            except subprocess.TimeoutExpired:
+                print(f"      [WARN] timeout ({file_timeout}s) per {fname}", flush=True)
+                all_rows.append({
+                    "run_id": run_id, "test_id": f"{fname} > [FILE_TIMEOUT]", "file": fname,
+                    "project": "", "requested_rank": rank, "start_time": "",
+                    "status": "timedOut", "duration_ms": file_timeout * 1000,
+                    "error_summary": f"File timeout exceeded ({file_timeout}s)",
+                })
+            finally:
+                tmp.unlink(missing_ok=True)
+
+    dur_ms = int((time.time() - t0) * 1000)
+    passed = sum(1 for r in all_rows if is_pass(r["status"]))
+    failed = sum(1 for r in all_rows if is_fail(r["status"]))
+    skipped = sum(1 for r in all_rows if r["status"] == "skipped")
+
+    rec = {
+        "run_id": run_id, "repo": cfg.get("repo_name", "unknown"), "commit_sha": commit_sha,
+        "strategy": strategy.upper(), "seed": seed, "total_tests": len(all_rows),
+        "passed": passed, "failed": failed, "skipped": skipped, "duration_ms": dur_ms,
+    }
+    _append_csv(out_dir / "order_runs.csv", RUNS_FIELDS, [rec])
+    _append_csv(out_dir / "order_test_results.csv", RESULTS_FIELDS, all_rows)
+    print(f"<<< Fine [{run_id}] | tot={len(all_rows)} ok={passed} fail={failed} skip={skipped} | {dur_ms/1000:.1f}s", flush=True)
+    return rec
+
+
+def run_battery(cfg, test_dir, results_root, commit_sha, normal_reps=3, random_seeds=(101, 102, 103, 104, 105)):
+    """Batteria completa: 3x NORMAL + REVERSE + 5x RANDOM + ISOLATED automatico sui candidati."""
+    files = discover_files(cfg, test_dir)
+    print(f"Discovery: {len(files)} file trovati.", flush=True)
+    if not files:
+        return
+
+    for i in range(1, normal_reps + 1):
+        run_ordered_suite(cfg, test_dir, results_root, commit_sha, files, "NORMAL", run_tag=f"NORMAL_{i}")
+    run_ordered_suite(cfg, test_dir, results_root, commit_sha, build_order(files, "REVERSE"), "REVERSE", run_tag="REVERSE")
+    for idx, seed in enumerate(random_seeds, start=1):
+        run_ordered_suite(cfg, test_dir, results_root, commit_sha, build_order(files, "RANDOM", seed), "RANDOM", seed=seed, run_tag=f"RANDOM_{idx}_s{seed}")
+
+    out_dir = Path(results_root) / commit_sha
+    candidates = analyze_dir(out_dir)
+    if candidates:
+        print(f"\n>>> Fase ISOLATED su {len(candidates)} file candidati OD...", flush=True)
+        for f in candidates:
+            tag = "ISOLATED_" + re.sub(r"[^A-Za-z0-9_.-]+", "_", f)
+            run_ordered_suite(cfg, test_dir, results_root, commit_sha, [f], "ISOLATED", run_tag=tag)
+        analyze_dir(out_dir)
+    else:
+        print("\nNessun candidato OD rilevato: ISOLATED non necessario.", flush=True)
+
+
+if __name__ == "__main__":
+    # Uso diretto nel container: python3 -m ordine.runner <tag> <strategy> [seed_or_file] [out_root]
+    import sys
+    cfg = json.loads(Path(os.environ.get("E2E_CONFIG", "/opt/e2e/config.json")).read_text(encoding="utf-8"))
+    test_dir = cfg.get("test_workdir") or "/app"
+    sha = os.environ.get("T0_COMMIT", "unknown")
+    tag, strat = sys.argv[1], sys.argv[2].upper()
+    arg3 = sys.argv[3] if len(sys.argv) > 3 else ""
+    out_root = sys.argv[4] if len(sys.argv) > 4 else "/opt/e2e/results/order"
+
+    if strat == "ISOLATED":
+        files, seed = [arg3], ""
+    else:
+        seed = int(arg3) if strat == "RANDOM" and arg3 else ""
+        files = build_order(discover_files(cfg, test_dir), strat, seed=seed if seed != "" else None)
+
+    run_ordered_suite(cfg, test_dir, out_root, sha, files, strat, seed=seed, run_tag=tag)
+    print(f"__SHA__={sha}", flush=True)

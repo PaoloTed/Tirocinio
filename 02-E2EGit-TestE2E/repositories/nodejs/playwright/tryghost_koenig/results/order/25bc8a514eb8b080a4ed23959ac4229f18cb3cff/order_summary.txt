@@ -1,0 +1,14 @@
+=== Analisi Ordine: 25bc8a514eb8b080a4ed23959ac4229f18cb3cff ===
+Run: 12 | Test unici: 574 | OD Rate: 0.00%
+
+  - CLEAN        : 552
+  - ALWAYS_FAIL  : 1
+  - NOD_FLAKY    : 2
+  - OD_VICTIM    : 0
+  - OD_BRITTLE   : 0
+  - OD_CANDIDATE : 0
+  - OTHER        : 19
+
+[NOD_FLAKY] (2):
+  * [chromium] cards/code-block-card.test.js :: cards/code-block-card.test.js > Code Block card > can cut text | normal=['FAIL', 'PASS', 'PASS', 'PASS', 'PASS'] | iso=[]
+  * [chromium] plus-button.test.js :: plus-button.test.js > Plus button > menu > exits a card's edit mode when plus button is clicked | normal=['PASS', 'FAIL', 'PASS', 'PASS', 'PASS'] | iso=[]
