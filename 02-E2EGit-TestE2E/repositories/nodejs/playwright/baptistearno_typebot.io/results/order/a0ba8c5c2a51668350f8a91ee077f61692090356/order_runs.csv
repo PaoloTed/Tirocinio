@@ -1,0 +1,3 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261211_152600_NORMAL_2,baptistearno_typebot.io,a0ba8c5c2a51668350f8a91ee077f61692090356,NORMAL,,130,49,81,0,2962657
+20261211_152557_NORMAL_1,baptistearno_typebot.io,a0ba8c5c2a51668350f8a91ee077f61692090356,NORMAL,,130,49,81,0,2966707

@@ -1,0 +1,20 @@
+{
+  "repo_name": "owasp_threat-dragon",
+  "framework": "cypress",
+  "browser": "chrome",
+  "image": "e2e-threat-dragon",
+  "container": "e2e-threat-dragon",
+  "install_cmd": "npm ci --ignore-scripts && cd /app/td.server && npm ci && cd /app/td.vue && npm install --no-audit --no-fund",
+  "build_cmd": "npm run build && rm -rf /app/dist && cp -r /app/td.vue/dist /app/dist",
+  "app_cwd": "/app",
+  "app_start_cmd": "cp -f /app/example.env /app/.env && PORT=3000 node td.server/index.js",
+  "app_url": "http://localhost:3000",
+  "server_timeout_s": 45,
+  "test_workdir": "/app/td.vue",
+  "spec_glob": "tests/e2e/specs/**/*.cy.js",
+  "spec_exclude": [
+    "tests/e2e/specs/smokes/*.cy.js",
+    "tests/e2e/specs/docs.cy.js"
+  ],
+  "test_cmd": "CYPRESS_BASE_URL=http://localhost:3000/ npx cypress run --config-file e2e.local.config.js --browser chrome --headless"
+}

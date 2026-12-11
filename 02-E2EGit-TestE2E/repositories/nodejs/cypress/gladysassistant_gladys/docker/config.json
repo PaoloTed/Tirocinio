@@ -1,0 +1,17 @@
+{
+  "repo_name": "gladysassistant_gladys",
+  "framework": "cypress",
+  "browser": "chrome",
+  "image": "e2e-gladys",
+  "container": "e2e-gladys",
+  "install_cmd": "npm ci && npm run install-server:dev",
+  "build_cmd": "",
+  "reset_cmd": "rm -f /app/server/gladys-cypress.db*",
+  "app_cwd": "/app",
+  "app_start_cmd": "npm run start:cypress",
+  "app_url": "http://localhost:1444",
+  "server_timeout_s": 120,
+  "test_workdir": "/app/front",
+  "spec_glob": "cypress/e2e/**/*.cy.{js,jsx,ts,tsx}",
+  "test_cmd": "npx cypress run --config-file cypress/cypress.config.js --browser chrome --headless"
+}

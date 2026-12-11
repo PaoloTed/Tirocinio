@@ -4,9 +4,10 @@
   "container": "e2e-typebot",
   "install_cmd": "pnpm install --frozen-lockfile",
   "build_cmd": "NODE_OPTIONS=\"--max-old-space-size=4096\" pnpm turbo run build --filter=builder...",
-  "app_start_cmd": "service postgresql start && until pg_isready -h 127.0.0.1 -p 5432 -U postgres >/dev/null 2>&1; do sleep 1; done && cd /app/packages/prisma && pnpm exec prisma migrate deploy && cd /app/apps/builder && pnpm run start",
+  "app_start_cmd": "service postgresql start && until pg_isready -h 127.0.0.1 -p 5432 -U postgres >/dev/null 2>&1; do sleep 1; done && cd /app/packages/prisma && pnpm run migrate:deploy && cd /app/apps/builder && pnpm run start",
   "app_url": "http://localhost:3000",
+  "server_timeout_s": 90,
   "test_workdir": "/app/apps/builder",
   "_comment_test_cmd": "PostgreSQL integrato nel container (porta 5432) e .env configurato; avviato e migrato automaticamente da app_start_cmd.",
-  "test_cmd": "pnpm playwright test --workers=1"
+  "test_cmd": "pnpm exec dotenv -e ./.env -e ../../.env -- pnpm playwright test"
 }

@@ -10,6 +10,10 @@ ENV T0_COMMIT=${T0_COMMIT}
 
 RUN git config --global --add safe.directory /app && \
     git checkout -f "$T0_COMMIT" && \
+    cd /app/libs/room-api-clients/room-api-client-js && \
+    npm ci && \
+    mkdir -p src/compiled_proto && \
+    npm run ts-proto && \
     cd /app/tests && \
     npm ci && \
     npm cache clean --force

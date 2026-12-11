@@ -1,0 +1,14 @@
+{
+  "repo_name": "osrd-project_osrd",
+  "image": "e2e-osrd",
+  "container": "e2e-osrd",
+  "install_cmd": "cd /app/front && yarn install --frozen-lockfile",
+  "build_cmd": "",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app/front",
+  "docker_args": ["--network=host"],
+  "_comment_test_cmd": "Preso da front/package.json (e2e-tests); richiede lo stack OSRD attivo (docker compose up -d --build editoast core front wait-healthy da repo/ al commit T0).",
+  "test_cmd": "npx playwright test --project=chromium"
+}
+

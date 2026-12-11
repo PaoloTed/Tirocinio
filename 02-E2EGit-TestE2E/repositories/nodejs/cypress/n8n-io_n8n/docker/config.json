@@ -1,0 +1,17 @@
+{
+  "repo_name": "n8n-io_n8n",
+  "framework": "cypress",
+  "browser": "chrome",
+  "image": "e2e-n8n",
+  "container": "e2e-n8n",
+  "install_cmd": "pnpm install --frozen-lockfile && pnpm cypress:install",
+  "build_cmd": "NODE_OPTIONS=\"--max-old-space-size=6144\" pnpm build",
+  "reset_cmd": "rm -rf /tmp/n8n-e2e-run && mkdir -p /tmp/n8n-e2e-run",
+  "app_cwd": "/app",
+  "app_start_cmd": "N8N_USER_FOLDER=/tmp/n8n-e2e-run E2E_TESTS=true NODE_OPTIONS=--dns-result-order=ipv4first VUE_APP_MAX_PINNED_DATA_SIZE=16384 ./packages/cli/bin/n8n",
+  "app_url": "http://localhost:5678/favicon.ico",
+  "server_timeout_s": 90,
+  "test_workdir": "/app",
+  "spec_glob": "cypress/e2e/**/*.cy.{js,jsx,ts,tsx}",
+  "test_cmd": "CYPRESS_BASE_URL=http://localhost:5678 npx cypress run --browser chrome --headless"
+}

@@ -15,12 +15,25 @@ docker build \
   -t e2e-workadventure .
 ```
 
-## 2. Batteria di test sull'ordine (`run_battery_docker.py`)
+## 2. Avvio dello stack WorkAdventure (richiesto prima dei test)
 
-> Nota: WorkAdventure richiede lo stack applicativo avviato (es. `docker compose up -d` dentro `repo/` e `--network host` o `PLAY_URL`).
+WorkAdventure richiede lo stack applicativo attivo sull'host (con `.env` e l'override di Traefik v2.11 per compatibilità con Docker 29+):
 
 ```bash
-python3 scripts/interfaccia/run_battery_docker.py e2e-workadventure repositories/nodejs/playwright/workadventure_workadventure/results 3
+cd repositories/nodejs/playwright/workadventure_workadventure/repo
+cp -n .env.template .env
+sed -i 's/^ROOM_API_SECRET_KEY=$/ROOM_API_SECRET_KEY=MYAWESOMEKEY/' .env
+docker compose -f docker-compose.yaml -f docker-compose-oidc.yaml -f ../docker/docker-compose.override.yaml up -d
+```
+
+Attendere che `http://play.workadventure.localhost/` risponda `HTTP 200` (al primo avvio i container eseguono `npm install`).
+
+## 3. Batteria di test sull'ordine (`run_battery_docker.py`)
+
+> Usare `1` come numero di container paralleli perché i test condividono lo stesso stack WorkAdventure sull'host.
+
+```bash
+python3 scripts/interfaccia/run_battery_docker.py e2e-workadventure repositories/nodejs/playwright/workadventure_workadventure/results 1
 ```
 
 ## 3. Avvio del container con `menu.py`

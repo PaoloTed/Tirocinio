@@ -1,0 +1,27 @@
+=== Analisi Ordine: f6dca5adf05ef6bed9605a1535999ab0bbbf063e ===
+Run: 10 | Test unici: 101 | OD Rate: 2.97%
+
+  - CLEAN        : 64
+  - ALWAYS_FAIL  : 1
+  - NOD_FLAKY    : 5
+  - OD_VICTIM    : 3
+  - OD_BRITTLE   : 0
+  - OD_CANDIDATE : 0
+  - OTHER        : 28
+
+[OD_VICTIM] (3):
+  * [chromium] content-manager/uniqueness.spec.ts :: content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the uniqueNumber scalar field value in the same content type and dimensions (locale + publication state). | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chromium] content-type-builder/collection-type/edit-collection-type.spec.ts :: content-type-builder/collection-type/edit-collection-type.spec.ts > Edit collection type > Can update relation of type manyToOne to oneToOne | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chromium] i18n/settings.spec.ts :: i18n/settings.spec.ts > Settings > As a user I want to delete an existing locale and have the content deleted as well | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+
+[NOD_FLAKY] (5):
+  * [chromium] content-type-builder/single-type/create-single-type.spec.ts :: content-type-builder/single-type/create-single-type.spec.ts > Create collection type > Can create a single type | normal=['PASS', 'PASS', 'FAIL'] | iso=[]
+  * [chromium] content-type-builder/single-type/edit-single-type.spec.ts :: content-type-builder/single-type/edit-single-type.spec.ts > Edit single type > Can add a field with default value | normal=['PASS', 'PASS', 'FAIL'] | iso=[]
+  * [chromium] content-type-builder/single-type/edit-single-type.spec.ts :: content-type-builder/single-type/edit-single-type.spec.ts > Edit single type > Can toggle draft&publish | normal=['PASS', 'PASS', 'FAIL'] | iso=[]
+  * [chromium] content-type-builder/single-type/edit-single-type.spec.ts :: content-type-builder/single-type/edit-single-type.spec.ts > Edit single type > Can toggle internationalization | normal=['PASS', 'PASS', 'FAIL'] | iso=[]
+  * [chromium] settings/smoke-test.spec.ts :: settings/smoke-test.spec.ts > Settings > every expected feature is displayed | normal=['PASS', 'PASS', 'FAIL'] | iso=[]
+
+File candidati OD:
+  - content-manager/uniqueness.spec.ts
+  - content-type-builder/collection-type/edit-collection-type.spec.ts
+  - i18n/settings.spec.ts

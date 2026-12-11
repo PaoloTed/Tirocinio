@@ -1,0 +1,27 @@
+=== Analisi Ordine: d9c15fd96822fde3c1415317c0b771c62ea674f0 ===
+Run: 11 | Test unici: 103 | OD Rate: 3.88%
+
+  - CLEAN        : 67
+  - ALWAYS_FAIL  : 29
+  - NOD_FLAKY    : 1
+  - OD_VICTIM    : 3
+  - OD_BRITTLE   : 1
+  - OD_CANDIDATE : 0
+  - OTHER        : 2
+
+[OD_VICTIM] (3):
+  * [chromium] iframe_script.spec.ts :: iframe_script.spec.ts > Iframe API > base room properties | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chromium] room-api.spec.ts :: room-api.spec.ts > Room API > Listen to an event emitted from the game | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chromium] scripting_chat.spec.ts :: scripting_chat.spec.ts > Scripting chat functions > can send message to bubble users @chat | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+
+[OD_BRITTLE] (1):
+  * [chromium] api_players.spec.ts :: api_players.spec.ts > API WA.players > Test variable persistence for anonymous users. | normal=['PASS', 'PASS', 'PASS'] | iso=['FAIL']
+
+[NOD_FLAKY] (1):
+  * [chromium] AvailabilityStatus.spec.ts :: AvailabilityStatus.spec.ts > Availability Status > Busy Status > should ask to change notification permission when you pass in Busy status and your browser notification permission is denied | normal=['FAIL', 'PASS', 'PASS'] | iso=[]
+
+File candidati OD:
+  - api_players.spec.ts
+  - iframe_script.spec.ts
+  - room-api.spec.ts
+  - scripting_chat.spec.ts

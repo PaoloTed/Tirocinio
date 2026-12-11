@@ -1,7 +1,8 @@
-"""Runner universale Inter-file per test Node.js + Playwright (NORMAL, REVERSE, RANDOM, ISOLATED)."""
+"""Runner universale Inter-file per test Node.js + Playwright / Cypress (NORMAL, REVERSE, RANDOM, ISOLATED)."""
 import csv
 from datetime import datetime
 import fcntl
+import fnmatch
 import json
 import os
 from pathlib import Path
@@ -175,8 +176,46 @@ def _extra_pw_args(cfg):
     return shlex.split(raw) if raw else []
 
 
+def _is_cypress(cfg):
+    return (cfg.get("framework") or "playwright").strip().lower() == "cypress"
+
+
+def _expand_braces(pattern):
+    m = re.search(r"\{([^{}]+)\}", pattern)
+    if not m:
+        return [pattern]
+    out = []
+    for alt in m.group(1).split(","):
+        out.extend(_expand_braces(pattern[:m.start()] + alt + pattern[m.end():]))
+    return out
+
+
+def _discover_cypress_files(cfg, test_dir):
+    root = Path(test_dir)
+    raw_globs = cfg.get("spec_glob") or "cypress/e2e/**/*.cy.{js,jsx,ts,tsx}"
+    if isinstance(raw_globs, str):
+        raw_globs = [raw_globs]
+    excludes = cfg.get("spec_exclude") or []
+    if isinstance(excludes, str):
+        excludes = [excludes]
+    exp_excludes = [p for ex in excludes for p in _expand_braces(ex)]
+
+    found = set()
+    for g in raw_globs:
+        for pat in _expand_braces(g):
+            for p in root.glob(pat):
+                if p.is_file():
+                    rel = p.relative_to(root).as_posix()
+                    if any(fnmatch.fnmatch(rel, ex) for ex in exp_excludes):
+                        continue
+                    found.add(rel)
+    return sorted(found)
+
+
 def discover_files(cfg, test_dir):
-    """Restituisce i file di test nell'ordine nativo di Playwright (--list --reporter=json)."""
+    """Restituisce i file di test nell'ordine nativo del framework (Playwright o Cypress)."""
+    if _is_cypress(cfg):
+        return _discover_cypress_files(cfg, test_dir)
     with tempfile.NamedTemporaryFile(suffix=".json", delete=False) as tf:
         tmp = Path(tf.name)
     try:
@@ -238,6 +277,20 @@ def _extract_rows(data, run_id, file_name, rank):
     return rows
 
 
+def _extract_cypress_rows(data, run_id, file_name, rank, project="cypress"):
+    rows = []
+    for t in data.get("tests", []):
+        raw_err = (t.get("error_summary") or "").splitlines()[:1]
+        err = re.sub(r"\x1b\[[0-9;]*m", "", raw_err[0])[:240] if raw_err else ""
+        rows.append({
+            "run_id": run_id, "test_id": t.get("test_id", ""), "file": file_name,
+            "project": project, "requested_rank": rank,
+            "start_time": t.get("start_time", ""), "status": t.get("status", "skipped"),
+            "duration_ms": t.get("duration_ms", 0), "error_summary": err,
+        })
+    return rows
+
+
 def _append_csv(path, fields, rows):
     with path.open("a+", newline="", encoding="utf-8") as f:
         fcntl.flock(f, fcntl.LOCK_EX)
@@ -262,14 +315,18 @@ def run_ordered_suite(cfg, test_dir, results_root, commit_sha, file_list, strate
     run_id = f"{datetime.now().strftime('%Y%m%d_%H%M%S')}_{tag}"
     reset_cmd = (cfg.get("reset_cmd") or "").strip()
     file_timeout = int(cfg.get("file_timeout_s") or 900)
+    server_timeout = int(cfg.get("server_timeout_s") or 45)
     extra_args = _extra_pw_args(cfg)
-    server = AppServer(cfg.get("app_start_cmd"), cfg.get("app_url"), test_dir)
+    app_cwd = cfg.get("app_cwd") or test_dir
+    server = AppServer(cfg.get("app_start_cmd"), cfg.get("app_url"), app_cwd, timeout_s=server_timeout)
+    cypress_mode = _is_cypress(cfg)
+    cypress_reporter = str(Path(__file__).resolve().parent / "cypress_json_reporter.js")
     all_rows, t0 = [], time.time()
 
     print(f"\n>>> Run [{run_id}] | {strategy.upper()} | file={len(file_list)} | server_esterno={server.enabled}", flush=True)
     if reset_cmd:
         print(f"[Reset] {reset_cmd}", flush=True)
-        subprocess.run(reset_cmd, shell=True, cwd=test_dir, check=False)
+        subprocess.run(reset_cmd, shell=True, cwd=app_cwd, check=False)
 
     with server:
         for rank, fname in enumerate(file_list, start=1):
@@ -277,16 +334,27 @@ def run_ordered_suite(cfg, test_dir, results_root, commit_sha, file_list, strate
             with tempfile.NamedTemporaryFile(suffix=".json", delete=False) as tf:
                 tmp = Path(tf.name)
             try:
-                pattern = f"(?:^|/){re.escape(fname.replace(chr(92), '/').lstrip('./'))}$"
-                cmd = _pw_cmd(_strip_pw_filters(cfg["test_cmd"]), [*extra_args, shlex.quote(pattern), "--workers=1", "--retries=0", "--reporter=json"])
+                if cypress_mode:
+                    cmd = _pw_cmd(
+                        cfg["test_cmd"],
+                        [*extra_args, "--spec", shlex.quote(fname), "--config", "retries=0,video=false", "--reporter", shlex.quote(cypress_reporter)],
+                    )
+                    run_env = _pw_env({"CYPRESS_JSON_OUTPUT_NAME": str(tmp)}, server.enabled)
+                else:
+                    pattern = f"(?:^|/){re.escape(fname.replace(chr(92), '/').lstrip('./'))}$"
+                    cmd = _pw_cmd(_strip_pw_filters(cfg["test_cmd"]), [*extra_args, shlex.quote(pattern), "--workers=1", "--retries=0", "--reporter=json"])
+                    run_env = _pw_env({"PLAYWRIGHT_JSON_OUTPUT_NAME": str(tmp)}, server.enabled)
                 res = subprocess.run(
                     cmd, shell=True, cwd=test_dir,
-                    env=_pw_env({"PLAYWRIGHT_JSON_OUTPUT_NAME": str(tmp)}, server.enabled),
+                    env=run_env,
                     capture_output=True, text=True, timeout=file_timeout,
                 )
                 data = _load_json(tmp, res.stdout)
                 if data:
-                    all_rows.extend(_extract_rows(data, run_id, fname, rank))
+                    if cypress_mode:
+                        all_rows.extend(_extract_cypress_rows(data, run_id, fname, rank, cfg.get("browser") or "cypress"))
+                    else:
+                        all_rows.extend(_extract_rows(data, run_id, fname, rank))
                 else:
                     print(f"      [WARN] nessun JSON per {fname} (exit={res.returncode})", flush=True)
             except subprocess.TimeoutExpired:

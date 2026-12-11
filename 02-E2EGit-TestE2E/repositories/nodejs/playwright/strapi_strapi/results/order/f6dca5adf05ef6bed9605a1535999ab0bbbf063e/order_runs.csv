@@ -1,0 +1,11 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261211_104405_NORMAL_2,strapi_strapi,f6dca5adf05ef6bed9605a1535999ab0bbbf063e,NORMAL,,101,72,1,28,728291
+20261211_104405_NORMAL_1,strapi_strapi,f6dca5adf05ef6bed9605a1535999ab0bbbf063e,NORMAL,,101,72,1,28,732438
+20261211_105621_REVERSE,strapi_strapi,f6dca5adf05ef6bed9605a1535999ab0bbbf063e,REVERSE,,101,72,1,28,821642
+20261211_105617_NORMAL_3,strapi_strapi,f6dca5adf05ef6bed9605a1535999ab0bbbf063e,NORMAL,,101,67,6,28,827249
+20261211_111008_RANDOM_2_s102,strapi_strapi,f6dca5adf05ef6bed9605a1535999ab0bbbf063e,RANDOM,102,101,72,1,28,739177
+20261211_111007_RANDOM_1_s101,strapi_strapi,f6dca5adf05ef6bed9605a1535999ab0bbbf063e,RANDOM,101,101,71,2,28,752437
+20261211_112231_RANDOM_3_s103,strapi_strapi,f6dca5adf05ef6bed9605a1535999ab0bbbf063e,RANDOM,103,101,70,3,28,683598
+20261211_113356_ISOLATED_content-type-builder_collection-type_edit-collection-type.spec.ts,strapi_strapi,f6dca5adf05ef6bed9605a1535999ab0bbbf063e,ISOLATED,,5,4,1,0,162979
+20261211_113356_ISOLATED_content-manager_uniqueness.spec.ts,strapi_strapi,f6dca5adf05ef6bed9605a1535999ab0bbbf063e,ISOLATED,,15,15,0,0,204339
+20261211_113641_ISOLATED_i18n_settings.spec.ts,strapi_strapi,f6dca5adf05ef6bed9605a1535999ab0bbbf063e,ISOLATED,,3,1,0,2,55037

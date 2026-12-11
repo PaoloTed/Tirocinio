@@ -1,0 +1,16 @@
+{
+  "repo_name": "marmelab_react-admin",
+  "framework": "cypress",
+  "browser": "chrome",
+  "image": "e2e-react-admin",
+  "container": "e2e-react-admin",
+  "install_cmd": "yarn install --immutable",
+  "build_cmd": "NODE_OPTIONS=\"--max-old-space-size=4096\" yarn lerna run build --scope=\"simple\" --include-dependencies",
+  "app_cwd": "/app/cypress",
+  "app_start_cmd": "node -e \"require('./server').start().then(() => setInterval(() => {}, 1000000))\"",
+  "app_url": "http://localhost:8080",
+  "server_timeout_s": 45,
+  "test_workdir": "/app/cypress",
+  "spec_glob": "e2e/**/*.cy.{js,jsx,ts,tsx}",
+  "test_cmd": "yarn cypress run --browser chrome --headless"
+}

@@ -1,0 +1,17 @@
+{
+  "repo_name": "fallenbagel_jellyseerr",
+  "framework": "cypress",
+  "browser": "chrome",
+  "image": "e2e-jellyseerr",
+  "container": "e2e-jellyseerr",
+  "install_cmd": "yarn install --frozen-lockfile",
+  "build_cmd": "yarn cypress:build",
+  "reset_cmd": "WITH_MIGRATIONS=true yarn cypress:prepare",
+  "app_cwd": "/app",
+  "app_start_cmd": "WITH_MIGRATIONS=true yarn start",
+  "app_url": "http://localhost:5055",
+  "server_timeout_s": 60,
+  "test_workdir": "/app",
+  "spec_glob": "cypress/e2e/**/*.cy.{js,jsx,ts,tsx}",
+  "test_cmd": "npx cypress run --browser chrome --headless"
+}

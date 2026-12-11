@@ -7,6 +7,7 @@ Uso:
     python3 run_battery_docker.py <immagine_docker> <cartella_results> [num_container]
 """
 from concurrent.futures import ThreadPoolExecutor
+import json
 from pathlib import Path
 import subprocess
 import sys
@@ -34,9 +35,16 @@ def lancia_container(image, results_dir, tag, strategia, extra=""):
     print(f"[AVVIO] {nome}", flush=True)
     cfg_host = results_dir.parent / "docker" / "config.json"
     cfg_mount = ["-v", f"{cfg_host}:/opt/e2e/config.json:ro"] if cfg_host.is_file() else []
+    extra_docker_args = []
+    if cfg_host.is_file():
+        try:
+            extra_docker_args = json.loads(cfg_host.read_text(encoding="utf-8")).get("docker_args") or []
+        except Exception:
+            pass
     cmd = [
         "konsole", "--nofork", "-p", f"tabtitle={nome}", "-e",
         "docker", "run", "--rm", "--init", "--ipc=host",
+        *extra_docker_args,
         "--name", nome,
         "-v", f"{SCRIPTS_DIR}:/opt/e2e/interfaccia:ro",
         "-v", f"{results_dir}:/opt/e2e/results",

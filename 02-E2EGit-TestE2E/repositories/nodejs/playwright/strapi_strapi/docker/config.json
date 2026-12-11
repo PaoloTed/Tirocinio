@@ -4,10 +4,11 @@
   "container": "e2e-strapi",
   "install_cmd": "yarn install --immutable",
   "build_cmd": "NODE_OPTIONS=\"--max-old-space-size=4096\" yarn build",
-  "app_start_cmd": "cd /app/test-apps/test-app-0 && HOST=127.0.0.1 PORT=1337 yarn start",
-  "app_url": "http://127.0.0.1:1337/admin",
-  "test_workdir": "/app/test-apps/test-app-0",
-  "_comment_test_cmd": "Strapi E2E su app generata con SQLite condiviso (test-apps/test-app-0) su porta 1337.",
-  "test_cmd": "npx playwright test --workers=1"
+  "reset_cmd": "cd /app/test-apps/e2e/test-app-0 && rm -f .tmp/data.db && git -c user.name='Strapi CLI' -c user.email='test@strapi.io' reset --hard && git -c user.name='Strapi CLI' -c user.email='test@strapi.io' clean -fd",
+  "app_start_cmd": "cd /app/test-apps/e2e/test-app-0 && HOST=127.0.0.1 PORT=8000 STRAPI_DISABLE_EE=true npm run develop -- --no-watch-admin",
+  "app_url": "http://127.0.0.1:8000/admin",
+  "server_timeout_s": 160,
+  "test_workdir": "/app",
+  "_comment_test_cmd": "Strapi E2E su app generata con template E2E e yalc-link (test-apps/e2e/test-app-0) su porta 8000 (CE, progetto chromium).",
+  "test_cmd": "HOST=127.0.0.1 PORT=8000 TEST_APP_PATH=/app/test-apps/e2e/test-app-0 STRAPI_DISABLE_EE=true yarn playwright test --config /app/test-apps/e2e/test-app-0/playwright.config.js --project=chromium --workers=1"
 }
-

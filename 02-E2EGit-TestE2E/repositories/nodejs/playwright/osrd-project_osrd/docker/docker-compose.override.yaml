@@ -1,0 +1,9 @@
+services:
+  postgres:
+    healthcheck:
+      start_period: 30s
+  editoast:
+    build:
+      context: ../repo/editoast
+      dockerfile: ../../docker/Dockerfile.editoast
+
