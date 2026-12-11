@@ -1,2 +1,6 @@
 run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
 20261210_111915_RANDOM_3_s103,opensumi_core,6e1d394b9fc6e035399cd5c34d901df268adfaed,RANDOM,103,54,38,16,0,877166
+20261211_192716_NORMAL_1,opensumi_core,6e1d394b9fc6e035399cd5c34d901df268adfaed,NORMAL,,54,38,16,0,880288
+20261211_192716_NORMAL_2,opensumi_core,6e1d394b9fc6e035399cd5c34d901df268adfaed,NORMAL,,54,38,16,0,883675
+20261211_194202_REVERSE,opensumi_core,6e1d394b9fc6e035399cd5c34d901df268adfaed,REVERSE,,54,38,16,0,888895
+20261211_194202_NORMAL_3,opensumi_core,6e1d394b9fc6e035399cd5c34d901df268adfaed,NORMAL,,54,39,15,0,889917

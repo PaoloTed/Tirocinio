@@ -1,0 +1,8 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261211_165329_NORMAL_2,marmelab_react-admin,91efd6815d4cf70163f7f3663f696bfafe087adf,NORMAL,,95,95,0,0,163576
+20261211_165329_NORMAL_1,marmelab_react-admin,91efd6815d4cf70163f7f3663f696bfafe087adf,NORMAL,,95,95,0,0,163856
+20261211_165614_REVERSE,marmelab_react-admin,91efd6815d4cf70163f7f3663f696bfafe087adf,REVERSE,,95,95,0,0,160051
+20261211_165613_NORMAL_3,marmelab_react-admin,91efd6815d4cf70163f7f3663f696bfafe087adf,NORMAL,,95,95,0,0,160637
+20261211_165855_RANDOM_1_s101,marmelab_react-admin,91efd6815d4cf70163f7f3663f696bfafe087adf,RANDOM,101,95,95,0,0,160170
+20261211_165855_RANDOM_2_s102,marmelab_react-admin,91efd6815d4cf70163f7f3663f696bfafe087adf,RANDOM,102,95,95,0,0,161136
+20261211_170136_RANDOM_3_s103,marmelab_react-admin,91efd6815d4cf70163f7f3663f696bfafe087adf,RANDOM,103,95,95,0,0,157699

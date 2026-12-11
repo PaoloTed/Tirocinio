@@ -1,0 +1,24 @@
+=== Analisi Ordine: 0ebc8c2a54f816d5a6afc4904ceec5a0e9e03cb1 ===
+Run: 8 | Test unici: 113 | OD Rate: 7.96%
+
+  - CLEAN        : 98
+  - ALWAYS_FAIL  : 3
+  - NOD_FLAKY    : 0
+  - OD_VICTIM    : 9
+  - OD_BRITTLE   : 0
+  - OD_CANDIDATE : 0
+  - OTHER        : 3
+
+[OD_VICTIM] (9):
+  * [chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Create new account - check page | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Create new account - done | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Create new account - empty form | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Create new account - not same password | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Create new account - too short password | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Setup house - done | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Setup preferences - done | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Setup success - done | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Sign-Up - Check   page | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+
+File candidati OD:
+  - cypress/e2e/routes/0-signup/SignUp.cy.js

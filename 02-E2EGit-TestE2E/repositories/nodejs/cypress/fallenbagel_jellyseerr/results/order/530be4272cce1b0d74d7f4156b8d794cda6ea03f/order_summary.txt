@@ -1,0 +1,14 @@
+=== Analisi Ordine: 530be4272cce1b0d74d7f4156b8d794cda6ea03f ===
+Run: 7 | Test unici: 28 | OD Rate: 0.00%
+
+  - CLEAN        : 25
+  - ALWAYS_FAIL  : 1
+  - NOD_FLAKY    : 2
+  - OD_VICTIM    : 0
+  - OD_BRITTLE   : 0
+  - OD_CANDIDATE : 0
+  - OTHER        : 0
+
+[NOD_FLAKY] (2):
+  * [chrome] cypress/e2e/discover.cy.ts :: Discover loads a trending item | normal=['PASS', 'PASS', 'FAIL'] | iso=[]
+  * [chrome] cypress/e2e/user/user-list.cy.ts :: User List opens the user list from the home page | normal=['FAIL', 'PASS', 'PASS'] | iso=[]

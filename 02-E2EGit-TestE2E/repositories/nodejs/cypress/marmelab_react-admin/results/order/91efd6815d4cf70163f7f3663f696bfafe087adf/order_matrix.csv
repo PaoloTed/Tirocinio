@@ -1,0 +1,96 @@
+test,file,class,20261211_165329_NORMAL_2,20261211_165329_NORMAL_1,20261211_165614_REVERSE,20261211_165613_NORMAL_3,20261211_165855_RANDOM_1_s101,20261211_165855_RANDOM_2_s102,20261211_170136_RANDOM_3_s103
+[chrome] e2e/auth.cy.js :: Authentication should go to login page after logout,e2e/auth.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/auth.cy.js :: Authentication should login with correct credentials,e2e/auth.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/auth.cy.js :: Authentication should not login with incorrect credentials,e2e/auth.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/auth.cy.js :: Authentication should redirect to initial url keeping query string,e2e/auth.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/auth.cy.js :: Authentication should redirect to login page when not logged in,e2e/auth.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/create.cy.js :: Create Page should allow to call a custom action updating values before submit,e2e/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/create.cy.js :: Create Page should have a working array input with a scoped FormDataConsumer,e2e/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/create.cy.js :: Create Page should have a working array input with references,e2e/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/create.cy.js :: Create Page should not accept creation without required fields,e2e/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/create.cy.js :: Create Page should not reset form values when an input with defaultValue is dynamically added,e2e/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/create.cy.js :: Create Page should not reset the form value when switching tabs,e2e/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/create.cy.js :: Create Page should not show rich text input error message when field is untouched,e2e/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/create.cy.js :: Create Page should not show rich text input error message when form is submitted and input is filled with text,e2e/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/create.cy.js :: Create Page should put the ArrayInput default value,e2e/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/create.cy.js :: Create Page should put the current date in the field by default,e2e/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/create.cy.js :: Create Page should redirect to edit page after create success,e2e/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/create.cy.js :: Create Page should redirect to edit page after submit on enter,e2e/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chrome] e2e/create.cy.js :: Create Page should redirect to show page after create success with ""Save and show""",e2e/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/create.cy.js :: Create Page should show body in edit view after creating new post,e2e/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/create.cy.js :: Create Page should show rich text input error message when form is submitted,e2e/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/create.cy.js :: Create Page should show the correct title in the appBar,e2e/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chrome] e2e/create.cy.js :: Create Page should stay at create page after create success with ""Save and add""",e2e/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/create.cy.js :: Create Page should validate ArrayInput,e2e/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/create.cy.js :: Create Page should validate unique fields,e2e/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/custom-forms.cy.js :: Custom Forms should allow to create a new post,e2e/custom-forms.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/custom-forms.cy.js :: Custom Forms should allow to preview the selected post,e2e/custom-forms.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/customPages.cy.js :: Custom Pages With Layout should display the layout,e2e/customPages.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/customPages.cy.js :: Custom Pages With Layout should have retrieved the number of posts,e2e/customPages.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/customPages.cy.js :: Custom Pages Without Layout should have retrieved the number of posts,e2e/customPages.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/customPages.cy.js :: Custom Pages Without Layout should not display the layout,e2e/customPages.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/edit.cy.js :: Edit Page TabbedForm should allow to switch tabs,e2e/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/edit.cy.js :: Edit Page TabbedForm should allow to update elements,e2e/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/edit.cy.js :: Edit Page TabbedForm should change reference list correctly when changing filter,e2e/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/edit.cy.js :: Edit Page TabbedForm should display the title in a TextField,e2e/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/edit.cy.js :: Edit Page TabbedForm should keep DateInput value after opening datapicker,e2e/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/edit.cy.js :: Edit Page TabbedForm should redirect to list page after edit success,e2e/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/edit.cy.js :: Edit Page TabbedForm should validate inputs inside ArrayInput,e2e/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/edit.cy.js :: Edit Page Title should show the correct title in the appBar,e2e/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/edit.cy.js :: Edit Page lifecycle callbacks should delete related comments when deleting a post,e2e/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/edit.cy.js :: Edit Page should allow to select an item from the AutocompleteInput without showing the choices again after,e2e/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/edit.cy.js :: Edit Page should fill form correctly even when switching from one form type to another,e2e/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/edit.cy.js :: Edit Page should intialize the form correctly when cloning from edit,e2e/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/edit.cy.js :: Edit Page should not display a warning about unsaved changes when an array input has been updated,e2e/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/edit.cy.js :: Edit Page should not lose the cloned values when switching tabs,e2e/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/edit.cy.js :: Edit Page should not revert values when saving a record that was cloned,e2e/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/edit.cy.js :: Edit Page should persit emptied inputs,e2e/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/edit.cy.js :: Edit Page should refresh the list when the update fails,e2e/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/edit.cy.js :: Edit Page should reset the form correctly when switching from edit to create,e2e/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/edit.cy.js :: Edit Page should save edited user values,e2e/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page Bulk Actions should allow to select all items on the current page,e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page Bulk Actions should allow to select items with the shift key on different pages,e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page Bulk Actions should allow to select multiple items on the current page,e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page Bulk Actions should allow to trigger a custom bulk action on selected items,e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page Bulk Actions should allow to trigger the delete bulk action on selected items,e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page Bulk Actions should allow to unselect all items on the current page,e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page Bulk Actions should have unselected all items after bulk action,e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page Filtering should allow to disable alwaysOn filters with default value,e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page Filtering should display `alwaysOn` filters by default,e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chrome] e2e/list.cy.js :: List Page Filtering should display new filter when clicking on ""Add Filter""",e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page Filtering should filter directly while typing (with some debounce),e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page Filtering should hide filter when clicking on hide button,e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page Filtering should keep added filters when emptying it after navigating away and back,e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page Filtering should keep filters when navigating away and going back on given page,e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page Pagination should display paginated list of available posts,e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page Pagination should switch page when clicking on previous/next page buttons or page numbers,e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page Sorting should display a sort arrow when clicking on a sortable column header,e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page Sorting should hide the sort arrow when clicking on another sortable column header,e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page Sorting should keep filters when sorting a column,e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page Sorting should reverse the sort arrow when clicking on an already sorted column header,e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page Title should show the correct title in the appBar,e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page expand panel should accept multiple expands,e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page expand panel should show an expand button opening the expand element,e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page rowClick should accept a function,e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/list.cy.js :: List Page rowClick should accept a function returning a promise,e2e/list.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/mobile.cy.js :: Mobile UI Infinite Scroll should load more items when scrolling to the bottom of the page,e2e/mobile.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/navigation.cy.js :: Navigation Sidebar should have tabbable menu items,e2e/navigation.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/navigation.cy.js :: Navigation Skip Navigation Button should appear when a user immediately tabs on the homepage,e2e/navigation.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/permissions.cy.js :: Permissions Resources hides protected resources depending on permissions,e2e/permissions.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/permissions.cy.js :: Permissions Resources shows protected resources depending on permissions,e2e/permissions.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/permissions.cy.js :: Permissions hides protected data depending on permissions in Create page,e2e/permissions.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/permissions.cy.js :: Permissions hides protected data depending on permissions in Edit page,e2e/permissions.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/permissions.cy.js :: Permissions hides protected data depending on permissions in List page filters,e2e/permissions.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/permissions.cy.js :: Permissions hides protected data depending on permissions in List page with DataGrid,e2e/permissions.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/permissions.cy.js :: Permissions hides protected data depending on permissions in Show page,e2e/permissions.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/permissions.cy.js :: Permissions refreshes permissions after logging out and back in with a different user,e2e/permissions.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/permissions.cy.js :: Permissions shows protected data depending on permissions in Create page,e2e/permissions.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/permissions.cy.js :: Permissions shows protected data depending on permissions in Edit page,e2e/permissions.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/permissions.cy.js :: Permissions shows protected data depending on permissions in List page filters,e2e/permissions.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/permissions.cy.js :: Permissions shows protected data depending on permissions in List page with DataGrid,e2e/permissions.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/permissions.cy.js :: Permissions shows protected data depending on permissions in Show page,e2e/permissions.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/show.cy.js :: Show Page should fill the page with data from the fetched record,e2e/show.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/tabs-with-routing.cy.js :: Tabs with routing in TabbedForm component allows to switch tabs using the browser history,e2e/tabs-with-routing.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/tabs-with-routing.cy.js :: Tabs with routing in TabbedForm component allows to switch tabs using the buttons,e2e/tabs-with-routing.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/tabs-with-routing.cy.js :: Tabs with routing in TabbedLayout component allows to switch tabs using the browser history,e2e/tabs-with-routing.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] e2e/tabs-with-routing.cy.js :: Tabs with routing in TabbedLayout component allows to switch tabs using the buttons,e2e/tabs-with-routing.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

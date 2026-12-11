@@ -1,0 +1,9 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261211_162251_NORMAL_1,gladysassistant_gladys,0ebc8c2a54f816d5a6afc4904ceec5a0e9e03cb1,NORMAL,,110,107,0,3,235042
+20261211_162251_NORMAL_2,gladysassistant_gladys,0ebc8c2a54f816d5a6afc4904ceec5a0e9e03cb1,NORMAL,,110,107,0,3,235059
+20261211_162649_NORMAL_3,gladysassistant_gladys,0ebc8c2a54f816d5a6afc4904ceec5a0e9e03cb1,NORMAL,,110,107,0,3,229759
+20261211_162649_REVERSE,gladysassistant_gladys,0ebc8c2a54f816d5a6afc4904ceec5a0e9e03cb1,REVERSE,,110,98,9,3,432184
+20261211_163040_RANDOM_1_s101,gladysassistant_gladys,0ebc8c2a54f816d5a6afc4904ceec5a0e9e03cb1,RANDOM,101,110,97,10,3,407558
+20261211_163402_RANDOM_2_s102,gladysassistant_gladys,0ebc8c2a54f816d5a6afc4904ceec5a0e9e03cb1,RANDOM,102,106,92,11,3,399984
+20261211_163729_RANDOM_3_s103,gladysassistant_gladys,0ebc8c2a54f816d5a6afc4904ceec5a0e9e03cb1,RANDOM,103,110,98,9,3,395703
+20261211_164406_ISOLATED_cypress_e2e_routes_0-signup_SignUp.cy.js,gladysassistant_gladys,0ebc8c2a54f816d5a6afc4904ceec5a0e9e03cb1,ISOLATED,,9,9,0,0,29909

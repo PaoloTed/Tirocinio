@@ -1,0 +1,29 @@
+test,file,class,20261211_170428_NORMAL_1,20261211_170428_NORMAL_2,20261211_170715_NORMAL_3,20261211_170715_REVERSE,20261211_171011_RANDOM_2_s102,20261211_171008_RANDOM_1_s101,20261211_171302_RANDOM_3_s103
+[chrome] cypress/e2e/discover.cy.ts :: Discover displays error for media with invalid TMDB ID,cypress/e2e/discover.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/discover.cy.ts :: Discover displays error for request with invalid TMDB ID,cypress/e2e/discover.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/discover.cy.ts :: Discover loads a trending item,cypress/e2e/discover.cy.ts,NOD_FLAKY,PASS,PASS,FAIL,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/discover.cy.ts :: Discover loads plex watchlist,cypress/e2e/discover.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/discover.cy.ts :: Discover loads popular movies,cypress/e2e/discover.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/discover.cy.ts :: Discover loads popular series,cypress/e2e/discover.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/discover.cy.ts :: Discover loads upcoming movies,cypress/e2e/discover.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/discover.cy.ts :: Discover loads upcoming series,cypress/e2e/discover.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/login.cy.ts :: Login Page succesfully logs in as a local user,cypress/e2e/login.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/login.cy.ts :: Login Page succesfully logs in as an admin,cypress/e2e/login.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/movie-details.cy.ts :: Movie Details loads a movie page,cypress/e2e/movie-details.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/pull-to-refresh.cy.ts :: Pull To Refresh reloads the current page,cypress/e2e/pull-to-refresh.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/settings/discover-customization.cy.ts :: Discover Customization can create a new discover option and remove it,cypress/e2e/settings/discover-customization.cy.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chrome] cypress/e2e/settings/discover-customization.cy.ts :: Discover Customization can drag to re-order elements and save to persist the changes,cypress/e2e/settings/discover-customization.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/settings/discover-customization.cy.ts :: Discover Customization show the discover customization settings,cypress/e2e/settings/discover-customization.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/settings/general-settings.cy.ts :: General Settings modifies setting that requires restart,cypress/e2e/settings/general-settings.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/settings/general-settings.cy.ts :: General Settings opens the settings page from the home page,cypress/e2e/settings/general-settings.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/tv-details.cy.ts :: TV Details loads a tv details page,cypress/e2e/tv-details.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/tv-details.cy.ts :: TV Details shows seasons and expands episodes,cypress/e2e/tv-details.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/user/auto-request-settings.cy.ts :: Auto Request Settings should not see watchlist sync settings on an account without permissions,cypress/e2e/user/auto-request-settings.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/user/auto-request-settings.cy.ts :: Auto Request Settings should see auto-request settings after being given permission,cypress/e2e/user/auto-request-settings.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/user/auto-request-settings.cy.ts :: Auto Request Settings should see watchlist sync settings on an admin account,cypress/e2e/user/auto-request-settings.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/user/profile.cy.ts :: User Profile loads plex watchlist,cypress/e2e/user/profile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/user/profile.cy.ts :: User Profile opens user profile page from the home page,cypress/e2e/user/profile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/user/user-list.cy.ts :: User List can create a local user,cypress/e2e/user/user-list.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/user/user-list.cy.ts :: User List can delete the created local test user,cypress/e2e/user/user-list.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/user/user-list.cy.ts :: User List can find the admin user and friend user in the user list,cypress/e2e/user/user-list.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/user/user-list.cy.ts :: User List opens the user list from the home page,cypress/e2e/user/user-list.cy.ts,NOD_FLAKY,FAIL,PASS,PASS,PASS,PASS,PASS,PASS

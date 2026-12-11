@@ -1,0 +1,53 @@
+=== Analisi Ordine: bead7eb840b3c6c074364c6a44d001ea561fee1f ===
+Run: 17 | Test unici: 357 | OD Rate: 4.76%
+
+  - CLEAN        : 300
+  - ALWAYS_FAIL  : 21
+  - NOD_FLAKY    : 6
+  - OD_VICTIM    : 11
+  - OD_BRITTLE   : 4
+  - OD_CANDIDATE : 2
+  - OTHER        : 13
+
+[OD_VICTIM] (11):
+  * [chrome] cypress/e2e/10-settings-log-streaming.cy.ts :: Log Streaming Settings should create a destination and delete it | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chrome] cypress/e2e/12-canvas.cy.ts :: Canvas Node Manipulation and Navigation should preserve connections after rename & node-view switch | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chrome] cypress/e2e/16-webhook-node.cy.ts :: Webhook Trigger node should listen for a GET request with Basic Authentication | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chrome] cypress/e2e/30-editor-after-route-changes.cy.ts :: Editor actions should work after switching between Editor and Debug | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chrome] cypress/e2e/30-editor-after-route-changes.cy.ts :: Editor actions should work after switching between Editor and Workflow history | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chrome] cypress/e2e/30-langchain.cy.ts :: Langchain Integration should add and use Manual Chat Trigger node together with Agent node | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chrome] cypress/e2e/5-ndv.cy.ts :: NDV Should open appropriate node creator after clicking on connection hint link | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chrome] cypress/e2e/5-ndv.cy.ts :: NDV should flag issues as soon as params are set | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chrome] cypress/e2e/5-ndv.cy.ts :: NDV should not push NDV header out with a lot of code in Code node editor | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chrome] cypress/e2e/5-ndv.cy.ts :: NDV should not retrieve remote options when required params throw errors | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chrome] cypress/e2e/5-ndv.cy.ts :: NDV should retrieve remote options when non-required params throw errors | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+
+[OD_BRITTLE] (4):
+  * [chrome] cypress/e2e/16-webhook-node.cy.ts :: Webhook Trigger node should listen for a GET request with Header Authentication | normal=['PASS', 'PASS', 'PASS'] | iso=['FAIL']
+  * [chrome] cypress/e2e/17-workflow-tags.cy.ts :: Workflow tags should detach a tag inline by clicking on X on tag pill | normal=['PASS', 'PASS', 'PASS'] | iso=['FAIL']
+  * [chrome] cypress/e2e/17-workflow-tags.cy.ts :: Workflow tags should detach a tag inline by clicking on dropdown list item | normal=['PASS', 'PASS', 'PASS'] | iso=['FAIL']
+  * [chrome] cypress/e2e/28-debug.cy.ts :: Debug should be able to debug executions | normal=['PASS', 'PASS', 'PASS'] | iso=['FAIL']
+
+[OD_CANDIDATE] (2):
+  * [chrome] cypress/e2e/19-execution.cy.ts :: Execution execution preview when deleting the last execution, it should show empty state | normal=['PASS', 'PASS', 'PASS'] | iso=[]
+  * [chrome] cypress/e2e/20-workflow-executions.cy.ts :: Current Workflow Executions should render executions tab correctly | normal=['PASS', 'PASS', 'PASS'] | iso=[]
+
+[NOD_FLAKY] (6):
+  * [chrome] cypress/e2e/12-canvas-actions.cy.ts :: Canvas Actions should not break lasso selection with multiple clicks on node action buttons | normal=['FAIL', 'PASS', 'PASS'] | iso=[]
+  * [chrome] cypress/e2e/15-scheduler-node.cy.ts :: Schedule Trigger node should execute once per second when activated | normal=['FAIL', 'FAIL', 'PASS'] | iso=[]
+  * [chrome] cypress/e2e/19-execution.cy.ts :: Execution should send proper payload for node rerun | normal=['PASS', 'PASS', 'FAIL'] | iso=[]
+  * [chrome] cypress/e2e/24-ndv-paired-item.cy.ts :: NDV resolves expression with default item when input node is not parent, while still pairing items | normal=['PASS', 'FAIL', 'FAIL'] | iso=[]
+  * [chrome] cypress/e2e/5-ndv.cy.ts :: NDV can link and unlink run selectors between input and output | normal=['PASS', 'PASS', 'FAIL'] | iso=['PASS']
+  * [chrome] cypress/e2e/5-ndv.cy.ts :: NDV should show up when double clicked on a node and close when Back to canvas clicked | normal=['PASS', 'FAIL', 'PASS'] | iso=['PASS']
+
+File candidati OD:
+  - cypress/e2e/10-settings-log-streaming.cy.ts
+  - cypress/e2e/12-canvas.cy.ts
+  - cypress/e2e/16-webhook-node.cy.ts
+  - cypress/e2e/17-workflow-tags.cy.ts
+  - cypress/e2e/19-execution.cy.ts
+  - cypress/e2e/20-workflow-executions.cy.ts
+  - cypress/e2e/28-debug.cy.ts
+  - cypress/e2e/30-editor-after-route-changes.cy.ts
+  - cypress/e2e/30-langchain.cy.ts
+  - cypress/e2e/5-ndv.cy.ts

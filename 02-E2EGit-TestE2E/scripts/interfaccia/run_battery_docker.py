@@ -8,6 +8,7 @@ Uso:
 """
 from concurrent.futures import ThreadPoolExecutor
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -41,8 +42,7 @@ def lancia_container(image, results_dir, tag, strategia, extra=""):
             extra_docker_args = json.loads(cfg_host.read_text(encoding="utf-8")).get("docker_args") or []
         except Exception:
             pass
-    cmd = [
-        "konsole", "--nofork", "-p", f"tabtitle={nome}", "-e",
+    docker_cmd = [
         "docker", "run", "--rm", "--init", "--ipc=host",
         *extra_docker_args,
         "--name", nome,
@@ -52,6 +52,10 @@ def lancia_container(image, results_dir, tag, strategia, extra=""):
         "-e", "PYTHONPATH=/opt/e2e/interfaccia",
         image, "python3", "-m", "ordine.runner", tag, strategia, str(extra),
     ]
+    if os.environ.get("E2E_NO_KONSOLE") == "1":
+        cmd = docker_cmd
+    else:
+        cmd = ["konsole", "--nofork", "-p", f"tabtitle={nome}", "-e", *docker_cmd]
     res = subprocess.run(cmd)
     print(f"[FINE]  {nome} (exit={res.returncode})", flush=True)
 

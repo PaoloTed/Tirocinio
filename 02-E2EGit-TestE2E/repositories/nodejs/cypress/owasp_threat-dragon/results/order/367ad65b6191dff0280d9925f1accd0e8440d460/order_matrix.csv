@@ -1,0 +1,80 @@
+test,file,class,20261211_164447_NORMAL_1,20261211_164447_NORMAL_2,20261211_164656_REVERSE,20261211_164656_NORMAL_3,20261211_164904_RANDOM_1_s101,20261211_164905_RANDOM_2_s102,20261211_165112_RANDOM_3_s103
+[chrome] tests/e2e/specs/demo.cy.js :: print has the header text,tests/e2e/specs/demo.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/demo.cy.js :: print lists the Threat Models,tests/e2e/specs/demo.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/demo.cy.js :: print opens the v1 demo threat model,tests/e2e/specs/demo.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/demo.cy.js :: print opens the v1 new threat model,tests/e2e/specs/demo.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/demo.cy.js :: print opens the v2 demo threat model,tests/e2e/specs/demo.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/demo.cy.js :: print opens the v2 new threat model,tests/e2e/specs/demo.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/home.cy.js :: home login always displays local login option,tests/e2e/specs/home.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/home.cy.js :: home login describes the application,tests/e2e/specs/home.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/home.cy.js :: home login has a welcome message,tests/e2e/specs/home.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/home.cy.js :: home login shows the threat dragon logo,tests/e2e/specs/home.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/home.cy.js :: home navbar has a link to the home page,tests/e2e/specs/home.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/home.cy.js :: home navbar links to the OWASP Threat Dragon page,tests/e2e/specs/home.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/home.cy.js :: home navbar links to the OWASP Threat Modeling Cheat Sheet,tests/e2e/specs/home.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/home.cy.js :: home navbar links to the threat dragon docs,tests/e2e/specs/home.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/login.cy.js :: login local login logs in using the local storage option,tests/e2e/specs/login.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/logout.cy.js :: logout does not show the logged in text,tests/e2e/specs/logout.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/logout.cy.js :: logout should redirect to the home page,tests/e2e/specs/logout.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/close.cy.js :: closing a threat model Close goes back without prompting if data has not been edited,tests/e2e/specs/threatmodel/close.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/create.cy.js :: create a new threat model can add a new diagram,tests/e2e/specs/threatmodel/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/create.cy.js :: create a new threat model can edit the description,tests/e2e/specs/threatmodel/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/create.cy.js :: create a new threat model can edit the owner,tests/e2e/specs/threatmodel/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/create.cy.js :: create a new threat model can edit the reviewer,tests/e2e/specs/threatmodel/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/create.cy.js :: create a new threat model can edit the title,tests/e2e/specs/threatmodel/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/create.cy.js :: create a new threat model has the form control buttons,tests/e2e/specs/threatmodel/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/create.cy.js :: create a new threat model should have the contributors field,tests/e2e/specs/threatmodel/create.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/edit.cy.js :: editing a threat model cancel after editing does not reset if the user selects cancel,tests/e2e/specs/threatmodel/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/edit.cy.js :: editing a threat model cancel after editing resets data and goes back if the user selects ok,tests/e2e/specs/threatmodel/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/edit.cy.js :: editing a threat model cancel goes back without prompting if data has not been edited,tests/e2e/specs/threatmodel/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/edit.cy.js :: editing a threat model reload does nothing if data has not changed,tests/e2e/specs/threatmodel/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/edit.cy.js :: editing a threat model reload with changed data does not reload if the user cancels,tests/e2e/specs/threatmodel/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/edit.cy.js :: editing a threat model reload with changed data reloads if the user confirms,tests/e2e/specs/threatmodel/edit.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/edit.cy.js :: editing a threat model save returns to the threat model view,tests/e2e/specs/threatmodel/edit.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/threatmodel/import.cy.js :: import navigating to the import page has the buttons visible,tests/e2e/specs/threatmodel/import.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/import.cy.js :: import navigating to the import page has the title,tests/e2e/specs/threatmodel/import.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/import.cy.js :: import using a valid V1 model with a diagram allows a user to upgrade from v1 to v2,tests/e2e/specs/threatmodel/import.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/threatmodel/import.cy.js :: import using a valid V1 model with a diagram can edit a diagram,tests/e2e/specs/threatmodel/import.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/threatmodel/import.cy.js :: import using a valid V1 model with a diagram can edit the diagram,tests/e2e/specs/threatmodel/import.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/threatmodel/import.cy.js :: import using a valid V1 model with a diagram can edit the model,tests/e2e/specs/threatmodel/import.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/threatmodel/import.cy.js :: import using a valid V1 model with a diagram has the user continue,tests/e2e/specs/threatmodel/import.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/threatmodel/import.cy.js :: import using a valid V1 model with a diagram shows each diagram,tests/e2e/specs/threatmodel/import.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/threatmodel/import.cy.js :: import using a valid V1 model with a diagram tells the user about the upgrade,tests/e2e/specs/threatmodel/import.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/threatmodel/import.cy.js :: import using a valid V1 model without diagram allows a user to upgrade from v1 to v2,tests/e2e/specs/threatmodel/import.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/threatmodel/import.cy.js :: import using a valid V1 model without diagram asks the user about the changes,tests/e2e/specs/threatmodel/import.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/threatmodel/import.cy.js :: import using a valid V1 model without diagram can edit the model,tests/e2e/specs/threatmodel/import.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/threatmodel/import.cy.js :: import using a valid V1 model without diagram has the user continue,tests/e2e/specs/threatmodel/import.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/threatmodel/import.cy.js :: import using a valid V1 model without diagram tells the user about the upgrade,tests/e2e/specs/threatmodel/import.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/threatmodel/import.cy.js :: import using a valid V2 model with a diagram allows a user to manually enter the model JSON,tests/e2e/specs/threatmodel/import.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/import.cy.js :: import using a valid V2 model without diagram allows a user to edit the model,tests/e2e/specs/threatmodel/import.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/import.cy.js :: import using invalid JSON shows an error when there is invalid JSON,tests/e2e/specs/threatmodel/import.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/print.cy.js :: print can print the model,tests/e2e/specs/threatmodel/print.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/threatmodel/print.cy.js :: print can report on the model,tests/e2e/specs/threatmodel/print.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/report.cy.js :: report executive summary displays the table data,tests/e2e/specs/threatmodel/report.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/report.cy.js :: report executive summary shows the description,tests/e2e/specs/threatmodel/report.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/report.cy.js :: report executive summary shows the exec summary title,tests/e2e/specs/threatmodel/report.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/report.cy.js :: report report options shows/hides TD branding,tests/e2e/specs/threatmodel/report.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/report.cy.js :: report report options shows/hides mitigated threats,tests/e2e/specs/threatmodel/report.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/report.cy.js :: report report options shows/hides model diagrams,tests/e2e/specs/threatmodel/report.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/threatmodel/report.cy.js :: report report options shows/hides out of scope elements,tests/e2e/specs/threatmodel/report.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/upgrade/v1-model.cy.js :: upgrade v1 demo can edit a diagram,tests/e2e/specs/upgrade/v1-model.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/upgrade/v1-model.cy.js :: upgrade v1 demo can edit the diagram,tests/e2e/specs/upgrade/v1-model.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/upgrade/v1-model.cy.js :: upgrade v1 demo can edit the model,tests/e2e/specs/upgrade/v1-model.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/upgrade/v1-model.cy.js :: upgrade v1 demo has the Demo Threat Model,tests/e2e/specs/upgrade/v1-model.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/upgrade/v1-model.cy.js :: upgrade v1 demo has the user continue,tests/e2e/specs/upgrade/v1-model.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/upgrade/v1-model.cy.js :: upgrade v1 demo opens the demo threat model,tests/e2e/specs/upgrade/v1-model.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/upgrade/v1-model.cy.js :: upgrade v1 demo shows each diagram,tests/e2e/specs/upgrade/v1-model.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/upgrade/v1-model.cy.js :: upgrade v1 demo tells the user about the upgrade,tests/e2e/specs/upgrade/v1-model.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/upgrade/v1-new-model.cy.js :: upgrade v1 new asks the user about the changes,tests/e2e/specs/upgrade/v1-new-model.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/upgrade/v1-new-model.cy.js :: upgrade v1 new can edit the model,tests/e2e/specs/upgrade/v1-new-model.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/upgrade/v1-new-model.cy.js :: upgrade v1 new has the New Threat Model,tests/e2e/specs/upgrade/v1-new-model.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/upgrade/v1-new-model.cy.js :: upgrade v1 new has the user continue,tests/e2e/specs/upgrade/v1-new-model.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/upgrade/v1-new-model.cy.js :: upgrade v1 new opens the new threat model,tests/e2e/specs/upgrade/v1-new-model.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/upgrade/v1-new-model.cy.js :: upgrade v1 new tells the user about the upgrade,tests/e2e/specs/upgrade/v1-new-model.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] tests/e2e/specs/upgrade/v2-model.cy.js :: upgrade v2 demo can edit the diagram,tests/e2e/specs/upgrade/v2-model.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/upgrade/v2-model.cy.js :: upgrade v2 demo can edit the model,tests/e2e/specs/upgrade/v2-model.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/upgrade/v2-model.cy.js :: upgrade v2 demo has the V2 Demo Model,tests/e2e/specs/upgrade/v2-model.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/upgrade/v2-model.cy.js :: upgrade v2 demo opens the v2 demo threat model,tests/e2e/specs/upgrade/v2-model.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/upgrade/v2-new-model.cy.js :: upgrade v2 new can edit the model,tests/e2e/specs/upgrade/v2-new-model.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/upgrade/v2-new-model.cy.js :: upgrade v2 new has the V2 New Model,tests/e2e/specs/upgrade/v2-new-model.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] tests/e2e/specs/upgrade/v2-new-model.cy.js :: upgrade v2 new opens the v2 new threat model,tests/e2e/specs/upgrade/v2-new-model.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

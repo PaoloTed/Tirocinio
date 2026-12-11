@@ -1,0 +1,8 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261211_170428_NORMAL_1,fallenbagel_jellyseerr,530be4272cce1b0d74d7f4156b8d794cda6ea03f,NORMAL,,28,26,2,0,162828
+20261211_170428_NORMAL_2,fallenbagel_jellyseerr,530be4272cce1b0d74d7f4156b8d794cda6ea03f,NORMAL,,28,27,1,0,162852
+20261211_170715_NORMAL_3,fallenbagel_jellyseerr,530be4272cce1b0d74d7f4156b8d794cda6ea03f,NORMAL,,28,26,2,0,168716
+20261211_170715_REVERSE,fallenbagel_jellyseerr,530be4272cce1b0d74d7f4156b8d794cda6ea03f,REVERSE,,28,27,1,0,173694
+20261211_171011_RANDOM_2_s102,fallenbagel_jellyseerr,530be4272cce1b0d74d7f4156b8d794cda6ea03f,RANDOM,102,28,27,1,0,167464
+20261211_171008_RANDOM_1_s101,fallenbagel_jellyseerr,530be4272cce1b0d74d7f4156b8d794cda6ea03f,RANDOM,101,28,27,1,0,171948
+20261211_171302_RANDOM_3_s103,fallenbagel_jellyseerr,530be4272cce1b0d74d7f4156b8d794cda6ea03f,RANDOM,103,28,27,1,0,159850
