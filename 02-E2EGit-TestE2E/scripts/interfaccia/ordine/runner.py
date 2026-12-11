@@ -29,6 +29,47 @@ def _chmod(path, mode):
         pass
 
 
+_PW_VALUE_FLAGS = {
+    "-c", "--config", "-g", "--grep", "--grep-invert", "-j", "--workers",
+    "--max-failures", "--output", "--project", "--reporter", "--repeat-each",
+    "--retries", "--shard", "--timeout", "--global-timeout", "--trace",
+    "--ui-host", "--ui-port", "--tsconfig", "--browser",
+}
+
+
+def _strip_pw_filters(test_cmd):
+    """Rimuove eventuali filtri posizionali (es. './components ./issues') dopo 'playwright test'.
+
+    In Playwright i filtri posizionali sono combinati in OR: se test_cmd contiene cartelle
+    (utili in --list per limitare la discovery), accodare il pattern di un singolo file
+    eseguirebbe comunque tutta la cartella a ogni iterazione.
+    """
+    matches = list(re.finditer(r"\bplaywright\s+test\b", test_cmd))
+    if not matches:
+        return test_cmd.strip()
+    m = matches[-1]
+    prefix = test_cmd[:m.end()].strip()
+    suffix = test_cmd[m.end():].strip()
+    if not suffix:
+        return prefix
+    try:
+        tokens = shlex.split(suffix)
+    except ValueError:
+        return test_cmd.strip()
+    kept, i = [], 0
+    while i < len(tokens):
+        tok = tokens[i]
+        if tok == "--":
+            break
+        if tok.startswith("-"):
+            kept.append(tok)
+            if "=" not in tok and tok in _PW_VALUE_FLAGS and i + 1 < len(tokens):
+                i += 1
+                kept.append(tokens[i])
+        i += 1
+    return f"{prefix} {shlex.join(kept)}" if kept else prefix
+
+
 def _pw_cmd(test_cmd, extra_args):
     base = test_cmd.strip()
     args = " ".join(extra_args)
@@ -237,7 +278,7 @@ def run_ordered_suite(cfg, test_dir, results_root, commit_sha, file_list, strate
                 tmp = Path(tf.name)
             try:
                 pattern = f"(?:^|/){re.escape(fname.replace(chr(92), '/').lstrip('./'))}$"
-                cmd = _pw_cmd(cfg["test_cmd"], [*extra_args, shlex.quote(pattern), "--workers=1", "--retries=0", "--reporter=json"])
+                cmd = _pw_cmd(_strip_pw_filters(cfg["test_cmd"]), [*extra_args, shlex.quote(pattern), "--workers=1", "--retries=0", "--reporter=json"])
                 res = subprocess.run(
                     cmd, shell=True, cwd=test_dir,
                     env=_pw_env({"PLAYWRIGHT_JSON_OUTPUT_NAME": str(tmp)}, server.enabled),
@@ -275,8 +316,8 @@ def run_ordered_suite(cfg, test_dir, results_root, commit_sha, file_list, strate
     return rec
 
 
-def run_battery(cfg, test_dir, results_root, commit_sha, normal_reps=3, random_seeds=(101, 102, 103, 104, 105)):
-    """Batteria completa: 3x NORMAL + REVERSE + 5x RANDOM + ISOLATED automatico sui candidati."""
+def run_battery(cfg, test_dir, results_root, commit_sha, normal_reps=3, random_seeds=(101, 102, 103)):
+    """Batteria completa: 3x NORMAL + REVERSE + 3x RANDOM + ISOLATED automatico sui candidati."""
     files = discover_files(cfg, test_dir)
     print(f"Discovery: {len(files)} file trovati.", flush=True)
     if not files:

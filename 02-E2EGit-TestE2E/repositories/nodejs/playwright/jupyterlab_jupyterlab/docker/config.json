@@ -1,0 +1,13 @@
+{
+  "repo_name": "jupyterlab_jupyterlab",
+  "image": "e2e-jupyterlab",
+  "container": "e2e-jupyterlab",
+  "install_cmd": "pip3 install --no-cache-dir -e .",
+  "build_cmd": "jlpm run build && cd /app/galata && jlpm run build",
+  "app_start_cmd": "cd /app/galata && jupyter lab --config ./jupyter_server_test_config.py --no-browser --allow-root --port 8888",
+  "app_url": "http://localhost:8888/lab",
+  "test_workdir": "/app/galata",
+  "_comment_test_cmd": "JupyterLab Galata E2E tests (progetto jupyterlab) con server JupyterLab su :8888.",
+  "test_cmd": "jlpm exec playwright test --project jupyterlab --workers=1"
+}
+

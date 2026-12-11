@@ -1,0 +1,53 @@
+test,file,class,20261209_191718_REVERSE,20261209_191718_NORMAL_2,20261209_191718_NORMAL_3,20261209_191718_NORMAL_1,20261209_192023_RANDOM_2_s102,20261209_192020_RANDOM_1_s101,20261209_192023_RANDOM_4_s104,20261209_192023_RANDOM_3_s103,20261209_192316_RANDOM_5_s105
+[chromium] csp-react-error-overlay.spec.ts :: csp-react-error-overlay.spec.ts > Dev Content-Security-Policy should allow react-error-overlay,csp-react-error-overlay.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] extension.spec.ts :: extension.spec.ts > The extension popup should load > ask for USB permissions in ledger popup,extension.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] extension.spec.ts :: extension.spec.ts > The extension popup should load > get state from background page through webext-redux,extension.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] extension.spec.ts :: extension.spec.ts > The extension popup should load > should allow embedded Transak widget,extension.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] extension.spec.ts :: extension.spec.ts > The extension popup should load > should successfully load javascript chunks,extension.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] fiat.spec.ts :: fiat.spec.ts > Fiat on-ramp > Content-Security-Policy should allow embedded Transak widget,fiat.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] fiat.spec.ts :: fiat.spec.ts > Fiat on-ramp > Content-Security-Policy should also allow Transak staging iframe,fiat.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] fiat.spec.ts :: fiat.spec.ts > Fiat on-ramp > Content-Security-Policy should block unknown iframe and fail,fiat.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] fiat.spec.ts :: fiat.spec.ts > Fiat on-ramp > Permissions-Policy should contain Transak permissions,fiat.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] fiat.spec.ts :: fiat.spec.ts > Fiat on-ramp > Sandbox should block top-navigation from iframe and fail,fiat.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] generated-mnemonics.spec.ts :: generated-mnemonics.spec.ts > Generated mnemonics should have more than 32 bits of entropy (thus no collisions in 250_000 rounds),generated-mnemonics.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] home.spec.ts :: home.spec.ts > The homepage should load > should have options to open the wallet,home.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] ledger.spec.ts :: ledger.spec.ts > Ledger > Permissions-Policy should allow USB,ledger.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] migrating-persisted-state.spec.ts :: migrating-persisted-state.spec.ts > Migrating persisted state > Decrypting V1 state should result in valid RootState,migrating-persisted-state.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] migrating-v0-ext-persisted-state.spec.ts :: migrating-v0-ext-persisted-state.spec.ts > Migrate from V0 extension persisted state to valid RootState,migrating-v0-ext-persisted-state.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] paraTimes.spec.ts :: paraTimes.spec.ts > ParaTimes > should clear form data on cancel transfer,paraTimes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] persist.spec.ts :: persist.spec.ts > Persist > Opening a wallet after deleting a profile should NOT crash > deleting newly created,persist.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] persist.spec.ts :: persist.spec.ts > Persist > Opening a wallet after deleting a profile should NOT crash > deleting stored,persist.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] persist.spec.ts :: persist.spec.ts > Persist > Password should not be cached in input field,persist.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] persist.spec.ts :: persist.spec.ts > Persist > Should NOT crash after quickly locking a wallet,persist.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] persist.spec.ts :: persist.spec.ts > Persist > Should NOT persist changes after user skips unlocking,persist.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] persist.spec.ts :: persist.spec.ts > Persist > Should NOT persist if user chooses password but unchecks persistence before opening accounts,persist.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] persist.spec.ts :: persist.spec.ts > Persist > Should persist multiple mnemonic accounts,persist.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] persist.spec.ts :: persist.spec.ts > Persist > Should persist private key accounts,persist.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chromium] persist.spec.ts :: persist.spec.ts > Persist > Should reload balance after unlocking, in case balance has changed while locked",persist.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chromium] preventSavingInputsToDisk/chromium.spec.ts :: preventSavingInputsToDisk/chromium.spec.ts > Chromium expect mnemonic, privateKey, and password to NOT leak with preventSavingInputsToUserData",preventSavingInputsToDisk/chromium.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chromium] preventSavingInputsToDisk/chromium.spec.ts :: preventSavingInputsToDisk/chromium.spec.ts > Chromium expect mnemonic, privateKey, and password to leak from unsafe inputs",preventSavingInputsToDisk/chromium.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chromium] preventSavingInputsToDisk/firefox.spec.ts :: preventSavingInputsToDisk/firefox.spec.ts > Firefox expect mnemonic, privateKey, and password to NOT leak with preventSavingInputsToUserData",preventSavingInputsToDisk/firefox.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chromium] preventSavingInputsToDisk/firefox.spec.ts :: preventSavingInputsToDisk/firefox.spec.ts > Firefox expect mnemonic, privateKey, and password to leak from unsafe inputs",preventSavingInputsToDisk/firefox.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] refreshing-balance.spec.ts :: refreshing-balance.spec.ts > Account selector should refresh balances on network change,refreshing-balance.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] refreshing-balance.spec.ts :: refreshing-balance.spec.ts > Accounts page should continuously refresh balance,refreshing-balance.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] syncTabs.spec.ts :: syncTabs.spec.ts > syncTabs > TODO opening from private key and quickly locking in second tab should not crash,syncTabs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] syncTabs.spec.ts :: syncTabs.spec.ts > syncTabs > adding and removing contacts in tabs > persisted,syncTabs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] syncTabs.spec.ts :: syncTabs.spec.ts > syncTabs > lock second tab after locking wallet > incognito,syncTabs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] syncTabs.spec.ts :: syncTabs.spec.ts > syncTabs > lock second tab after locking wallet > persisted,syncTabs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] syncTabs.spec.ts :: syncTabs.spec.ts > syncTabs > lock second tab after locking wallet > unpersisted,syncTabs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] syncTabs.spec.ts :: syncTabs.spec.ts > syncTabs > switch network and open second tab > incognito,syncTabs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] syncTabs.spec.ts :: syncTabs.spec.ts > syncTabs > switch network and open second tab > persisted,syncTabs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] syncTabs.spec.ts :: syncTabs.spec.ts > syncTabs > switch network and open second tab > unpersisted,syncTabs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] syncTabs.spec.ts :: syncTabs.spec.ts > syncTabs > switching account should not sync > incognito,syncTabs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] syncTabs.spec.ts :: syncTabs.spec.ts > syncTabs > switching account should not sync > persisted,syncTabs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] syncTabs.spec.ts :: syncTabs.spec.ts > syncTabs > switching account should not sync > unpersisted,syncTabs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] syncTabs.spec.ts :: syncTabs.spec.ts > syncTabs > sync 44 accounts in 10 tabs,syncTabs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] toolbar.spec.ts :: toolbar.spec.ts > My Accounts tab > should get a private key,toolbar.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] toolbar.spec.ts :: toolbar.spec.ts > My Accounts tab > should not be able to remove an account,toolbar.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] toolbar.spec.ts :: toolbar.spec.ts > My Accounts tab > should remove currently selected account and switch to the first one in account list,toolbar.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] toolbar.spec.ts :: toolbar.spec.ts > My Accounts tab > should remove not currently selected account,toolbar.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] toolbar.spec.ts :: toolbar.spec.ts > My Accounts tab > should set custom name,toolbar.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] toolbar.spec.ts :: toolbar.spec.ts > Profile tab > should remove a profile,toolbar.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] toolbar.spec.ts :: toolbar.spec.ts > Profile tab > should update password,toolbar.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] validators.spec.ts :: validators.spec.ts > Validators > Content-Security-Policy should allow validator icons,validators.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] warnSlowApi.spec.ts :: warnSlowApi.spec.ts > warnSlowApi should not throw if test ends before it measures response time,warnSlowApi.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS

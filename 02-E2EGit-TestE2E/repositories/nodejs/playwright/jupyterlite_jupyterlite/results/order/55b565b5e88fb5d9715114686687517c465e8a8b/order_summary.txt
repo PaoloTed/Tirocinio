@@ -1,0 +1,16 @@
+=== Analisi Ordine: 55b565b5e88fb5d9715114686687517c465e8a8b ===
+Run: 8 | Test unici: 34 | OD Rate: 2.94%
+
+  - CLEAN        : 10
+  - ALWAYS_FAIL  : 23
+  - NOD_FLAKY    : 0
+  - OD_VICTIM    : 1
+  - OD_BRITTLE   : 0
+  - OD_CANDIDATE : 0
+  - OTHER        : 0
+
+[OD_VICTIM] (1):
+  * [chromium] test/contents.test.ts :: test/contents.test.ts > Contents Tests > Download a notebook | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+
+File candidati OD:
+  - test/contents.test.ts

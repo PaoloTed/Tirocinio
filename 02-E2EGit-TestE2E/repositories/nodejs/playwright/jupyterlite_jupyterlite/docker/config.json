@@ -1,0 +1,12 @@
+{
+  "repo_name": "jupyterlite_jupyterlite",
+  "image": "e2e-jupyterlite",
+  "container": "e2e-jupyterlite",
+  "install_cmd": "doit setup:js && cd ui-tests && jlpm",
+  "build_cmd": "(doit -n4 build:js* || doit build:js*) && doit -n4 build:py* && doit dist && python3 -m pip install --no-cache-dir --find-links dist --no-index jupyterlite_core && cd ui-tests && jlpm build",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app/ui-tests",
+  "_comment_test_cmd": "Preso da .github/workflows/ui-tests.yml e ui-tests/package.json; playwright.config.js avvia automaticamente i server statici su porte 8000 e 8001 tramite webServer.",
+  "test_cmd": "jlpm run test --browser chromium"
+}

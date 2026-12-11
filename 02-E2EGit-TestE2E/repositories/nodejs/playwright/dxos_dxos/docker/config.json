@@ -1,0 +1,12 @@
+{
+  "repo_name": "dxos_dxos",
+  "image": "e2e-dxos",
+  "container": "e2e-dxos",
+  "install_cmd": "pnpm install --frozen-lockfile",
+  "build_cmd": "NODE_OPTIONS=\"--max-old-space-size=6144\" pnpm nx run composer-app:bundle",
+  "app_start_cmd": "./node_modules/.pnpm/node_modules/.bin/http-server packages/apps/composer-app/out/composer -p 4200 -c-1 -P http://localhost:4200? --silent",
+  "app_url": "http://localhost:4200",
+  "test_workdir": "/app",
+  "_comment_test_cmd": "Avvia http-server sul bundle di composer-app (porta 4200) ed esegue direttamente Playwright con EXECUTOR_RESULT, evitando il wrapper Nx che ignorava --list/--reporter e i file dei test.",
+  "test_cmd": "EXECUTOR_RESULT='{\"baseUrl\":\"http://localhost:4200\"}' ./node_modules/.bin/playwright test --config packages/apps/composer-app/src/playwright/playwright.config.ts"
+}

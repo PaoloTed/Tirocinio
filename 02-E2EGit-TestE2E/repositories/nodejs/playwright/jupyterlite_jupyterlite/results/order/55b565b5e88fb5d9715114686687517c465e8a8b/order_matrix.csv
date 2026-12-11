@@ -1,0 +1,35 @@
+test,file,class,20261210_141848_NORMAL_1,20261210_141848_NORMAL_2,20261210_141848_NORMAL_3,20261210_143942_RANDOM_2_s102,20261210_143942_RANDOM_1_s101,20261210_143942_REVERSE,20261210_145903_RANDOM_3_s103,20261210_151916_ISOLATED_test_contents.test.ts
+[chromium] test/contents.test.ts :: test/contents.test.ts > Contents Tests > Create a new folder with content and delete it,test/contents.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test/contents.test.ts :: test/contents.test.ts > Contents Tests > Create a new notebook and delete it,test/contents.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chromium] test/contents.test.ts :: test/contents.test.ts > Contents Tests > Create a new notebook, edit and reload",test/contents.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] test/contents.test.ts :: test/contents.test.ts > Contents Tests > Download a notebook,test/contents.test.ts,OD_VICTIM,FAIL,FAIL,FAIL,PASS,FAIL,FAIL,FAIL,PASS
+[chromium] test/contents.test.ts :: test/contents.test.ts > Contents Tests > Edit a file existing on the server should not create a duplicate,test/contents.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] test/contents.test.ts :: test/contents.test.ts > Contents Tests > Open a file existing on the server,test/contents.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] test/contents.test.ts :: test/contents.test.ts > Contents Tests > Open a file in a subfolder existing on the server,test/contents.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test/contents.test.ts :: test/contents.test.ts > Copy shareable link > JupyterLab application > Copy shareable link in JupyterLab,test/contents.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test/contents.test.ts :: test/contents.test.ts > Copy shareable link > Notebook application > Copy Shareable Link to a markdown file,test/contents.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test/contents.test.ts :: test/contents.test.ts > Copy shareable link > Notebook application > Copy Shareable Link to a notebook file,test/contents.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test/embed.test.ts :: test/embed.test.ts > Embed the REPL app > Page,test/embed.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,
+[chromium] test/general.test.ts :: test/general.test.ts > General Tests > Enter Simple Mode,test/general.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,
+[chromium] test/general.test.ts :: test/general.test.ts > General Tests > Launch Screen,test/general.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,
+[chromium] test/general.test.ts :: test/general.test.ts > General Tests > Toggle Dark theme,test/general.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,
+[chromium] test/general.test.ts :: test/general.test.ts > General Tests > Toggle Federated Theme,test/general.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,
+[chromium] test/general.test.ts :: test/general.test.ts > General Tests > Toggle Light theme,test/general.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,
+[chromium] test/kernels.spec.ts :: test/kernels.spec.ts > Kernels > Basic code execution,test/kernels.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,
+[chromium] test/kernels.spec.ts :: test/kernels.spec.ts > Kernels > Default kernel name,test/kernels.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,
+[chromium] test/kernels.spec.ts :: test/kernels.spec.ts > Kernels > Kernel shutdown,test/kernels.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,
+[chromium] test/notebook.test.ts :: test/notebook.test.ts > Notebook Tests > Toggle Dark theme,test/notebook.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,
+[chromium] test/notebook.test.ts :: test/notebook.test.ts > Notebook Tests > Toggle Light theme,test/notebook.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,
+[chromium] test/notebook.test.ts :: test/notebook.test.ts > Notebook Tests > Tree Screen,test/notebook.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,
+[chromium] test/notebook.test.ts :: test/notebook.test.ts > Notebook favicons > Busy favicon when executing a cell,test/notebook.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,
+[chromium] test/notebook.test.ts :: test/notebook.test.ts > Notebook file opener > Open intro.ipynb with the JSON factory,test/notebook.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,
+[chromium] test/notebook.test.ts :: test/notebook.test.ts > Notebook file opener > Open iris.csv with the CSV Viewer factory,test/notebook.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,
+[chromium] test/notebook.test.ts :: test/notebook.test.ts > Notebook file opener > Open matplotlib.png with the Image factory,test/notebook.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,
+[chromium] test/notebook.test.ts :: test/notebook.test.ts > Switch between Notebook and JupyterLab > Open a notebook with JupyterLab,test/notebook.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,
+[chromium] test/notebook.test.ts :: test/notebook.test.ts > Switch between Notebook and JupyterLab > Open a notebook with Notebook,test/notebook.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,
+[chromium] test/notebook.test.ts :: test/notebook.test.ts > Switch between Notebook and JupyterLab > Open the notebook file browser,test/notebook.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,
+[chromium] test/renderers.test.ts :: test/renderers.test.ts > Renderers > MathJax,test/renderers.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,
+[chromium] test/repl.test.ts :: test/repl.test.ts > REPL Tests > Page,test/repl.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,
+[chromium] test/repl.test.ts :: test/repl.test.ts > REPL Tests > Toggle Dark theme,test/repl.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,
+[chromium] test/repl.test.ts :: test/repl.test.ts > REPL Tests > Toggle Light theme,test/repl.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,
+[chromium] test/translations.test.ts :: test/translations.test.ts > Translation Tests > Switch to French,test/translations.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,

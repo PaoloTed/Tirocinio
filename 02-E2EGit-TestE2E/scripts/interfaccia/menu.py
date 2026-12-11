@@ -70,7 +70,7 @@ while True:
     print("5. Esegui test su intervallo commit da file")
     print("6. [Ordine] Discovery file di test")
     print("7. [Ordine] Singola strategia (NORMAL / REVERSE / RANDOM / ISOLATED)")
-    print("8. [Ordine] Batteria completa (3x NORMAL + REVERSE + 5x RANDOM + ISOLATED)")
+    print("8. [Ordine] Batteria completa (3x NORMAL + REVERSE + 3x RANDOM + ISOLATED)")
     print("9. [Ordine] Analizza risultati ordine")
     print("0. Esci")
 

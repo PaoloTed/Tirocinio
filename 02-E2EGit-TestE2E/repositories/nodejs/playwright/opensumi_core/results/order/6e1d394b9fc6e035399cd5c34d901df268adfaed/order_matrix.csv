@@ -1,0 +1,55 @@
+test,file,class,20261210_111915_RANDOM_3_s103
+[] ../../src/tests/app.test.ts :: app.test.js > Application > should show main layout,../../src/tests/app.test.ts,CLEAN,PASS
+[] ../../src/tests/debug.test.ts :: debug.test.js > OpenSumi Debug > ContextMenu on DebugConsole should be work,../../src/tests/debug.test.ts,ALWAYS_FAIL,FAIL
+[] ../../src/tests/debug.test.ts :: debug.test.js > OpenSumi Debug > Debug breakpoint editor glyph margin should be worked,../../src/tests/debug.test.ts,ALWAYS_FAIL,FAIL
+[] ../../src/tests/debug.test.ts :: debug.test.js > OpenSumi Debug > Run Debug by Javascript Debug Terminal,../../src/tests/debug.test.ts,ALWAYS_FAIL,FAIL
+[] ../../src/tests/debug.test.ts :: debug.test.js > OpenSumi Debug > Run Debug should be worked,../../src/tests/debug.test.ts,ALWAYS_FAIL,FAIL
+[] ../../src/tests/editor.test.ts :: editor.test.js > OpenSumi Editor > Close All Editors should be worked,../../src/tests/editor.test.ts,CLEAN,PASS
+[] ../../src/tests/editor.test.ts :: editor.test.js > OpenSumi Editor > File tree automatic location,../../src/tests/editor.test.ts,CLEAN,PASS
+[] ../../src/tests/editor.test.ts :: editor.test.js > OpenSumi Editor > Go to Symbol... should be worked,../../src/tests/editor.test.ts,ALWAYS_FAIL,FAIL
+[] ../../src/tests/editor.test.ts :: editor.test.js > OpenSumi Editor > copy path from file explorer to the editor content,../../src/tests/editor.test.ts,ALWAYS_FAIL,FAIL
+[] ../../src/tests/editor.test.ts :: editor.test.js > OpenSumi Editor > editor dirty status should be update immediately after typing and saving,../../src/tests/editor.test.ts,CLEAN,PASS
+[] ../../src/tests/editor.test.ts :: editor.test.js > OpenSumi Editor > open editor.js on the editor with preview,../../src/tests/editor.test.ts,CLEAN,PASS
+[] ../../src/tests/editor.test.ts :: editor.test.js > OpenSumi Editor > open editor.js on the editor without preview,../../src/tests/editor.test.ts,CLEAN,PASS
+[] ../../src/tests/editor/undoRedo.test.ts :: editor/undoRedo.test.js > OpenSumi Editor Undo Redo > simple editor undo/redo should work,../../src/tests/editor/undoRedo.test.ts,CLEAN,PASS
+[] ../../src/tests/explorer-view.test.ts :: explorer-view.test.js > OpenSumi Explorer Panel > can filter files on the filetree,../../src/tests/explorer-view.test.ts,CLEAN,PASS
+[] ../../src/tests/explorer-view.test.ts :: explorer-view.test.js > OpenSumi Explorer Panel > can new file from toolbar,../../src/tests/explorer-view.test.ts,CLEAN,PASS
+[] ../../src/tests/explorer-view.test.ts :: explorer-view.test.js > OpenSumi Explorer Panel > can new folder by context menu,../../src/tests/explorer-view.test.ts,CLEAN,PASS
+[] ../../src/tests/explorer-view.test.ts :: explorer-view.test.js > OpenSumi Explorer Panel > can new folder from toolbar,../../src/tests/explorer-view.test.ts,CLEAN,PASS
+[] ../../src/tests/explorer-view.test.ts :: explorer-view.test.js > OpenSumi Explorer Panel > can new single file by context menu,../../src/tests/explorer-view.test.ts,CLEAN,PASS
+[] ../../src/tests/explorer-view.test.ts :: explorer-view.test.js > OpenSumi Explorer Panel > create file with path,../../src/tests/explorer-view.test.ts,ALWAYS_FAIL,FAIL
+[] ../../src/tests/explorer-view.test.ts :: explorer-view.test.js > OpenSumi Explorer Panel > fileTree should be updated while create directory from terminal,../../src/tests/explorer-view.test.ts,CLEAN,PASS
+[] ../../src/tests/explorer-view.test.ts :: explorer-view.test.js > OpenSumi Explorer Panel > should show dirty icon on the opened editor panel,../../src/tests/explorer-view.test.ts,CLEAN,PASS
+[] ../../src/tests/explorer-view.test.ts :: explorer-view.test.js > OpenSumi Explorer Panel > should show file explorer,../../src/tests/explorer-view.test.ts,CLEAN,PASS
+[] ../../src/tests/explorer-view.test.ts :: explorer-view.test.js > OpenSumi Explorer Panel > should show opened files on the opened editor panel,../../src/tests/explorer-view.test.ts,CLEAN,PASS
+[] ../../src/tests/explorer-view.test.ts :: explorer-view.test.js > OpenSumi Explorer Panel > split file on the editor should showing on two group,../../src/tests/explorer-view.test.ts,CLEAN,PASS
+[] ../../src/tests/explorer-view.test.ts :: explorer-view.test.js > OpenSumi Explorer Panel > the open state of the editor should be restored after refreshing,../../src/tests/explorer-view.test.ts,CLEAN,PASS
+[] ../../src/tests/explorer-view.test.ts :: explorer-view.test.js > OpenSumi Explorer Panel > the visible state of outline panel should be restored after refreshing,../../src/tests/explorer-view.test.ts,CLEAN,PASS
+"[] ../../src/tests/explorer-view.test.ts :: explorer-view.test.js > OpenSumi Explorer Panel > when a new file is created in the folder, the rest of the expanded folders are still expanded",../../src/tests/explorer-view.test.ts,ALWAYS_FAIL,FAIL
+[] ../../src/tests/extension.test.ts :: extension.test.js > OpenSumi Extension > The scm TreeNode view need reShow,../../src/tests/extension.test.ts,ALWAYS_FAIL,FAIL
+[] ../../src/tests/extension.test.ts :: extension.test.js > OpenSumi Extension > The scm TreeNode view need show,../../src/tests/extension.test.ts,ALWAYS_FAIL,FAIL
+[] ../../src/tests/file-search.test.ts :: file-search.test.js > OpenSumi File Search > open editor.js file,../../src/tests/file-search.test.ts,CLEAN,PASS
+[] ../../src/tests/keymaps.test.ts :: keymaps.test.js > OpenSumi Keyboard Shortcuts > change 'Save Current File' keybinding to 'CMD+SHIFT+S',../../src/tests/keymaps.test.ts,CLEAN,PASS
+[] ../../src/tests/keymaps.test.ts :: keymaps.test.js > OpenSumi Keyboard Shortcuts > open Keyboard Settings by keybinding,../../src/tests/keymaps.test.ts,CLEAN,PASS
+[] ../../src/tests/keymaps.test.ts :: keymaps.test.js > OpenSumi Keyboard Shortcuts > open Keyboard Settings by settings button,../../src/tests/keymaps.test.ts,CLEAN,PASS
+[] ../../src/tests/language.test.ts :: language.test.js > OpenSumi Language > Go to Defination by cmd + click,../../src/tests/language.test.ts,ALWAYS_FAIL,FAIL
+[] ../../src/tests/output.test.ts :: output.test.js > OpenSumi Output View > can search text from output,../../src/tests/output.test.ts,CLEAN,PASS
+[] ../../src/tests/output.test.ts :: output.test.js > OpenSumi Output View > clean output content,../../src/tests/output.test.ts,ALWAYS_FAIL,FAIL
+[] ../../src/tests/output.test.ts :: output.test.js > OpenSumi Output View > get `TypeScript` channel output content,../../src/tests/output.test.ts,ALWAYS_FAIL,FAIL
+[] ../../src/tests/output.test.ts :: output.test.js > OpenSumi Output View > should show file explorer and output panel,../../src/tests/output.test.ts,CLEAN,PASS
+[] ../../src/tests/scm.test.ts :: scm.test.js > OpenSumi SCM Panel > Open file from context menu,../../src/tests/scm.test.ts,CLEAN,PASS
+[] ../../src/tests/scm.test.ts :: scm.test.js > OpenSumi SCM Panel > Open file with diff editor,../../src/tests/scm.test.ts,CLEAN,PASS
+[] ../../src/tests/scm.test.ts :: scm.test.js > OpenSumi SCM Panel > SCM list view mode is work,../../src/tests/scm.test.ts,ALWAYS_FAIL,FAIL
+"[] ../../src/tests/scm.test.ts :: scm.test.js > OpenSumi SCM Panel > The ""U"" charset should on the files tail after git initialized",../../src/tests/scm.test.ts,ALWAYS_FAIL,FAIL
+"[] ../../src/tests/scm.test.ts :: scm.test.js > OpenSumi SCM Panel > The ""U"" charset should on the files tail on SCM view",../../src/tests/scm.test.ts,ALWAYS_FAIL,FAIL
+[] ../../src/tests/search-view.test.ts :: search-view.test.js > OpenSumi Search Panel > Can search files by simple text,../../src/tests/search-view.test.ts,CLEAN,PASS
+[] ../../src/tests/search-view.test.ts :: search-view.test.js > OpenSumi Search Panel > File content can not be search after deleted,../../src/tests/search-view.test.ts,CLEAN,PASS
+[] ../../src/tests/search-view.test.ts :: search-view.test.js > OpenSumi Search Panel > Open file with diffEditor,../../src/tests/search-view.test.ts,CLEAN,PASS
+[] ../../src/tests/search-view.test.ts :: search-view.test.js > OpenSumi Search Panel > Open file with editor,../../src/tests/search-view.test.ts,CLEAN,PASS
+[] ../../src/tests/search-view.test.ts :: search-view.test.js > OpenSumi Search Panel > Open search rules view,../../src/tests/search-view.test.ts,CLEAN,PASS
+[] ../../src/tests/search-view.test.ts :: search-view.test.js > OpenSumi Search Panel > Replace search result with RegExp,../../src/tests/search-view.test.ts,CLEAN,PASS
+[] ../../src/tests/search-view.test.ts :: search-view.test.js > OpenSumi Search Panel > Search content with MatchCase,../../src/tests/search-view.test.ts,CLEAN,PASS
+[] ../../src/tests/search-view.test.ts :: search-view.test.js > OpenSumi Search Panel > Search content with editor selection,../../src/tests/search-view.test.ts,CLEAN,PASS
+[] ../../src/tests/settings.test.ts :: settings.test.js > OpenSumi Shortcuts > edit settings in settings.json,../../src/tests/settings.test.ts,CLEAN,PASS
+[] ../../src/tests/settings.test.ts :: settings.test.js > OpenSumi Shortcuts > open Settings by keybinding,../../src/tests/settings.test.ts,CLEAN,PASS
+[] ../../src/tests/settings.test.ts :: settings.test.js > OpenSumi Shortcuts > open Settings by settings button,../../src/tests/settings.test.ts,CLEAN,PASS

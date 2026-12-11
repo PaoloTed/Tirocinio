@@ -1,0 +1,12 @@
+{
+  "repo_name": "workadventure_workadventure",
+  "image": "e2e-workadventure",
+  "container": "e2e-workadventure",
+  "install_cmd": "cd /app/tests && npm ci",
+  "build_cmd": "",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app/tests",
+  "_comment_test_cmd": "Preso da tests/package.json; richiede lo stack WorkAdventure attivo (es. docker compose up -d dal repo o PLAY_URL configurato).",
+  "test_cmd": "npx playwright test --project=chromium"
+}

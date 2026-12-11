@@ -1,0 +1,12 @@
+{
+  "repo_name": "documenso_documenso",
+  "image": "e2e-documenso",
+  "container": "e2e-documenso",
+  "install_cmd": "npm ci && npm run prisma:generate",
+  "build_cmd": "NODE_OPTIONS=\"--max-old-space-size=4096\" npm run build:web",
+  "app_start_cmd": "service postgresql start && until pg_isready -h 127.0.0.1 -p 54320 -U documenso >/dev/null 2>&1; do sleep 1; done && cd /app && npm run prisma:migrate-deploy && (npm run prisma:seed || true) && npm run start -w @documenso/web",
+  "app_url": "http://localhost:3000",
+  "test_workdir": "/app/packages/app-tests",
+  "_comment_test_cmd": "PostgreSQL integrato nel container (porta 54320); avviato e migrato automaticamente da app_start_cmd.",
+  "test_cmd": "npx playwright test --workers=1"
+}

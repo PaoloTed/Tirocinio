@@ -1,0 +1,13 @@
+{
+  "repo_name": "tryghost_ghost",
+  "image": "e2e-ghost",
+  "container": "e2e-ghost",
+  "install_cmd": "yarn install --frozen-lockfile && PLAYWRIGHT_SKIP_BROWSER_GC=1 npx playwright install chromium",
+  "build_cmd": "yarn build && yarn nx run ghost-admin:build:dev",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app/ghost/core",
+  "_comment_test_cmd": "Preso da ghost/core/package.json ('test:browser:admin'); Ghost avvia il server SQLite tramite fixture Playwright senza chiavi Stripe.",
+  "test_cmd": "NODE_ENV=testing-browser npx playwright test --project=admin"
+}
+

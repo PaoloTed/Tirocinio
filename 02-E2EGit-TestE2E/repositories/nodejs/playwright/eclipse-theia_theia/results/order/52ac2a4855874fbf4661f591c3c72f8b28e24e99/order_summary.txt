@@ -1,0 +1,24 @@
+=== Analisi Ordine: 52ac2a4855874fbf4661f591c3c72f8b28e24e99 ===
+Run: 11 | Test unici: 77 | OD Rate: 3.90%
+
+  - CLEAN        : 72
+  - ALWAYS_FAIL  : 0
+  - NOD_FLAKY    : 1
+  - OD_VICTIM    : 2
+  - OD_BRITTLE   : 1
+  - OD_CANDIDATE : 0
+  - OTHER        : 1
+
+[OD_VICTIM] (2):
+  * [] ../../src/tests/theia-text-editor.test.ts :: theia-text-editor.test.js > Theia Text Editor > should replace the line with containing text "content line 2" with "even newer -- content line 2 -- even newer" | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [] ../../src/tests/theia-text-editor.test.ts :: theia-text-editor.test.js > Theia Text Editor > should undo and redo text changes with correctly updated dirty states | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+
+[OD_BRITTLE] (1):
+  * [] ../../src/tests/theia-terminal-view.test.ts :: theia-terminal-view.test.js > Theia Terminal View > should be possible to open two terminals, switch among them, and close them | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['FAIL']
+
+[NOD_FLAKY] (1):
+  * [] ../../src/tests/theia-text-editor.test.ts :: theia-text-editor.test.js > Theia Text Editor > should replace the line with line number 2 with new text "new -- content line 2 -- new" | normal=['PASS', 'PASS', 'FAIL'] | iso=['FAIL']
+
+File candidati OD:
+  - ../../src/tests/theia-terminal-view.test.ts
+  - ../../src/tests/theia-text-editor.test.ts

@@ -1,0 +1,12 @@
+{
+  "repo_name": "oasisprotocol_oasis-wallet-web",
+  "image": "e2e-oasis-wallet",
+  "container": "e2e-oasis-wallet",
+  "install_cmd": "yarn install --frozen-lockfile && yarn --cwd playwright install --frozen-lockfile",
+  "build_cmd": "REACT_APP_E2E_TEST=1 yarn build && REACT_APP_E2E_TEST=1 yarn build:ext",
+  "app_start_cmd": "cd /app && REACT_APP_E2E_TEST=1 node ./internals/scripts/serve-prod.js",
+  "app_url": "http://localhost:5000",
+  "test_workdir": "/app/playwright",
+  "_comment_test_cmd": "Preso da .github/workflows/ci-test.yml e playwright/package.json ('test:prod'); usa xvfb-run per il test dell'estensione headed.",
+  "test_cmd": "xvfb-run -a env BASE_URL=http://localhost:5000 EXTENSION_PATH=../build-ext/ npx playwright test"
+}

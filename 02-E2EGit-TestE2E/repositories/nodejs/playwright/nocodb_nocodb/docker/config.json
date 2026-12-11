@@ -1,0 +1,12 @@
+{
+  "repo_name": "nocodb_nocodb",
+  "image": "e2e-nocodb",
+  "container": "e2e-nocodb",
+  "install_cmd": "sed -i '/^use-node-version/d' .npmrc && pnpm bootstrap && cd /app/tests/playwright && PLAYWRIGHT_SKIP_BROWSER_GC=1 pnpm exec playwright install chromium",
+  "build_cmd": "cd /app/packages/nc-gui && NODE_OPTIONS=\"--max-old-space-size=8192\" pnpm run build",
+  "app_start_cmd": "(cd /app/packages/nocodb && pnpm run watch:run:playwright) & until curl -sf http://localhost:8080/api/v1/health >/dev/null 2>&1; do sleep 1; done && cd /app/packages/nc-gui && exec env NUXT_PAGE_TRANSITION_DISABLE=true NUXT_PUBLIC_NC_BACKEND_URL=http://localhost:8080 pnpm run start",
+  "app_url": "http://localhost:3000",
+  "test_workdir": "/app/tests/playwright",
+  "_comment_test_cmd": "Preso da .github/workflows/playwright-test-workflow.yml (DB SQLite, backend su :8080, frontend Nuxt nc-gui su :3000).",
+  "test_cmd": "E2E_DB_TYPE=sqlite pnpm exec playwright test"
+}

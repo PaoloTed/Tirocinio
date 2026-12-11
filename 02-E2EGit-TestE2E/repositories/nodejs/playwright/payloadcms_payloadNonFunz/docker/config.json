@@ -1,0 +1,12 @@
+{
+  "repo_name": "payloadcms_payload",
+  "image": "e2e-payload",
+  "container": "e2e-payload",
+  "install_cmd": "sed -i 's/0\\.20\\.14-1f2c838/0.20.14/g' packages/db-postgres/package.json && pnpm install --no-frozen-lockfile && PLAYWRIGHT_SKIP_BROWSER_GC=1 npx playwright install chromium",
+  "build_cmd": "NODE_OPTIONS=\"--max-old-space-size=4096\" pnpm build",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app",
+  "_comment_test_cmd": "Payload E2E avvia server e mongodb-memory-server automaticamente da test/*e2e.spec.ts.",
+  "test_cmd": "DISABLE_LOGGING=true npx playwright test --workers=1"
+}

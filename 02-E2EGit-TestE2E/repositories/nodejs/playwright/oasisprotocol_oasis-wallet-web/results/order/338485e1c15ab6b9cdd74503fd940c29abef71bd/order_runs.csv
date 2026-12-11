@@ -1,0 +1,10 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261209_191718_REVERSE,oasisprotocol_oasis-wallet-web,338485e1c15ab6b9cdd74503fd940c29abef71bd,REVERSE,,52,45,6,1,179605
+20261209_191718_NORMAL_2,oasisprotocol_oasis-wallet-web,338485e1c15ab6b9cdd74503fd940c29abef71bd,NORMAL,,52,45,6,1,182353
+20261209_191718_NORMAL_3,oasisprotocol_oasis-wallet-web,338485e1c15ab6b9cdd74503fd940c29abef71bd,NORMAL,,52,45,6,1,183011
+20261209_191718_NORMAL_1,oasisprotocol_oasis-wallet-web,338485e1c15ab6b9cdd74503fd940c29abef71bd,NORMAL,,52,45,6,1,183132
+20261209_192023_RANDOM_2_s102,oasisprotocol_oasis-wallet-web,338485e1c15ab6b9cdd74503fd940c29abef71bd,RANDOM,102,52,45,6,1,170886
+20261209_192020_RANDOM_1_s101,oasisprotocol_oasis-wallet-web,338485e1c15ab6b9cdd74503fd940c29abef71bd,RANDOM,101,52,45,6,1,173299
+20261209_192023_RANDOM_4_s104,oasisprotocol_oasis-wallet-web,338485e1c15ab6b9cdd74503fd940c29abef71bd,RANDOM,104,52,45,6,1,172104
+20261209_192023_RANDOM_3_s103,oasisprotocol_oasis-wallet-web,338485e1c15ab6b9cdd74503fd940c29abef71bd,RANDOM,103,52,45,6,1,173877
+20261209_192316_RANDOM_5_s105,oasisprotocol_oasis-wallet-web,338485e1c15ab6b9cdd74503fd940c29abef71bd,RANDOM,105,52,45,6,1,155913

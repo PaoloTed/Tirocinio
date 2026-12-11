@@ -1,0 +1,13 @@
+{
+  "repo_name": "strapi_strapi",
+  "image": "e2e-strapi",
+  "container": "e2e-strapi",
+  "install_cmd": "yarn install --immutable",
+  "build_cmd": "NODE_OPTIONS=\"--max-old-space-size=4096\" yarn build",
+  "app_start_cmd": "cd /app/test-apps/test-app-0 && HOST=127.0.0.1 PORT=1337 yarn start",
+  "app_url": "http://127.0.0.1:1337/admin",
+  "test_workdir": "/app/test-apps/test-app-0",
+  "_comment_test_cmd": "Strapi E2E su app generata con SQLite condiviso (test-apps/test-app-0) su porta 1337.",
+  "test_cmd": "npx playwright test --workers=1"
+}
+

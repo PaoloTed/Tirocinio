@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Lancia la batteria completa (3x NORMAL + REVERSE + 5x RANDOM + ISOLATED)
+Lancia la batteria completa (3x NORMAL + REVERSE + 3x RANDOM + ISOLATED)
 aprendo una finestra di terminale (Konsole) per ogni container in parallelo.
 
 Uso:
@@ -32,12 +32,15 @@ def lancia_container(image, results_dir, tag, strategia, extra=""):
         return
 
     print(f"[AVVIO] {nome}", flush=True)
+    cfg_host = results_dir.parent / "docker" / "config.json"
+    cfg_mount = ["-v", f"{cfg_host}:/opt/e2e/config.json:ro"] if cfg_host.is_file() else []
     cmd = [
         "konsole", "--nofork", "-p", f"tabtitle={nome}", "-e",
         "docker", "run", "--rm", "--init", "--ipc=host",
         "--name", nome,
         "-v", f"{SCRIPTS_DIR}:/opt/e2e/interfaccia:ro",
         "-v", f"{results_dir}:/opt/e2e/results",
+        *cfg_mount,
         "-e", "PYTHONPATH=/opt/e2e/interfaccia",
         image, "python3", "-m", "ordine.runner", tag, strategia, str(extra),
     ]
@@ -76,7 +79,7 @@ if not sha:
     print("Errore: variabile T0_COMMIT non trovata nell'immagine.")
     sys.exit(1)
 
-# 2. Prima fase: 3x NORMAL + REVERSE + 5x RANDOM
+# 2. Prima fase: 3x NORMAL + REVERSE + 3x RANDOM
 run_principali = [
     ("NORMAL_1", "NORMAL", ""),
     ("NORMAL_2", "NORMAL", ""),
@@ -85,8 +88,6 @@ run_principali = [
     ("RANDOM_1_s101", "RANDOM", 101),
     ("RANDOM_2_s102", "RANDOM", 102),
     ("RANDOM_3_s103", "RANDOM", 103),
-    ("RANDOM_4_s104", "RANDOM", 104),
-    ("RANDOM_5_s105", "RANDOM", 105),
 ]
 
 esegui_in_parallelo(image, results_dir, run_principali, num_container)

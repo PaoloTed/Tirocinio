@@ -1,0 +1,12 @@
+{
+  "repo_name": "eclipse-theia_theia",
+  "image": "e2e-theia",
+  "container": "e2e-theia",
+  "install_cmd": "yarn --skip-integrity-check --network-timeout 100000",
+  "build_cmd": "NODE_OPTIONS=\"--max-old-space-size=4096\" yarn browser build && yarn --cwd examples/playwright clean && yarn --cwd examples/playwright tsc --incremental",
+  "app_start_cmd": "yarn theia:start",
+  "app_url": "http://localhost:3000",
+  "test_workdir": "/app/examples/playwright",
+  "_comment_test_cmd": "Server avviato da AppServer (yarn theia:start su :3000) cosi' resta vivo con stdout/stderr su file tra i vari file di test, evitando il loop EPIPE di main.js orfano quando Playwright usa webServer.",
+  "test_cmd": "npx playwright test --config=./configs/playwright.config.ts"
+}

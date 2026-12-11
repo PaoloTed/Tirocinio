@@ -1,0 +1,12 @@
+{
+  "repo_name": "shieldbattery_shieldbattery",
+  "image": "e2e-shieldbattery",
+  "container": "e2e-shieldbattery",
+  "install_cmd": "pnpm install --frozen-lockfile && PLAYWRIGHT_SKIP_BROWSER_GC=1 pnpm exec playwright install chromium",
+  "build_cmd": "",
+  "app_start_cmd": "",
+  "app_url": "http://localhost:5527",
+  "test_workdir": "/app",
+  "_comment_test_cmd": "Richiede i servizi di integration/docker-compose.yml (Postgres, Redis, app-server) raggiungibili su localhost:5527.",
+  "test_cmd": "NODE_ENV=production npx playwright test --workers=1"
+}

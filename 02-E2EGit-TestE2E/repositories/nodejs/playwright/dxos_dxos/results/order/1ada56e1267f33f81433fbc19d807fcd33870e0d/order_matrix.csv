@@ -1,0 +1,27 @@
+test,file,class,20261210_101541_NORMAL_1,20261210_101541_NORMAL_2,20261210_102314_REVERSE,20261210_102314_NORMAL_3,20261210_103047_RANDOM_1_s101,20261210_103051_RANDOM_2_s102,20261210_103838_RANDOM_4_s104,20261210_103837_RANDOM_3_s103,20261210_104623_RANDOM_5_s105
+[] basic.spec.ts :: basic.spec.ts > Basic tests > create document,basic.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[] basic.spec.ts :: basic.spec.ts > Basic tests > create identity, space is created by default",basic.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[] basic.spec.ts :: basic.spec.ts > Basic tests > create space, which is displayed in tree",basic.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[] basic.spec.ts :: basic.spec.ts > Basic tests > error boundary is rendered on invalid storage version,basic.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[] basic.spec.ts :: basic.spec.ts > Basic tests > reset device,basic.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[] collaboration.spec.ts :: collaboration.spec.ts > Collaboration tests > guest can jump to document host is viewing,collaboration.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[] collaboration.spec.ts :: collaboration.spec.ts > Collaboration tests > guest joins host’s space,collaboration.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[] collaboration.spec.ts :: collaboration.spec.ts > Collaboration tests > host and guest can see each others’ changes in same document,collaboration.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[] collaboration.spec.ts :: collaboration.spec.ts > Collaboration tests > host and guest can see each others’ presence when same document is in focus,collaboration.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[] comments.spec.ts :: comments.spec.ts > Comments tests > create,comments.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[] comments.spec.ts :: comments.spec.ts > Comments tests > cut & paste comment,comments.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] comments.spec.ts :: comments.spec.ts > Comments tests > delete message,comments.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[] comments.spec.ts :: comments.spec.ts > Comments tests > delete thread,comments.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[] comments.spec.ts :: comments.spec.ts > Comments tests > edit message,comments.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[] comments.spec.ts :: comments.spec.ts > Comments tests > selecting comment highlights thread and vice versa,comments.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[] comments.spec.ts :: comments.spec.ts > Comments tests > undo delete thread,comments.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[] folders.spec.ts :: folders.spec.ts > Folder tests > create folder,folders.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[] folders.spec.ts :: folders.spec.ts > Folder tests > deleting folder > moves folder with item out of folder,folders.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[] folders.spec.ts :: folders.spec.ts > Folder tests > deleting folder > moves item out of folder,folders.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[] folders.spec.ts :: folders.spec.ts > Folder tests > drag object into folder,folders.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[] folders.spec.ts :: folders.spec.ts > Folder tests > re-order folders,folders.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[] halo.spec.ts :: halo.spec.ts > HALO tests > join new identity,halo.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[] stack.spec.ts :: stack.spec.ts > Stack tests > create,stack.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[] stack.spec.ts :: stack.spec.ts > Stack tests > create new document section,stack.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[] stack.spec.ts :: stack.spec.ts > Stack tests > create section from existing document,stack.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[] stack.spec.ts :: stack.spec.ts > Stack tests > reorder sections,stack.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS

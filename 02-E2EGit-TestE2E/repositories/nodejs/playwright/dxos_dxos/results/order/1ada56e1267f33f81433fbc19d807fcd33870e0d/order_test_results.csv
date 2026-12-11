@@ -1,0 +1,235 @@
+run_id,test_id,file,project,requested_rank,start_time,status,duration_ms,error_summary
+20261210_101541_NORMAL_1,"basic.spec.ts > Basic tests > create identity, space is created by default",basic.spec.ts,,1,2026-12-10T10:15:43.869Z,passed,4075,
+20261210_101541_NORMAL_1,"basic.spec.ts > Basic tests > create space, which is displayed in tree",basic.spec.ts,,1,2026-12-10T10:15:48.425Z,passed,4503,
+20261210_101541_NORMAL_1,basic.spec.ts > Basic tests > create document,basic.spec.ts,,1,2026-12-10T10:15:52.929Z,passed,5508,
+20261210_101541_NORMAL_1,basic.spec.ts > Basic tests > error boundary is rendered on invalid storage version,basic.spec.ts,,1,2026-12-10T10:15:58.438Z,passed,6824,
+20261210_101541_NORMAL_1,basic.spec.ts > Basic tests > reset device,basic.spec.ts,,1,2026-12-10T10:16:05.264Z,passed,13750,
+20261210_101541_NORMAL_1,collaboration.spec.ts > Collaboration tests > guest joins host’s space,collaboration.spec.ts,,2,2026-12-10T10:16:20.696Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_101541_NORMAL_1,collaboration.spec.ts > Collaboration tests > host and guest can see each others’ presence when same document is in focus,collaboration.spec.ts,,2,2026-12-10T10:17:22.224Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261210_101541_NORMAL_1,collaboration.spec.ts > Collaboration tests > host and guest can see each others’ changes in same document,collaboration.spec.ts,,2,2026-12-10T10:18:24.053Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_101541_NORMAL_1,collaboration.spec.ts > Collaboration tests > guest can jump to document host is viewing,collaboration.spec.ts,,2,2026-12-10T10:19:25.447Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_101541_NORMAL_1,comments.spec.ts > Comments tests > create,comments.spec.ts,,3,2026-12-10T10:20:27.885Z,passed,5745,
+20261210_101541_NORMAL_1,comments.spec.ts > Comments tests > edit message,comments.spec.ts,,3,2026-12-10T10:20:33.773Z,passed,5913,
+20261210_101541_NORMAL_1,comments.spec.ts > Comments tests > delete message,comments.spec.ts,,3,2026-12-10T10:20:39.688Z,passed,6064,
+20261210_101541_NORMAL_1,comments.spec.ts > Comments tests > delete thread,comments.spec.ts,,3,2026-12-10T10:20:45.753Z,passed,5793,
+20261210_101541_NORMAL_1,comments.spec.ts > Comments tests > undo delete thread,comments.spec.ts,,3,2026-12-10T10:20:51.549Z,passed,5415,
+20261210_101541_NORMAL_1,comments.spec.ts > Comments tests > selecting comment highlights thread and vice versa,comments.spec.ts,,3,2026-12-10T10:20:56.967Z,passed,6762,
+20261210_101541_NORMAL_1,comments.spec.ts > Comments tests > cut & paste comment,comments.spec.ts,,3,2026-12-10T10:21:03.732Z,skipped,0,
+20261210_101541_NORMAL_1,folders.spec.ts > Folder tests > create folder,folders.spec.ts,,4,2026-12-10T10:21:05.346Z,passed,5023,
+20261210_101541_NORMAL_1,folders.spec.ts > Folder tests > re-order folders,folders.spec.ts,,4,2026-12-10T10:21:10.428Z,passed,8711,
+20261210_101541_NORMAL_1,folders.spec.ts > Folder tests > drag object into folder,folders.spec.ts,,4,2026-12-10T10:21:19.140Z,passed,6502,
+20261210_101541_NORMAL_1,folders.spec.ts > Folder tests > deleting folder > moves item out of folder,folders.spec.ts,,4,2026-12-10T10:21:25.645Z,passed,6876,
+20261210_101541_NORMAL_1,folders.spec.ts > Folder tests > deleting folder > moves folder with item out of folder,folders.spec.ts,,4,2026-12-10T10:21:32.523Z,passed,8050,
+20261210_101541_NORMAL_1,halo.spec.ts > HALO tests > join new identity,halo.spec.ts,,5,2026-12-10T10:21:42.134Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_101541_NORMAL_1,stack.spec.ts > Stack tests > create,stack.spec.ts,,6,2026-12-10T10:22:43.988Z,passed,5021,
+20261210_101541_NORMAL_1,stack.spec.ts > Stack tests > create new document section,stack.spec.ts,,6,2026-12-10T10:22:49.065Z,passed,6278,
+20261210_101541_NORMAL_1,stack.spec.ts > Stack tests > create section from existing document,stack.spec.ts,,6,2026-12-10T10:22:55.344Z,passed,6181,
+20261210_101541_NORMAL_1,stack.spec.ts > Stack tests > reorder sections,stack.spec.ts,,6,2026-12-10T10:23:01.528Z,passed,7623,
+20261210_101541_NORMAL_2,"basic.spec.ts > Basic tests > create identity, space is created by default",basic.spec.ts,,1,2026-12-10T10:15:43.877Z,passed,4076,
+20261210_101541_NORMAL_2,"basic.spec.ts > Basic tests > create space, which is displayed in tree",basic.spec.ts,,1,2026-12-10T10:15:48.427Z,passed,4508,
+20261210_101541_NORMAL_2,basic.spec.ts > Basic tests > create document,basic.spec.ts,,1,2026-12-10T10:15:52.936Z,passed,5575,
+20261210_101541_NORMAL_2,basic.spec.ts > Basic tests > error boundary is rendered on invalid storage version,basic.spec.ts,,1,2026-12-10T10:15:58.514Z,passed,6953,
+20261210_101541_NORMAL_2,basic.spec.ts > Basic tests > reset device,basic.spec.ts,,1,2026-12-10T10:16:05.469Z,passed,13862,
+20261210_101541_NORMAL_2,collaboration.spec.ts > Collaboration tests > guest joins host’s space,collaboration.spec.ts,,2,2026-12-10T10:16:20.936Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_101541_NORMAL_2,collaboration.spec.ts > Collaboration tests > host and guest can see each others’ presence when same document is in focus,collaboration.spec.ts,,2,2026-12-10T10:17:22.445Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_101541_NORMAL_2,collaboration.spec.ts > Collaboration tests > host and guest can see each others’ changes in same document,collaboration.spec.ts,,2,2026-12-10T10:18:24.041Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261210_101541_NORMAL_2,collaboration.spec.ts > Collaboration tests > guest can jump to document host is viewing,collaboration.spec.ts,,2,2026-12-10T10:19:25.486Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261210_101541_NORMAL_2,comments.spec.ts > Comments tests > create,comments.spec.ts,,3,2026-12-10T10:20:27.880Z,passed,5758,
+20261210_101541_NORMAL_2,comments.spec.ts > Comments tests > edit message,comments.spec.ts,,3,2026-12-10T10:20:33.787Z,passed,5973,
+20261210_101541_NORMAL_2,comments.spec.ts > Comments tests > delete message,comments.spec.ts,,3,2026-12-10T10:20:39.761Z,passed,6115,
+20261210_101541_NORMAL_2,comments.spec.ts > Comments tests > delete thread,comments.spec.ts,,3,2026-12-10T10:20:45.878Z,passed,6114,
+20261210_101541_NORMAL_2,comments.spec.ts > Comments tests > undo delete thread,comments.spec.ts,,3,2026-12-10T10:20:51.995Z,passed,6131,
+20261210_101541_NORMAL_2,comments.spec.ts > Comments tests > selecting comment highlights thread and vice versa,comments.spec.ts,,3,2026-12-10T10:20:58.129Z,passed,6923,
+20261210_101541_NORMAL_2,comments.spec.ts > Comments tests > cut & paste comment,comments.spec.ts,,3,2026-12-10T10:21:05.055Z,skipped,0,
+20261210_101541_NORMAL_2,folders.spec.ts > Folder tests > create folder,folders.spec.ts,,4,2026-12-10T10:21:06.673Z,passed,4967,
+20261210_101541_NORMAL_2,folders.spec.ts > Folder tests > re-order folders,folders.spec.ts,,4,2026-12-10T10:21:11.701Z,passed,8730,
+20261210_101541_NORMAL_2,folders.spec.ts > Folder tests > drag object into folder,folders.spec.ts,,4,2026-12-10T10:21:20.433Z,passed,6598,
+20261210_101541_NORMAL_2,folders.spec.ts > Folder tests > deleting folder > moves item out of folder,folders.spec.ts,,4,2026-12-10T10:21:27.033Z,passed,6898,
+20261210_101541_NORMAL_2,folders.spec.ts > Folder tests > deleting folder > moves folder with item out of folder,folders.spec.ts,,4,2026-12-10T10:21:33.933Z,passed,8079,
+20261210_101541_NORMAL_2,halo.spec.ts > HALO tests > join new identity,halo.spec.ts,,5,2026-12-10T10:21:43.597Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_101541_NORMAL_2,stack.spec.ts > Stack tests > create,stack.spec.ts,,6,2026-12-10T10:22:45.585Z,passed,4960,
+20261210_101541_NORMAL_2,stack.spec.ts > Stack tests > create new document section,stack.spec.ts,,6,2026-12-10T10:22:50.601Z,passed,6061,
+20261210_101541_NORMAL_2,stack.spec.ts > Stack tests > create section from existing document,stack.spec.ts,,6,2026-12-10T10:22:56.663Z,passed,5988,
+20261210_101541_NORMAL_2,stack.spec.ts > Stack tests > reorder sections,stack.spec.ts,,6,2026-12-10T10:23:02.653Z,passed,7512,
+20261210_102314_REVERSE,stack.spec.ts > Stack tests > create,stack.spec.ts,,1,2026-12-10T10:23:16.886Z,passed,5189,
+20261210_102314_REVERSE,stack.spec.ts > Stack tests > create new document section,stack.spec.ts,,1,2026-12-10T10:23:22.403Z,passed,6286,
+20261210_102314_REVERSE,stack.spec.ts > Stack tests > create section from existing document,stack.spec.ts,,1,2026-12-10T10:23:28.691Z,passed,6058,
+20261210_102314_REVERSE,stack.spec.ts > Stack tests > reorder sections,stack.spec.ts,,1,2026-12-10T10:23:34.750Z,passed,7689,
+20261210_102314_REVERSE,halo.spec.ts > HALO tests > join new identity,halo.spec.ts,,2,2026-12-10T10:23:43.914Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261210_102314_REVERSE,folders.spec.ts > Folder tests > create folder,folders.spec.ts,,3,2026-12-10T10:24:45.811Z,passed,4877,
+20261210_102314_REVERSE,folders.spec.ts > Folder tests > re-order folders,folders.spec.ts,,3,2026-12-10T10:24:50.742Z,passed,8387,
+20261210_102314_REVERSE,folders.spec.ts > Folder tests > drag object into folder,folders.spec.ts,,3,2026-12-10T10:24:59.132Z,passed,6467,
+20261210_102314_REVERSE,folders.spec.ts > Folder tests > deleting folder > moves item out of folder,folders.spec.ts,,3,2026-12-10T10:25:05.601Z,passed,6844,
+20261210_102314_REVERSE,folders.spec.ts > Folder tests > deleting folder > moves folder with item out of folder,folders.spec.ts,,3,2026-12-10T10:25:12.447Z,passed,7933,
+20261210_102314_REVERSE,comments.spec.ts > Comments tests > create,comments.spec.ts,,4,2026-12-10T10:25:21.929Z,passed,5408,
+20261210_102314_REVERSE,comments.spec.ts > Comments tests > edit message,comments.spec.ts,,4,2026-12-10T10:25:27.392Z,passed,5393,
+20261210_102314_REVERSE,comments.spec.ts > Comments tests > delete message,comments.spec.ts,,4,2026-12-10T10:25:32.787Z,passed,5843,
+20261210_102314_REVERSE,comments.spec.ts > Comments tests > delete thread,comments.spec.ts,,4,2026-12-10T10:25:38.632Z,passed,5780,
+20261210_102314_REVERSE,comments.spec.ts > Comments tests > undo delete thread,comments.spec.ts,,4,2026-12-10T10:25:44.414Z,passed,6209,
+20261210_102314_REVERSE,comments.spec.ts > Comments tests > selecting comment highlights thread and vice versa,comments.spec.ts,,4,2026-12-10T10:25:50.625Z,passed,6897,
+20261210_102314_REVERSE,comments.spec.ts > Comments tests > cut & paste comment,comments.spec.ts,,4,2026-12-10T10:25:57.526Z,skipped,0,
+20261210_102314_REVERSE,collaboration.spec.ts > Collaboration tests > guest joins host’s space,collaboration.spec.ts,,5,2026-12-10T10:25:59.243Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_102314_REVERSE,collaboration.spec.ts > Collaboration tests > host and guest can see each others’ presence when same document is in focus,collaboration.spec.ts,,5,2026-12-10T10:27:00.719Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261210_102314_REVERSE,collaboration.spec.ts > Collaboration tests > host and guest can see each others’ changes in same document,collaboration.spec.ts,,5,2026-12-10T10:28:02.365Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_102314_REVERSE,collaboration.spec.ts > Collaboration tests > guest can jump to document host is viewing,collaboration.spec.ts,,5,2026-12-10T10:29:03.898Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_102314_REVERSE,"basic.spec.ts > Basic tests > create identity, space is created by default",basic.spec.ts,,6,2026-12-10T10:30:06.148Z,passed,3910,
+20261210_102314_REVERSE,"basic.spec.ts > Basic tests > create space, which is displayed in tree",basic.spec.ts,,6,2026-12-10T10:30:10.118Z,passed,4391,
+20261210_102314_REVERSE,basic.spec.ts > Basic tests > create document,basic.spec.ts,,6,2026-12-10T10:30:14.511Z,passed,5278,
+20261210_102314_REVERSE,basic.spec.ts > Basic tests > error boundary is rendered on invalid storage version,basic.spec.ts,,6,2026-12-10T10:30:19.793Z,passed,7685,
+20261210_102314_REVERSE,basic.spec.ts > Basic tests > reset device,basic.spec.ts,,6,2026-12-10T10:30:27.480Z,passed,14221,
+20261210_102314_NORMAL_3,"basic.spec.ts > Basic tests > create identity, space is created by default",basic.spec.ts,,1,2026-12-10T10:23:16.886Z,passed,3640,
+20261210_102314_NORMAL_3,"basic.spec.ts > Basic tests > create space, which is displayed in tree",basic.spec.ts,,1,2026-12-10T10:23:20.854Z,passed,4020,
+20261210_102314_NORMAL_3,basic.spec.ts > Basic tests > create document,basic.spec.ts,,1,2026-12-10T10:23:24.876Z,passed,4934,
+20261210_102314_NORMAL_3,basic.spec.ts > Basic tests > error boundary is rendered on invalid storage version,basic.spec.ts,,1,2026-12-10T10:23:29.812Z,passed,6757,
+20261210_102314_NORMAL_3,basic.spec.ts > Basic tests > reset device,basic.spec.ts,,1,2026-12-10T10:23:36.570Z,passed,13122,
+20261210_102314_NORMAL_3,collaboration.spec.ts > Collaboration tests > guest joins host’s space,collaboration.spec.ts,,2,2026-12-10T10:23:51.440Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_102314_NORMAL_3,collaboration.spec.ts > Collaboration tests > host and guest can see each others’ presence when same document is in focus,collaboration.spec.ts,,2,2026-12-10T10:24:52.857Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_102314_NORMAL_3,collaboration.spec.ts > Collaboration tests > host and guest can see each others’ changes in same document,collaboration.spec.ts,,2,2026-12-10T10:25:54.255Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_102314_NORMAL_3,collaboration.spec.ts > Collaboration tests > guest can jump to document host is viewing,collaboration.spec.ts,,2,2026-12-10T10:26:55.653Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_102314_NORMAL_3,comments.spec.ts > Comments tests > create,comments.spec.ts,,3,2026-12-10T10:27:58.164Z,passed,5746,
+20261210_102314_NORMAL_3,comments.spec.ts > Comments tests > edit message,comments.spec.ts,,3,2026-12-10T10:28:03.979Z,passed,6153,
+20261210_102314_NORMAL_3,comments.spec.ts > Comments tests > delete message,comments.spec.ts,,3,2026-12-10T10:28:10.134Z,passed,6556,
+20261210_102314_NORMAL_3,comments.spec.ts > Comments tests > delete thread,comments.spec.ts,,3,2026-12-10T10:28:16.693Z,passed,6263,
+20261210_102314_NORMAL_3,comments.spec.ts > Comments tests > undo delete thread,comments.spec.ts,,3,2026-12-10T10:28:22.959Z,passed,6608,
+20261210_102314_NORMAL_3,comments.spec.ts > Comments tests > selecting comment highlights thread and vice versa,comments.spec.ts,,3,2026-12-10T10:28:29.570Z,passed,7542,
+20261210_102314_NORMAL_3,comments.spec.ts > Comments tests > cut & paste comment,comments.spec.ts,,3,2026-12-10T10:28:37.114Z,skipped,0,
+20261210_102314_NORMAL_3,folders.spec.ts > Folder tests > create folder,folders.spec.ts,,4,2026-12-10T10:28:38.836Z,passed,5533,
+20261210_102314_NORMAL_3,folders.spec.ts > Folder tests > re-order folders,folders.spec.ts,,4,2026-12-10T10:28:44.511Z,passed,8895,
+20261210_102314_NORMAL_3,folders.spec.ts > Folder tests > drag object into folder,folders.spec.ts,,4,2026-12-10T10:28:53.408Z,passed,7066,
+20261210_102314_NORMAL_3,folders.spec.ts > Folder tests > deleting folder > moves item out of folder,folders.spec.ts,,4,2026-12-10T10:29:00.477Z,passed,7129,
+20261210_102314_NORMAL_3,folders.spec.ts > Folder tests > deleting folder > moves folder with item out of folder,folders.spec.ts,,4,2026-12-10T10:29:07.609Z,passed,8672,
+20261210_102314_NORMAL_3,halo.spec.ts > HALO tests > join new identity,halo.spec.ts,,5,2026-12-10T10:29:18.341Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_102314_NORMAL_3,stack.spec.ts > Stack tests > create,stack.spec.ts,,6,2026-12-10T10:30:20.746Z,passed,5197,
+20261210_102314_NORMAL_3,stack.spec.ts > Stack tests > create new document section,stack.spec.ts,,6,2026-12-10T10:30:26.104Z,passed,6922,
+20261210_102314_NORMAL_3,stack.spec.ts > Stack tests > create section from existing document,stack.spec.ts,,6,2026-12-10T10:30:33.028Z,passed,7199,
+20261210_102314_NORMAL_3,stack.spec.ts > Stack tests > reorder sections,stack.spec.ts,,6,2026-12-10T10:30:40.229Z,passed,7990,
+20261210_103047_RANDOM_1_s101,folders.spec.ts > Folder tests > create folder,folders.spec.ts,,1,2026-12-10T10:30:49.950Z,passed,5827,
+20261210_103047_RANDOM_1_s101,folders.spec.ts > Folder tests > re-order folders,folders.spec.ts,,1,2026-12-10T10:30:56.039Z,passed,9496,
+20261210_103047_RANDOM_1_s101,folders.spec.ts > Folder tests > drag object into folder,folders.spec.ts,,1,2026-12-10T10:31:05.536Z,passed,7029,
+20261210_103047_RANDOM_1_s101,folders.spec.ts > Folder tests > deleting folder > moves item out of folder,folders.spec.ts,,1,2026-12-10T10:31:12.566Z,passed,7167,
+20261210_103047_RANDOM_1_s101,folders.spec.ts > Folder tests > deleting folder > moves folder with item out of folder,folders.spec.ts,,1,2026-12-10T10:31:19.736Z,passed,8997,
+20261210_103047_RANDOM_1_s101,"basic.spec.ts > Basic tests > create identity, space is created by default",basic.spec.ts,,2,2026-12-10T10:31:30.472Z,passed,4000,
+20261210_103047_RANDOM_1_s101,"basic.spec.ts > Basic tests > create space, which is displayed in tree",basic.spec.ts,,2,2026-12-10T10:31:34.535Z,passed,4384,
+20261210_103047_RANDOM_1_s101,basic.spec.ts > Basic tests > create document,basic.spec.ts,,2,2026-12-10T10:31:38.921Z,passed,5466,
+20261210_103047_RANDOM_1_s101,basic.spec.ts > Basic tests > error boundary is rendered on invalid storage version,basic.spec.ts,,2,2026-12-10T10:31:44.389Z,passed,6807,
+20261210_103047_RANDOM_1_s101,basic.spec.ts > Basic tests > reset device,basic.spec.ts,,2,2026-12-10T10:31:51.198Z,passed,13858,
+20261210_103047_RANDOM_1_s101,stack.spec.ts > Stack tests > create,stack.spec.ts,,3,2026-12-10T10:32:06.724Z,passed,5278,
+20261210_103047_RANDOM_1_s101,stack.spec.ts > Stack tests > create new document section,stack.spec.ts,,3,2026-12-10T10:32:12.069Z,passed,6286,
+20261210_103047_RANDOM_1_s101,stack.spec.ts > Stack tests > create section from existing document,stack.spec.ts,,3,2026-12-10T10:32:18.357Z,passed,6632,
+20261210_103047_RANDOM_1_s101,stack.spec.ts > Stack tests > reorder sections,stack.spec.ts,,3,2026-12-10T10:32:24.991Z,passed,8066,
+20261210_103047_RANDOM_1_s101,comments.spec.ts > Comments tests > create,comments.spec.ts,,4,2026-12-10T10:32:34.660Z,passed,5764,
+20261210_103047_RANDOM_1_s101,comments.spec.ts > Comments tests > edit message,comments.spec.ts,,4,2026-12-10T10:32:40.491Z,passed,6090,
+20261210_103047_RANDOM_1_s101,comments.spec.ts > Comments tests > delete message,comments.spec.ts,,4,2026-12-10T10:32:46.583Z,passed,6987,
+20261210_103047_RANDOM_1_s101,comments.spec.ts > Comments tests > delete thread,comments.spec.ts,,4,2026-12-10T10:32:53.572Z,passed,6333,
+20261210_103047_RANDOM_1_s101,comments.spec.ts > Comments tests > undo delete thread,comments.spec.ts,,4,2026-12-10T10:32:59.908Z,passed,6570,
+20261210_103047_RANDOM_1_s101,comments.spec.ts > Comments tests > selecting comment highlights thread and vice versa,comments.spec.ts,,4,2026-12-10T10:33:06.480Z,passed,15793,
+20261210_103047_RANDOM_1_s101,comments.spec.ts > Comments tests > cut & paste comment,comments.spec.ts,,4,2026-12-10T10:33:22.275Z,skipped,0,
+20261210_103047_RANDOM_1_s101,collaboration.spec.ts > Collaboration tests > guest joins host’s space,collaboration.spec.ts,,5,2026-12-10T10:33:23.924Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_103047_RANDOM_1_s101,collaboration.spec.ts > Collaboration tests > host and guest can see each others’ presence when same document is in focus,collaboration.spec.ts,,5,2026-12-10T10:34:25.550Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_103047_RANDOM_1_s101,collaboration.spec.ts > Collaboration tests > host and guest can see each others’ changes in same document,collaboration.spec.ts,,5,2026-12-10T10:35:27.816Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261210_103047_RANDOM_1_s101,collaboration.spec.ts > Collaboration tests > guest can jump to document host is viewing,collaboration.spec.ts,,5,2026-12-10T10:36:30.089Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_103047_RANDOM_1_s101,halo.spec.ts > HALO tests > join new identity,halo.spec.ts,,6,2026-12-10T10:37:33.012Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_103051_RANDOM_2_s102,stack.spec.ts > Stack tests > create,stack.spec.ts,,1,2026-12-10T10:30:53.361Z,passed,5759,
+20261210_103051_RANDOM_2_s102,stack.spec.ts > Stack tests > create new document section,stack.spec.ts,,1,2026-12-10T10:30:59.251Z,passed,6573,
+20261210_103051_RANDOM_2_s102,stack.spec.ts > Stack tests > create section from existing document,stack.spec.ts,,1,2026-12-10T10:31:05.825Z,passed,6698,
+20261210_103051_RANDOM_2_s102,stack.spec.ts > Stack tests > reorder sections,stack.spec.ts,,1,2026-12-10T10:31:12.526Z,passed,8466,
+20261210_103051_RANDOM_2_s102,folders.spec.ts > Folder tests > create folder,folders.spec.ts,,2,2026-12-10T10:31:22.743Z,passed,5541,
+20261210_103051_RANDOM_2_s102,folders.spec.ts > Folder tests > re-order folders,folders.spec.ts,,2,2026-12-10T10:31:28.348Z,passed,9431,
+20261210_103051_RANDOM_2_s102,folders.spec.ts > Folder tests > drag object into folder,folders.spec.ts,,2,2026-12-10T10:31:37.780Z,passed,7023,
+20261210_103051_RANDOM_2_s102,folders.spec.ts > Folder tests > deleting folder > moves item out of folder,folders.spec.ts,,2,2026-12-10T10:31:44.805Z,passed,7510,
+20261210_103051_RANDOM_2_s102,folders.spec.ts > Folder tests > deleting folder > moves folder with item out of folder,folders.spec.ts,,2,2026-12-10T10:31:52.317Z,passed,8298,
+20261210_103051_RANDOM_2_s102,"basic.spec.ts > Basic tests > create identity, space is created by default",basic.spec.ts,,3,2026-12-10T10:32:02.199Z,passed,3904,
+20261210_103051_RANDOM_2_s102,"basic.spec.ts > Basic tests > create space, which is displayed in tree",basic.spec.ts,,3,2026-12-10T10:32:06.233Z,passed,4378,
+20261210_103051_RANDOM_2_s102,basic.spec.ts > Basic tests > create document,basic.spec.ts,,3,2026-12-10T10:32:10.613Z,passed,5523,
+20261210_103051_RANDOM_2_s102,basic.spec.ts > Basic tests > error boundary is rendered on invalid storage version,basic.spec.ts,,3,2026-12-10T10:32:16.137Z,passed,6929,
+20261210_103051_RANDOM_2_s102,basic.spec.ts > Basic tests > reset device,basic.spec.ts,,3,2026-12-10T10:32:23.068Z,passed,13809,
+20261210_103051_RANDOM_2_s102,comments.spec.ts > Comments tests > create,comments.spec.ts,,4,2026-12-10T10:32:38.538Z,passed,6197,
+20261210_103051_RANDOM_2_s102,comments.spec.ts > Comments tests > edit message,comments.spec.ts,,4,2026-12-10T10:32:44.798Z,passed,6490,
+20261210_103051_RANDOM_2_s102,comments.spec.ts > Comments tests > delete message,comments.spec.ts,,4,2026-12-10T10:32:51.291Z,passed,6699,
+20261210_103051_RANDOM_2_s102,comments.spec.ts > Comments tests > delete thread,comments.spec.ts,,4,2026-12-10T10:32:57.992Z,passed,6262,
+20261210_103051_RANDOM_2_s102,comments.spec.ts > Comments tests > undo delete thread,comments.spec.ts,,4,2026-12-10T10:33:04.256Z,passed,13880,
+20261210_103051_RANDOM_2_s102,comments.spec.ts > Comments tests > selecting comment highlights thread and vice versa,comments.spec.ts,,4,2026-12-10T10:33:18.140Z,passed,7448,
+20261210_103051_RANDOM_2_s102,comments.spec.ts > Comments tests > cut & paste comment,comments.spec.ts,,4,2026-12-10T10:33:25.591Z,skipped,0,
+20261210_103051_RANDOM_2_s102,halo.spec.ts > HALO tests > join new identity,halo.spec.ts,,5,2026-12-10T10:33:27.277Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_103051_RANDOM_2_s102,collaboration.spec.ts > Collaboration tests > guest joins host’s space,collaboration.spec.ts,,6,2026-12-10T10:34:29.791Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261210_103051_RANDOM_2_s102,collaboration.spec.ts > Collaboration tests > host and guest can see each others’ presence when same document is in focus,collaboration.spec.ts,,6,2026-12-10T10:35:31.711Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261210_103051_RANDOM_2_s102,collaboration.spec.ts > Collaboration tests > host and guest can see each others’ changes in same document,collaboration.spec.ts,,6,2026-12-10T10:36:34.216Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_103051_RANDOM_2_s102,collaboration.spec.ts > Collaboration tests > guest can jump to document host is viewing,collaboration.spec.ts,,6,2026-12-10T10:37:35.687Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_103838_RANDOM_4_s104,stack.spec.ts > Stack tests > create,stack.spec.ts,,1,2026-12-10T10:38:40.876Z,passed,5467,
+20261210_103838_RANDOM_4_s104,stack.spec.ts > Stack tests > create new document section,stack.spec.ts,,1,2026-12-10T10:38:46.460Z,passed,6262,
+20261210_103838_RANDOM_4_s104,stack.spec.ts > Stack tests > create section from existing document,stack.spec.ts,,1,2026-12-10T10:38:52.724Z,passed,6507,
+20261210_103838_RANDOM_4_s104,stack.spec.ts > Stack tests > reorder sections,stack.spec.ts,,1,2026-12-10T10:38:59.233Z,passed,7182,
+20261210_103838_RANDOM_4_s104,comments.spec.ts > Comments tests > create,comments.spec.ts,,2,2026-12-10T10:39:07.924Z,passed,5402,
+20261210_103838_RANDOM_4_s104,comments.spec.ts > Comments tests > edit message,comments.spec.ts,,2,2026-12-10T10:39:13.382Z,passed,5263,
+20261210_103838_RANDOM_4_s104,comments.spec.ts > Comments tests > delete message,comments.spec.ts,,2,2026-12-10T10:39:18.647Z,passed,5623,
+20261210_103838_RANDOM_4_s104,comments.spec.ts > Comments tests > delete thread,comments.spec.ts,,2,2026-12-10T10:39:24.272Z,passed,5835,
+20261210_103838_RANDOM_4_s104,comments.spec.ts > Comments tests > undo delete thread,comments.spec.ts,,2,2026-12-10T10:39:30.110Z,passed,7172,
+20261210_103838_RANDOM_4_s104,comments.spec.ts > Comments tests > selecting comment highlights thread and vice versa,comments.spec.ts,,2,2026-12-10T10:39:37.285Z,passed,9382,
+20261210_103838_RANDOM_4_s104,comments.spec.ts > Comments tests > cut & paste comment,comments.spec.ts,,2,2026-12-10T10:39:46.671Z,skipped,0,
+20261210_103838_RANDOM_4_s104,folders.spec.ts > Folder tests > create folder,folders.spec.ts,,3,2026-12-10T10:39:49.213Z,passed,6555,
+20261210_103838_RANDOM_4_s104,folders.spec.ts > Folder tests > re-order folders,folders.spec.ts,,3,2026-12-10T10:39:55.839Z,passed,9904,
+20261210_103838_RANDOM_4_s104,folders.spec.ts > Folder tests > drag object into folder,folders.spec.ts,,3,2026-12-10T10:40:05.745Z,passed,7214,
+20261210_103838_RANDOM_4_s104,folders.spec.ts > Folder tests > deleting folder > moves item out of folder,folders.spec.ts,,3,2026-12-10T10:40:12.960Z,passed,6832,
+20261210_103838_RANDOM_4_s104,folders.spec.ts > Folder tests > deleting folder > moves folder with item out of folder,folders.spec.ts,,3,2026-12-10T10:40:19.795Z,passed,8236,
+20261210_103838_RANDOM_4_s104,halo.spec.ts > HALO tests > join new identity,halo.spec.ts,,4,2026-12-10T10:40:29.707Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_103838_RANDOM_4_s104,collaboration.spec.ts > Collaboration tests > guest joins host’s space,collaboration.spec.ts,,5,2026-12-10T10:41:32.098Z,timedOut,59998,Test timeout of 60000ms exceeded.
+20261210_103838_RANDOM_4_s104,collaboration.spec.ts > Collaboration tests > host and guest can see each others’ presence when same document is in focus,collaboration.spec.ts,,5,2026-12-10T10:42:33.941Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_103838_RANDOM_4_s104,collaboration.spec.ts > Collaboration tests > host and guest can see each others’ changes in same document,collaboration.spec.ts,,5,2026-12-10T10:43:35.495Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_103838_RANDOM_4_s104,collaboration.spec.ts > Collaboration tests > guest can jump to document host is viewing,collaboration.spec.ts,,5,2026-12-10T10:44:37.278Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_103838_RANDOM_4_s104,"basic.spec.ts > Basic tests > create identity, space is created by default",basic.spec.ts,,6,2026-12-10T10:45:39.988Z,passed,4337,
+20261210_103838_RANDOM_4_s104,"basic.spec.ts > Basic tests > create space, which is displayed in tree",basic.spec.ts,,6,2026-12-10T10:45:44.398Z,passed,4932,
+20261210_103838_RANDOM_4_s104,basic.spec.ts > Basic tests > create document,basic.spec.ts,,6,2026-12-10T10:45:49.331Z,passed,7145,
+20261210_103838_RANDOM_4_s104,basic.spec.ts > Basic tests > error boundary is rendered on invalid storage version,basic.spec.ts,,6,2026-12-10T10:45:56.477Z,passed,7546,
+20261210_103838_RANDOM_4_s104,basic.spec.ts > Basic tests > reset device,basic.spec.ts,,6,2026-12-10T10:46:04.026Z,passed,14379,
+20261210_103837_RANDOM_3_s103,halo.spec.ts > HALO tests > join new identity,halo.spec.ts,,1,2026-12-10T10:38:39.136Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_103837_RANDOM_3_s103,"basic.spec.ts > Basic tests > create identity, space is created by default",basic.spec.ts,,2,2026-12-10T10:39:42.403Z,passed,4146,
+20261210_103837_RANDOM_3_s103,"basic.spec.ts > Basic tests > create space, which is displayed in tree",basic.spec.ts,,2,2026-12-10T10:39:46.632Z,passed,6441,
+20261210_103837_RANDOM_3_s103,basic.spec.ts > Basic tests > create document,basic.spec.ts,,2,2026-12-10T10:39:53.075Z,passed,5891,
+20261210_103837_RANDOM_3_s103,basic.spec.ts > Basic tests > error boundary is rendered on invalid storage version,basic.spec.ts,,2,2026-12-10T10:39:58.969Z,passed,8486,
+20261210_103837_RANDOM_3_s103,basic.spec.ts > Basic tests > reset device,basic.spec.ts,,2,2026-12-10T10:40:07.457Z,passed,13990,
+20261210_103837_RANDOM_3_s103,comments.spec.ts > Comments tests > create,comments.spec.ts,,3,2026-12-10T10:40:23.096Z,passed,5460,
+20261210_103837_RANDOM_3_s103,comments.spec.ts > Comments tests > edit message,comments.spec.ts,,3,2026-12-10T10:40:28.618Z,passed,6809,
+20261210_103837_RANDOM_3_s103,comments.spec.ts > Comments tests > delete message,comments.spec.ts,,3,2026-12-10T10:40:35.430Z,passed,6988,
+20261210_103837_RANDOM_3_s103,comments.spec.ts > Comments tests > delete thread,comments.spec.ts,,3,2026-12-10T10:40:42.420Z,passed,5864,
+20261210_103837_RANDOM_3_s103,comments.spec.ts > Comments tests > undo delete thread,comments.spec.ts,,3,2026-12-10T10:40:48.286Z,passed,6648,
+20261210_103837_RANDOM_3_s103,comments.spec.ts > Comments tests > selecting comment highlights thread and vice versa,comments.spec.ts,,3,2026-12-10T10:40:54.937Z,passed,7783,
+20261210_103837_RANDOM_3_s103,comments.spec.ts > Comments tests > cut & paste comment,comments.spec.ts,,3,2026-12-10T10:41:02.725Z,skipped,0,
+20261210_103837_RANDOM_3_s103,collaboration.spec.ts > Collaboration tests > guest joins host’s space,collaboration.spec.ts,,4,2026-12-10T10:41:04.403Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_103837_RANDOM_3_s103,collaboration.spec.ts > Collaboration tests > host and guest can see each others’ presence when same document is in focus,collaboration.spec.ts,,4,2026-12-10T10:42:06.219Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_103837_RANDOM_3_s103,collaboration.spec.ts > Collaboration tests > host and guest can see each others’ changes in same document,collaboration.spec.ts,,4,2026-12-10T10:43:08.530Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_103837_RANDOM_3_s103,collaboration.spec.ts > Collaboration tests > guest can jump to document host is viewing,collaboration.spec.ts,,4,2026-12-10T10:44:10.712Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261210_103837_RANDOM_3_s103,folders.spec.ts > Folder tests > create folder,folders.spec.ts,,5,2026-12-10T10:45:14.941Z,passed,5791,
+20261210_103837_RANDOM_3_s103,folders.spec.ts > Folder tests > re-order folders,folders.spec.ts,,5,2026-12-10T10:45:20.814Z,passed,9181,
+20261210_103837_RANDOM_3_s103,folders.spec.ts > Folder tests > drag object into folder,folders.spec.ts,,5,2026-12-10T10:45:29.997Z,passed,7244,
+20261210_103837_RANDOM_3_s103,folders.spec.ts > Folder tests > deleting folder > moves item out of folder,folders.spec.ts,,5,2026-12-10T10:45:37.243Z,passed,8117,
+20261210_103837_RANDOM_3_s103,folders.spec.ts > Folder tests > deleting folder > moves folder with item out of folder,folders.spec.ts,,5,2026-12-10T10:45:45.363Z,passed,8662,
+20261210_103837_RANDOM_3_s103,stack.spec.ts > Stack tests > create,stack.spec.ts,,6,2026-12-10T10:45:56.057Z,passed,5644,
+20261210_103837_RANDOM_3_s103,stack.spec.ts > Stack tests > create new document section,stack.spec.ts,,6,2026-12-10T10:46:01.862Z,passed,6386,
+20261210_103837_RANDOM_3_s103,stack.spec.ts > Stack tests > create section from existing document,stack.spec.ts,,6,2026-12-10T10:46:08.249Z,passed,6911,
+20261210_103837_RANDOM_3_s103,stack.spec.ts > Stack tests > reorder sections,stack.spec.ts,,6,2026-12-10T10:46:15.163Z,passed,8656,
+20261210_104623_RANDOM_5_s105,stack.spec.ts > Stack tests > create,stack.spec.ts,,1,2026-12-10T10:46:25.484Z,passed,5189,
+20261210_104623_RANDOM_5_s105,stack.spec.ts > Stack tests > create new document section,stack.spec.ts,,1,2026-12-10T10:46:30.909Z,passed,6172,
+20261210_104623_RANDOM_5_s105,stack.spec.ts > Stack tests > create section from existing document,stack.spec.ts,,1,2026-12-10T10:46:37.082Z,passed,6599,
+20261210_104623_RANDOM_5_s105,stack.spec.ts > Stack tests > reorder sections,stack.spec.ts,,1,2026-12-10T10:46:43.684Z,passed,7470,
+20261210_104623_RANDOM_5_s105,collaboration.spec.ts > Collaboration tests > guest joins host’s space,collaboration.spec.ts,,2,2026-12-10T10:46:52.906Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261210_104623_RANDOM_5_s105,collaboration.spec.ts > Collaboration tests > host and guest can see each others’ presence when same document is in focus,collaboration.spec.ts,,2,2026-12-10T10:47:54.490Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_104623_RANDOM_5_s105,collaboration.spec.ts > Collaboration tests > host and guest can see each others’ changes in same document,collaboration.spec.ts,,2,2026-12-10T10:48:56.125Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261210_104623_RANDOM_5_s105,collaboration.spec.ts > Collaboration tests > guest can jump to document host is viewing,collaboration.spec.ts,,2,2026-12-10T10:49:57.700Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261210_104623_RANDOM_5_s105,folders.spec.ts > Folder tests > create folder,folders.spec.ts,,3,2026-12-10T10:51:01.645Z,passed,6420,
+20261210_104623_RANDOM_5_s105,folders.spec.ts > Folder tests > re-order folders,folders.spec.ts,,3,2026-12-10T10:51:08.206Z,passed,8611,
+20261210_104623_RANDOM_5_s105,folders.spec.ts > Folder tests > drag object into folder,folders.spec.ts,,3,2026-12-10T10:51:16.819Z,passed,7119,
+20261210_104623_RANDOM_5_s105,folders.spec.ts > Folder tests > deleting folder > moves item out of folder,folders.spec.ts,,3,2026-12-10T10:51:23.939Z,passed,7288,
+20261210_104623_RANDOM_5_s105,folders.spec.ts > Folder tests > deleting folder > moves folder with item out of folder,folders.spec.ts,,3,2026-12-10T10:51:31.230Z,passed,8965,
+20261210_104623_RANDOM_5_s105,"basic.spec.ts > Basic tests > create identity, space is created by default",basic.spec.ts,,4,2026-12-10T10:51:42.749Z,passed,5916,
+20261210_104623_RANDOM_5_s105,"basic.spec.ts > Basic tests > create space, which is displayed in tree",basic.spec.ts,,4,2026-12-10T10:51:48.840Z,passed,4691,
+20261210_104623_RANDOM_5_s105,basic.spec.ts > Basic tests > create document,basic.spec.ts,,4,2026-12-10T10:51:53.533Z,passed,5801,
+20261210_104623_RANDOM_5_s105,basic.spec.ts > Basic tests > error boundary is rendered on invalid storage version,basic.spec.ts,,4,2026-12-10T10:51:59.336Z,passed,8945,
+20261210_104623_RANDOM_5_s105,basic.spec.ts > Basic tests > reset device,basic.spec.ts,,4,2026-12-10T10:52:08.284Z,passed,15556,
+20261210_104623_RANDOM_5_s105,comments.spec.ts > Comments tests > create,comments.spec.ts,,5,2026-12-10T10:52:25.858Z,passed,6426,
+20261210_104623_RANDOM_5_s105,comments.spec.ts > Comments tests > edit message,comments.spec.ts,,5,2026-12-10T10:52:32.434Z,passed,6018,
+20261210_104623_RANDOM_5_s105,comments.spec.ts > Comments tests > delete message,comments.spec.ts,,5,2026-12-10T10:52:38.454Z,passed,7421,
+20261210_104623_RANDOM_5_s105,comments.spec.ts > Comments tests > delete thread,comments.spec.ts,,5,2026-12-10T10:52:45.878Z,passed,6544,
+20261210_104623_RANDOM_5_s105,comments.spec.ts > Comments tests > undo delete thread,comments.spec.ts,,5,2026-12-10T10:52:52.424Z,passed,6418,
+20261210_104623_RANDOM_5_s105,comments.spec.ts > Comments tests > selecting comment highlights thread and vice versa,comments.spec.ts,,5,2026-12-10T10:52:58.845Z,passed,7670,
+20261210_104623_RANDOM_5_s105,comments.spec.ts > Comments tests > cut & paste comment,comments.spec.ts,,5,2026-12-10T10:53:06.518Z,skipped,0,
+20261210_104623_RANDOM_5_s105,halo.spec.ts > HALO tests > join new identity,halo.spec.ts,,6,2026-12-10T10:53:08.152Z,timedOut,60000,Test timeout of 60000ms exceeded.

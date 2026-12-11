@@ -1,0 +1,12 @@
+{
+  "repo_name": "opensumi_core",
+  "image": "e2e-opensumi",
+  "container": "e2e-opensumi",
+  "install_cmd": "yarn install --immutable",
+  "build_cmd": "NODE_OPTIONS=\"--max-old-space-size=6144\" yarn run init && yarn run download-extension && yarn run rebuild:node && yarn --cwd tools/playwright tsc --build ../../configs/ts/references/tsconfig.playwright.json",
+  "app_start_cmd": "cd /app && SUPPORT_LOAD_WORKSPACE_BY_HASH=true yarn start",
+  "app_url": "http://localhost:8080",
+  "test_workdir": "/app/tools/playwright",
+  "_comment_test_cmd": "Preso da .github/workflows/e2e.yml e tools/playwright/package.json; esegue playwright sui test compilati in lib/tests.",
+  "test_cmd": "npx playwright test --config=./configs/playwright.config.ts"
+}
