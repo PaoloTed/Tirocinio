@@ -21,8 +21,8 @@
 
 | Macchina | Specifiche | Cosa fa | Regole operative |
 |---|---|---|---|
-| **🖥️ PC Fisso** | AMD Ryzen 7 5800X (8C/16T), **16 GB RAM** + 15 GB swap | Repo **pesanti / full-stack / stateful** (DB PostgreSQL/Redis/SQLite, monorepo Turborepo/Nx, build > 4 GB RAM, batterie lunghe), Delta Debugging su repo pesanti (`n8n`, `strapi`, `workadventure`) e bisezione commit. | Può usare `parallel=2..3` nei container Docker. |
-| **💻 Laptop** | Intel Core i5 11ª gen, **8 GB RAM** | Repo **leggere / single-container / frontend puro** (Vite, esbuild, Storybook, zero DB esterni), Delta Debugging su repo leggere (`gladys`, `slate`, `graphweaver`, `jupyterlite`), script Python di aggregazione RQ1/RQ2 e reportistica. | **1 repo alla volta**, `--workers=1`, chiudere browser/IDE pesanti, `docker system prune -af` ogni 2–3 repo. |
+| **🖥️ PC Fisso** | AMD Ryzen 7 5800X (8C/16T), **16 GB RAM** + 15 GB swap | Batterie di test sulle repo **pesanti / full-stack / stateful** (DB PostgreSQL/Redis/SQLite, monorepo Turborepo/Nx, build > 4 GB RAM, suite lunghe). | Può usare `parallel=2..3` nei container Docker. |
+| **💻 Laptop** | Intel Core i5 11ª gen, **8 GB RAM** | Batterie di test sulle repo **leggere / single-container / frontend puro** (Vite, esbuild, Storybook, zero DB esterni). | **1 repo alla volta**, `--workers=1`, chiudere browser/IDE pesanti, `docker system prune -af` ogni 2–3 repo. |
 
 > **Regola d'oro per evitare conflitti Git:** le due liste qui sotto sono **disgiunte** (nessuna repo è assegnata a entrambe le macchine). Dopo ogni repo completata, fare `git pull --rebase && git add ... && git commit && git push`.
 
@@ -61,10 +61,6 @@
 | [ ] | **[huridocs/uwazi](https://github.com/huridocs/uwazi)** | 288 (23f) | 206 | Web app documentale stateful con DB e 288 test Cypress. |
 | [ ] | **[owncast/owncast](https://github.com/owncast/owncast)** | 58 (14f) | 8.829 | App self-hosted stateful con 14 file Cypress. |
 
-### D. Fasi 2–4 sul PC Fisso (repo pesanti)
-- [ ] **Delta Debugging (`ddmin`)** sui test OD delle repo pesanti: `n8n-io_n8n` (17 OD), `workadventure_workadventure` (4 OD), `strapi_strapi` (3 OD), `eclipse-theia_theia` (3 OD), `opensumi_core` (1 OD).
-- [ ] **Bisezione sui commit (RQ3)** sulle coppie $(P, V)$ / $(S, B)$ trovate (richiede rebuild/checkout rapidi su più commit: molto più veloce sui 16 thread del Fisso).
-
 ---
 
 ## 4. Lavoro assegnato al 💻 Laptop (i5 11ª gen + 8 GB RAM)
@@ -97,15 +93,9 @@
 | [ ] | **[react-hook-form/react-hook-form](https://github.com/react-hook-form/react-hook-form)** | 89 (37f) | 39.234 | Frontend puro (verificare al commit `t0` se usa Cypress o Playwright). |
 | [ ] | **[laststance/react-typescript-todomvc-2022](https://github.com/laststance/react-typescript-todomvc-2022)** | 16 (9f) | — | Piccola app Vite istantanea, ideale per test rapidissimi su 8 GB. |
 
-### D. Fasi 2–4 sul Laptop (repo leggere + analisi dati & scrittura)
-- [ ] **Delta Debugging (`ddmin`)** sui test OD delle repo leggere: `gladysassistant_gladys` (9 OD), `ianstormtaylor_slate` (1 OD), `exogee-technology_graphweaver` (1 OD), `jupyterlite_jupyterlite` (1 OD).
-- [ ] **Script di aggregazione globale (RQ1 & RQ2):** generare `risultati_globali.csv` unendo tutti gli `order_summary.txt` e `order_runs.csv` (confronto Playwright vs Cypress, efficacia strategie `REVERSE` vs `RANDOM` vs `ISOLATED`).
-- [ ] **Analisi statistica RQ3:** correlazione di Spearman ($\rho$) / Mann–Whitney U tra lunghezza finestre di commit e probabilità di fallimento/dipendenza.
-- [ ] **Fase 4 (Separazione/Fix) + Stesura report/presentazione:** applicare i fix di isolamento su 2–3 repo pilota leggere, validare il passaggio a `CLEAN` e preparare tabelle, grafici e testo finale.
-
 ---
 
-## 5. Piano minimo consigliato per chiudere la Fase 1 a 34 Repo
+## 5. Piano minimo consigliato per chiudere le batterie a 34 Repo
 
 Per raggiungere rapidamente un dataset bilanciato (**22 Playwright + 12 Cypress = 34 repo**) lavorando in parallelo:
 
@@ -122,4 +112,13 @@ Per raggiungere rapidamente un dataset bilanciato (**22 Playwright + 12 Cypress 
   4. `swagger-api/swagger-ui` *(CY — frontend)*
   5. `milkdown/milkdown` o `xyflow/xyflow` *(CY o PW — frontend)*
 
-Una volta chiuse queste 10 repo in parallelo (5 + 5), fermare l'espansione della Fase 1 e passare subito alle **Fasi 2, 3 e 4** (Delta Debugging, bisezione commit, separazione e report finale).
+---
+
+## 6. Cose da fare DOPO aver completato tutte le batterie di test
+
+Una volta concluse le batterie su tutte le 30–35 repository, questi sono i passi successivi da affrontare in blocco:
+
+- [ ] **Aggregazione risultati globali (RQ1 & RQ2):** unire tutti gli `order_summary.txt` e `order_runs.csv` in un'unica tabella (`risultati_globali.csv`) per confrontare Playwright vs Cypress e l'efficacia delle strategie (`REVERSE`, `RANDOM`, `ISOLATED`).
+- [ ] **Fase 2 — Delta Debugging (`ddmin`):** sui test OD trovati (es. `n8n`, `gladys`, `workadventure`, `strapi`, `theia`, ecc.), fare ricerca binaria sui test precedenti per identificare le coppie esatte **Polluter → Victim** e **State-Setter → Brittle** (`dependencies.json`).
+- [ ] **Fase 3 — Bisezione sui commit (RQ3):** su un sottoinsieme delle coppie trovate, fare ricerca binaria nella storia Git eseguendo solo i 2 test della coppia per trovare il commit che ha introdotto la dipendenza e analizzare la correlazione con la lunghezza delle finestre di commit.
+- [ ] **Fase 4 — Raggruppamento, separazione e report finale (RQ4):** raggruppare i test dipendenti, provare a separarli/fixarli su 2–3 repo pilota verificando che diventino `CLEAN`, e preparare tabelle, grafici e relazione finale.
