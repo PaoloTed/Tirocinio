@@ -1,0 +1,16 @@
+=== Analisi Ordine: e71e6ce2473a62b807104b1f2ea7bb2b1b5c6135 ===
+Run: 8 | Test unici: 38 | OD Rate: 2.63%
+
+  - CLEAN        : 36
+  - ALWAYS_FAIL  : 0
+  - NOD_FLAKY    : 0
+  - OD_VICTIM    : 1
+  - OD_BRITTLE   : 0
+  - OD_CANDIDATE : 0
+  - OTHER        : 1
+
+[OD_VICTIM] (1):
+  * [chromium] integration/examples/styling.test.ts :: integration/examples/styling.test.ts > styling example > applies styles to editor from className prop | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+
+File candidati OD:
+  - integration/examples/styling.test.ts

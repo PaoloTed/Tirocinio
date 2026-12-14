@@ -1,0 +1,176 @@
+test,file,class,20261214_112809_NORMAL_2,20261214_112809_NORMAL_1,20261214_112809_NORMAL_3,20261214_113238_REVERSE,20261214_113240_RANDOM_2_s102,20261214_113240_RANDOM_1_s101,20261214_113709_RANDOM_3_s103
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with Exports geo text with leading line breaks in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with Exports geo text with trailing line breaks in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with arrow fill=none in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with arrow fill=pattern in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with arrow fill=semi in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with arrow fill=solid in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with arrow font=draw in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with arrow font=mono in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with arrow font=sans in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with arrow font=serif in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with draw fill=none in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with draw fill=pattern in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with draw fill=semi in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with draw fill=solid in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with geo fill=none in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with geo fill=pattern in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with geo fill=semi in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with geo fill=solid in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with geo font=draw in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with geo font=mono in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with geo font=sans in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with geo font=serif in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with note font=draw in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with note font=mono in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with note font=sans in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with note font=serif in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with text font=draw in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with text font=mono in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with text font=sans in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] export-snapshots.spec.ts :: export-snapshots.spec.ts > Export snapshots > Exports with text font=serif in dark mode,export-snapshots.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-actions-menu.spec.ts :: test-actions-menu.spec.ts > actions menu > you can open and close the actions menu,test-actions-menu.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-api.spec.ts :: test-api.spec.ts > api > export as jpeg,test-api.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-api.spec.ts :: test-api.spec.ts > api > export as json,test-api.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-api.spec.ts :: test-api.spec.ts > api > export as png,test-api.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-api.spec.ts :: test-api.spec.ts > api > export as svg,test-api.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-api.spec.ts :: test-api.spec.ts > api > export as webp,test-api.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-camera.spec.ts :: test-camera.spec.ts > camera > hand tool,test-camera.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-camera.spec.ts :: test-camera.spec.ts > camera > minimap,test-camera.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-camera.spec.ts :: test-camera.spec.ts > camera > panning,test-camera.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-camera.spec.ts :: test-camera.spec.ts > camera > pinching,test-camera.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Canvas events > cancel,test-canvas-events.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Canvas events > complete,test-canvas-events.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Canvas events > interrupt,test-canvas-events.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Canvas events > pointer events > pointer down,test-canvas-events.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Canvas events > pointer events > pointer move,test-canvas-events.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Canvas events > pointer events > pointer up,test-canvas-events.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Canvas events > wheel events,test-canvas-events.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Shape events > pointer down,test-canvas-events.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Shape events > pointer move,test-canvas-events.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Shape events > pointer up,test-canvas-events.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-clipboard.spec.ts :: test-clipboard.spec.ts > clipboard tests > copy and paste from context menu,test-clipboard.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-clipboard.spec.ts :: test-clipboard.spec.ts > clipboard tests > copy and paste from keyboard shortcut,test-clipboard.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-clipboard.spec.ts :: test-clipboard.spec.ts > clipboard tests > copy and paste from main menu,test-clipboard.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-context-menu.spec.ts :: test-context-menu.spec.ts > Context menu > distribute horizontal,test-context-menu.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-context-menu.spec.ts :: test-context-menu.spec.ts > Context menu > distribute vertical,test-context-menu.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-focus.spec.ts :: test-focus.spec.ts > Focus > focus events,test-focus.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-focus.spec.ts :: test-focus.spec.ts > Focus > kbds after clicking on ui elements,test-focus.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-focus.spec.ts :: test-focus.spec.ts > Focus > kbds when focused,test-focus.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-focus.spec.ts :: test-focus.spec.ts > Focus > kbds when not focused,test-focus.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-help-menu.spec.ts :: test-help-menu.spec.ts > help menu > you can open and close the menus,test-help-menu.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-kbds.spec.ts :: test-kbds.spec.ts > Actions on shapes > Operations on shapes,test-kbds.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-kbds.spec.ts :: test-kbds.spec.ts > Delete bug > delete bug with drag,test-kbds.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-kbds.spec.ts :: test-kbds.spec.ts > Delete bug > delete bug without drag,test-kbds.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-kbds.spec.ts :: test-kbds.spec.ts > Keyboard Shortcuts > Toggle dark mode,test-kbds.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-kbds.spec.ts :: test-kbds.spec.ts > Keyboard Shortcuts > Toggle grid mode,test-kbds.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-kbds.spec.ts :: test-kbds.spec.ts > Keyboard Shortcuts > Toggle tool lock,test-kbds.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-kbds.spec.ts :: test-kbds.spec.ts > Keyboard Shortcuts > Zoom in,test-kbds.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-kbds.spec.ts :: test-kbds.spec.ts > Keyboard Shortcuts > Zoom out,test-kbds.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-kbds.spec.ts :: test-kbds.spec.ts > Keyboard Shortcuts > Zoom to 100,test-kbds.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-kbds.spec.ts :: test-kbds.spec.ts > Keyboard Shortcuts > Zoom to fit,test-kbds.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-kbds.spec.ts :: test-kbds.spec.ts > Keyboard Shortcuts > Zoom to selection,test-kbds.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-kbds.spec.ts :: test-kbds.spec.ts > Keyboard Shortcuts > tools,test-kbds.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-main-menu.spec.ts :: test-main-menu.spec.ts > help menu > you can open and close the menu,test-main-menu.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-navigation-panel.spec.ts :: test-navigation-panel.spec.ts > navigationPanel > you can open and close the zoom menu,test-navigation-panel.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-navigation-panel.spec.ts :: test-navigation-panel.spec.ts > navigationPanel > you can toggle the minimap,test-navigation-panel.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-page-menu.spec.ts :: test-page-menu.spec.ts > page menu > you can open and close the page menu,test-page-menu.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > add-tool-to-toolbar,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > after-create-update-shape,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > after-delete-shape,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > api,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > asset-props,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > basic,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > before-create-update-shape,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > before-delete-shape,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > bounds-snapping-shape,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > canvas-events,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > changing-default-colors,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > context-toolbar,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > custom-actions-menu,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > custom-components,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > custom-config,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > custom-context-menu,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > custom-debug-menu,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > custom-help-menu,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > custom-keyboard-shortcuts-dialog,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > custom-main-menu,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > custom-navigation-panel,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > custom-page-menu,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > custom-quick-actions,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > custom-renderer,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > custom-shape,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > custom-style-panel,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > custom-tool,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > custom-toolbar,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > custom-ui,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > custom-zoom-menu,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > editable-shape,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > editor-focus,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > error-boundary,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > exploded,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > external-content-sources,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > external-dialog,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > external-ui,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > external-ui-context,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > floaty-window,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > force-mobile,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > hide-ui,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > hosted-images,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > infer-dark-mode,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > inline,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > inline-behavior,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > inset,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > inset-canvas,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > interactive-shape,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > keyboard-shortcuts,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > local-images,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > local-storage,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > meta-on-change,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > meta-on-create,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > multiple,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > only-editor,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > peristence-key,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > readonly,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > rendering-shape-changes,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > screenshot-tool,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > scroll,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > selection-ui,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > shape-meta,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > shape-with-custom-styles,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > shape-with-migrations,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > shape-with-tldraw-styles,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > snapshots,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > speech-bubble,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > static-assets,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > store-events,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > things-on-the-canvas,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > ui-components-hidden,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > ui-events,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > user-presence,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-routes.spec.ts :: test-routes.spec.ts > Routes > zones,test-routes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-shapes.spec.ts :: test-shapes.spec.ts > Shape Tools > creates shapes clickable tools,test-shapes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-shapes.spec.ts :: test-shapes.spec.ts > Shape Tools > creates shapes with draggable tools,test-shapes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-shapes.spec.ts :: test-shapes.spec.ts > Shape Tools > creates shapes with other tools,test-shapes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-smoke.spec.ts :: test-smoke.spec.ts > smoke tests > create a shape on the canvas,test-smoke.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-smoke.spec.ts :: test-smoke.spec.ts > smoke tests > style panel + undo and redo squashing,test-smoke.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-smoke.spec.ts :: test-smoke.spec.ts > smoke tests > undo and redo,test-smoke.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-style-panel.spec.ts :: test-style-panel.spec.ts > Style selection behaviour > selecting a style changes the style of the shapes,test-style-panel.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-style-panel.spec.ts :: test-style-panel.spec.ts > Style selection behaviour > selecting a style hints the button,test-style-panel.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-style-panel.spec.ts :: test-style-panel.spec.ts > Style selection behaviour > the correct styles are exposed for the selected tool,test-style-panel.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-style-panel.spec.ts :: test-style-panel.spec.ts > mobile style panel > opens and closes as expected,test-style-panel.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-style-panel.spec.ts :: test-style-panel.spec.ts > mobile style panel > style menu button is disabled for the eraser tool,test-style-panel.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-text.spec.ts :: test-text.spec.ts > text measurement > measures text,test-text.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-text.spec.ts :: test-text.spec.ts > text measurement > preserves whitespace at the end of unwrapped lines,test-text.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-text.spec.ts :: test-text.spec.ts > text measurement > preserves whitespace at the start of an unwrapped line,test-text.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-text.spec.ts :: test-text.spec.ts > text measurement > should break long strings of text,test-text.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-text.spec.ts :: test-text.spec.ts > text measurement > should get a single text span,test-text.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-text.spec.ts :: test-text.spec.ts > text measurement > should handle multiline text,test-text.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-text.spec.ts :: test-text.spec.ts > text measurement > should handle only newlines,test-text.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-text.spec.ts :: test-text.spec.ts > text measurement > should handle trailing newlines,test-text.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-text.spec.ts :: test-text.spec.ts > text measurement > should place starting whitespace on its own line if it has to,test-text.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-text.spec.ts :: test-text.spec.ts > text measurement > should preserve whitespace at line breaks,test-text.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-text.spec.ts :: test-text.spec.ts > text measurement > should preserve whitespace at the end of wrapped lines,test-text.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-text.spec.ts :: test-text.spec.ts > text measurement > should return an empty array if the text is empty,test-text.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-text.spec.ts :: test-text.spec.ts > text measurement > should wrap a word when it has to,test-text.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] test-toolbar.spec.ts :: test-toolbar.spec.ts > when selecting a tool from the toolbar > tool selection behaviors,test-toolbar.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

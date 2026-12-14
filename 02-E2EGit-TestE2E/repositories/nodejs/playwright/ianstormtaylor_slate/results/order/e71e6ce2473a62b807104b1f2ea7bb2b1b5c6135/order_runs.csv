@@ -5,3 +5,5 @@ run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_
 20261214_112454_RANDOM_2_s102,ianstormtaylor_slate,e71e6ce2473a62b807104b1f2ea7bb2b1b5c6135,RANDOM,102,38,36,1,1,84604
 20261214_112454_REVERSE,ianstormtaylor_slate,e71e6ce2473a62b807104b1f2ea7bb2b1b5c6135,REVERSE,,38,37,0,1,85285
 20261214_112454_RANDOM_1_s101,ianstormtaylor_slate,e71e6ce2473a62b807104b1f2ea7bb2b1b5c6135,RANDOM,101,38,37,0,1,85539
+20261214_112646_RANDOM_3_s103,ianstormtaylor_slate,e71e6ce2473a62b807104b1f2ea7bb2b1b5c6135,RANDOM,103,38,37,0,1,70153
+20261214_112757_ISOLATED_integration_examples_styling.test.ts,ianstormtaylor_slate,e71e6ce2473a62b807104b1f2ea7bb2b1b5c6135,ISOLATED,,2,2,0,0,8349
