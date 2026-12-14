@@ -1,0 +1,67 @@
+=== Analisi Ordine: 65797c01c6b32ddef7bec4f4aaf29ca2fd9b9b97 ===
+Run: 26 | Test unici: 158 | OD Rate: 17.09%
+
+  - CLEAN        : 33
+  - ALWAYS_FAIL  : 1
+  - NOD_FLAKY    : 3
+  - OD_VICTIM    : 25
+  - OD_BRITTLE   : 2
+  - OD_CANDIDATE : 0
+  - OTHER        : 94
+
+[OD_VICTIM] (25):
+  * [chromium] db/columns/columnAttachments.spec.ts :: db/columns/columnAttachments.spec.ts > Attachment column > Create and verify attachment column, verify it in shared form, | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] db/columns/columnBarcode.spec.ts :: db/columns/columnBarcode.spec.ts > Virtual Columns > Barcode Column > deletion of the barcode column: a) directly and b) indirectly when the reference value column is deleted | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] db/columns/columnLinkToAnotherRecord.spec.ts :: db/columns/columnLinkToAnotherRecord.spec.ts > Links after edit record > Existing LTAR table verification | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] db/columns/columnLookupRollup.spec.ts :: db/columns/columnLookupRollup.spec.ts > Virtual columns > Lookup | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] db/columns/columnMenuOperations.spec.ts :: db/columns/columnMenuOperations.spec.ts > Column menu operations > Hide column | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] db/columns/columnMenuOperations.spec.ts :: db/columns/columnMenuOperations.spec.ts > Column menu operations > Insert after | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] db/columns/columnMenuOperations.spec.ts :: db/columns/columnMenuOperations.spec.ts > Column menu operations > Insert before | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] db/columns/columnMenuOperations.spec.ts :: db/columns/columnMenuOperations.spec.ts > Column menu operations > Sort column | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] db/columns/columnMultiSelect.spec.ts :: db/columns/columnMultiSelect.spec.ts > Multi select - filters > Select and clear options and rename options | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] db/columns/columnMultiSelect.spec.ts :: db/columns/columnMultiSelect.spec.ts > Multi select > Select and clear options and rename options | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] db/columns/columnQrCode.spec.ts :: db/columns/columnQrCode.spec.ts > Virtual Columns > QrCode Column > creation, showing, updating value and change qr column title and reference column | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] db/columns/columnQrCode.spec.ts :: db/columns/columnQrCode.spec.ts > Virtual Columns > QrCode Column > deletion of the QR column: directly and indirectly when the reference value column is deleted | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] db/columns/columnRating.spec.ts :: db/columns/columnRating.spec.ts > Rating - cell, filter, sort > Rating | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] db/columns/columnRelationalExtendedTests.spec.ts :: db/columns/columnRelationalExtendedTests.spec.ts > Relational Columns > Relational columns: HM, BT, MM | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] db/columns/columnSingleSelect.spec.ts :: db/columns/columnSingleSelect.spec.ts > Single select - filter & sort > Select and clear options and rename options | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] db/columns/columnSingleSelect.spec.ts :: db/columns/columnSingleSelect.spec.ts > Single select > Remove a option, reorder option and delete the column | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] db/columns/columnSingleSelect.spec.ts :: db/columns/columnSingleSelect.spec.ts > Single select > Select and clear options and rename options | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] db/features/baseShare.spec.ts :: db/features/baseShare.spec.ts > Shared base > #1 | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] db/features/expandedFormUrl.spec.ts :: db/features/expandedFormUrl.spec.ts > Expanded form URL > Gallery | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chromium] db/features/expandedFormUrl.spec.ts :: db/features/expandedFormUrl.spec.ts > Expanded form URL > Grid | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chromium] db/features/metaLTAR.spec.ts :: db/features/metaLTAR.spec.ts > Test table > Delete record - single, over UI | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] db/general/cellSelection.spec.ts :: db/general/cellSelection.spec.ts > Verify cell selection > Suite-2 | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chromium] db/general/toolbarOperations.spec.ts :: db/general/toolbarOperations.spec.ts > Toolbar operations (GRID) > Hide, Sort, Filter | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chromium] db/general/viewMenu.spec.ts :: db/general/viewMenu.spec.ts > Grid view locked > Download CSV | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [chromium] db/views/viewGridShare.spec.ts :: db/views/viewGridShare.spec.ts > Shared view > Grid Share with GroupBy | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+
+[OD_BRITTLE] (2):
+  * [chromium] db/features/erd.spec.ts :: db/features/erd.spec.ts > Erd > Verify ERD Table view, and verify column operations are reflected to the ERD view | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['FAIL']
+  * [chromium] db/features/verticalFillHandle.spec.ts :: db/features/verticalFillHandle.spec.ts > Fill Handle > Miscellaneous (Checkbox, attachment) | normal=['PASS', 'PASS', 'PASS'] | iso=['FAIL']
+
+[NOD_FLAKY] (3):
+  * [chromium] db/features/expandedFormUrl.spec.ts :: db/features/expandedFormUrl.spec.ts > Expanded record duplicate & delete options > Grid | normal=['PASS', 'FAIL', 'FAIL'] | iso=['PASS']
+  * [chromium] db/features/undo-redo.spec.ts :: db/features/undo-redo.spec.ts > Undo Redo > Fields: Hide, Show, Reorder | normal=['PASS', 'FAIL', 'FAIL'] | iso=[]
+  * [chromium] db/general/viewMenu.spec.ts :: db/general/viewMenu.spec.ts > Grid view locked > ReadOnly lock & collaboration mode | normal=['PASS', 'PASS', 'FAIL'] | iso=['PASS']
+
+File candidati OD:
+  - db/columns/columnAttachments.spec.ts
+  - db/columns/columnBarcode.spec.ts
+  - db/columns/columnLinkToAnotherRecord.spec.ts
+  - db/columns/columnLookupRollup.spec.ts
+  - db/columns/columnMenuOperations.spec.ts
+  - db/columns/columnMultiSelect.spec.ts
+  - db/columns/columnQrCode.spec.ts
+  - db/columns/columnRating.spec.ts
+  - db/columns/columnRelationalExtendedTests.spec.ts
+  - db/columns/columnSingleSelect.spec.ts
+  - db/features/baseShare.spec.ts
+  - db/features/erd.spec.ts
+  - db/features/expandedFormUrl.spec.ts
+  - db/features/metaLTAR.spec.ts
+  - db/features/verticalFillHandle.spec.ts
+  - db/general/cellSelection.spec.ts
+  - db/general/toolbarOperations.spec.ts
+  - db/general/viewMenu.spec.ts
+  - db/views/viewGridShare.spec.ts

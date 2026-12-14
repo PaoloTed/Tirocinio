@@ -1,0 +1,17 @@
+{
+  "repo_name": "tooljet_tooljet",
+  "framework": "cypress",
+  "browser": "chrome",
+  "image": "e2e-tooljet",
+  "container": "e2e-tooljet",
+  "install_cmd": "npm install --legacy-peer-deps && npm --prefix /app/cypress-tests install --legacy-peer-deps",
+  "build_cmd": "NODE_OPTIONS=\"--max-old-space-size=6144\" npm run build",
+  "app_cwd": "/app",
+  "app_start_cmd": "service postgresql start && until pg_isready -h 127.0.0.1 -p 5432 -U postgres >/dev/null 2>&1; do sleep 1; done && npm run db:create:prod && npm run db:migrate:prod && npm run db:seed:prod && NODE_ENV=production PORT=8082 SERVE_CLIENT=true npm run start:prod",
+  "app_url": "http://localhost:8082",
+  "server_timeout_s": 120,
+  "test_workdir": "/app/cypress-tests",
+  "spec_glob": "cypress/e2e/happyPath/platform/**/*.cy.js",
+  "test_cmd": "npx cypress run --config-file cypress-workspace.config.js --browser chrome --headless --config baseUrl=http://localhost:8082"
+}
+

@@ -1,0 +1,18 @@
+{
+  "repo_name": "owncast_owncast",
+  "framework": "cypress",
+  "browser": "chrome",
+  "image": "e2e-owncast",
+  "container": "e2e-owncast",
+  "install_cmd": "cd /app/test/automated/browser && npm install --legacy-peer-deps",
+  "build_cmd": "cd /app/web && npm install --legacy-peer-deps && npx next build && npx next export && rm -rf /app/static/web && mv /app/web/out /app/static/web && cd /app && go build -o /app/owncast main.go",
+  "reset_cmd": "rm -f /tmp/owncast.db*",
+  "app_cwd": "/app",
+  "app_start_cmd": "/app/owncast -database /tmp/owncast.db",
+  "app_url": "http://localhost:8080",
+  "server_timeout_s": 60,
+  "test_workdir": "/app/test/automated/browser",
+  "spec_glob": "cypress/e2e/offline/*.cy.js",
+  "test_cmd": "npx cypress run --browser chrome --headless --env tags=desktop"
+}
+

@@ -1,6 +1,6 @@
 # Piano Operativo e Lista Cose da Fare (TODO) — Divisione PC Fisso vs Laptop
 
-> Documento operativo aggiornato allo stato attuale del workspace (`29` repository completate con batteria d'ordine: `20` Playwright + `9` Cypress).
+> Documento operativo aggiornato allo stato attuale del workspace (`34` repository completate con batteria d'ordine: `23` Playwright + `11` Cypress).
 > Riferimenti: [roadmap.md](./roadmap.md), [ordine_esecuzione_e_dipendenze_test_e2e.md](../idee/ordine_esecuzione_e_dipendenze_test_e2e.md), [repo_avvio_rapido_nodejs.md](../02-E2EGit-TestE2E/repositories/nodejs/repo_avvio_rapido_nodejs.md), [guida_portatile_i5_8gb.md](../docs/guida_portatile_i5_8gb.md).
 
 ---
@@ -9,9 +9,9 @@
 
 | Framework | Repo completate | Test unici | Clean | Always Fail | NOD Flaky | OD Victim | OD Brittle | **Totale OD** | **Repo con ≥ 1 OD** |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **Playwright** | **20** | 3.177 | 2.694 | 97 | 10 | 12 | 2 | **14 (0,44%)** | **7 / 20 (35,0%)** |
-| **Cypress** | **9** | 2.114 | 2.006 | 25 | 8 | 22 | 4 | **26 (1,23%)** | **2 / 9 (22,2%)** |
-| **Totale** | **29** | **5.291** | **4.700** | **122** | **18** | **34** | **6** | **40 (0,76%)** | **9 / 29 (31,0%)** |
+| **Playwright** | **23** | 3.900 | 2.974 | 393 | 27 | 41 | 6 | **47 (1,21%)** | **9 / 23 (39,1%)** |
+| **Cypress** | **11** | 2.168 | 2.036 | 49 | 8 | 22 | 4 | **26 (1,20%)** | **2 / 11 (18,2%)** |
+| **Totale** | **34** | **6.068** | **5.010** | **442** | **35** | **63** | **10** | **73 (1,20%)** | **11 / 34 (32,4%)** |
 
 **Target consigliato per la Fase 1 (Detection):** arrivare a **30–35 repository complessive** (circa **22–26 Playwright** + **10–12 Cypress**), restando su **Playwright e Cypress** (85% del dataset Node.js; Puppeteer/Selenium hanno troppo poche repo idonee in `nodejs.csv` e richiederebbero nuovi runner/reporter dedicati).
 
@@ -31,12 +31,9 @@
 ## 3. Lavoro assegnato al 🖥️ PC Fisso (Ryzen 7 5800X + 16 GB RAM)
 
 ### A. Chiudere le Playwright pesanti già configurate (4 repo)
-- [ ] **`baptistearno_typebot.io`** *(Priorità alta — 4 GB Node + PostgreSQL + Turborepo, già 2 run `NORMAL`, 130 test)*
-  - Completare `NORMAL` (se manca la 3ª) + `REVERSE` + `RANDOM` + eventuale `ISOLATED`.
-- [ ] **`nocodb_nocodb`** *(Priorità alta — immagine `e2e-nocodb` già buildata, 55 file, ~3,5–4h, parallelismo 2)*
-  - Ottimo candidato OD (SQLite condiviso). Vedi [NOTE.md](../02-E2EGit-TestE2E/repositories/nodejs/playwright/nocodb_nocodb/NOTE.md).
-- [ ] **`jupyterlab_jupyterlab`** *(Priorità media — 4 GB Node + Python, già 3 run `NORMAL`, 435 test)*
-  - Verificare il motivo degli `ALWAYS_FAIL` elevati e completare `REVERSE` + `RANDOM` + `ISOLATED`.
+- [x] **`baptistearno_typebot.io`** *(✅ Completata — 7 run, 130 test: 49 CLEAN, 81 ALWAYS_FAIL, 0 NOD_FLAKY, 0 OD)*
+- [x] **`nocodb_nocodb`** *(✅ Completata — 26 run incl. 19 `ISOLATED`, 158 test: 33 CLEAN, 1 ALWAYS_FAIL, 3 NOD_FLAKY, **25 OD_VICTIM + 2 OD_BRITTLE = 27 OD [17,09%]** — miglior risultato del dataset!)*
+- [x] **`jupyterlab_jupyterlab`** *(✅ Completata — 13 run incl. 6 `ISOLATED`, 435 test: 198 CLEAN, 214 ALWAYS_FAIL [203 screenshot diff], 14 NOD_FLAKY, **4 OD_VICTIM + 2 OD_BRITTLE = 6 OD [1,38%]**)*
 - [ ] **`shieldbattery_shieldbattery`** *(Priorità bassa/opzionale — PostgreSQL + Redis + pnpm)*
   - Lanciare smoke test e poi batteria completa solo se lo stack DB parte in modo pulito.
 
@@ -56,10 +53,10 @@
 
 | Stato | Repository | Test (file) | Stelle | Motivo assegnazione al Fisso |
 |---|---|---:|---:|---|
-| [ ] | **[tooljet/tooljet](https://github.com/tooljet/tooljet)** | 210 (59f) | 26.304 | App low-code full-stack con DB (simile a `n8n`), altissimo potenziale OD. |
+| [x] | **[tooljet/tooljet](https://github.com/tooljet/tooljet)** | 210 (59f) | 26.304 | ✅ Completata (7 run su 20 file `platform`, 31 test: 7 CLEAN, 24 ALWAYS_FAIL, 0 OD). |
 | [ ] | **[lightdash/lightdash](https://github.com/lightdash/lightdash)** | 267 (31f) | 3.341 | BI web app full-stack con PostgreSQL e 31 file Cypress. |
 | [ ] | **[huridocs/uwazi](https://github.com/huridocs/uwazi)** | 288 (23f) | 206 | Web app documentale stateful con DB e 288 test Cypress. |
-| [ ] | **[owncast/owncast](https://github.com/owncast/owncast)** | 58 (14f) | 8.829 | App self-hosted stateful con 14 file Cypress. |
+| [x] | **[owncast/owncast](https://github.com/owncast/owncast)** | 58 (14f) | 8.829 | ✅ Completata (7 run, 23 test offline, 23 CLEAN, 0 OD). |
 
 ---
 

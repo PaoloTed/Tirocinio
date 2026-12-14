@@ -317,6 +317,7 @@ def run_ordered_suite(cfg, test_dir, results_root, commit_sha, file_list, strate
     run_id = f"{datetime.now().strftime('%Y%m%d_%H%M%S')}_{tag}"
     reset_cmd = (cfg.get("reset_cmd") or "").strip()
     file_timeout = int(cfg.get("file_timeout_s") or 900)
+    test_timeout_ms = int(cfg.get("test_timeout_ms") or 20000)
     server_timeout = int(cfg.get("server_timeout_s") or 45)
     extra_args = _extra_pw_args(cfg)
     app_cwd = cfg.get("app_cwd") or test_dir
@@ -339,12 +340,12 @@ def run_ordered_suite(cfg, test_dir, results_root, commit_sha, file_list, strate
                 if cypress_mode:
                     cmd = _pw_cmd(
                         cfg["test_cmd"],
-                        [*extra_args, "--spec", shlex.quote(fname), "--config", "retries=0,video=false", "--reporter", shlex.quote(cypress_reporter)],
+                        [*extra_args, "--spec", shlex.quote(fname), "--config", f"retries=0,video=false,defaultCommandTimeout={test_timeout_ms}", "--reporter", shlex.quote(cypress_reporter)],
                     )
                     run_env = _pw_env({"CYPRESS_JSON_OUTPUT_NAME": str(tmp)}, server.enabled)
                 else:
                     pattern = f"(?:^|/){re.escape(fname.replace(chr(92), '/').lstrip('./'))}$"
-                    cmd = _pw_cmd(_strip_pw_filters(cfg["test_cmd"]), [*extra_args, shlex.quote(pattern), "--workers=1", "--retries=0", "--reporter=json"])
+                    cmd = _pw_cmd(_strip_pw_filters(cfg["test_cmd"]), [*extra_args, shlex.quote(pattern), "--workers=1", "--retries=0", f"--timeout={test_timeout_ms}", "--reporter=json"])
                     run_env = _pw_env({"PLAYWRIGHT_JSON_OUTPUT_NAME": str(tmp)}, server.enabled)
                 res = subprocess.run(
                     cmd, shell=True, cwd=test_dir,
