@@ -1,0 +1,16 @@
+{
+  "repo_name": "swagger-api_swagger-ui",
+  "framework": "cypress",
+  "browser": "chrome",
+  "image": "e2e-swagger-ui",
+  "container": "e2e-swagger-ui",
+  "install_cmd": "npm ci --no-audit --no-fund",
+  "build_cmd": "",
+  "app_cwd": "/app",
+  "app_start_cmd": "npm run cy:start",
+  "app_url": "http://localhost:3230/swagger-ui-bundle.js",
+  "server_timeout_s": 120,
+  "test_workdir": "/app",
+  "spec_glob": "test/e2e-cypress/e2e/**/*.cy.{js,jsx}",
+  "test_cmd": "BROWSERSLIST_ENV=browser-production /app/node_modules/.bin/cypress run --browser chrome --headless --config video=false,screenshotOnRunFailure=false"
+}

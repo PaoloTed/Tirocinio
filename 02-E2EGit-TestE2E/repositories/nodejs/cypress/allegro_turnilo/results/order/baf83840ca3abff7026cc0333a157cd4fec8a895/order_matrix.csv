@@ -1,0 +1,184 @@
+test,file,class,20261214_162442_NORMAL_2,20261214_162442_NORMAL_1,20261214_162840_NORMAL_3,20261214_162840_REVERSE,20261214_163235_RANDOM_1_s101,20261214_163237_RANDOM_2_s102,20261214_163635_RANDOM_3_s103
+[chrome] cypress/e2e/bar-chart.cy.ts :: Bar Chart Time split bars should load 24 bars,cypress/e2e/bar-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/bar-chart.cy.ts :: Bar Chart Time split should load bar-chart,cypress/e2e/bar-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/bar-chart.cy.ts :: Bar Chart Time split with time-shift bar segments should load 60 bars for current series,cypress/e2e/bar-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/bar-chart.cy.ts :: Bar Chart Time split with time-shift bar segments should load 60 bars for previous series,cypress/e2e/bar-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/bar-chart.cy.ts :: Bar Chart Time split x-axis should load three ticks,cypress/e2e/bar-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/bar-chart.cy.ts :: Bar Chart Time with nominal split bar segments should load 120 bar segments,cypress/e2e/bar-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/bar-chart.cy.ts :: Bar Chart Time with nominal split legend should render Legend,cypress/e2e/bar-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/bar-chart.cy.ts :: Bar Chart Time with nominal split legend should render Legend header,cypress/e2e/bar-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/bar-chart.cy.ts :: Bar Chart Time with nominal split legend should render Legend values,cypress/e2e/bar-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/bar-chart.cy.ts :: Bar Chart Time with nominal split with time-shift bar segments should load 193 segments for current series,cypress/e2e/bar-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/bar-chart.cy.ts :: Bar Chart Time with nominal split with time-shift bar segments should load 193 segments for previous series,cypress/e2e/bar-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/boolean-filter-menu.cy.ts :: Boolean Filter Menu Changing selection should change selection after clicking option,cypress/e2e/boolean-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/boolean-filter-menu.cy.ts :: Boolean Filter Menu Changing selection should disable Ok button after reverting to previous selection,cypress/e2e/boolean-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/boolean-filter-menu.cy.ts :: Boolean Filter Menu Changing selection should disable Ok button after selecting empty set,cypress/e2e/boolean-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/boolean-filter-menu.cy.ts :: Boolean Filter Menu Changing selection should enable Ok button after changing selection,cypress/e2e/boolean-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/boolean-filter-menu.cy.ts :: Boolean Filter Menu Closing menu should close menu after clicking cancel,cypress/e2e/boolean-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/boolean-filter-menu.cy.ts :: Boolean Filter Menu Closing menu should close menu after clicking outside menu,cypress/e2e/boolean-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/boolean-filter-menu.cy.ts :: Boolean Filter Menu Closing menu should not change url after closing menu without changes,cypress/e2e/boolean-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/boolean-filter-menu.cy.ts :: Boolean Filter Menu Opening menu should have disabled Ok button,cypress/e2e/boolean-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/boolean-filter-menu.cy.ts :: Boolean Filter Menu Opening menu should load possible values,cypress/e2e/boolean-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/boolean-filter-menu.cy.ts :: Boolean Filter Menu Opening menu should mark selected values,cypress/e2e/boolean-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/boolean-filter-menu.cy.ts :: Boolean Filter Menu Opening menu should show menu,cypress/e2e/boolean-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/boolean-filter-menu.cy.ts :: Boolean Filter Menu Saving selection should close menu after saving selection,cypress/e2e/boolean-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/boolean-filter-menu.cy.ts :: Boolean Filter Menu Saving selection should not change url after canceling selection,cypress/e2e/boolean-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/boolean-filter-menu.cy.ts :: Boolean Filter Menu Saving selection should persist selection change to url,cypress/e2e/boolean-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/csv-data-source.cy.ts :: CSV Data Source Data load should load last month count,cypress/e2e/csv-data-source.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/csv-data-source.cy.ts :: CSV Data Source Data load should load table for last year counts,cypress/e2e/csv-data-source.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/fixed-time-filter-menu.cy.ts :: Fixed Time Filter Menu Changing time shift should disable Ok button after reverting time shift,cypress/e2e/fixed-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/fixed-time-filter-menu.cy.ts :: Fixed Time Filter Menu Changing time shift should enable Ok button after selecting time shift,cypress/e2e/fixed-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/fixed-time-filter-menu.cy.ts :: Fixed Time Filter Menu Changing time shift should show preview of previous period after selecting time shift,cypress/e2e/fixed-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/fixed-time-filter-menu.cy.ts :: Fixed Time Filter Menu Changing values should disable Ok button after reverting date,cypress/e2e/fixed-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/fixed-time-filter-menu.cy.ts :: Fixed Time Filter Menu Changing values should enable Ok button after changing date,cypress/e2e/fixed-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/fixed-time-filter-menu.cy.ts :: Fixed Time Filter Menu Changing values should enable Ok button after changing range on calendar,cypress/e2e/fixed-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/fixed-time-filter-menu.cy.ts :: Fixed Time Filter Menu Changing values should populate date inputs after changing range on calendar,cypress/e2e/fixed-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/fixed-time-filter-menu.cy.ts :: Fixed Time Filter Menu Changing values should reflect calendar changes after changing range,cypress/e2e/fixed-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/fixed-time-filter-menu.cy.ts :: Fixed Time Filter Menu Opening menu should have disabled Ok button,cypress/e2e/fixed-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/fixed-time-filter-menu.cy.ts :: Fixed Time Filter Menu Opening menu should load selected dates into inputs,cypress/e2e/fixed-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/fixed-time-filter-menu.cy.ts :: Fixed Time Filter Menu Opening menu should mark selected days on calendar,cypress/e2e/fixed-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/fixed-time-filter-menu.cy.ts :: Fixed Time Filter Menu Opening menu should mark selected time shift,cypress/e2e/fixed-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/fixed-time-filter-menu.cy.ts :: Fixed Time Filter Menu Opening menu should select Fixed tab,cypress/e2e/fixed-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/fixed-time-filter-menu.cy.ts :: Fixed Time Filter Menu Opening menu should show menu,cypress/e2e/fixed-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/fixed-time-filter-menu.cy.ts :: Fixed Time Filter Menu Overlap validation Non overlapping periods should enable Ok button,cypress/e2e/fixed-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/fixed-time-filter-menu.cy.ts :: Fixed Time Filter Menu Overlap validation Non overlapping periods should not show error,cypress/e2e/fixed-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/fixed-time-filter-menu.cy.ts :: Fixed Time Filter Menu Overlap validation Overlapping periods should disable Ok button,cypress/e2e/fixed-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/fixed-time-filter-menu.cy.ts :: Fixed Time Filter Menu Overlap validation Overlapping periods should show error,cypress/e2e/fixed-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/grid.cy.ts :: Grid should load 29 rows,cypress/e2e/grid.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/grid.cy.ts :: Grid should load grid,cypress/e2e/grid.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/home-page.cy.ts :: Home Page should load Covid datacube,cypress/e2e/home-page.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/home-page.cy.ts :: Home Page should load Unemployment datacube,cypress/e2e/home-page.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/home-page.cy.ts :: Home Page should load Wikipedia cube after clicking tile,cypress/e2e/home-page.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/home-page.cy.ts :: Home Page should load Wikipedia datacube,cypress/e2e/home-page.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/legend.cy.ts :: Line Chart Legend Legend render Series charts should render correct values,cypress/e2e/legend.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/legend.cy.ts :: Line Chart Legend Legend render Series charts should render legend,cypress/e2e/legend.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/legend.cy.ts :: Line Chart Legend Legend render Series charts should render legend title,cypress/e2e/legend.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/legend.cy.ts :: Line Chart Legend Legend render Split charts Legend reflects filters should show only filtered values,cypress/e2e/legend.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/legend.cy.ts :: Line Chart Legend Legend render Split charts Legend reflects split sort should show only labels based on channel sort,cypress/e2e/legend.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/legend.cy.ts :: Line Chart Legend Legend render Split charts should render correct values,cypress/e2e/legend.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/legend.cy.ts :: Line Chart Legend Legend render Split charts should render legend,cypress/e2e/legend.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/legend.cy.ts :: Line Chart Legend Legend render Split charts should render legend title,cypress/e2e/legend.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Base chart Default settings (No group series) With nominal split Single measure should show one chart,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Base chart Default settings (No group series) With nominal split Single measure should show two lines on chart,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Base chart Default settings (No group series) With nominal split Two measures should show two charts,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Base chart Default settings (No group series) With nominal split Two measures should show two lines per chart,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Base chart Default settings (No group series) Without nominal split Single measure should show one chart,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Base chart Default settings (No group series) Without nominal split Single measure should show one line on chart,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Base chart Default settings (No group series) Without nominal split Two measures should show one line per chart,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Base chart Default settings (No group series) Without nominal split Two measures should show two charts,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Base chart Group series Setting With nominal split Single measure should show one line on chart,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Base chart Group series Setting With nominal split Single measure should show two charts,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Base chart Group series Setting With nominal split Two measures should show two charts,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Base chart Group series Setting With nominal split Two measures should show two lines per chart,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Base chart Group series Setting Without nominal split Single measure should show one chart,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Base chart Group series Setting Without nominal split Single measure should show one line on chart,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Base chart Group series Setting Without nominal split Two measures should show one chart,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Base chart Group series Setting Without nominal split Two measures should show two lines on chart,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Base chart Settings panel Group series is false should open menu with unchecked 'Group series',cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Base chart Settings panel Group series is false should switch url when setting 'Group series',cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Base chart Settings panel Group series is true should open menu with unchecked 'Group series',cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Base chart Settings panel Group series is true should switch url when setting 'Group series',cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Highlight Highlight selection with click accept highlight should change time filter,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Highlight Highlight selection with click accept highlight should hide highlight modal,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Highlight Highlight selection with click accept highlight should hide highlighter,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Highlight Highlight selection with click drop highlight should hide highlight modal after clicking cancel button,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Highlight Highlight selection with click drop highlight should hide highlight modal after clicking outside visualisation,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Highlight Highlight selection with click drop highlight should hide highlighter after clicking outside visualisation,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Highlight Highlight selection with click resetting highlight should remove highlight modal,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Highlight Highlight selection with click resetting highlight should remove highlighter,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Highlight Highlight selection with click selecting highlight should show highlight modal,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Highlight Highlight selection with click selecting highlight should show highlighter,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Highlight Highlight selection with click selecting highlight should show highlighter on correct coordinates,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Highlight Highlight selection with click selecting highlight should show time period on highlight modal,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Highlight Highlight selection with drag should show highlight modal,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Highlight Highlight selection with drag should show highlighter,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Highlight Highlight selection with drag should show highlighter on correct coordinates,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/line-chart.cy.ts :: Line Chart Highlight Highlight selection with drag should show time period on highlight modal,cypress/e2e/line-chart.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/mkurl.cy.ts :: mkurl should return hash for version 2 view definition,cypress/e2e/mkurl.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/mkurl.cy.ts :: mkurl should return hash for version 4 view definition,cypress/e2e/mkurl.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/pinboard.cy.ts :: Pinboard Pinboard Pinboard Sort After removing last measure should hide pinboard tiles,cypress/e2e/pinboard.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/pinboard.cy.ts :: Pinboard Pinboard Pinboard Sort After removing last measure should show error,cypress/e2e/pinboard.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/pinboard.cy.ts :: Pinboard Pinboard Pinboard Sort should select Added as pinboard sort,cypress/e2e/pinboard.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/pinboard.cy.ts :: Pinboard Pinboard Pinboard Sort should show pinboard sort selector,cypress/e2e/pinboard.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/pinboard.cy.ts :: Pinboard Pinboard should show pinboard,cypress/e2e/pinboard.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/pinboard.cy.ts :: Pinboard Pinboard should show three pinboard tiles,cypress/e2e/pinboard.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/relative-time-filter-menu.cy.ts :: Relative Time Filter Menu Changing preset should disable Ok button after reverting preset,cypress/e2e/relative-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/relative-time-filter-menu.cy.ts :: Relative Time Filter Menu Changing preset should enable Ok button after changing preset,cypress/e2e/relative-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/relative-time-filter-menu.cy.ts :: Relative Time Filter Menu Changing time shift should disable Ok button after reverting time shift,cypress/e2e/relative-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/relative-time-filter-menu.cy.ts :: Relative Time Filter Menu Changing time shift should enable Ok button after selecting time shift,cypress/e2e/relative-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/relative-time-filter-menu.cy.ts :: Relative Time Filter Menu Changing time shift should show preview of previous period after selecting time shift,cypress/e2e/relative-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/relative-time-filter-menu.cy.ts :: Relative Time Filter Menu Opening menu should have disabled Ok button,cypress/e2e/relative-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/relative-time-filter-menu.cy.ts :: Relative Time Filter Menu Opening menu should mark selected preset,cypress/e2e/relative-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/relative-time-filter-menu.cy.ts :: Relative Time Filter Menu Opening menu should mark selected time shift,cypress/e2e/relative-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/relative-time-filter-menu.cy.ts :: Relative Time Filter Menu Opening menu should select Relative tab,cypress/e2e/relative-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/relative-time-filter-menu.cy.ts :: Relative Time Filter Menu Opening menu should show menu,cypress/e2e/relative-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/relative-time-filter-menu.cy.ts :: Relative Time Filter Menu Overlap validation Non overlapping periods should enable Ok button,cypress/e2e/relative-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/relative-time-filter-menu.cy.ts :: Relative Time Filter Menu Overlap validation Non overlapping periods should not show error,cypress/e2e/relative-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/relative-time-filter-menu.cy.ts :: Relative Time Filter Menu Overlap validation Overlapping periods should disable Ok button when periods overlap,cypress/e2e/relative-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/relative-time-filter-menu.cy.ts :: Relative Time Filter Menu Overlap validation Overlapping periods should show error when periods overlap,cypress/e2e/relative-time-filter-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/scatterplot.cy.ts :: Scatterplot Default properties should render,cypress/e2e/scatterplot.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/scatterplot.cy.ts :: Scatterplot Default properties should render 50 points,cypress/e2e/scatterplot.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/scatterplot.cy.ts :: Scatterplot Default properties should render X axis title,cypress/e2e/scatterplot.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/scatterplot.cy.ts :: Scatterplot Default properties should render Y axis title,cypress/e2e/scatterplot.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/scatterplot.cy.ts :: Scatterplot Default properties should render horizontal and vertical grid lines,cypress/e2e/scatterplot.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/scatterplot.cy.ts :: Scatterplot Default properties should render tooltip on point hover,cypress/e2e/scatterplot.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/scatterplot.cy.ts :: Scatterplot Heatmap summary should render heatmap,cypress/e2e/scatterplot.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/scatterplot.cy.ts :: Scatterplot Heatmap summary should render legend,cypress/e2e/scatterplot.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/scatterplot.cy.ts :: Scatterplot Heatmap summary should render rectangles,cypress/e2e/scatterplot.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/scatterplot.cy.ts :: Scatterplot Large screen should load ticks on X axis,cypress/e2e/scatterplot.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/scatterplot.cy.ts :: Scatterplot Large screen should load ticks on Y axis,cypress/e2e/scatterplot.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/scatterplot.cy.ts :: Scatterplot Small screen should load ticks on X axis,cypress/e2e/scatterplot.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/scatterplot.cy.ts :: Scatterplot Small screen should load ticks on Y axis,cypress/e2e/scatterplot.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Channel split already in View Definition Channel dimension should not have Add split action,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Channel split already in View Definition Channel should not be available in add split list,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Channel split already in View Definition should add split with dimension action,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Channel split already in View Definition should add split with plus button,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Channel split already in View Definition should load with channel split,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Channel split already in View Definition should replace split with dimension action,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Drag and drop adds split by dropping dimension,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Drag and drop can not drop dimension for which split already exists,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Drag and drop rearranges splits,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Drag and drop replaces split by dropping dimension on existing split,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile No splits in View Definition should add Channel split with dimension action,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile No splits in View Definition should add Channel split with dimension action using search field,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile No splits in View Definition should add Channel split with plus button,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile No splits in View Definition should add Channel split with plus button using search field,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile No splits in View Definition should load with no splits,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Remove action should remove split after clicking ""x"" icon",cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Split menu Number Split menu granularity ""…"" option show input box",cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Split menu Number Split menu number split menu has granularity controls,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Split menu Number Split menu number split menu has limit controls,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Split menu Number Split menu number split menu has sort controls,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Split menu Number Split menu should show split menu for number dimension,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Split menu Time Split menu granularity ""…"" option show input box",cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Split menu Time Split menu should show split menu for time dimension,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Split menu Time Split menu time split menu has granularity controls,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Split menu Time Split menu time split menu has limit controls,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Split menu Time Split menu time split menu has sort controls,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Split menu split menu OK action should be disabled upon menu opening,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Split menu split menu OK action should be enabled after changing split options,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Split menu split menu has action buttons,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Three splits already in View Definition should load with two split tiles,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Three splits already in View Definition should open split menu inside overflow tile,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Three splits already in View Definition should show overflow tile for third split,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/split-tile.cy.ts :: Split Tile Three splits already in View Definition should show overflowed split after clicking tile,cypress/e2e/split-tile.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/string-split-menu.cy.ts :: String Split Menu Save action should update splits limit,cypress/e2e/string-split-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/string-split-menu.cy.ts :: String Split Menu Save action should update splits sort by,cypress/e2e/string-split-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/string-split-menu.cy.ts :: String Split Menu Save action should update splits sort direction,cypress/e2e/string-split-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/string-split-menu.cy.ts :: String Split Menu should load split settings,cypress/e2e/string-split-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/string-split-menu.cy.ts :: String Split Menu should show split menu for string dimension,cypress/e2e/string-split-menu.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/table.cy.ts :: Table Highlight accept highlight should change filter,cypress/e2e/table.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/table.cy.ts :: Table Highlight accept highlight should hide highlight modal,cypress/e2e/table.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/table.cy.ts :: Table Highlight accept highlight should hide row highlight,cypress/e2e/table.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/table.cy.ts :: Table Highlight drop highlight should hide highlight modal after clicking cancel button,cypress/e2e/table.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/table.cy.ts :: Table Highlight drop highlight should hide highlight modal after clicking outside visualisation,cypress/e2e/table.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/table.cy.ts :: Table Highlight drop highlight should hide highlighter after clicking outside visualisation,cypress/e2e/table.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/table.cy.ts :: Table Highlight reselect highlight should show moved highlight modal,cypress/e2e/table.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/table.cy.ts :: Table Highlight reselect highlight should show moved highlighter,cypress/e2e/table.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/table.cy.ts :: Table Highlight selecting highlight should show highlight modal,cypress/e2e/table.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/table.cy.ts :: Table Highlight selecting highlight should show row highlight,cypress/e2e/table.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/table.cy.ts :: Table Highlight selecting highlight should show time period on highlight modal,cypress/e2e/table.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/totals.cy.ts :: Totals should load Totals visualisation,cypress/e2e/totals.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/totals.cy.ts :: Totals should load data for defined filters and measures,cypress/e2e/totals.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/totals.cy.ts :: Totals should set Latest day time filter,cypress/e2e/totals.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chrome] cypress/e2e/totals.cy.ts :: Totals should set default series ""Added""",cypress/e2e/totals.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

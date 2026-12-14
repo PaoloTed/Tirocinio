@@ -1,0 +1,10 @@
+=== Analisi Ordine: baf83840ca3abff7026cc0333a157cd4fec8a895 ===
+Run: 7 | Test unici: 183 | OD Rate: 0.00%
+
+  - CLEAN        : 183
+  - ALWAYS_FAIL  : 0
+  - NOD_FLAKY    : 0
+  - OD_VICTIM    : 0
+  - OD_BRITTLE   : 0
+  - OD_CANDIDATE : 0
+  - OTHER        : 0

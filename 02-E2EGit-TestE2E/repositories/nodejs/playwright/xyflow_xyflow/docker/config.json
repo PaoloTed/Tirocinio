@@ -1,0 +1,13 @@
+{
+  "repo_name": "xyflow_xyflow",
+  "image": "e2e-xyflow",
+  "container": "e2e-xyflow",
+  "install_cmd": "pnpm install --frozen-lockfile",
+  "build_cmd": "pnpm build",
+  "app_cwd": "/app",
+  "app_start_cmd": "pnpm --filter=react-examples exec vite --port 3000 --host",
+  "app_url": "http://localhost:3000/",
+  "server_timeout_s": 90,
+  "test_workdir": "/app/tests/playwright",
+  "test_cmd": "FRAMEWORK=react /app/tests/playwright/node_modules/.bin/playwright test -c playwright.react.config.ts --project=chromium --workers=1 --retries=0"
+}

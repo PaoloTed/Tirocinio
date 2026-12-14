@@ -1,0 +1,41 @@
+test,file,class,20261214_182451_NORMAL_2,20261214_182451_NORMAL_1,20261214_182525_NORMAL_3,20261214_182526_REVERSE,20261214_182559_RANDOM_2_s102,20261214_182559_RANDOM_1_s101,20261214_182632_RANDOM_3_s103
+"[chromium] edges.spec.ts :: edges.spec.ts > Edges > properties > animated=true add ""animated"" class",edges.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] edges.spec.ts :: edges.spec.ts > Edges > properties > aria-lable is working,edges.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] edges.spec.ts :: edges.spec.ts > Edges > properties > classes get applied,edges.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] edges.spec.ts :: edges.spec.ts > Edges > properties > deletable=false prevents deleting of edges,edges.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] edges.spec.ts :: edges.spec.ts > Edges > properties > deleting edges is possible,edges.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] edges.spec.ts :: edges.spec.ts > Edges > properties > hidden=true hides edge,edges.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] edges.spec.ts :: edges.spec.ts > Edges > properties > interactionWidth is working,edges.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chromium] edges.spec.ts :: edges.spec.ts > Edges > properties > marker-start, marker-end set markers",edges.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] edges.spec.ts :: edges.spec.ts > Edges > properties > selectable=false prevents selecting of edges,edges.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] edges.spec.ts :: edges.spec.ts > Edges > properties > styles get applied,edges.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] edges.spec.ts :: edges.spec.ts > Edges > properties > zIndex sets z-index of edge svgs,edges.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] edges.spec.ts :: edges.spec.ts > Edges > selection > selecting an edge by click,edges.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] edges.spec.ts :: edges.spec.ts > Edges > selection > selecting multiple edges by meta-click,edges.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] node-toolbar.spec.ts :: node-toolbar.spec.ts > Node Toolbar > all toolbars are positioned correctly,node-toolbar.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] node-toolbar.spec.ts :: node-toolbar.spec.ts > Node Toolbar > toolbar default behaviour,node-toolbar.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] nodes.spec.ts :: nodes.spec.ts > Nodes > classes get applied,nodes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] nodes.spec.ts :: nodes.spec.ts > Nodes > connecting > connectable=false prevents connections,nodes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] nodes.spec.ts :: nodes.spec.ts > Nodes > connecting > connecting two input handles does not work,nodes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] nodes.spec.ts :: nodes.spec.ts > Nodes > connecting > connecting two nodes,nodes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] nodes.spec.ts :: nodes.spec.ts > Nodes > connecting > connecting two output handles does not work,nodes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] nodes.spec.ts :: nodes.spec.ts > Nodes > deleting > deletable=false prevents deletion,nodes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] nodes.spec.ts :: nodes.spec.ts > Nodes > deleting > deleting a node and its edges,nodes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] nodes.spec.ts :: nodes.spec.ts > Nodes > dragging > custom drag handle works,nodes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] nodes.spec.ts :: nodes.spec.ts > Nodes > dragging > draggable=false prevents dragging,nodes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] nodes.spec.ts :: nodes.spec.ts > Nodes > dragging > dragging a node,nodes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] nodes.spec.ts :: nodes.spec.ts > Nodes > hidden=true hides the node,nodes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] nodes.spec.ts :: nodes.spec.ts > Nodes > selection > selectable=false prevents selection,nodes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] nodes.spec.ts :: nodes.spec.ts > Nodes > selection > selecting a node by click,nodes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] nodes.spec.ts :: nodes.spec.ts > Nodes > selection > selecting multiple nodes with shift drag,nodes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] nodes.spec.ts :: nodes.spec.ts > Nodes > styles get applied,nodes.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] pane.spec.ts :: pane.spec.ts > Pane default > autoPan > autoPanOnConnect,pane.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] pane.spec.ts :: pane.spec.ts > Pane default > autoPan > autoPanOnNodeDrag,pane.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] pane.spec.ts :: pane.spec.ts > Pane default > minZoom & maxZoom > maxZoom,pane.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] pane.spec.ts :: pane.spec.ts > Pane default > minZoom & maxZoom > minZoom,pane.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] pane.spec.ts :: pane.spec.ts > Pane default > pan & zoom > panning the pane moves it,pane.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] pane.spec.ts :: pane.spec.ts > Pane default > pan & zoom > scrolling the default pane zooms it,pane.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] pane.spec.ts :: pane.spec.ts > Pane non-default > pan & zoom > intialViewport,pane.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] pane.spec.ts :: pane.spec.ts > Pane non-default > pan & zoom > panOnScroll pans the pane on scrolling,pane.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] props.spec.ts :: props.spec.ts > Props > colorMode > render dark color mode,props.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] props.spec.ts :: props.spec.ts > Props > colorMode > render default light color mode,props.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

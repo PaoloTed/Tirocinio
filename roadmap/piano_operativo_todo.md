@@ -1,6 +1,6 @@
 # Piano Operativo e Lista Cose da Fare (TODO) — Divisione PC Fisso vs Laptop
 
-> Documento operativo aggiornato allo stato attuale del workspace (`24` repository completate con batteria d'ordine: `19` Playwright + `5` Cypress).
+> Documento operativo aggiornato allo stato attuale del workspace (`29` repository completate con batteria d'ordine: `20` Playwright + `9` Cypress).
 > Riferimenti: [roadmap.md](./roadmap.md), [ordine_esecuzione_e_dipendenze_test_e2e.md](../idee/ordine_esecuzione_e_dipendenze_test_e2e.md), [repo_avvio_rapido_nodejs.md](../02-E2EGit-TestE2E/repositories/nodejs/repo_avvio_rapido_nodejs.md), [guida_portatile_i5_8gb.md](../docs/guida_portatile_i5_8gb.md).
 
 ---
@@ -9,9 +9,9 @@
 
 | Framework | Repo completate | Test unici | Clean | Always Fail | NOD Flaky | OD Victim | OD Brittle | **Totale OD** | **Repo con ≥ 1 OD** |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **Playwright** | **19** | 3.137 | 2.654 | 97 | 10 | 12 | 2 | **14 (0,45%)** | **7 / 19 (36,8%)** |
-| **Cypress** | **5** | 672 | 569 | 25 | 8 | 22 | 4 | **26 (3,87%)** | **2 / 5 (40,0%)** |
-| **Totale** | **24** | **3.809** | **3.223** | **122** | **18** | **34** | **6** | **40 (1,05%)** | **9 / 24 (37,5%)** |
+| **Playwright** | **20** | 3.177 | 2.694 | 97 | 10 | 12 | 2 | **14 (0,44%)** | **7 / 20 (35,0%)** |
+| **Cypress** | **9** | 2.114 | 2.006 | 25 | 8 | 22 | 4 | **26 (1,23%)** | **2 / 9 (22,2%)** |
+| **Totale** | **29** | **5.291** | **4.700** | **122** | **18** | **34** | **6** | **40 (0,76%)** | **9 / 29 (31,0%)** |
 
 **Target consigliato per la Fase 1 (Detection):** arrivare a **30–35 repository complessive** (circa **22–26 Playwright** + **10–12 Cypress**), restando su **Playwright e Cypress** (85% del dataset Node.js; Puppeteer/Selenium hanno troppo poche repo idonee in `nodejs.csv` e richiederebbero nuovi runner/reporter dedicati).
 
@@ -73,7 +73,7 @@
 
 | Stato | Repository | Test (file) | Stelle | Motivo assegnazione al Laptop |
 |---|---|---:|---:|---|
-| [ ] | **[xyflow/xyflow](https://github.com/xyflow/xyflow)** | 124 (15f) | 20.615 | Libreria UI interattiva frontend pura, 124 test, zero DB. |
+| [x] | **[xyflow/xyflow](https://github.com/xyflow/xyflow)** | 124 (15f) | 20.615 | **Completata** (`2c590b90`, React Playwright, 7 run, 40/40 `CLEAN`, 0 OD). |
 | [ ] | **[valor-software/ngx-bootstrap](https://github.com/valor-software/ngx-bootstrap)** | 44 (6f) | 5.515 | Componenti Angular single-container (come `ng-bootstrap`), gestibile su 8 GB. |
 | [ ] | **[carbon-design-system/carbon](https://github.com/carbon-design-system/carbon)** | 71 (18f) | 7.433 | Design system frontend puro, 18 file Playwright, zero DB. |
 | [ ] | **[fabricjs/fabric.js](https://github.com/fabricjs/fabric.js)** | 11 (8f) | 27.279 | Libreria Canvas 2D leggera, 8 file di test, build rapida. |
@@ -85,10 +85,10 @@
 
 | Stato | Repository | Test (file) | Stelle | Motivo assegnazione al Laptop |
 |---|---|---:|---:|---|
-| [ ] | **[ghiscoding/angular-slickgrid](https://github.com/ghiscoding/angular-slickgrid)** | 658 (35f) | — | Single-container Angular già presente in `cypress/` (manca solo `Dockerfile`/`config.json` per batteria ordine). |
-| [ ] | **[allegro/turnilo](https://github.com/allegro/turnilo)** | 185 (16f) | 694 | Single-repo puro Node con `start-server-and-test` e dati locali, zero DB. |
-| [ ] | **[swagger-api/swagger-ui](https://github.com/swagger-api/swagger-ui)** | 306 (85f) | 25.418 | Web app frontend pura, nessun backend/DB, suite Cypress ampia. |
-| [ ] | **[milkdown/milkdown](https://github.com/milkdown/milkdown)** | 89 (12f) | 8.243 | Editor Markdown frontend (simile a `slate`/`quill`), basso consumo RAM. |
+| [x] | **[ghiscoding/angular-slickgrid](https://github.com/ghiscoding/angular-slickgrid)** | 658 (35f) | — | **Completata** (`5d8d1156`, 7 run, 696 test: 694 `CLEAN`, 2 `OTHER`/skip, 0 OD). |
+| [x] | **[allegro/turnilo](https://github.com/allegro/turnilo)** | 185 (16f) | 694 | **Completata** (`baf83840`, 7 run, 183/183 `CLEAN`, 0 OD). |
+| [x] | **[swagger-api/swagger-ui](https://github.com/swagger-api/swagger-ui)** | 306 (85f) | 25.418 | **Completata** (`c0a1ca44`, 7 run, 474 test: 471 `CLEAN`, 3 `OTHER`/skip, 0 OD). |
+| [x] | **[milkdown/milkdown](https://github.com/milkdown/milkdown)** | 89 (12f) | 8.243 | **Completata** (`a1262cfa`, 7 run, 89/89 `CLEAN`, 0 OD). |
 | [ ] | **[bcakmakoglu/vue-flow](https://github.com/bcakmakoglu/vue-flow)** | 108 (37f) | 2.727 | Libreria UI Vue frontend pura, 37 file Cypress, zero DB. |
 | [ ] | **[react-hook-form/react-hook-form](https://github.com/react-hook-form/react-hook-form)** | 89 (37f) | 39.234 | Frontend puro (verificare al commit `t0` se usa Cypress o Playwright). |
 | [ ] | **[laststance/react-typescript-todomvc-2022](https://github.com/laststance/react-typescript-todomvc-2022)** | 16 (9f) | — | Piccola app Vite istantanea, ideale per test rapidissimi su 8 GB. |
@@ -107,10 +107,10 @@ Per raggiungere rapidamente un dataset bilanciato (**22 Playwright + 12 Cypress 
   5. `huridocs/uwazi` o `novuhq/novu` *(CY o PW — stateful)*
 - **💻 Laptop (+5 repo):**
   1. `nasa_openmct` *(PW — già pronta)*
-  2. `ghiscoding/angular-slickgrid` *(CY — frontend)*
-  3. `allegro/turnilo` *(CY — frontend)*
-  4. `swagger-api/swagger-ui` *(CY — frontend)*
-  5. `milkdown/milkdown` o `xyflow/xyflow` *(CY o PW — frontend)*
+  2. ~~`ghiscoding/angular-slickgrid`~~ ✅ *(CY — 694/696 CLEAN, 2 skip)*
+  3. ~~`allegro/turnilo`~~ ✅ *(CY — 183/183 CLEAN)*
+  4. ~~`swagger-api/swagger-ui`~~ ✅ *(CY — 471/474 CLEAN, 3 skip)*
+  5. ~~`milkdown/milkdown`~~ ✅ *(CY — 89/89 CLEAN)* + ~~`xyflow/xyflow`~~ ✅ *(PW — 40/40 CLEAN)*
 
 ---
 

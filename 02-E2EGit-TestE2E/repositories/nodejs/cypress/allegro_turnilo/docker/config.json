@@ -1,0 +1,16 @@
+{
+  "repo_name": "allegro_turnilo",
+  "framework": "cypress",
+  "browser": "chrome",
+  "image": "e2e-turnilo",
+  "container": "e2e-turnilo",
+  "install_cmd": "npm ci --no-audit --no-fund",
+  "build_cmd": "npm run build",
+  "app_cwd": "/app",
+  "app_start_cmd": "npm run start:examples",
+  "app_url": "http://localhost:9090/health/ready",
+  "server_timeout_s": 60,
+  "test_workdir": "/app",
+  "spec_glob": "cypress/e2e/**/*.cy.ts",
+  "test_cmd": "/app/node_modules/.bin/cypress run --browser chrome --headless --config video=false,screenshotOnRunFailure=false"
+}

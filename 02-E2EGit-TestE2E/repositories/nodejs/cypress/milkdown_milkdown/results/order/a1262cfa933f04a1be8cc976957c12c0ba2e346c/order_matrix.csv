@@ -1,0 +1,90 @@
+test,file,class,20261214_160632_NORMAL_1,20261214_160816_NORMAL_2,20261214_161003_NORMAL_3,20261214_161147_REVERSE,20261214_161326_RANDOM_1_s101,20261214_161511_RANDOM_2_s102,20261214_161651_RANDOM_3_s103
+[chrome] cypress/e2e/multi-editor/command.cy.ts :: has editor,cypress/e2e/multi-editor/command.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/multi-editor/command.cy.ts :: insert table,cypress/e2e/multi-editor/command.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-automd/plugin.cy.ts :: auto link,cypress/e2e/plugin-automd/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-automd/plugin.cy.ts :: image invalid image,cypress/e2e/plugin-automd/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-automd/plugin.cy.ts :: image valid image,cypress/e2e/plugin-automd/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-automd/plugin.cy.ts :: keep mark symbol escape * in bold,cypress/e2e/plugin-automd/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-automd/plugin.cy.ts :: keep mark symbol escape * in italic,cypress/e2e/plugin-automd/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-automd/plugin.cy.ts :: keep mark symbol escape _,cypress/e2e/plugin-automd/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-automd/plugin.cy.ts :: keep mark symbol escape _ in bold,cypress/e2e/plugin-automd/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-automd/plugin.cy.ts :: keep mark symbol escape _ in italic,cypress/e2e/plugin-automd/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-automd/plugin.cy.ts :: keep mark symbol inline code with * and _,cypress/e2e/plugin-automd/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-automd/plugin.cy.ts :: keep mark symbol italic with *,cypress/e2e/plugin-automd/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-automd/plugin.cy.ts :: keep mark symbol italic with _,cypress/e2e/plugin-automd/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-automd/plugin.cy.ts :: keep mark symbol link,cypress/e2e/plugin-automd/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-automd/plugin.cy.ts :: keep mark symbol not a bold,cypress/e2e/plugin-automd/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-automd/plugin.cy.ts :: keep mark symbol not an italic,cypress/e2e/plugin-automd/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-automd/plugin.cy.ts :: keep mark symbol strong with *,cypress/e2e/plugin-automd/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-automd/plugin.cy.ts :: keep mark symbol strong with _,cypress/e2e/plugin-automd/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-automd/plugin.cy.ts :: with inline math basic input,cypress/e2e/plugin-automd/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-automd/plugin.cy.ts :: with inline math input with _,cypress/e2e/plugin-automd/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-automd/plugin.cy.ts :: with plugin clipboard,cypress/e2e/plugin-automd/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-clipboard/plugin.cy.ts :: has editor,cypress/e2e/plugin-clipboard/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-clipboard/plugin.cy.ts :: paste block markdown,cypress/e2e/plugin-clipboard/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-clipboard/plugin.cy.ts :: paste code from vscode,cypress/e2e/plugin-clipboard/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-clipboard/plugin.cy.ts :: paste html,cypress/e2e/plugin-clipboard/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-clipboard/plugin.cy.ts :: paste inline markdown,cypress/e2e/plugin-clipboard/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-clipboard/plugin.cy.ts :: paste inline text only html should extend mark,cypress/e2e/plugin-clipboard/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-listener/plugin.cy.ts :: has editor,cypress/e2e/plugin-listener/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-listener/plugin.cy.ts :: on markdown updated normal,cypress/e2e/plugin-listener/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-listener/plugin.cy.ts :: on markdown updated value and default value,cypress/e2e/plugin-listener/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-math/plugin.cy.ts :: has editor,cypress/e2e/plugin-math/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-math/plugin.cy.ts :: math inline basic input,cypress/e2e/plugin-math/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/plugin-math/plugin.cy.ts :: math inline input single world,cypress/e2e/plugin-math/plugin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/command.cy.ts :: has editor,cypress/e2e/preset-commonmark/command.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/command.cy.ts :: toggle strong toggle strong for paragraph,cypress/e2e/preset-commonmark/command.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/command.cy.ts :: toggle strong toggle strong in a page,cypress/e2e/preset-commonmark/command.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/input.cy.ts :: has editor,cypress/e2e/preset-commonmark/input.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/input.cy.ts :: input: mark: bold a single word,cypress/e2e/preset-commonmark/input.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/input.cy.ts :: input: mark: bold normal bold with *,cypress/e2e/preset-commonmark/input.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/input.cy.ts :: input: mark: bold normal bold with _,cypress/e2e/preset-commonmark/input.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/input.cy.ts :: input: mark: inline code normal inline code,cypress/e2e/preset-commonmark/input.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/input.cy.ts :: input: mark: italic a single word,cypress/e2e/preset-commonmark/input.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/input.cy.ts :: input: mark: italic normal italic with *,cypress/e2e/preset-commonmark/input.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/input.cy.ts :: input: mark: italic normal italic with _,cypress/e2e/preset-commonmark/input.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/input.cy.ts :: input: mark: undo input rule when press backspace,cypress/e2e/preset-commonmark/input.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/input.cy.ts :: input: node: blockquote,cypress/e2e/preset-commonmark/input.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/input.cy.ts :: input: node: bullet list,cypress/e2e/preset-commonmark/input.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/input.cy.ts :: input: node: code block,cypress/e2e/preset-commonmark/input.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/input.cy.ts :: input: node: heading,cypress/e2e/preset-commonmark/input.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/input.cy.ts :: input: node: hr,cypress/e2e/preset-commonmark/input.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/input.cy.ts :: input: node: ordered list,cypress/e2e/preset-commonmark/input.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/input.cy.ts :: input: node: paragraph,cypress/e2e/preset-commonmark/input.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/inspect.cy.ts :: get telemetry,cypress/e2e/preset-commonmark/inspect.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/inspect.cy.ts :: has editor,cypress/e2e/preset-commonmark/inspect.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/shortcut.cy.ts :: has editor,cypress/e2e/preset-commonmark/shortcut.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/shortcut.cy.ts :: input: mark: bold end with space,cypress/e2e/preset-commonmark/shortcut.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/shortcut.cy.ts :: input: mark: bold end with spaces,cypress/e2e/preset-commonmark/shortcut.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/shortcut.cy.ts :: input: mark: bold standard bold,cypress/e2e/preset-commonmark/shortcut.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/shortcut.cy.ts :: input: mark: bold start and end with spaces,cypress/e2e/preset-commonmark/shortcut.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/shortcut.cy.ts :: input: mark: bold start with space,cypress/e2e/preset-commonmark/shortcut.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/shortcut.cy.ts :: input: mark: bold start with spaces,cypress/e2e/preset-commonmark/shortcut.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/shortcut.cy.ts :: input: mark: inline code,cypress/e2e/preset-commonmark/shortcut.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/shortcut.cy.ts :: input: mark: italic,cypress/e2e/preset-commonmark/shortcut.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/shortcut.cy.ts :: input: node: code block,cypress/e2e/preset-commonmark/shortcut.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/shortcut.cy.ts :: input: node: heading,cypress/e2e/preset-commonmark/shortcut.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/shortcut.cy.ts :: input: node: list,cypress/e2e/preset-commonmark/shortcut.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/shortcut.cy.ts :: input: system: delete,cypress/e2e/preset-commonmark/shortcut.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/shortcut.cy.ts :: input: system: enter,cypress/e2e/preset-commonmark/shortcut.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/shortcut.cy.ts :: input: system: hardbreak,cypress/e2e/preset-commonmark/shortcut.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/shortcut.cy.ts :: input: system: select all,cypress/e2e/preset-commonmark/shortcut.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/transform.cy.ts :: has editor,cypress/e2e/preset-commonmark/transform.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/transform.cy.ts :: transform: blockquote,cypress/e2e/preset-commonmark/transform.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/transform.cy.ts :: transform: code block,cypress/e2e/preset-commonmark/transform.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/transform.cy.ts :: transform: hardbreak,cypress/e2e/preset-commonmark/transform.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/transform.cy.ts :: transform: heading,cypress/e2e/preset-commonmark/transform.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/transform.cy.ts :: transform: hr,cypress/e2e/preset-commonmark/transform.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/transform.cy.ts :: transform: html,cypress/e2e/preset-commonmark/transform.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/transform.cy.ts :: transform: list,cypress/e2e/preset-commonmark/transform.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/transform.cy.ts :: transform: mark,cypress/e2e/preset-commonmark/transform.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-commonmark/transform.cy.ts :: transform: paragraph,cypress/e2e/preset-commonmark/transform.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-gfm/input.cy.ts :: has editor,cypress/e2e/preset-gfm/input.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-gfm/input.cy.ts :: input: remove list item after table,cypress/e2e/preset-gfm/input.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-gfm/input.cy.ts :: input: strike through,cypress/e2e/preset-gfm/input.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-gfm/input.cy.ts :: input: table 3x2,cypress/e2e/preset-gfm/input.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-gfm/input.cy.ts :: input: table 4x5,cypress/e2e/preset-gfm/input.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-gfm/input.cy.ts :: input: task list checked,cypress/e2e/preset-gfm/input.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-gfm/input.cy.ts :: input: task list unchecked,cypress/e2e/preset-gfm/input.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-gfm/shortcut.cy.ts :: has editor,cypress/e2e/preset-gfm/shortcut.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/preset-gfm/shortcut.cy.ts :: shortcut: strike through,cypress/e2e/preset-gfm/shortcut.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

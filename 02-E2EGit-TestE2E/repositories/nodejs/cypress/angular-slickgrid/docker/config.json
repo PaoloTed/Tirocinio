@@ -1,0 +1,19 @@
+{
+  "repo_name": "ghiscoding_angular-slickgrid",
+  "framework": "cypress",
+  "browser": "chrome",
+  "image": "e2e-angular-slickgrid",
+  "container": "e2e-angular-slickgrid",
+  "install_cmd": "yarn install --frozen-lockfile",
+  "build_cmd": "yarn build:demo",
+  "app_cwd": "/app",
+  "app_start_cmd": "yarn serve:demo",
+  "app_url": "http://localhost:4300",
+  "server_timeout_s": 60,
+  "test_workdir": "/app",
+  "spec_glob": "test/cypress/e2e/**/*.cy.ts",
+  "spec_exclude": [
+    "test/cypress/e2e/000-*.cy.ts"
+  ],
+  "test_cmd": "/app/node_modules/.bin/cypress run --config-file test/cypress.config.ts --browser chrome --headless --config retries=0,video=false,screenshotOnRunFailure=false"
+}
