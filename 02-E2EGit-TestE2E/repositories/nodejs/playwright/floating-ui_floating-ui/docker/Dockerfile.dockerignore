@@ -1,0 +1,10 @@
+# NON ignorare .git perché menu.py / checkout lo usano dentro il container
+node_modules
+**/node_modules
+dist
+**/dist
+.next
+**/.next
+playwright-report
+test-results
+results

@@ -1,0 +1,13 @@
+{
+  "repo_name": "ng-bootstrap_ng-bootstrap",
+  "image": "e2e-ng-bootstrap",
+  "container": "e2e-ng-bootstrap",
+  "install_cmd": "yarn --frozen-lockfile",
+  "build_cmd": "",
+  "app_cwd": "/app",
+  "app_start_cmd": "yarn e2e-app:serve -c playwright",
+  "app_url": "http://localhost:4200/",
+  "server_timeout_s": 180,
+  "test_workdir": "/app",
+  "test_cmd": "npx playwright test -c e2e-app --project=chromium"
+}

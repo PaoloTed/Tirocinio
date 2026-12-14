@@ -1,0 +1,13 @@
+{
+  "repo_name": "nhn_tui.calendar",
+  "image": "e2e-tui-calendar",
+  "container": "e2e-tui-calendar",
+  "install_cmd": "npm ci",
+  "build_cmd": "npm run storybook:build -w \"@toast-ui/calendar\"",
+  "app_cwd": "/app",
+  "app_start_cmd": "npx http-server ./apps/calendar/storybook-static -p 6006",
+  "app_url": "http://localhost:6006",
+  "server_timeout_s": 60,
+  "test_workdir": "/app",
+  "test_cmd": "npx playwright test --project=Chromium"
+}

@@ -10,6 +10,7 @@ import random
 import re
 import shlex
 import signal
+import ssl
 import subprocess
 import tempfile
 import time
@@ -121,7 +122,8 @@ class AppServer:
             urls += [self.url.replace("://localhost", h, 1) for h in ("://127.0.0.1", "://[::1]")]
         for u in urls:
             try:
-                with urllib.request.urlopen(u, timeout=2) as r:
+                ctx = ssl._create_unverified_context() if u.startswith("https://") else None
+                with urllib.request.urlopen(u, timeout=2, context=ctx) as r:
                     if r.status < 500:
                         return True
             except urllib.error.HTTPError as e:

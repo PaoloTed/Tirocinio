@@ -1,0 +1,13 @@
+{
+  "repo_name": "tldraw_tldraw",
+  "image": "e2e-tldraw",
+  "container": "e2e-tldraw",
+  "install_cmd": "yarn install --immutable",
+  "build_cmd": "",
+  "app_cwd": "/app",
+  "app_start_cmd": "yarn dev",
+  "app_url": "http://localhost:5420",
+  "server_timeout_s": 120,
+  "test_workdir": "/app/apps/examples",
+  "test_cmd": "yarn exec playwright test -c ./e2e/playwright.config.ts --project=chromium"
+}

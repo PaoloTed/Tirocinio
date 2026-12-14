@@ -1,0 +1,13 @@
+{
+  "repo_name": "floating-ui_floating-ui",
+  "image": "e2e-floating-ui",
+  "container": "e2e-floating-ui",
+  "install_cmd": "pnpm install --frozen-lockfile",
+  "build_cmd": "pnpm build",
+  "app_cwd": "/app/packages/dom",
+  "app_start_cmd": "pnpm run dev",
+  "app_url": "http://localhost:1234",
+  "server_timeout_s": 60,
+  "test_workdir": "/app/packages/dom",
+  "test_cmd": "npx playwright test ./test/functional"
+}

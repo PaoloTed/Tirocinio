@@ -1,0 +1,13 @@
+{
+  "repo_name": "patternfly_patternfly-elements",
+  "image": "e2e-patternfly",
+  "container": "e2e-patternfly",
+  "install_cmd": "npm ci",
+  "build_cmd": "npm run build",
+  "app_cwd": "/app",
+  "app_start_cmd": "npx @web/dev-server --config ./docs/demo/web-dev-server.demo.config.js",
+  "app_url": "http://localhost:8080",
+  "server_timeout_s": 90,
+  "test_workdir": "/app",
+  "test_cmd": "PW_EXPERIMENTAL_TS_ESM=1 npx playwright test"
+}

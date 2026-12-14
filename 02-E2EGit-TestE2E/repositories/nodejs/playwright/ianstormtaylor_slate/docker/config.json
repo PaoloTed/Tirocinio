@@ -1,0 +1,13 @@
+{
+  "repo_name": "ianstormtaylor_slate",
+  "image": "e2e-slate",
+  "container": "e2e-slate",
+  "install_cmd": "yarn install --immutable",
+  "build_cmd": "yarn build:rollup",
+  "app_cwd": "/app",
+  "app_start_cmd": "yarn serve",
+  "app_url": "http://localhost:3000",
+  "server_timeout_s": 120,
+  "test_workdir": "/app",
+  "test_cmd": "yarn exec playwright test --project=chromium"
+}

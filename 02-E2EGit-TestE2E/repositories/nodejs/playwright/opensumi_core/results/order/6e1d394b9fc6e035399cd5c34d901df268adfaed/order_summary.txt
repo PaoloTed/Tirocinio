@@ -1,10 +1,19 @@
 === Analisi Ordine: 6e1d394b9fc6e035399cd5c34d901df268adfaed ===
-Run: 1 | Test unici: 54 | OD Rate: 0.00%
+Run: 8 | Test unici: 54 | OD Rate: 1.85%
 
-  - CLEAN        : 38
-  - ALWAYS_FAIL  : 16
-  - NOD_FLAKY    : 0
-  - OD_VICTIM    : 0
+  - CLEAN        : 37
+  - ALWAYS_FAIL  : 15
+  - NOD_FLAKY    : 1
+  - OD_VICTIM    : 1
   - OD_BRITTLE   : 0
   - OD_CANDIDATE : 0
   - OTHER        : 0
+
+[OD_VICTIM] (1):
+  * [] ../../src/tests/editor/undoRedo.test.ts :: editor/undoRedo.test.js > OpenSumi Editor Undo Redo > simple editor undo/redo should work | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+
+[NOD_FLAKY] (1):
+  * [] ../../src/tests/explorer-view.test.ts :: explorer-view.test.js > OpenSumi Explorer Panel > when a new file is created in the folder, the rest of the expanded folders are still expanded | normal=['FAIL', 'FAIL', 'PASS'] | iso=[]
+
+File candidati OD:
+  - ../../src/tests/editor/undoRedo.test.ts

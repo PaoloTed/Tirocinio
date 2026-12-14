@@ -16,3 +16,5 @@ run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_
 20261211_192312_ISOLATED_cypress_e2e_30-langchain.cy.ts,n8n-io_n8n,bead7eb840b3c6c074364c6a44d001ea561fee1f,ISOLATED,,5,5,0,0,42776
 20261211_192311_ISOLATED_cypress_e2e_30-editor-after-route-changes.cy.ts,n8n-io_n8n,bead7eb840b3c6c074364c6a44d001ea561fee1f,ISOLATED,,5,3,2,0,63212
 20261211_192356_ISOLATED_cypress_e2e_5-ndv.cy.ts,n8n-io_n8n,bead7eb840b3c6c074364c6a44d001ea561fee1f,ISOLATED,,30,29,1,0,132603
+20261214_102532_ISOLATED_20-workflow-executions,n8n-io_n8n,bead7eb840b3c6c074364c6a44d001ea561fee1f,ISOLATED,,3,3,0,0,39871
+20261214_102515_ISOLATED_19-execution,n8n-io_n8n,bead7eb840b3c6c074364c6a44d001ea561fee1f,ISOLATED,,12,9,3,0,83079

@@ -1,0 +1,13 @@
+{
+  "repo_name": "xtermjs_xterm.js",
+  "image": "e2e-xterm",
+  "container": "e2e-xterm",
+  "install_cmd": "yarn --frozen-lockfile",
+  "build_cmd": "yarn setup && yarn build-demo",
+  "app_cwd": "/app",
+  "app_start_cmd": "npm run start-server-only",
+  "app_url": "http://localhost:3000",
+  "server_timeout_s": 60,
+  "test_workdir": "/app",
+  "test_cmd": "./node_modules/.bin/playwright test -c out-test/playwright/playwright.config.js --project='Chrome Stable'"
+}

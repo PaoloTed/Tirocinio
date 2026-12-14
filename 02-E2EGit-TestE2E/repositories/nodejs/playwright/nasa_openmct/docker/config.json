@@ -1,0 +1,13 @@
+{
+  "repo_name": "nasa_openmct",
+  "image": "e2e-openmct",
+  "container": "e2e-openmct",
+  "install_cmd": "npm ci --no-audit --progress=false",
+  "build_cmd": "",
+  "app_cwd": "/app",
+  "app_start_cmd": "npm run start:coverage",
+  "app_url": "http://localhost:8080/",
+  "server_timeout_s": 180,
+  "test_workdir": "/app/e2e",
+  "test_cmd": "npx playwright test --config=playwright-ci.config.js --project=chrome --grep-invert \"@unstable|@couchdb|@generatedata\" --max-failures=0"
+}

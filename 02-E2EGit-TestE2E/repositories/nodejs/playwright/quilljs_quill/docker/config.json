@@ -1,0 +1,13 @@
+{
+  "repo_name": "quilljs_quill",
+  "image": "e2e-quill",
+  "container": "e2e-quill",
+  "install_cmd": "npm ci",
+  "build_cmd": "",
+  "app_cwd": "/app/packages/quill",
+  "app_start_cmd": "npx webpack serve --config test/e2e/__dev_server__/webpack.config.cjs --env port=9001",
+  "app_url": "https://127.0.0.1:9001",
+  "server_timeout_s": 90,
+  "test_workdir": "/app/packages/quill",
+  "test_cmd": "npx playwright test --project=Chrome"
+}
