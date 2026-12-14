@@ -1,0 +1,29 @@
+test,file,class,20261214_112216_NORMAL_2,20261214_112216_NORMAL_3,20261214_112216_NORMAL_1,20261214_112243_RANDOM_1_s101,20261214_112243_REVERSE,20261214_112243_RANDOM_2_s102,20261214_112307_RANDOM_3_s103
+[Chrome] full.spec.ts :: full.spec.ts > compose an epic,full.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] history.spec.ts :: history.spec.ts > history > selection > api changes,history.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] history.spec.ts :: history.spec.ts > history > selection > combine operations,history.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] history.spec.ts :: history.spec.ts > history > selection > delete forward,history.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] history.spec.ts :: history.spec.ts > history > selection > delete selection,history.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] history.spec.ts :: history.spec.ts > history > selection > format selection,history.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] history.spec.ts :: history.spec.ts > history > selection > no user selection,history.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] history.spec.ts :: history.spec.ts > history > selection > programmatic user changes,history.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] history.spec.ts :: history.spec.ts > history > selection > typing,history.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] history.spec.ts :: history.spec.ts > history > skip changes reverted by api,history.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] list.spec.ts :: list.spec.ts > list > checklist is checkable,list.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] list.spec.ts :: list.spec.ts > list > navigation with shortcuts bullet > jump to line start,list.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] list.spec.ts :: list.spec.ts > list > navigation with shortcuts bullet > navigation with left/right arrow keys > RTL support,list.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] list.spec.ts :: list.spec.ts > list > navigation with shortcuts bullet > navigation with left/right arrow keys > extend selection to previous/next line,list.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] list.spec.ts :: list.spec.ts > list > navigation with shortcuts bullet > navigation with left/right arrow keys > move to previous/next line,list.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] list.spec.ts :: list.spec.ts > list > navigation with shortcuts bullet > typing at beginning with IME,list.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] list.spec.ts :: list.spec.ts > list > navigation with shortcuts bullet > typing in an empty editor with IME and press Backspace,list.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] list.spec.ts :: list.spec.ts > list > navigation with shortcuts checked > jump to line start,list.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] list.spec.ts :: list.spec.ts > list > navigation with shortcuts checked > navigation with left/right arrow keys > RTL support,list.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] list.spec.ts :: list.spec.ts > list > navigation with shortcuts checked > navigation with left/right arrow keys > extend selection to previous/next line,list.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] list.spec.ts :: list.spec.ts > list > navigation with shortcuts checked > navigation with left/right arrow keys > move to previous/next line,list.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] list.spec.ts :: list.spec.ts > list > navigation with shortcuts checked > typing at beginning with IME,list.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] list.spec.ts :: list.spec.ts > list > navigation with shortcuts checked > typing in an empty editor with IME and press Backspace,list.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] replaceSelection.spec.ts :: replaceSelection.spec.ts > replace selection > replace a colored text > across lines,replaceSelection.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] replaceSelection.spec.ts :: replaceSelection.spec.ts > replace selection > replace a colored text > after a bold text,replaceSelection.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] replaceSelection.spec.ts :: replaceSelection.spec.ts > replace selection > replace a colored text > after a normal text,replaceSelection.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] replaceSelection.spec.ts :: replaceSelection.spec.ts > replace selection > replace a colored text > with Enter key,replaceSelection.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chrome] replaceSelection.spec.ts :: replaceSelection.spec.ts > replace selection > replace a colored text > with IME,replaceSelection.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
