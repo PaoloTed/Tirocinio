@@ -1,0 +1,8 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261215_161215_NORMAL_1,relative-ci_bundle-stats,9c3a59eea168514335531a9b39f80ae0da3531ae,NORMAL,,5,5,0,0,3738
+20261215_161215_NORMAL_2,relative-ci_bundle-stats,9c3a59eea168514335531a9b39f80ae0da3531ae,NORMAL,,5,5,0,0,3735
+20261215_161215_NORMAL_3,relative-ci_bundle-stats,9c3a59eea168514335531a9b39f80ae0da3531ae,NORMAL,,5,5,0,0,3759
+20261215_161221_REVERSE,relative-ci_bundle-stats,9c3a59eea168514335531a9b39f80ae0da3531ae,REVERSE,,5,5,0,0,3452
+20261215_161221_RANDOM_1_s101,relative-ci_bundle-stats,9c3a59eea168514335531a9b39f80ae0da3531ae,RANDOM,101,5,5,0,0,3462
+20261215_161221_RANDOM_2_s102,relative-ci_bundle-stats,9c3a59eea168514335531a9b39f80ae0da3531ae,RANDOM,102,5,5,0,0,3476
+20261215_161226_RANDOM_3_s103,relative-ci_bundle-stats,9c3a59eea168514335531a9b39f80ae0da3531ae,RANDOM,103,5,5,0,0,3252

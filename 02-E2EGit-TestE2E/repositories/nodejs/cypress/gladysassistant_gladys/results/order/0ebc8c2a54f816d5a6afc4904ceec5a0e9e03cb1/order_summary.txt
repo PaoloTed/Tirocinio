@@ -7,7 +7,9 @@ Run: 8 | Test unici: 113 | OD Rate: 7.96%
   - OD_VICTIM    : 9
   - OD_BRITTLE   : 0
   - OD_CANDIDATE : 0
-  - OTHER        : 3
+  - SKIPPED      : 3
+  - OTHER        : 0
+  * Diagnostica  : filtrati_rank1=0 | od_solo_timeout=6 | universal_od=0
 
 [OD_VICTIM] (9):
   * [chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Create new account - check page | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']

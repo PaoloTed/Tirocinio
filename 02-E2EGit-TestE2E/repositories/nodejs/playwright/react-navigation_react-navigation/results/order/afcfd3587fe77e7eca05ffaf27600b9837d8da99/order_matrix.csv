@@ -1,0 +1,7 @@
+test,file,class,20261215_161706_NORMAL_2,20261215_161706_NORMAL_3,20261215_161706_NORMAL_1,20261215_161744_RANDOM_1_s101,20261215_161744_REVERSE,20261215_161744_RANDOM_2_s102,20261215_161828_RANDOM_3_s103
+[Chromium] Link.test.ts :: Link.test.ts > goes to the album screen and goes back,Link.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chromium] Link.test.ts :: Link.test.ts > loads the article screen,Link.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chromium] Link.test.ts :: Link.test.ts > preserves hash for navigation,Link.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chromium] Link.test.ts :: Link.test.ts > replaces article with the album screen,Link.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chromium] index.test.ts :: index.test.ts > loads the example app,index.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Chromium] server.test.ts :: server.test.ts > renders the home page,server.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

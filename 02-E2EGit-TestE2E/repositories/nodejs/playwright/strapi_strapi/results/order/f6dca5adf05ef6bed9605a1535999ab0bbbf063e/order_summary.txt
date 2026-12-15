@@ -7,7 +7,9 @@ Run: 10 | Test unici: 101 | OD Rate: 2.97%
   - OD_VICTIM    : 3
   - OD_BRITTLE   : 0
   - OD_CANDIDATE : 0
-  - OTHER        : 28
+  - SKIPPED      : 28
+  - OTHER        : 0
+  * Diagnostica  : filtrati_rank1=0 | od_solo_timeout=2 | universal_od=0
 
 [OD_VICTIM] (3):
   * [chromium] content-manager/uniqueness.spec.ts :: content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the uniqueNumber scalar field value in the same content type and dimensions (locale + publication state). | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']

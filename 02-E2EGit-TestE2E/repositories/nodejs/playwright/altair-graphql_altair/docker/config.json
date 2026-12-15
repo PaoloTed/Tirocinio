@@ -1,0 +1,14 @@
+{
+  "repo_name": "altair-graphql_altair",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-altair",
+  "container": "e2e-altair",
+  "install_cmd": "yarn install --frozen-lockfile",
+  "build_cmd": "",
+  "app_cwd": "/app",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app",
+  "test_cmd": "xvfb-run -a npx playwright test --workers=1 --retries=0"
+}

@@ -4,14 +4,19 @@ Lancia la batteria completa (3x NORMAL + REVERSE + 3x RANDOM + ISOLATED)
 aprendo una finestra di terminale (Konsole) per ogni container in parallelo.
 
 Uso:
-    python3 run_battery_docker.py <immagine_docker> <cartella_results> [num_container]
+    python3 run_battery_docker.py <immagine_docker> <cartella_results> [num_container] [--full-isolated]
 """
+import argparse
 from concurrent.futures import ThreadPoolExecutor
+import csv
 import json
 import os
 from pathlib import Path
+import re
 import subprocess
 import sys
+
+ISOLATED_REPS = 3
 
 SCRIPTS_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPTS_DIR))
@@ -71,14 +76,37 @@ def esegui_in_parallelo(image, results_dir, lista_run, num_container):
             f.result()
 
 
-# 1. Leggi gli argomenti e controlla che l'immagine Docker esista
-if len(sys.argv) < 3:
-    print("Uso: python3 run_battery_docker.py <immagine_docker> <cartella_results> [num_container]")
-    sys.exit(1)
+def _all_observed_files(cartella_risultati: Path) -> list[str]:
+    csv_path = cartella_risultati / "order_test_results.csv"
+    if not csv_path.is_file():
+        return []
+    files = set()
+    with csv_path.open(newline="", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            fn = (row.get("file") or "").strip()
+            if fn:
+                files.add(fn)
+    return sorted(files)
 
-image = sys.argv[1]
-results_dir = Path(sys.argv[2]).resolve()
-num_container = int(sys.argv[3]) if len(sys.argv) > 3 else 3
+
+# 1. Leggi gli argomenti e controlla che l'immagine Docker esista
+parser = argparse.ArgumentParser(
+    description="Lancia la batteria d'ordine (3x NORMAL + REVERSE + 3x RANDOM + ISOLATED) in container Docker."
+)
+parser.add_argument("image", help="Nome immagine Docker (es. e2e-n8n)")
+parser.add_argument("results_dir", type=Path, help="Cartella results della repo")
+parser.add_argument("num_container", nargs="?", type=int, default=3, help="Container paralleli (default: 3)")
+parser.add_argument(
+    "--full-isolated",
+    action="store_true",
+    help="Esegue ISOLATED (1x) su TUTTI i file della suite (scopre anche gli Universal Brittle), oltre a 3x sui candidati.",
+)
+args = parser.parse_args()
+
+image = args.image
+results_dir = args.results_dir.resolve()
+num_container = args.num_container
+full_isolated = args.full_isolated
 results_dir.mkdir(parents=True, exist_ok=True)
 
 check_img = subprocess.run(["docker", "image", "inspect", image], capture_output=True)
@@ -108,12 +136,37 @@ esegui_in_parallelo(image, results_dir, run_principali, num_container)
 cartella_risultati = results_dir / "order" / sha
 candidati = analyze_dir(cartella_risultati)
 
-# 4. Seconda fase: ISOLATED sui soli file candidati
-if candidati:
-    run_isolate = []
+# 4. Seconda fase: ISOLATED
+#    - modalita' standard: 3x sui soli file candidati OD
+#    - --full-isolated   : 1x su TUTTI i file della suite (per intercettare Universal Brittle) + 3x sui candidati
+run_isolate = []
+cand_set = set(candidati)
+if full_isolated:
+    tutti_i_file = _all_observed_files(cartella_risultati)
+    print(f"\n>>> Modalita' --full-isolated attiva: {len(tutti_i_file)} file totali ({len(cand_set)} candidati).", flush=True)
+    for file_test in tutti_i_file:
+        nome_pulito = re.sub(r"[^A-Za-z0-9_.-]+", "_", file_test).strip("_")
+        reps = ISOLATED_REPS if file_test in cand_set else 1
+        for rep in range(1, reps + 1):
+            run_isolate.append((f"ISOLATED_{rep}_{nome_pulito}", "ISOLATED", file_test))
+elif candidati:
     for file_test in candidati:
-        nome_pulito = file_test.replace("/", "_")
-        run_isolate.append((f"ISOLATED_{nome_pulito}", "ISOLATED", file_test))
+        nome_pulito = re.sub(r"[^A-Za-z0-9_.-]+", "_", file_test).strip("_")
+        for rep in range(1, ISOLATED_REPS + 1):
+            run_isolate.append((f"ISOLATED_{rep}_{nome_pulito}", "ISOLATED", file_test))
 
+if run_isolate:
     esegui_in_parallelo(image, results_dir, run_isolate, num_container)
-    analyze_dir(cartella_risultati)
+    nuovi_candidati = analyze_dir(cartella_risultati)
+    if full_isolated:
+        # Conferma a ISOLATED_REPS (3x) eventuali nuovi candidati emersi dal solo giro 1x (es. Universal Brittle)
+        extra_files = sorted(set(nuovi_candidati) - cand_set)
+        if extra_files:
+            print(f"\n>>> Conferma ISOLATED (x{ISOLATED_REPS}) su {len(extra_files)} nuovi file candidati...", flush=True)
+            extra_runs = []
+            for file_test in extra_files:
+                nome_pulito = re.sub(r"[^A-Za-z0-9_.-]+", "_", file_test).strip("_")
+                for rep in range(2, ISOLATED_REPS + 1):
+                    extra_runs.append((f"ISOLATED_{rep}_{nome_pulito}", "ISOLATED", file_test))
+            esegui_in_parallelo(image, results_dir, extra_runs, num_container)
+            analyze_dir(cartella_risultati)

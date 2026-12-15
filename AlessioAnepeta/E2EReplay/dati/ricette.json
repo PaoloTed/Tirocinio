@@ -1,0 +1,195 @@
+{
+  "schema": "e2ereplay/ricette",
+  "_leggimi": "Ricette per applicazione: vedere src/ricette.cjs. Chiave = owner/repo in minuscolo. Ogni ricetta dichiara in `note` che cosa e stato provato e che cosa no: non tutte sono state verificate su un'esecuzione reale. master-co/css non c'e: la sua configurazione E2E ha il webServer solo commentato e l'avvio manuale non e supportato dalle ricette; la configurazione di component testing (packages/react/e2e) parte con `npm run build` ma e classificata escluso (nessun webServer), ha 3 test e 3 versioni storiche complete su 20: non e nel lotto. Vedi dati/PROVENIENZA.md per gli altri candidati provati e scartati.",
+  "ricette": {
+    "duckduckgo/duckduckgo-privacy-extension": {
+      "prima": [
+        "make dev browser=chrome type=dev"
+      ],
+      "budget": {
+        "baselineMin": 40,
+        "versioneMin": 40,
+        "appMin": 150,
+        "buildMin": 15
+      },
+      "note": "Estensione: i test caricano la build in build/chrome/dev. Script del repository: \"playwright\" = make dev browser=chrome type=dev && playwright test. Senza build quasi tutti i test vanno in timeout. 66 test, i test visitano pagine remote (privacy-test-pages.site). `make dev` richiede rsync, che e nell'immagine."
+    },
+    "nasa/openmct": {
+      "config": "e2e/playwright-ci.config.js",
+      "note": "Cinque configurazioni in e2e/: scelta quella di CI (porta 8080, npm run start:coverage). Le altre sono mobile e performance. ATTENZIONE: gia misurata fuori soglia, 335 casi distinti e 2005 esecuzioni; il numero statico del dataset (27) la faceva sembrare piccola. Non e nel lotto: anche se l'installazione funzionasse, la raccolta si fermerebbe per suite_troppo_grande."
+    },
+    "ng-bootstrap/ng-bootstrap": {
+      "config": "e2e-app/playwright.config.ts",
+      "note": "Tre configurazioni (demo, e2e-app, ssr-app): scelta e2e-app (yarn e2e-app:serve). Installazione e raccolta riuscite, ma 186 esecuzioni con Chromium superano il limite effettivo di 100 test (raccolta:suite_troppo_grande): fuori dal criterio di selezione. Con -MassimoTest 210: baseline avviata, 185 passati, 5 versioni storiche complete; non e nel lotto eseguibili."
+    },
+    "react-navigation/react-navigation": {
+      "config": "example/e2e/playwright.config.ts",
+      "installazione": "yarn install --immutable",
+      "prima": [
+        "npm install -g sharp-cli@^2.1.0",
+        "yarn example expo export:web"
+      ],
+      "env": {
+        "COREPACK_ENABLE_DOWNLOAD_PROMPT": "0"
+      },
+      "budget": {
+        "buildMin": 25,
+        "baselineMin": 20,
+        "versioneMin": 30,
+        "appMin": 120
+      },
+      "note": "Config in example/ (cartella normalmente scartata). Yarn 4.0.1 con nodeLinker node-modules: installazione con --immutable. Con CI=true il webServer serve la cartella web-build, che nessuno costruiva (Timed out waiting 120000ms from config.webServer): la ricetta ripete i passi del job e2e di .github/workflows/ci.yml (npm install -g sharp-cli, yarn example expo export:web). Con la ricetta: 6 test, baseline avviata e 20 versioni storiche complete."
+    },
+    "tldraw/tldraw": {
+      "config": "apps/examples/e2e/playwright.config.ts",
+      "installazione": "corepack enable && yarn install --immutable",
+      "env": {
+        "COREPACK_ENABLE_DOWNLOAD_PROMPT": "0"
+      },
+      "note": "La configurazione sta in apps/examples/. packageManager yarn@4.0.2, nodeLinker node-modules, senza yarnPath: serve corepack per ottenere Yarn 4. Installazione e raccolta riuscite, ma 350 esecuzioni con i progetti Chrome superano il limite effettivo di 100 test (raccolta:suite_troppo_grande): fuori dal criterio di selezione, non incluse nel lotto."
+    },
+    "vercel/turbo": {
+      "config": "examples/with-svelte/apps/web/playwright.config.ts",
+      "note": "Pilota manuale riuscito: l'esempio examples/with-svelte (due app, docs e web, un test ciascuna) con pnpm 8.9.0 frozen-lockfile e Node 18.18.0; 10 versioni, sempre passate. La config sta in examples/ (scartata dallo screening): la ricetta la sceglie. Qui solo l'app web (un test): l'altra app, docs, ha la sua configurazione. Con la ricerca predefinita (300 commit) ne toccano l'esempio solo 2: profonditaRicerca 3000.",
+      "budget": {
+        "profonditaRicerca": 3000
+      }
+    },
+    "fabricjs/fabric.js": {
+      "prima": [
+        "npm run build"
+      ],
+      "budget": {
+        "buildMin": 20
+      },
+      "note": "I test importano 'fabric/node' = dist/index.node.cjs, che si genera con 'npm run build' (rollup). Senza ricetta lo strumento costruiva solo se la raccolta falliva per dist mancante: con un clone gia usato nel volume Docker la costruzione dipendeva dallo stato lasciato dalle campagne precedenti (e con --pulisci-versione le versioni storiche non si completavano). Con la ricetta si ricostruisce a ogni versione, prima della raccolta."
+    },
+    "altair-graphql/altair": {
+      "budget": {
+        "installazioneMin": 25,
+        "appMin": 60
+      },
+      "note": "Installazione yarn di circa 14 minuti (monorepo con molti pacchetti): limite di installazione 25 minuti e 60 per applicazione. Una sola suite di 1 test. Non rilevante per la costruzione dei file generati: vedi audit."
+    },
+    "patternfly/patternfly-elements": {
+      "env": {
+        "CI": ""
+      },
+      "note": "Provata con CI vuota: il server dei demo parte (porta 8080) e i test navigano, ma le pagine rispondono 'Not Found' (il sito dei demo va costruito prima) e ogni test aspetta fino ai 120 s del suo timeout: la baseline si ferma ai 10 minuti dopo 5 test su 30. Per usarla serve una ricetta con il build del sito (npm run build, wireit) e un budget piu largo: non fatta. 17 novembre: con `npm run build` prima della raccolta il build del sito si ferma (11ty: l'import map scarica @patternfly/elements dal CDN jspm e la versione pubblicata oggi non ha piu gli export che il commit si aspetta): non risolvibile con una ricetta."
+    },
+    "guardian/dotcom-rendering": {
+      "env": {
+        "TERM": "xterm"
+      },
+      "note": "Non partita. Il webServer lancia un target del Makefile che chiama `clear`: senza terminale (docker run senza -t) fallisce con 'TERM environment variable not set' (make: *** [makefile:169: clear] Error 1). TERM=xterm lo risolve; non si sa cosa seguira."
+    },
+    "relative-ci/bundle-stats": {
+      "prima": [
+        "npm run build"
+      ],
+      "budget": {
+        "buildMin": 20,
+        "baselineMin": 30,
+        "versioneMin": 30,
+        "appMin": 120
+      },
+      "note": "Senza la ricetta il build dello strumento (solo packages/cli) si fermava: manca la build dei pacchetti fratelli (@bundle-stats/utils e altri). `npm run build` nella radice (lerna run build) li costruisce nell'ordine giusto, come la CI; serve rsync, che e nell'immagine. Provata il 17 novembre nel contenitore: baseline 5 test su 5 passati, 20 versioni storiche complete su 20, nessuna transizione."
+    },
+    "modernweb-dev/web": {
+      "config": "packages/storybook-framework-web-components/playwright.runtime.config.ts",
+      "prima": [
+        "npm run build"
+      ],
+      "budget": {
+        "buildMin": 15,
+        "baselineMin": 15,
+        "versioneMin": 20,
+        "appMin": 90
+      },
+      "note": "Il pacchetto da provare e packages/storybook-framework-web-components (11 test Playwright, un file: all-in-one.spec.js). Tre configurazioni nella cartella: playwright.runtime.config.ts (storybook dev, porta 3000) e playwright.build.config.ts, che ripartono dalla base; scelta quella di runtime, avviata dal suo webServer. Senza la ricetta storybook non parte: mancano le build dei pacchetti fratelli (@web/storybook-builder e altri); `npm run build` nella radice (tsc --build) le costruisce. Provata il 17 novembre nel contenitore Docker sul PC (1.2.13): baseline 11 test su 11 passati (in una prova precedente fuori dal contenitore 10 su 11: un test instabile), 6 versioni storiche complete su 20 considerate, nessuna transizione e nessun arresto dello storico; le altre 14 delle 20 considerate sono fuori dalla storia della config (playwright.runtime.config.ts non esiste ancora: raccolta:config_assente_alla_versione), nessuna transizione."
+    },
+    "exogee-technology/graphweaver": {
+      "prima": [
+        "pkill -f '[g]w-bin.js start' || true",
+        "rm -rf packages/end-to-end/app",
+        "sed -i -E 's/globalTimeout:[^,]*,/globalTimeout: 0,/' packages/end-to-end/playwright.config.ts",
+        "pnpm build",
+        "cd packages/end-to-end && { pnpm import-database-sqlite & P=$!; n=0; while kill -0 $P 2>/dev/null; do if [ -f app/.graphweaver/admin-ui/index.html ]; then n=$((n+1)); else n=0; fi; if [ $n -gt 30 ]; then echo \"[e2ereplay] import-database-sqlite non termina dopo la build: chiuso dopo 60 secondi\"; pkill -f '[e]sbuild'; pkill -f '[i]mport-sqlite.ts'; kill $P 2>/dev/null; sleep 3; kill -9 $P 2>/dev/null; break; fi; sleep 2; done; wait $P; test -f app/.graphweaver/admin-ui/index.html && test -f app/.graphweaver/backend/index.js; }",
+        "sed -i -E 's#globalTimeout: 0,#globalTimeout: 0, webServer: { command: \"node /app/dati/gw-avvio.cjs\", url: \"http://localhost:9001\", reuseExistingServer: false, timeout: 180000 },#' packages/end-to-end/playwright.config.ts && grep -q 'webServer: {' packages/end-to-end/playwright.config.ts"
+      ],
+      "budget": {
+        "installazioneMin": 15,
+        "buildMin": 15,
+        "baselineMin": 20,
+        "versioneMin": 20,
+        "appMin": 300
+      },
+      "note": "Server GraphQL con interfaccia di amministrazione e database SQLite (file Chinook nel repository). Monorepo pnpm in src/ (lockfile in src/pnpm-lock.yaml); i test Playwright sono in src/packages/end-to-end (19 test: 9 di interfaccia in components/ e issues/, 10 in auth/ che richiedono MySQL e un altro backend e partono gia falliti). Lo strumento la classifica 'escluso' (app_non_avviabile_da_qui: la config non ha un webServer): va lanciata con -Classi facile,da_provare,escluso. La ricetta, per ogni versione, in 6 comandi: ferma un server rimasto acceso; cancella l'app di test (packages/end-to-end/app); azzera il globalTimeout di 3 minuti della config di test (i 10 test auth lo consumerebbero da soli e i 9 test di interfaccia non partirebbero); compila (pnpm build); ricrea l'app e il database (pnpm import-database-sqlite, che copia il file originale del repository, packages/end-to-end/databases/database.sqlite, in app/databases); inserisce nella config di test un blocco webServer che lancia dati/gw-avvio.cjs (url sulla porta 9001, reuseExistingServer falso). Il server lo avvia quindi Playwright a ogni esecuzione dei test, cioe per la suite di ogni versione e per ognuno dei tentativi di ripetizione, e lo ferma alla fine. Prima di ogni avvio gw-avvio.cjs ferma un server rimasto acceso, ripristina il database dal file originale (e toglie gli eventuali file -wal, -shm e -journal) e avvia 'pnpm start'; il log del server va in log/server-<etichetta>.txt della campagna, accanto a suite-<etichetta>.txt (il reporter JSON di Playwright scarta l'output di un webServer). RESET DEL DATABASE. Tra una versione e l'altra: la ricetta cancella l'app e reimporta il database (comandi 2 e 5). Tra un tentativo di ripetizione e l'altro nella stessa versione: gw-avvio.cjs ripristina il database a ogni avvio. Dentro la stessa suite non c'e un reset tra un test e l'altro: i test si influenzano come prima. Perche il ripristino a ogni esecuzione: i test di interfaccia creano e modificano record e non si possono ripetere sullo stesso database. Visto sul PC (10 dicembre) nelle ripetizioni di ab07726f e della versione precedente 755a2498: lo strumento rifa la ricetta per ogni versione ripetuta, ma poi lancia i test 5 volte sullo stesso server e sugli stessi dati; al primo tentativo passano tutti e 9, dal secondo falliscono sempre gli stessi 3 (selectbox 'Check Select field shows correct number of selected items after adding additional item to selection', con strict mode violation; selectbox 'Check adding additional item to OneToMany field and saving functions as expected' e gh192 'ensure toast is displayed with the name of the item after creation', in timeout). Riprodotto in sandbox su ab07726f con tre esecuzioni consecutive sullo stesso server: 9 test passati, poi 7, poi 6; dopo aver ripristinato il file del database 9 passati (anche senza riavviare il server). La versione precedente della ricetta avviava il server a mano (setsid, nello stesso comando dell'attesa della porta 9001, con timeout di 25 minuti): una forzatura non prevista dallo strumento, che non ripristinava i dati tra un tentativo e l'altro. Con il webServer non resta nessun processo acceso dopo la suite e non serve piu lanciare Graphweaver da sola (resta un passo a parte di Campagna-Finale.ps1). Forzature dichiarate: modifica della config dei test (globalTimeout azzerato, webServer inserito) e ripristino del database a ogni esecuzione. Se una versione storica non ha packages/end-to-end o la riga del globalTimeout, il comando sed o grep fallisce e quella versione si ferma in preparazione con il motivo scritto. Test auth: giudizio 'fallito dall'inizio' atteso, non un difetto della ricetta. RICETTA ATTUALE (webServer), PROVATA in sandbox il 10 dicembre (Linux, Node 20.11.1, senza Docker, 2 CPU) con il motore vero (esegui --solo exogee-technology/graphweaver --classi facile,da_provare,escluso, poi ripeti --cosa iniziali --volte 2): baseline 9 passati e 10 falliti (233 secondi di suite), prima versione storica (9905b3b1) con gli stessi numeri (232 secondi); nelle ripetizioni (ricetta rifatta per la versione) tutti e 9 i test di interfaccia passano in entrambi i tentativi e i 10 auth falliscono in entrambi; il log del server di ogni tentativo e in log/server-<etichetta>-r<k>.txt (circa 45 KB a esecuzione) e riporta il ripristino del database (stessa impronta sha1 a ogni avvio); tre esecuzioni consecutive dei comandi 3 e 6 e di Playwright su ab07726f: 9 passati ogni volta, nessun processo rimasto. Una seconda versione storica di quella prova (96c49f92) e da scartare: un test automatico lanciato per errore in parallelo ha fermato il server a meta suite. NON ancora eseguita sul PC: i numeri del PC qui sotto sono della versione precedente della ricetta (server avviato a mano). VERSIONE PRECEDENTE della ricetta (server avviato dalla ricetta con setsid e attesa della porta 9001), PROVATA in sandbox su baseline e 8 versioni storiche (9 passati e 10 falliti in ogni versione, circa 6 minuti a versione), con il motore vero (baseline e 2 versioni storiche complete, stessi numeri, nessun arresto) e in una cartella Debian 12 vera (debootstrap bookworm; Node 20.11.1 e 18.20.4; librerie di Chromium del Dockerfile; /app in sola lettura; configurazione dell'immagine con liberaPorte attivo; Chromium 1091 scaricato da Playwright): baseline 9 passati e 10 falliti, 2 versioni storiche complete, nessuna transizione, nessun arresto, 21 minuti. ESEGUITA SUL PC con la versione precedente (10 dicembre, Windows 11, Docker Desktop 4.99 con 12 CPU e 7,7 GB al motore Docker, immagine e2ereplay:1.2.14, un worker, Chromium), prima la sola baseline e poi la campagna finale con 20 versioni storiche (Campagna-Finale.ps1 -Riprendi, -Ore 4). Baseline: 9 passati e 10 falliti (suite 232 secondi, circa 8 minuti con installazione e build). Storico: 17 versioni complete su 20, nessun arresto dello storico, 144 minuti in tutto (circa 8 minuti a versione). Tre versioni bloccate in preparazione, tutte al comando 5 (pnpm import-database-sqlite): una per timeout di 900 secondi (il comando ha stampato 'Build complete!' ma non e terminato; in sandbox il comando non si era mai bloccato) e due per ERR_PNPM_FETCH_404 su @types/aws-lambda 8.10.165. Il comando esegue 'pnpm i --ignore-workspace --no-lockfile' e risolve quindi le dipendenze del giorno: quella versione del pacchetto e stata pubblicata il 10 dicembre alle 12:07 UTC, mentre la campagna girava; molto probabilmente il suo file non era ancora scaricabile (404 transitorio: qualche ora dopo il file si scaricava senza problemi, verificato). Non dipende dal commit: rieseguendo le due versioni dovrebbero completarsi. In 15 delle 18 versioni complete (baseline compresa) 9 passati e 10 falliti; in df3022f4 e cde00b81 un solo test di interfaccia va in timeout di 20 secondi (selectbox: 'Should allow navigation around using a keyboard' e 'Check adding additional item to OneToMany field and saving functions as expected'); in ab07726f nessun test passa: tutti e 19 vanno in timeout in attesa del campo 'Username' del login (395 secondi), cioe l'interfaccia non rispondeva durante la suite di quella versione (causa non accertata: il log del server non era conservato). Finestre: 19, di cui 10 fallite dall'inizio (i test auth, tutti per timeout) e 9 passa-poi-fallisce (i 9 test di interfaccia di ab07726f, per timeout). Ripetizione (5 tentativi, con la ricetta rifatta per la versione): al primo tentativo tutti e 9 i test passano, cioe il fallimento della suite non si e ripetuto; dal secondo tentativo 3 test falliscono sempre, per i dati lasciati dal tentativo prima (vedi sopra). I verdetti dello strumento sono 6 non riprodotte e 3 instabili, ma l'instabilita e un effetto dei dati, non un'oscillazione dell'applicazione. Le 9 transizioni non sono regressioni dimostrate: e un solo fallimento della suite di ab07726f che non si e ripetuto. Correzione del 14 dicembre (comando 5): sul PC il comando puo non terminare dopo 'Build complete!' (10 dicembre: una versione su 24 esecuzioni, timeout di 900 secondi; 14 dicembre: la baseline di un nuovo lancio, fermata in preparazione senza nessun test). Il processo resta vivo dopo la fine della build; la causa non e accertata e in sandbox non si e mai riprodotto. Ora il comando controlla ogni 2 secondi: se app/.graphweaver/admin-ui/index.html esiste da piu di 60 secondi e il comando non e terminato, chiude pnpm e i processi esbuild e import-sqlite.ts e scrive nel log la riga '[e2ereplay] import-database-sqlite non termina dopo la build: chiuso dopo 60 secondi'; il comando riesce solo se esistono admin-ui/index.html e backend/index.js, altrimenti fallisce come prima (un blocco prima della build resta un timeout). Provato con un pnpm finto che si blocca dopo la build (chiuso in 65 secondi, esito positivo) e con il motore vero in sandbox su baseline e una versione storica (9 passati e 10 falliti in entrambe, comando 5 in 96 e 90 secondi, controllo non scattato perche il blocco vero non si e presentato); non provato sul PC. Da rieseguire sul PC con la ricetta attuale: .\\E2EReplay.ps1 campagna -Classi 'facile,da_provare,escluso' -NonAprire -Ore 4 -Solo 'exogee-technology/graphweaver' -Versioni 20 (circa 3 ore)."
+    },
+    "documenso/documenso": {
+      "config": "packages/app-tests/playwright.config.ts",
+      "prima": [
+        "pkill -f '[n]ext-server' || true; pkill -f '[n]ext start' || true",
+        "(command -v pg_ctlcluster >/dev/null 2>&1 || (apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends postgresql)); pg_isready -q || pg_ctlcluster $(ls /etc/postgresql | head -1) main start; for i in $(seq 1 30); do pg_isready -q && break; sleep 1; done; pg_isready",
+        "su postgres -c \"psql -qc \\\"CREATE ROLE documenso LOGIN SUPERUSER PASSWORD 'password'\\\"\" 2>/dev/null; su postgres -c \"dropdb --if-exists --force documenso\" && su postgres -c \"createdb -O documenso documenso\"",
+        "cp .env.example .env && sed -i 's/54320/5432/g' .env",
+        "npm run prisma:generate",
+        "npm run build:web",
+        "npm run prisma:migrate-deploy && npm run prisma:seed",
+        "sed -i -e '/^  \\/\\/ webServer: {$/,/^  \\/\\/ },$/ { s#^  // #  #; s#command: .npm run start.,#command: \"npm run start -w @documenso/web\", cwd: \"../..\", timeout: 180000,#; s#reuseExistingServer: !process.env.CI#reuseExistingServer: false# }' packages/app-tests/playwright.config.ts && grep -q '^  webServer: {' packages/app-tests/playwright.config.ts",
+        "p() { node -e \"require('net').connect(2500,'127.0.0.1').on('connect',()=>process.exit(0)).on('error',()=>process.exit(1))\"; }; p || (setsid nohup node /app/dati/smtp-sink.cjs >> ../documenso-posta.log 2>&1 < /dev/null &); for i in $(seq 1 10); do p && exit 0; sleep 1; done; echo posta_non_raggiungibile; exit 1"
+      ],
+      "budget": {
+        "installazioneMin": 15,
+        "buildMin": 20,
+        "baselineMin": 30,
+        "versioneMin": 30,
+        "appMin": 480
+      },
+      "note": "Applicazione Next.js per la firma di documenti, con database PostgreSQL e Prisma; monorepo npm con lockfile nella radice, test Playwright in packages/app-tests (53 test al commit del dataset secondo playwright --list; E2EGit ne conta 68 in 19 file). I test usano il database vero: creano utenti, documenti e team con il client Prisma e li cercano nell'interfaccia. Lo strumento la classifica 'escluso' (app_non_avviabile_da_qui: nella configurazione il webServer e commentato): va lanciata con -Classi facile,da_provare,escluso. La ricetta, per ogni versione, in 9 comandi: ferma il server della versione precedente; installa PostgreSQL con apt se manca (nell'immagine Debian 12 e la versione 15, quella del docker compose di Documenso) e lo avvia con pg_ctlcluster; ricrea ruolo e database 'documenso'; copia .env.example in .env portando la porta del database da 54320 a 5432; genera il client Prisma; compila l'app web (npm run build:web); applica le migrazioni e popola il database (prisma:migrate-deploy, prisma:seed); riattiva il blocco webServer commentato nella configurazione dei test (comando npm run start -w @documenso/web dalla radice del repository, url sulla porta 3000, reuseExistingServer falso): il server lo avvia Playwright durante la suite e lo ferma alla fine; poi avvia, se non e gia acceso, un finto server di posta (dati/smtp-sink.cjs, porta 2500) e controlla con una connessione alla porta che risponda (non con pgrep -f: la riga del comando contiene il percorso 'smtp-sink', quindi pgrep trova la shell del comando stessa e la posta non partiva). Il comando fallisce se il blocco non c'e (la storia si ferma li e il motivo resta scritto). Il finto server di posta serve: senza, l'app prova a spedire email (iscrizione, inviti a firmare, promemoria) e 14 test su 53 vanno in timeout; con, passano. Accetta qualunque messaggio e lo scarta: nessun test legge la posta (cercato nei file dei test), quindi non cambia che cosa i test verificano, ma le email non arrivano a nessuno. Il file e letto dal contenitore in /app/dati (la cartella dello strumento e montata li, in sola lettura). Forzature dichiarate: modifica del file di configurazione dei test (webServer riattivato; il comando e quello gia scritto, in commento, nel repository, con la radice come cartella di lavoro); PostgreSQL installato nel contenitore a ogni nuovo avvio; PostgreSQL e posta restano accesi fino alla fine del contenitore (il finto server di posta parte con setsid, perche lo strumento chiude il gruppo di processi a fine comando), quindi una sola applicazione per lancio (passo a parte di Campagna-Finale.ps1). Perche il server non lo avvia la ricetta: nell'immagine la configurazione ha liberaPorte attivo e il motore, prima della suite, termina i processi in ascolto sulla porta letta dalla configurazione dei test (qui 3000, dal baseURL); un server avviato dalla ricetta veniva ucciso e tutti i test fallivano con ERR_CONNECTION_REFUSED (visto il 10 dicembre in una cartella Debian 12 con la configurazione dell'immagine; le prime prove in sandbox usavano una configurazione senza liberaPorte e non lo avevano mostrato). PROVATA (prima versione della ricetta, con il server avviato dalla ricetta e una configurazione di prova senza liberaPorte) con il motore vero dello strumento (esegui --solo documenso/documenso --classi facile,da_provare,escluso), fuori dal contenitore, in sandbox Linux (Node 20.11.1, 2 CPU, PostgreSQL 16, Chromium preinstallato associato alla revisione richiesta da Playwright 1.40.0): baseline e 20 versioni storiche complete, nessun arresto, 79 minuti in tutto (circa 3 minuti di suite e 1 di build a versione). Baseline: 47 passati, 0 falliti, 6 saltati. In 9 versioni storiche (dal 25 al 27 marzo 2024, da 3eddfcc a 956562d) falliscono 2 test di pr-718-add-stepper-component.spec.ts con 'Recipient not found' (35 passati su 38); nelle altre 12 versioni, baseline compresa, nessuno. Analisi delle finestre di quella prova: 81 finestre su 53 test distinti, 72 sempre passanti, 2 fallite dall'inizio (quei due test), 7 non valutabili, nessuna transizione passa-poi-fallisce; le 21 versioni coprono circa 11 giorni (18-29 marzo 2024). I passi su Debian 12 (apt install postgresql, pg_ctlcluster 15, creazione ruolo e database, dropdb --force, accesso sulla porta 5432, ripetizione dei comandi) sono stati provati a parte in una cartella Debian 12 vera (debootstrap bookworm, PostgreSQL 15.18), non con Documenso. PROVA SUL PC (10 dicembre, Windows 11, Docker Desktop 4.99 con 12 CPU e 7,7 GB al motore Docker, immagine e2ereplay:1.2.14) con la ricetta che usava pgrep: baseline 32 passati, 14 falliti per timeout di 30 secondi (iscrizione, inviti a firmare, team, firma; nel log del server 'connect ECONNREFUSED 127.0.0.1:2500'), 6 saltati, 1 non eseguito; 15 minuti in tutto (suite 8,5 minuti), nessun arresto. Causa: il controllo con pgrep trovava la shell del comando e il finto server di posta non partiva; nella prova in Debian 12 qui sotto lo nascondeva un server di posta rimasto acceso da una prova precedente. Corretto il 10 dicembre (connessione alla porta 2500) e provato con la funzione esegui() del motore, due volte di seguito: parte, resta acceso a fine comando, la seconda volta non ne avvia un altro. Rieseguita sul PC lo stesso giorno (vedi sotto). PROVATA ANCHE in una cartella Debian 12 vera (debootstrap bookworm; Node 20.11.1 e 18.20.4; le librerie di Chromium del Dockerfile; /app montato in sola lettura; configurazione dell'immagine con liberaPorte attivo; PostgreSQL 15 installato dalla ricetta con apt; Chromium 1091 scaricato da Playwright) con il motore vero, versione attuale della ricetta: baseline 46 passati, 1 fallito, 6 saltati; 2 versioni storiche complete con gli stessi numeri; nessuna transizione, nessun arresto; 14 minuti. Il test fallito (pr-718-add-stepper-component, 'redirect url') apre https://documenso.com: serve internet; in sandbox il proxy con un certificato proprio lo fa fallire con ERR_CERT_AUTHORITY_INVALID. ESEGUITA SUL PC (10 dicembre, stesso ambiente, ricetta attuale con la connessione alla porta 2500): baseline con 47 passati, 0 falliti e 6 saltati (suite 220 secondi, circa 8 minuti con installazione e build); il test 'redirect url' passa perche l'ambiente ha internet. Poi la campagna finale con 20 versioni storiche (Campagna-Finale.ps1 -Riprendi, -Ore 8): 20 complete su 20, nessun arresto, 99 minuti in tutto (circa 5 minuti a versione). Nessun test fallisce in nessuna versione: i passati sono 47 nella baseline e nelle prime 2 versioni storiche, 37 nelle 9 successive, 34 nelle 3 seguenti e 33 nelle ultime 6 (il numero di test cala andando indietro nel tempo; i saltati passano da 6 a 1). I 2 test con 'Recipient not found' che in sandbox fallivano in 9 versioni sul PC non sono falliti (differenza non indagata: in sandbox PostgreSQL 16 fuori dal contenitore, sul PC PostgreSQL 15 nel contenitore). Finestre: 81 su 53 test distinti, 74 sempre passanti e 7 non valutabili (nessuna osservazione utile), nessuna fallita dall'inizio, nessuna transizione; le 21 versioni coprono circa 11 giorni. Il tempo di npm run build:web e il montaggio di /app/dati su Windows hanno quindi funzionato con 12 CPU e 7,7 GB. Se una versione storica non ha .env.example o lo script build:web, il comando fallisce e la storia si ferma li."
+    },
+    "baptistearno/typebot.io": {
+      "config": "apps/viewer/playwright.config.ts",
+      "prima": [
+        "pkill -f '[n]ext start' || true; pkill -f '[n]ext-server' || true",
+        "(command -v pg_ctlcluster >/dev/null 2>&1 || (apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends postgresql)); pg_isready -q || pg_ctlcluster $(ls /etc/postgresql | head -1) main start; for i in $(seq 1 30); do pg_isready -q && break; sleep 1; done; pg_isready",
+        "su postgres -c \"psql -qc \\\"ALTER USER postgres PASSWORD 'typebot'\\\"\" && su postgres -c \"dropdb --if-exists --force typebot\" && su postgres -c \"createdb typebot\"",
+        "f=.env.dev.example; [ -f $f ] || f=.env.example; cp $f .env && printf '\\nNEXT_PUBLIC_E2E_TEST=true\\n' >> .env",
+        "(cd packages/prisma && pnpm run db:generate && pnpm run db:migrate)",
+        "pnpm exec turbo run build --filter=viewer... --filter=builder... --concurrency=1",
+        "node /app/dati/tb-config.cjs apps/viewer/playwright.config.ts"
+      ],
+      "env": {
+        "NODE_OPTIONS": "--max-old-space-size=4096",
+        "NEXT_TELEMETRY_DISABLED": "1",
+        "TURBO_TELEMETRY_DISABLED": "1"
+      },
+      "budget": {
+        "installazioneMin": 15,
+        "buildMin": 25,
+        "baselineMin": 20,
+        "versioneMin": 20,
+        "appMin": 480
+      },
+      "note": "Applicazione per costruire chatbot (Next.js, monorepo pnpm 8 con turbo, Prisma e database PostgreSQL), con due applicazioni web nello stesso repository: apps/builder (porta 3000) e apps/viewer (porta 3001), ciascuna con il proprio playwright.config.ts. Senza ricetta lo strumento la classifica 'escluso' (due configurazioni alla stessa profondita, config_ambigua); la ricetta sceglie quella del viewer: 15 test in 9 file piu il progetto 'setup db' (16 elementi; E2EGit ne conta 89 per tutto il repository). La suite del builder non e stata usata: 43 file di test che chiedono servizi esterni (S3, Stripe, Google). Va lanciata con -Classi facile,da_provare,escluso. I test del viewer aprono anche pagine del builder (risultati, log, /api/mock/webhook-*), quindi servono entrambi i server. La ricetta, per ogni versione, in 7 comandi: (1) ferma i server next rimasti dalla versione precedente; (2) installa PostgreSQL con apt se manca e lo avvia con pg_ctlcluster (nell'immagine Debian 12 e la versione 15); (3) imposta la password del ruolo postgres e ricrea il database 'typebot'; (4) copia .env.dev.example (o .env.example) in .env e vi aggiunge NEXT_PUBLIC_E2E_TEST=true; (5) genera il client Prisma e applica le migrazioni (packages/prisma: db:generate, db:migrate); (6) compila viewer e builder con turbo (--concurrency=1, per stare nella memoria dell'immagine); (7) esegue dati/tb-config.cjs, che riscrive il blocco webServer del file di configurazione dei test. Forzature dichiarate: (a) NEXT_PUBLIC_E2E_TEST=true e una variabile prevista dal repository per i test (le applicazioni usano un utente finto invece del login); e letta in fase di compilazione, quindi sta in .env prima della build; senza, in sandbox passavano 9 test su 16, con 14 su 16; (b) il webServer del repository e attivo solo con CI, avvia il solo viewer con 'next start' senza porta (quindi sulla 3000) e non il builder; tb-config.cjs lo sostituisce con due server (builder con next start -p 3000 nella cartella ../builder, viewer con next start -p 3001, reuseExistingServer falso), ciascuno con le variabili di .env caricate tramite dotenv, e aggiunge in testa al file una riga di commento (e2ereplay: tb-config) con il caricamento di .env per i test; il file e idempotente (si riconosce dalla riga di commento) e fallisce se non trova defineConfig({; (c) PostgreSQL installato nel contenitore a ogni nuovo avvio e lasciato acceso fino alla fine del contenitore, quindi una sola applicazione con database per lancio (come per Documenso). Reset del database: il database viene eliminato e ricreato a ogni versione (comando 3) e, a ogni esecuzione della suite, il progetto 'setup db' (global.setup.ts: teardownDatabase e setupDatabase) lo azzera e lo ripopola; vale anche per le ripetizioni dei fallimenti, che rieseguono la ricetta. Perche il server non lo avvia la ricetta: liberaPorte termina i processi in ascolto sulla porta del test prima della suite (stessa causa vista per Documenso), quindi i server li avvia Playwright dal webServer. I 2 test che falliscono in tutte le versioni provate: fileUpload.spec.ts (cerca '3 files uploaded', serve un servizio S3 su 127.0.0.1:9000, che nell'immagine non c'e) e sendEmail.spec.ts (cerca 'Email successfully sent', usa un account SMTP remoto di Ethereal; con internet potrebbe passare, non verificato). Il test della chat di anteprima chiama api.chucknorris.io. PROVATA in sandbox Linux con il motore vero dello strumento (esegui --solo baptistearno/typebot.io --classi facile,da_provare,escluso; versione 1.2.14, un worker, zero retry, CI attivo), fuori dal contenitore: Node 20.11.1, 2 CPU, PostgreSQL 16, Chromium preinstallato associato alla revisione di Playwright 1.36.0 del repository (nel sandbox si usa un Chromium preinstallato, non quello che il motore scarica nell'immagine). Baseline a0ba8c5c (29 marzo 2024): 14 passati e 2 falliti. Storia: 20 versioni complete dal 29 al 20 marzo 2024, tutte con gli stessi esiti (14 passati e gli stessi 2 falliti), nessuna transizione passa-poi-fallisce; una versione bloccata (7c23b958, 20 marzo: la build del builder fallisce per un errore di lint nel codice di quella versione, 'hasProPerks is defined but never used'; il motore registra il motivo e prosegue con la precedente). Da 4 a 6 minuti a versione (circa 50 secondi di suite, il resto build); la storia e stata eseguita in quattro blocchi consecutivi (il sandbox si riavviava), ognuno ripartendo dall'ultima versione completa, non in una sola campagna. Ripetizione dei fallimenti provata (ripeti --cosa iniziali --volte 2): i 2 test falliscono 2 volte su 2 nella versione piu vecchia, verdetto fallimento_riprodotto. NON PROVATA SUL PC. Non verificato: PostgreSQL 15 al posto della 16; il browser che il motore installa nell'immagine per Playwright 1.36.0; la memoria di Docker (7,7 GB) durante le due build di Next.js; il test sendEmail con internet. Se una versione storica non ha .env.dev.example (o .env.example) o gli script db:generate, db:migrate e build, il comando fallisce e la storia si ferma li con il motivo scritto. Se la campagna si interrompe, ripartirla da capo: il motore riprende solo applicazioni intere. Comando sul PC (circa 2 ore): .\\E2EReplay.ps1 campagna -Classi 'facile,da_provare,escluso' -NonAprire -Ore 8 -Solo 'baptistearno/typebot.io' -Versioni 20, poi .\\E2EReplay.ps1 finestre -Campagna tutte."
+    },
+    "pulsejet/memories": {
+      "prima": [
+        "pkill -f '[p]hp -S localhost:8080' || true",
+        "command -v php >/dev/null 2>&1 || (apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends php-cli php-sqlite3 php-gd php-curl php-xml php-mbstring php-zip php-intl php-gmp php-bcmath)",
+        "npm ci --no-audit --no-fund > /dev/null && make patch-external build-js-production",
+        "sh scripts/get-bin-ext.sh || test -x bin-ext/exiftool-amd64-glibc",
+        "node /app/dati/nc-prepara.cjs",
+        "node /app/dati/nc-config.cjs playwright.config.ts"
+      ],
+      "budget": {
+        "installazioneMin": 10,
+        "buildMin": 25,
+        "baselineMin": 20,
+        "versioneMin": 20,
+        "appMin": 480
+      },
+      "note": "Provata in sandbox (Linux, Node 20.11.1, 2 CPU, PHP 8.3), non sul PC. App di Nextcloud (pulsejet/memories) con database SQLite: i 5 test (e2e/folders.spec.ts e e2e/timeline.spec.ts) usano un Nextcloud vero su http://localhost:8080 (utente admin). La ricetta ripete i passi di scripts/ci-test.sh del progetto (job sqlite della CI): installa PHP se manca, ripete npm ci (cosi le patch di node_modules si applicano su un'installazione nuova: patch-external fallisce se sono gia applicate) e compila js/ (make patch-external build-js-production), scarica gli exiftool (scripts/get-bin-ext.sh); dati/nc-prepara.cjs scarica la release di Nextcloud 28.0.3 (stable28, come la CI; una volta sola, nella cartella nextcloud accanto al repository), la installa con SQLite (admin e password), disattiva le app come la CI e quelle in piu della release, collega il repository come app memories, copia le foto di prova di memories-assets (da raw.githubusercontent.com) e le indicizza (files:scan, memories:index) e salva i dati in nextcloud/pristine. dati/nc-config.cjs inserisce nella configurazione dei test un webServer che lancia dati/nc-avvio.cjs: a ogni esecuzione dei test (suite di ogni versione e ripetizioni) ripristina i dati e avvia php -S localhost:8080 con 8 processi; serve perche il test 'Select two images and delete' cancella immagini. Forzature dichiarate: release zip al posto del checkout git del server; app in piu della release disattivate (senza, la finestra di benvenuto copre la pagina e 3 test su 5 falliscono); scripts/get-bin-ext.sh puo fermarsi alla compilazione di exiftool da sorgente (nella sandbox l'indirizzo e bloccato): la ricetta accetta il binario gia scaricato; go-vod non serve ai test; webServer inserito nella configurazione dei test. Classe escluso (la configurazione non ha webServer): si lancia con -Classi 'facile,da_provare,escluso'. Con il motore vero: baseline 5 passati; 20 versioni storiche complete su 20 (11-15 marzo 2024), circa 2,5 minuti a versione; un solo fallimento, in c463ecfa (Select two images and delete: dopo la cancellazione resta una immagine; il test aspetta 2 secondi fissi), non riprodotto in 5 ripetizioni sulla stessa versione ne in 5 sulla precedente (verdetto non_riprodotta). Non verificato: PC (PHP 8.2 di Debian 12 installato dalla ricetta, memoria del contenitore, scaricamento di Nextcloud e delle foto); le versioni piu vecchie del dataset, che nella CI usavano Nextcloud stable27 e l'app viewer."
+    }
+  }
+}

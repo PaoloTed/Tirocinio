@@ -1,0 +1,61 @@
+{
+  "schema": "e2ereplay/casi-noti",
+  "_leggimi": "Casi con regressione verificata a mano, usati come controllo positivo del flusso automatico (vedi src/casi.cjs). Non fanno parte del campione di applicazioni.",
+  "casi": [
+    {
+      "id": "mathlive-cache-json",
+      "progetto": "arnog/mathlive",
+      "fonte": "Prove manuali del 28-30 ottobre 2026 (Playwright 1.41.1/1.41.2, tre browser, 102 esecuzioni per versione)",
+      "note": "Una cache in Atom.toJson() non viene invalidata quando il contenuto cambia; il fix aggiunge this._json = undefined nel setter isDirty. Contesto, manifest, lockfile e file di test invariati nelle prove manuali. Titoli verificati su GitHub al commit di introduzione: 'test inline shortcuts' (physical-keyboard.spec.ts), 'editing and re-adding right delimiter' (smart-fence.spec.ts), 'inline shortcut after long expression (#1978)' (physical-keyboard.spec.ts).",
+      "versioni": [
+        {
+          "ruolo": "fix",
+          "sha": "3635aa8cdca402aa50a312cfd92c0e560cc03c20"
+        },
+        {
+          "ruolo": "prima_fix",
+          "sha": "2c99d3f557e407ec90c7da93b8ef593388108608"
+        },
+        {
+          "ruolo": "introduzione",
+          "sha": "cfc46b7edc04240efaae95d1f9513a573b53dd64"
+        },
+        {
+          "ruolo": "prima",
+          "sha": "3e73386daf5410044c7806cb8163e089be830be5"
+        }
+      ],
+      "attesi": [
+        {
+          "test": "test inline shortcuts",
+          "esiti": {
+            "prima": "passato",
+            "introduzione": "fallito",
+            "prima_fix": "fallito",
+            "fix": "passato"
+          },
+          "note": "passa prima, fallisce dopo, torna a passare con la correzione (osservato con Chromium, Firefox e WebKit)"
+        },
+        {
+          "test": "editing and re-adding right delimiter",
+          "esiti": {
+            "prima": "passato",
+            "introduzione": "fallito",
+            "prima_fix": "fallito",
+            "fix": "passato"
+          },
+          "note": "smart-fence.spec.ts"
+        },
+        {
+          "test": "inline shortcut after long expression",
+          "esiti": {
+            "introduzione": "fallito",
+            "prima_fix": "fallito",
+            "fix": "fallito"
+          },
+          "note": "residuo non attribuito alla stessa causa: fallisce anche dopo il fix, con un valore diverso"
+        }
+      ]
+    }
+  ]
+}

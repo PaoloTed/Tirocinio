@@ -1,0 +1,47 @@
+{
+  "image": "e2e-opensumi",
+  "commit_sha": "6e1d394b9fc6e035399cd5c34d901df268adfaed",
+  "timestamp": "2026-12-15T19:28:32",
+  "reps": 3,
+  "results": [
+    {
+      "test_key": "[] ../../src/tests/editor/undoRedo.test.ts :: editor/undoRedo.test.js > OpenSumi Editor Undo Redo > simple editor undo/redo should work",
+      "file": "../../src/tests/editor/undoRedo.test.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261211_194202_REVERSE",
+      "prefix": [
+        "../../src/tests/settings.test.ts",
+        "../../src/tests/search-view.test.ts",
+        "../../src/tests/scm.test.ts",
+        "../../src/tests/output.test.ts",
+        "../../src/tests/language.test.ts",
+        "../../src/tests/keymaps.test.ts",
+        "../../src/tests/file-search.test.ts",
+        "../../src/tests/extension.test.ts",
+        "../../src/tests/explorer-view.test.ts",
+        "../../src/tests/editor.test.ts"
+      ],
+      "status": "CONFIRMED_VICTIM",
+      "effective_class": "OD_VICTIM",
+      "minimal_partners": [
+        "../../src/tests/keymaps.test.ts"
+      ],
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "minimal_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "ddmin_evals": 13
+    }
+  ]
+}

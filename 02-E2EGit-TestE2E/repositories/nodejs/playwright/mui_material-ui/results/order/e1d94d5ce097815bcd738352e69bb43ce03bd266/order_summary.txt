@@ -7,7 +7,9 @@ Run: 10 | Test unici: 23 | OD Rate: 13.04%
   - OD_VICTIM    : 2
   - OD_BRITTLE   : 1
   - OD_CANDIDATE : 0
+  - SKIPPED      : 0
   - OTHER        : 0
+  * Diagnostica  : filtrati_rank1=0 | od_solo_timeout=3 | universal_od=0
 
 [OD_VICTIM] (2):
   * [] joy-docs.spec.ts :: joy-docs.spec.ts > Joy docs > should be able to see demos | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']

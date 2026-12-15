@@ -1,25 +1,26 @@
 === Analisi Ordine: f42ef9daf27d95dba542b54b3bcc93843d3acbc8 ===
-Run: 13 | Test unici: 435 | OD Rate: 1.38%
+Run: 13 | Test unici: 435 | OD Rate: 1.15%
 
   - CLEAN        : 198
   - ALWAYS_FAIL  : 214
-  - NOD_FLAKY    : 14
-  - OD_VICTIM    : 4
+  - NOD_FLAKY    : 15
+  - OD_VICTIM    : 3
   - OD_BRITTLE   : 2
   - OD_CANDIDATE : 0
-  - OTHER        : 3
+  - SKIPPED      : 3
+  - OTHER        : 0
+  * Diagnostica  : filtrati_rank1=1 | od_solo_timeout=4 | universal_od=0
 
-[OD_VICTIM] (4):
+[OD_VICTIM] (3):
   * [jupyterlab] test/jupyterlab/metadataform.test.ts :: test/jupyterlab/metadataform.test.ts > Default metadata without "showModified" flag > should not display the modified field | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
   * [jupyterlab] test/jupyterlab/notebook-replace.test.ts :: test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a markdown cell and a code cell with a string containing the query string twice | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
   * [jupyterlab] test/jupyterlab/notebook-toolbar.test.ts :: test/jupyterlab/notebook-toolbar.test.ts > Reactive toolbar > Items in popup toolbar should have the same order | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
-  * [jupyterlab] test/jupyterlab/workspace.test.ts :: test/jupyterlab/workspace.test.ts > Workspace > should open a file from `tree` url if workspace is not empty | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
 
 [OD_BRITTLE] (2):
   * [jupyterlab] test/jupyterlab/cells.test.ts :: test/jupyterlab/cells.test.ts > Run Cells With Keyboard > Run code cell with Ctrl + Enter | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['FAIL']
   * [jupyterlab] test/jupyterlab/inline-completer.test.ts :: test/jupyterlab/inline-completer.test.ts > Inline Completer > Widget "always", shortcuts off > Focusing on widget does not hide it | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['FAIL']
 
-[NOD_FLAKY] (14):
+[NOD_FLAKY] (15):
   * [jupyterlab] test/jupyterlab/file-edit.test.ts :: test/jupyterlab/file-edit.test.ts > File Edit Operations > Should toggle a block comment on Alt + A | normal=['PASS', 'PASS', 'FAIL'] | iso=[]
   * [jupyterlab] test/jupyterlab/inline-completer.test.ts :: test/jupyterlab/inline-completer.test.ts > Inline Completer > Accept on Tab > Accepts suggestion on Tab | normal=['PASS', 'FAIL', 'PASS'] | iso=['FAIL']
   * [jupyterlab] test/jupyterlab/inline-completer.test.ts :: test/jupyterlab/inline-completer.test.ts > Inline Completer > Ghost text > Empty space is retained to avoid jitter | normal=['PASS', 'PASS', 'FAIL'] | iso=['FAIL']
@@ -34,6 +35,7 @@ Run: 13 | Test unici: 435 | OD Rate: 1.38%
   * [jupyterlab] test/jupyterlab/windowed-notebook.test.ts :: test/jupyterlab/windowed-notebook.test.ts > should detach a markdown code cell when scrolling out of the viewport | normal=['PASS', 'PASS', 'FAIL'] | iso=[]
   * [jupyterlab] test/jupyterlab/windowed-notebook.test.ts :: test/jupyterlab/windowed-notebook.test.ts > should rendered injected HTML scripts of out-of-viewport cells | normal=['PASS', 'PASS', 'FAIL'] | iso=[]
   * [jupyterlab] test/jupyterlab/windowed-notebook.test.ts :: test/jupyterlab/windowed-notebook.test.ts > should rendered injected JavaScript snippets of out-of-viewport cells | normal=['PASS', 'FAIL', 'PASS'] | iso=[]
+  * [jupyterlab] test/jupyterlab/workspace.test.ts :: test/jupyterlab/workspace.test.ts > Workspace > should open a file from `tree` url if workspace is not empty | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
 
 File candidati OD:
   - test/jupyterlab/cells.test.ts
@@ -41,4 +43,3 @@ File candidati OD:
   - test/jupyterlab/metadataform.test.ts
   - test/jupyterlab/notebook-replace.test.ts
   - test/jupyterlab/notebook-toolbar.test.ts
-  - test/jupyterlab/workspace.test.ts

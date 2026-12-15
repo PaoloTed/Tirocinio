@@ -1,0 +1,296 @@
+{
+  "image": "e2e-gladys",
+  "commit_sha": "0ebc8c2a54f816d5a6afc4904ceec5a0e9e03cb1",
+  "timestamp": "2026-12-15T18:40:24",
+  "reps": 3,
+  "results": [
+    {
+      "test_key": "[chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Create new account - check page",
+      "file": "cypress/e2e/routes/0-signup/SignUp.cy.js",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261211_163040_RANDOM_1_s101",
+      "prefix": [
+        "cypress/e2e/routes/integration/bluetooth/discover/create/BluetoothCreateDevice.cy.js",
+        "cypress/e2e/routes/integration/broadlink/devices/BroadlinkEditDevice.cy.js",
+        "cypress/e2e/routes/integration/bluetooth/scanner/BluetoothScanner.cy.js"
+      ],
+      "status": "CONFIRMED_VICTIM",
+      "effective_class": "OD_VICTIM",
+      "minimal_partners": [
+        "cypress/e2e/routes/integration/bluetooth/discover/create/BluetoothCreateDevice.cy.js"
+      ],
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "minimal_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "ddmin_evals": 10
+    },
+    {
+      "test_key": "[chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Create new account - done",
+      "file": "cypress/e2e/routes/0-signup/SignUp.cy.js",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261211_163040_RANDOM_1_s101",
+      "prefix": [
+        "cypress/e2e/routes/integration/bluetooth/discover/create/BluetoothCreateDevice.cy.js",
+        "cypress/e2e/routes/integration/broadlink/devices/BroadlinkEditDevice.cy.js",
+        "cypress/e2e/routes/integration/bluetooth/scanner/BluetoothScanner.cy.js"
+      ],
+      "status": "CONFIRMED_VICTIM",
+      "effective_class": "OD_VICTIM",
+      "minimal_partners": [
+        "cypress/e2e/routes/integration/bluetooth/discover/create/BluetoothCreateDevice.cy.js"
+      ],
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "minimal_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "ddmin_evals": 0
+    },
+    {
+      "test_key": "[chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Create new account - empty form",
+      "file": "cypress/e2e/routes/0-signup/SignUp.cy.js",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261211_163040_RANDOM_1_s101",
+      "prefix": [
+        "cypress/e2e/routes/integration/bluetooth/discover/create/BluetoothCreateDevice.cy.js",
+        "cypress/e2e/routes/integration/broadlink/devices/BroadlinkEditDevice.cy.js",
+        "cypress/e2e/routes/integration/bluetooth/scanner/BluetoothScanner.cy.js"
+      ],
+      "status": "CONFIRMED_VICTIM",
+      "effective_class": "OD_VICTIM",
+      "minimal_partners": [
+        "cypress/e2e/routes/integration/bluetooth/discover/create/BluetoothCreateDevice.cy.js"
+      ],
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "minimal_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "ddmin_evals": 0
+    },
+    {
+      "test_key": "[chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Create new account - not same password",
+      "file": "cypress/e2e/routes/0-signup/SignUp.cy.js",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261211_163040_RANDOM_1_s101",
+      "prefix": [
+        "cypress/e2e/routes/integration/bluetooth/discover/create/BluetoothCreateDevice.cy.js",
+        "cypress/e2e/routes/integration/broadlink/devices/BroadlinkEditDevice.cy.js",
+        "cypress/e2e/routes/integration/bluetooth/scanner/BluetoothScanner.cy.js"
+      ],
+      "status": "CONFIRMED_VICTIM",
+      "effective_class": "OD_VICTIM",
+      "minimal_partners": [
+        "cypress/e2e/routes/integration/bluetooth/discover/create/BluetoothCreateDevice.cy.js"
+      ],
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "minimal_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "ddmin_evals": 0
+    },
+    {
+      "test_key": "[chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Create new account - too short password",
+      "file": "cypress/e2e/routes/0-signup/SignUp.cy.js",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261211_163040_RANDOM_1_s101",
+      "prefix": [
+        "cypress/e2e/routes/integration/bluetooth/discover/create/BluetoothCreateDevice.cy.js",
+        "cypress/e2e/routes/integration/broadlink/devices/BroadlinkEditDevice.cy.js",
+        "cypress/e2e/routes/integration/bluetooth/scanner/BluetoothScanner.cy.js"
+      ],
+      "status": "CONFIRMED_VICTIM",
+      "effective_class": "OD_VICTIM",
+      "minimal_partners": [
+        "cypress/e2e/routes/integration/bluetooth/discover/create/BluetoothCreateDevice.cy.js"
+      ],
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "minimal_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "ddmin_evals": 0
+    },
+    {
+      "test_key": "[chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Setup house - done",
+      "file": "cypress/e2e/routes/0-signup/SignUp.cy.js",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261211_163040_RANDOM_1_s101",
+      "prefix": [
+        "cypress/e2e/routes/integration/bluetooth/discover/create/BluetoothCreateDevice.cy.js",
+        "cypress/e2e/routes/integration/broadlink/devices/BroadlinkEditDevice.cy.js",
+        "cypress/e2e/routes/integration/bluetooth/scanner/BluetoothScanner.cy.js"
+      ],
+      "status": "CONFIRMED_VICTIM",
+      "effective_class": "OD_VICTIM",
+      "minimal_partners": [
+        "cypress/e2e/routes/integration/bluetooth/discover/create/BluetoothCreateDevice.cy.js"
+      ],
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "minimal_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "ddmin_evals": 0
+    },
+    {
+      "test_key": "[chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Setup preferences - done",
+      "file": "cypress/e2e/routes/0-signup/SignUp.cy.js",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261211_163040_RANDOM_1_s101",
+      "prefix": [
+        "cypress/e2e/routes/integration/bluetooth/discover/create/BluetoothCreateDevice.cy.js",
+        "cypress/e2e/routes/integration/broadlink/devices/BroadlinkEditDevice.cy.js",
+        "cypress/e2e/routes/integration/bluetooth/scanner/BluetoothScanner.cy.js"
+      ],
+      "status": "CONFIRMED_VICTIM",
+      "effective_class": "OD_VICTIM",
+      "minimal_partners": [
+        "cypress/e2e/routes/integration/bluetooth/discover/create/BluetoothCreateDevice.cy.js"
+      ],
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "minimal_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "ddmin_evals": 0
+    },
+    {
+      "test_key": "[chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Setup success - done",
+      "file": "cypress/e2e/routes/0-signup/SignUp.cy.js",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261211_163040_RANDOM_1_s101",
+      "prefix": [
+        "cypress/e2e/routes/integration/bluetooth/discover/create/BluetoothCreateDevice.cy.js",
+        "cypress/e2e/routes/integration/broadlink/devices/BroadlinkEditDevice.cy.js",
+        "cypress/e2e/routes/integration/bluetooth/scanner/BluetoothScanner.cy.js"
+      ],
+      "status": "CONFIRMED_VICTIM",
+      "effective_class": "OD_VICTIM",
+      "minimal_partners": [
+        "cypress/e2e/routes/integration/bluetooth/discover/create/BluetoothCreateDevice.cy.js"
+      ],
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "minimal_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "ddmin_evals": 0
+    },
+    {
+      "test_key": "[chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Sign-Up - Check   page",
+      "file": "cypress/e2e/routes/0-signup/SignUp.cy.js",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261211_163040_RANDOM_1_s101",
+      "prefix": [
+        "cypress/e2e/routes/integration/bluetooth/discover/create/BluetoothCreateDevice.cy.js",
+        "cypress/e2e/routes/integration/broadlink/devices/BroadlinkEditDevice.cy.js",
+        "cypress/e2e/routes/integration/bluetooth/scanner/BluetoothScanner.cy.js"
+      ],
+      "status": "CONFIRMED_VICTIM",
+      "effective_class": "OD_VICTIM",
+      "minimal_partners": [
+        "cypress/e2e/routes/integration/bluetooth/discover/create/BluetoothCreateDevice.cy.js"
+      ],
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "minimal_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "ddmin_evals": 0
+    }
+  ]
+}

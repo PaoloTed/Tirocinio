@@ -7,7 +7,7 @@ test,file,class,20261215_003330_NORMAL_2,20261215_003330_NORMAL_1,20261215_00333
 [chrome] cypress/e2e/ui/issues/issue-407.cy.js :: Fix issue 407 can enter edit on text child,cypress/e2e/ui/issues/issue-407.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [chrome] cypress/e2e/ui/issues/issue-408.cy.js :: Fix issue 408 should not throw when showing/saving svg content,cypress/e2e/ui/issues/issue-408.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [chrome] cypress/e2e/ui/issues/issue-423.cy.js :: Fix issue 423 should not throw when undoing the move,cypress/e2e/ui/issues/issue-423.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
-[chrome] cypress/e2e/ui/issues/issue-660.cy.js :: Fix issue 660 can resize text,cypress/e2e/ui/issues/issue-660.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] cypress/e2e/ui/issues/issue-660.cy.js :: Fix issue 660 can resize text,cypress/e2e/ui/issues/issue-660.cy.js,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
 [chrome] cypress/e2e/ui/issues/issue-699.cy.js :: Fix issue 699 should not throw error when undoing and redoing convert to path for a rectangle,cypress/e2e/ui/issues/issue-699.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [chrome] cypress/e2e/ui/issues/issue-726.cy.js :: Fix issue 726 Send forward and send backward should move one layer at a time,cypress/e2e/ui/issues/issue-726.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [chrome] cypress/e2e/ui/issues/issue-752.cy.js :: Fix issue 752 Moving an unsnapped shape will not cause selector box misalignment,cypress/e2e/ui/issues/issue-752.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

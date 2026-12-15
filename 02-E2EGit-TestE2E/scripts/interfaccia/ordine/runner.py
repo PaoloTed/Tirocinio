@@ -317,7 +317,8 @@ def run_ordered_suite(cfg, test_dir, results_root, commit_sha, file_list, strate
     run_id = f"{datetime.now().strftime('%Y%m%d_%H%M%S')}_{tag}"
     reset_cmd = (cfg.get("reset_cmd") or "").strip()
     file_timeout = int(cfg.get("file_timeout_s") or 900)
-    test_timeout_ms = int(cfg.get("test_timeout_ms") or 20000)
+    raw_test_timeout = cfg.get("test_timeout_ms")
+    test_timeout_ms = int(raw_test_timeout) if raw_test_timeout else None
     server_timeout = int(cfg.get("server_timeout_s") or 45)
     extra_args = _extra_pw_args(cfg)
     app_cwd = cfg.get("app_cwd") or test_dir
@@ -338,14 +339,20 @@ def run_ordered_suite(cfg, test_dir, results_root, commit_sha, file_list, strate
                 tmp = Path(tf.name)
             try:
                 if cypress_mode:
+                    cy_cfg = "retries=0,video=false"
+                    if test_timeout_ms:
+                        cy_cfg += f",defaultCommandTimeout={test_timeout_ms}"
                     cmd = _pw_cmd(
                         cfg["test_cmd"],
-                        [*extra_args, "--spec", shlex.quote(fname), "--config", f"retries=0,video=false,defaultCommandTimeout={test_timeout_ms}", "--reporter", shlex.quote(cypress_reporter)],
+                        [*extra_args, "--spec", shlex.quote(fname), "--config", cy_cfg, "--reporter", shlex.quote(cypress_reporter)],
                     )
                     run_env = _pw_env({"CYPRESS_JSON_OUTPUT_NAME": str(tmp)}, server.enabled)
                 else:
                     pattern = f"(?:^|/){re.escape(fname.replace(chr(92), '/').lstrip('./'))}$"
-                    cmd = _pw_cmd(_strip_pw_filters(cfg["test_cmd"]), [*extra_args, shlex.quote(pattern), "--workers=1", "--retries=0", f"--timeout={test_timeout_ms}", "--reporter=json"])
+                    pw_flags = [*extra_args, shlex.quote(pattern), "--workers=1", "--retries=0", "--reporter=json"]
+                    if test_timeout_ms:
+                        pw_flags.append(f"--timeout={test_timeout_ms}")
+                    cmd = _pw_cmd(_strip_pw_filters(cfg["test_cmd"]), pw_flags)
                     run_env = _pw_env({"PLAYWRIGHT_JSON_OUTPUT_NAME": str(tmp)}, server.enabled)
                 res = subprocess.run(
                     cmd, shell=True, cwd=test_dir,
@@ -424,6 +431,14 @@ if __name__ == "__main__":
 
     if strat == "ISOLATED":
         files, seed = [arg3], ""
+    elif strat == "CUSTOM":
+        p_arg = Path(arg3)
+        if arg3 and p_arg.is_file():
+            raw = p_arg.read_text(encoding="utf-8").strip()
+            files = json.loads(raw) if raw.startswith("[") else [l.strip() for l in raw.splitlines() if l.strip()]
+        else:
+            files = [x.strip() for x in arg3.split(",") if x.strip()]
+        seed = ""
     else:
         seed = int(arg3) if strat == "RANDOM" and arg3 else ""
         files = build_order(discover_files(cfg, test_dir), strat, seed=seed if seed != "" else None)

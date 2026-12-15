@@ -7,7 +7,8 @@ Run: 12 | Test unici: 574 | OD Rate: 0.00%
   - OD_VICTIM    : 0
   - OD_BRITTLE   : 0
   - OD_CANDIDATE : 0
-  - OTHER        : 19
+  - SKIPPED      : 19
+  - OTHER        : 0
 
 [NOD_FLAKY] (2):
   * [chromium] cards/code-block-card.test.js :: cards/code-block-card.test.js > Code Block card > can cut text | normal=['FAIL', 'PASS', 'PASS', 'PASS', 'PASS'] | iso=[]

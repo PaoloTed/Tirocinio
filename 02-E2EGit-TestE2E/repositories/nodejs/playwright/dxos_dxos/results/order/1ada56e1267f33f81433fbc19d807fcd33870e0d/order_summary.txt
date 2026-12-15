@@ -7,4 +7,5 @@ Run: 9 | Test unici: 26 | OD Rate: 0.00%
   - OD_VICTIM    : 0
   - OD_BRITTLE   : 0
   - OD_CANDIDATE : 0
-  - OTHER        : 1
+  - SKIPPED      : 1
+  - OTHER        : 0

@@ -9,7 +9,7 @@ test,file,class,20261215_010548_NORMAL_3,20261215_010548_NORMAL_2,20261215_01054
 [chromium] selection/stale-state/index.spec.ts :: selection/stale-state/index.spec.ts > selection stale state #9087,selection/stale-state/index.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,
 [chromium] template-with-node/index.spec.ts :: template-with-node/index.spec.ts > TEST NAME,template-with-node/index.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,
 [chromium] template/index.spec.ts :: template/index.spec.ts > TEST NAME,template/index.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,
-[chromium] text/adding-text/index.spec.ts :: text/adding-text/index.spec.ts > adding new lines and copy paste - splitByGrapheme: false,text/adding-text/index.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
+[chromium] text/adding-text/index.spec.ts :: text/adding-text/index.spec.ts > adding new lines and copy paste - splitByGrapheme: false,text/adding-text/index.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,
 [chromium] text/adding-text/index.spec.ts :: text/adding-text/index.spec.ts > adding new lines and copy paste - splitByGrapheme: true,text/adding-text/index.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,
 [chromium] text/drag&drop/index.spec.ts :: text/drag&drop/index.spec.ts > Disabling Drag & Drop by disabling draggableTextDelegate#isActive,text/drag&drop/index.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,
 [chromium] text/drag&drop/index.spec.ts :: text/drag&drop/index.spec.ts > Disabling Drag & Drop by disabling draggableTextDelegate#start,text/drag&drop/index.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,

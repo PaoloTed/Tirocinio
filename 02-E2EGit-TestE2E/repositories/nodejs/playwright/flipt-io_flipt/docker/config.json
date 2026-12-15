@@ -1,0 +1,15 @@
+{
+  "repo_name": "flipt-io_flipt",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-flipt",
+  "container": "e2e-flipt",
+  "install_cmd": "cd /app/ui && npm ci --no-audit --no-fund",
+  "build_cmd": "",
+  "app_cwd": "/app",
+  "app_start_cmd": "FLIPT_AUTHENTICATION_METHODS_TOKEN_ENABLED=true /usr/local/bin/flipt",
+  "app_url": "http://localhost:8080/health",
+  "test_workdir": "/app/ui",
+  "test_cmd": "npx playwright test --project=chromium --workers=1 --retries=0"
+}
+

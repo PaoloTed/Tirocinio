@@ -7,7 +7,8 @@ Run: 8 | Test unici: 38 | OD Rate: 2.63%
   - OD_VICTIM    : 1
   - OD_BRITTLE   : 0
   - OD_CANDIDATE : 0
-  - OTHER        : 1
+  - SKIPPED      : 1
+  - OTHER        : 0
 
 [OD_VICTIM] (1):
   * [chromium] integration/examples/styling.test.ts :: integration/examples/styling.test.ts > styling example > applies styles to editor from className prop | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']

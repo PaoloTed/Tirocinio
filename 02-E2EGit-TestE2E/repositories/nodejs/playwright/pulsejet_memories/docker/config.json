@@ -1,0 +1,14 @@
+{
+  "repo_name": "pulsejet_memories",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-memories",
+  "container": "e2e-memories",
+  "install_cmd": "npm ci --no-audit --no-fund",
+  "build_cmd": "make patch-external build-js-production",
+  "app_cwd": "/opt/nextcloud/nc",
+  "app_start_cmd": "php -S localhost:8080",
+  "app_url": "http://localhost:8080/index.php/login",
+  "test_workdir": "/app",
+  "test_cmd": "npx playwright test --project=chromium --workers=1 --retries=0"
+}

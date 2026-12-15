@@ -1,0 +1,14 @@
+{
+  "repo_name": "vercel_turbo",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-turbo",
+  "container": "e2e-turbo",
+  "install_cmd": "cd /app/examples/with-svelte && pnpm install --frozen-lockfile",
+  "build_cmd": "",
+  "app_cwd": "/app",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app/examples/with-svelte/apps/web",
+  "test_cmd": "npx playwright test --workers=1 --retries=0"
+}

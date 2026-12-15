@@ -1,0 +1,73 @@
+{
+  "image": "e2e-theia",
+  "commit_sha": "52ac2a4855874fbf4661f591c3c72f8b28e24e99",
+  "timestamp": "2026-12-15T19:11:10",
+  "reps": 3,
+  "results": [
+    {
+      "test_key": "[] ../../src/tests/theia-terminal-view.test.ts :: theia-terminal-view.test.js > Theia Terminal View > should be possible to open two terminals, switch among them, and close them",
+      "file": "../../src/tests/theia-terminal-view.test.ts",
+      "original_class": "OD_BRITTLE",
+      "source_run": "20261209_190245_RANDOM_2_s102",
+      "prefix": [
+        "../../src/tests/theia-application-shell.test.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_BRITTLE",
+      "isolated_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "prefix_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "ddmin_evals": 6
+    },
+    {
+      "test_key": "[] ../../src/tests/theia-text-editor.test.ts :: theia-text-editor.test.js > Theia Text Editor > should replace the line with containing text \"content line 2\" with \"even newer -- content line 2 -- even newer\"",
+      "file": "../../src/tests/theia-text-editor.test.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261209_185910_REVERSE",
+      "prefix": [
+        "../../src/tests/theia-workspace.test.ts",
+        "../../src/tests/theia-toolbar.test.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "ddmin_evals": 6
+    },
+    {
+      "test_key": "[] ../../src/tests/theia-text-editor.test.ts :: theia-text-editor.test.js > Theia Text Editor > should undo and redo text changes with correctly updated dirty states",
+      "file": "../../src/tests/theia-text-editor.test.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261209_185910_REVERSE",
+      "prefix": [
+        "../../src/tests/theia-workspace.test.ts",
+        "../../src/tests/theia-toolbar.test.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "unstable_in_isolated",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "FAIL"
+      ],
+      "ddmin_evals": 0
+    }
+  ]
+}

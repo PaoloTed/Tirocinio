@@ -1,0 +1,18 @@
+{
+  "base": "/dati",
+  "candidati": "dati/candidati.json",
+  "browser": "chromium",
+  "workers": 1,
+  "xvfb": true,
+  "liberaPorte": true,
+  "ci": true,
+  "node": { "runtime": { "18": "/opt/node18/bin/node", "20": "", "22": "" } },
+  "budget": {
+    "totaleOre": 8,
+    "appMin": 30,
+    "installazioneMin": 8,
+    "baselineMin": 10,
+    "versioneMin": 10,
+    "massimoVersioni": 20
+  }
+}

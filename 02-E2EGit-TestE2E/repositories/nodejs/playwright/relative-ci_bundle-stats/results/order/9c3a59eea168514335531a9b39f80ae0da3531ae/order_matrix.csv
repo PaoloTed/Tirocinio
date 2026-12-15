@@ -1,0 +1,6 @@
+test,file,class,20261215_161215_NORMAL_1,20261215_161215_NORMAL_2,20261215_161215_NORMAL_3,20261215_161221_REVERSE,20261215_161221_RANDOM_1_s101,20261215_161221_RANDOM_2_s102,20261215_161226_RANDOM_3_s103
+[chromium] report.spec.js :: report.spec.js > should load assets panel,report.spec.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] report.spec.js :: report.spec.js > should load modules panel,report.spec.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] report.spec.js :: report.spec.js > should load overview panel,report.spec.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] report.spec.js :: report.spec.js > should load packages panel,report.spec.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] report.spec.js :: report.spec.js > should navigate to sections,report.spec.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

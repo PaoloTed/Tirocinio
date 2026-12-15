@@ -1,0 +1,6 @@
+test,file,class,20261215_155306_NORMAL_2,20261215_155306_NORMAL_3,20261215_155306_NORMAL_1,20261215_155339_RANDOM_1_s101,20261215_155339_REVERSE,20261215_155339_RANDOM_2_s102,20261215_155411_RANDOM_3_s103
+[chromium] folders.spec.ts :: folders.spec.ts > Open > Look for Folders,folders.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] folders.spec.ts :: folders.spec.ts > Open > Open folder,folders.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] timeline.spec.ts :: timeline.spec.ts > Open > Look for Images,timeline.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] timeline.spec.ts :: timeline.spec.ts > Open > Open one image,timeline.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] timeline.spec.ts :: timeline.spec.ts > Open > Select two images and delete,timeline.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

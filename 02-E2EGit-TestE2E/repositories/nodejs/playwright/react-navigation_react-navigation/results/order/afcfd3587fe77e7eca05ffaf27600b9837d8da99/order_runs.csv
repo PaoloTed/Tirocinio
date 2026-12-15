@@ -1,0 +1,8 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261215_161706_NORMAL_2,react-navigation_react-navigation,afcfd3587fe77e7eca05ffaf27600b9837d8da99,NORMAL,,6,6,0,0,27513
+20261215_161706_NORMAL_3,react-navigation_react-navigation,afcfd3587fe77e7eca05ffaf27600b9837d8da99,NORMAL,,6,6,0,0,27637
+20261215_161706_NORMAL_1,react-navigation_react-navigation,afcfd3587fe77e7eca05ffaf27600b9837d8da99,NORMAL,,6,6,0,0,27941
+20261215_161744_RANDOM_1_s101,react-navigation_react-navigation,afcfd3587fe77e7eca05ffaf27600b9837d8da99,RANDOM,101,6,6,0,0,32472
+20261215_161744_REVERSE,react-navigation_react-navigation,afcfd3587fe77e7eca05ffaf27600b9837d8da99,REVERSE,,6,6,0,0,36686
+20261215_161744_RANDOM_2_s102,react-navigation_react-navigation,afcfd3587fe77e7eca05ffaf27600b9837d8da99,RANDOM,102,6,6,0,0,36699
+20261215_161828_RANDOM_3_s103,react-navigation_react-navigation,afcfd3587fe77e7eca05ffaf27600b9837d8da99,RANDOM,103,6,6,0,0,24361

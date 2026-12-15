@@ -1,0 +1,14 @@
+{
+  "repo_name": "react-navigation_react-navigation",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-react-navigation",
+  "container": "e2e-react-navigation",
+  "install_cmd": "yarn install --immutable",
+  "build_cmd": "yarn example expo export:web",
+  "app_cwd": "/app",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app/example/e2e",
+  "test_cmd": "yarn playwright test --project=Chromium --workers=1 --retries=0"
+}

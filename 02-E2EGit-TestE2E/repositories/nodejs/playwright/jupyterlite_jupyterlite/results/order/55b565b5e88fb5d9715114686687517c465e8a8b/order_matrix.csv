@@ -2,7 +2,7 @@ test,file,class,20261210_141848_NORMAL_1,20261210_141848_NORMAL_2,20261210_14184
 [chromium] test/contents.test.ts :: test/contents.test.ts > Contents Tests > Create a new folder with content and delete it,test/contents.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [chromium] test/contents.test.ts :: test/contents.test.ts > Contents Tests > Create a new notebook and delete it,test/contents.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 "[chromium] test/contents.test.ts :: test/contents.test.ts > Contents Tests > Create a new notebook, edit and reload",test/contents.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
-[chromium] test/contents.test.ts :: test/contents.test.ts > Contents Tests > Download a notebook,test/contents.test.ts,OD_VICTIM,FAIL,FAIL,FAIL,PASS,FAIL,FAIL,FAIL,PASS
+[chromium] test/contents.test.ts :: test/contents.test.ts > Contents Tests > Download a notebook,test/contents.test.ts,NOD_FLAKY,FAIL,FAIL,FAIL,PASS,FAIL,FAIL,FAIL,PASS
 [chromium] test/contents.test.ts :: test/contents.test.ts > Contents Tests > Edit a file existing on the server should not create a duplicate,test/contents.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
 [chromium] test/contents.test.ts :: test/contents.test.ts > Contents Tests > Open a file existing on the server,test/contents.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
 [chromium] test/contents.test.ts :: test/contents.test.ts > Contents Tests > Open a file in a subfolder existing on the server,test/contents.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS

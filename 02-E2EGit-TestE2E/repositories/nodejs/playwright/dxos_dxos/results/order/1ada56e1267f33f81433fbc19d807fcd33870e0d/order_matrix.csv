@@ -9,7 +9,7 @@ test,file,class,20261210_101541_NORMAL_1,20261210_101541_NORMAL_2,20261210_10231
 [] collaboration.spec.ts :: collaboration.spec.ts > Collaboration tests > host and guest can see each others’ changes in same document,collaboration.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
 [] collaboration.spec.ts :: collaboration.spec.ts > Collaboration tests > host and guest can see each others’ presence when same document is in focus,collaboration.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
 [] comments.spec.ts :: comments.spec.ts > Comments tests > create,comments.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
-[] comments.spec.ts :: comments.spec.ts > Comments tests > cut & paste comment,comments.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] comments.spec.ts :: comments.spec.ts > Comments tests > cut & paste comment,comments.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
 [] comments.spec.ts :: comments.spec.ts > Comments tests > delete message,comments.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [] comments.spec.ts :: comments.spec.ts > Comments tests > delete thread,comments.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [] comments.spec.ts :: comments.spec.ts > Comments tests > edit message,comments.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS

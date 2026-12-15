@@ -1,0 +1,541 @@
+{
+  "schema": "e2ereplay/applicazioni-eseguibili",
+  "generato": "dai riepiloghi delle campagne di prova: l'elenco delle applicazioni la cui baseline e partita; si rigenera con: node e2ereplay.cjs catalogo --rigenera (da PowerShell, dentro il contenitore: .\\E2EReplay.ps1 shell)",
+  "nota": "Elenco delle applicazioni che la procedura ha fatto partire (baseline avviata: la suite e partita e ha prodotto risultati), tra i candidati di dati/candidati.json (che non viene modificato). Per ogni applicazione: provenienza, rischi dichiarati, modo di esecuzione, ricetta, se i test girano su codice locale o remoto e la baseline (test passati e falliti) della prova da cui e stata ricavata; le versioni storiche e i risultati finali stanno nei riepiloghi delle campagne, non qui. Opencast installa da solo Google Chrome (canale) al primo avvio. Senza test passati in baseline: supabase e bemuse (il lotto `eseguibili` le salta; i loro fallimenti non si possono attribuire ai test); bemuse ha il lockfile aggiornato. ng-bootstrap e ngx-bootstrap superano le 100 esecuzioni (limite alzato a 210 con -MassimoTest) e non rientrano nel criterio di selezione; spacedrive ha 2 soli test.",
+  "applicazioni": [
+    {
+      "progetto": "altair-graphql/altair",
+      "provenienza": {
+        "bacino": "E2EGit.db: repository con Playwright JS/TS e al massimo 100 test (155 candidati)",
+        "commit_dataset": "81414d4b7edf65efbef20f26890d59504dcd84e4",
+        "fascia": "suite_piccola",
+        "test_gui_dataset": 11
+      },
+      "classe": "da_provare",
+      "rischiDichiarati": [
+        "monorepo_workspace",
+        "node_non_compatibile"
+      ],
+      "modoEsecuzione": "docker_con_limiti_di_tempo",
+      "ricetta": {
+        "budget": {
+          "installazioneMin": 25,
+          "appMin": 60
+        },
+        "note": "Installazione yarn di circa 14 minuti (monorepo con molti pacchetti): limite di installazione 25 minuti e 60 per applicazione. Una sola suite di 1 test. Non rilevante per la costruzione dei file generati: vedi audit."
+      },
+      "codice": "locale",
+      "baseline": {
+        "passati": 1,
+        "falliti": 0
+      },
+      "lockfileAggiornato": false
+    },
+    {
+      "progetto": "arnog/mathlive",
+      "provenienza": {
+        "bacino": "E2EGit.db: repository con Playwright JS/TS e al massimo 100 test (155 candidati)",
+        "commit_dataset": "ae2f0429962798b61cad23143295bac20585fec6",
+        "fascia": "oltre_soglia",
+        "test_gui_dataset": 38
+      },
+      "classe": "facile",
+      "rischiDichiarati": [],
+      "modoEsecuzione": "docker_generico",
+      "ricetta": null,
+      "codice": "locale",
+      "baseline": {
+        "passati": 37,
+        "falliti": 0
+      },
+      "lockfileAggiornato": false
+    },
+    {
+      "progetto": "bemusic/bemuse",
+      "provenienza": {
+        "bacino": "E2EGit.db: repository con Playwright JS/TS e al massimo 100 test (155 candidati)",
+        "commit_dataset": "68e0d5213b56502b3f5812f1d28c8d7075762717",
+        "fascia": "suite_piccola",
+        "test_gui_dataset": 13
+      },
+      "classe": "facile",
+      "rischiDichiarati": [],
+      "modoEsecuzione": "docker_generico",
+      "ricetta": null,
+      "codice": "locale",
+      "lockfileAggiornato": true,
+      "baseline": {
+        "passati": 0,
+        "falliti": 15
+      }
+    },
+    {
+      "progetto": "codyogden/killedbygoogle",
+      "provenienza": {
+        "bacino": "E2EGit.db: repository con Playwright JS/TS e al massimo 100 test (155 candidati)",
+        "commit_dataset": "44bfc8873e4c37817641d8f56148d2b2de1a0bc2",
+        "fascia": "suite_piccola",
+        "test_gui_dataset": 8
+      },
+      "classe": "facile",
+      "rischiDichiarati": [],
+      "modoEsecuzione": "docker_generico",
+      "ricetta": null,
+      "codice": "locale",
+      "baseline": {
+        "passati": 2,
+        "falliti": 0
+      },
+      "lockfileAggiornato": false
+    },
+    {
+      "progetto": "duckduckgo/duckduckgo-privacy-extension",
+      "provenienza": {
+        "bacino": "E2EGit.db: repository con Playwright JS/TS e al massimo 100 test (155 candidati)",
+        "commit_dataset": "289872fecf233b40a46d3a75921b186546218a37",
+        "fascia": "suite_piccola",
+        "test_gui_dataset": 2
+      },
+      "classe": "da_provare",
+      "rischiDichiarati": [
+        "monorepo_workspace",
+        "url_remoto_nei_test"
+      ],
+      "modoEsecuzione": "docker_con_ricetta",
+      "ricetta": {
+        "prima": [
+          "make dev browser=chrome type=dev"
+        ],
+        "budget": {
+          "baselineMin": 40,
+          "versioneMin": 40,
+          "appMin": 150,
+          "buildMin": 15
+        },
+        "note": "Estensione: i test caricano la build in build/chrome/dev. Script del repository: \"playwright\" = make dev browser=chrome type=dev && playwright test. Senza build quasi tutti i test vanno in timeout. 66 test, i test visitano pagine remote (privacy-test-pages.site). `make dev` richiede rsync, che e nell'immagine."
+      },
+      "codice": "sito_remoto",
+      "baseline": {
+        "passati": 58,
+        "falliti": 7
+      },
+      "lockfileAggiornato": false
+    },
+    {
+      "progetto": "fabricjs/fabric.js",
+      "provenienza": {
+        "bacino": "E2EGit.db: repository con Playwright JS/TS e al massimo 100 test (155 candidati)",
+        "commit_dataset": "2953be4cb35dca41bedce9115673be1ced561d32",
+        "fascia": "suite_piccola",
+        "test_gui_dataset": 11
+      },
+      "classe": "facile",
+      "rischiDichiarati": [],
+      "modoEsecuzione": "docker_con_ricetta",
+      "ricetta": {
+        "prima": [
+          "npm run build"
+        ],
+        "budget": {
+          "buildMin": 20
+        },
+        "note": "I test importano 'fabric/node' = dist/index.node.cjs, che si genera con 'npm run build' (rollup). Senza ricetta lo strumento costruiva solo se la raccolta falliva per dist mancante: con un clone gia usato nel volume Docker la costruzione dipendeva dallo stato lasciato dalle campagne precedenti (e con --pulisci-versione le versioni storiche non si completavano). Con la ricetta si ricostruisce a ogni versione, prima della raccolta."
+      },
+      "codice": "locale",
+      "baseline": {
+        "passati": 18,
+        "falliti": 1
+      },
+      "lockfileAggiornato": false
+    },
+    {
+      "progetto": "jplag/jplag",
+      "provenienza": {
+        "bacino": "E2EGit.db: repository con Playwright JS/TS e al massimo 100 test (155 candidati)",
+        "commit_dataset": "9786faac8ad308ea389754d35b8aea312e4b49ae",
+        "fascia": "suite_piccola",
+        "test_gui_dataset": 4
+      },
+      "classe": "facile",
+      "rischiDichiarati": [],
+      "modoEsecuzione": "docker_generico",
+      "ricetta": null,
+      "codice": "locale",
+      "baseline": {
+        "passati": 4,
+        "falliti": 0
+      },
+      "lockfileAggiornato": false
+    },
+    {
+      "progetto": "klembot/twinejs",
+      "provenienza": {
+        "bacino": "E2EGit.db: repository con Playwright JS/TS e al massimo 100 test (155 candidati)",
+        "commit_dataset": "392d90dd9f8d04c9625f14169375812d013216cb",
+        "fascia": "suite_piccola",
+        "test_gui_dataset": 6
+      },
+      "classe": "facile",
+      "rischiDichiarati": [],
+      "modoEsecuzione": "docker_generico",
+      "ricetta": null,
+      "codice": "locale",
+      "baseline": {
+        "passati": 6,
+        "falliti": 0
+      },
+      "lockfileAggiornato": false
+    },
+    {
+      "progetto": "mkosir/react-parallax-tilt",
+      "provenienza": {
+        "bacino": "E2EGit.db: repository con Playwright JS/TS e al massimo 100 test (155 candidati)",
+        "commit_dataset": "0ec95fb9e1c53fb2af4963444f62545a7989ee02",
+        "fascia": "suite_piccola",
+        "test_gui_dataset": 7
+      },
+      "classe": "facile",
+      "rischiDichiarati": [],
+      "modoEsecuzione": "docker_generico",
+      "ricetta": null,
+      "codice": "locale",
+      "baseline": {
+        "passati": 8,
+        "falliti": 0
+      },
+      "lockfileAggiornato": false
+    },
+    {
+      "progetto": "modernweb-dev/web",
+      "provenienza": {
+        "bacino": "E2EGit.db: repository con Playwright JS/TS e al massimo 100 test (155 candidati)",
+        "commit_dataset": "cd6b0a27ad30db0fef88da02e79a7579059ecdde",
+        "fascia": "suite_piccola",
+        "test_gui_dataset": 13
+      },
+      "classe": "da_provare",
+      "rischiDichiarati": [
+        "ricetta",
+        "monorepo_workspace",
+        "lock_in_cartella_superiore"
+      ],
+      "modoEsecuzione": "docker_con_ricetta",
+      "ricetta": {
+        "config": "packages/storybook-framework-web-components/playwright.runtime.config.ts",
+        "prima": [
+          "npm run build"
+        ],
+        "budget": {
+          "buildMin": 15,
+          "baselineMin": 15,
+          "versioneMin": 20,
+          "appMin": 90
+        },
+        "note": "Il pacchetto da provare e packages/storybook-framework-web-components (11 test Playwright, un file: all-in-one.spec.js). Tre configurazioni nella cartella: playwright.runtime.config.ts (storybook dev, porta 3000) e playwright.build.config.ts, che ripartono dalla base; scelta quella di runtime, avviata dal suo webServer. Senza la ricetta storybook non parte: mancano le build dei pacchetti fratelli (@web/storybook-builder e altri); `npm run build` nella radice (tsc --build) le costruisce. Provata il 17 novembre nel contenitore Docker sul PC (1.2.13): baseline 11 test su 11 passati (in una prova precedente fuori dal contenitore 10 su 11: un test instabile), 6 versioni storiche complete su 20 considerate, nessuna transizione e nessun arresto dello storico; le altre 14 delle 20 considerate sono fuori dalla storia della config (playwright.runtime.config.ts non esiste ancora: raccolta:config_assente_alla_versione), nessuna transizione."
+      },
+      "codice": "locale",
+      "baseline": {
+        "passati": 11,
+        "falliti": 0
+      },
+      "lockfileAggiornato": false
+    },
+    {
+      "progetto": "netlify/build",
+      "provenienza": {
+        "bacino": "E2EGit.db: repository con Playwright JS/TS e al massimo 100 test (155 candidati)",
+        "commit_dataset": "5532a6654b3b644da7b7f348a7b71ed2f7285494",
+        "fascia": "suite_piccola",
+        "test_gui_dataset": 3
+      },
+      "classe": "da_provare",
+      "rischiDichiarati": [
+        "monorepo_workspace",
+        "lock_in_cartella_superiore"
+      ],
+      "modoEsecuzione": "docker_generico",
+      "ricetta": null,
+      "codice": "locale",
+      "baseline": {
+        "passati": 3,
+        "falliti": 0
+      },
+      "lockfileAggiornato": false
+    },
+    {
+      "progetto": "ng-bootstrap/ng-bootstrap",
+      "provenienza": {
+        "bacino": "E2EGit.db: repository con Playwright JS/TS e al massimo 100 test (155 candidati)",
+        "commit_dataset": "b5d5febde5691286211dd2401c2cb5334db0851f",
+        "fascia": "oltre_soglia",
+        "test_gui_dataset": 31
+      },
+      "classe": "da_provare",
+      "rischiDichiarati": [
+        "ricetta"
+      ],
+      "modoEsecuzione": "docker_con_ricetta",
+      "ricetta": {
+        "config": "e2e-app/playwright.config.ts",
+        "note": "Tre configurazioni (demo, e2e-app, ssr-app): scelta e2e-app (yarn e2e-app:serve). Installazione e raccolta riuscite, ma 186 esecuzioni con Chromium superano il limite effettivo di 100 test (raccolta:suite_troppo_grande): fuori dal criterio di selezione. Con -MassimoTest 210: baseline avviata, 185 passati, 5 versioni storiche complete; non e nel lotto eseguibili."
+      },
+      "codice": "locale",
+      "lockfileAggiornato": false,
+      "baseline": {
+        "passati": 185,
+        "falliti": 0
+      }
+    },
+    {
+      "progetto": "opencast/opencast",
+      "provenienza": {
+        "bacino": "E2EGit.db: repository con Playwright JS/TS e al massimo 100 test (155 candidati)",
+        "commit_dataset": "4affd60663fb59e96884495b925905eed7caef8f",
+        "fascia": "suite_piccola",
+        "test_gui_dataset": 7
+      },
+      "classe": "da_provare",
+      "rischiDichiarati": [
+        "proxy_verso_backend"
+      ],
+      "modoEsecuzione": "docker_generico",
+      "ricetta": null,
+      "codice": "locale",
+      "baseline": {
+        "passati": 6,
+        "falliti": 0
+      },
+      "lockfileAggiornato": false
+    },
+    {
+      "progetto": "paperless-ngx/paperless-ngx",
+      "provenienza": {
+        "bacino": "E2EGit.db: repository con Playwright JS/TS e al massimo 100 test (155 candidati)",
+        "commit_dataset": "41fc11efff7537433d26678da5b86022b3e69033",
+        "fascia": "suite_piccola",
+        "test_gui_dataset": 29
+      },
+      "classe": "facile",
+      "rischiDichiarati": [],
+      "modoEsecuzione": "docker_generico",
+      "ricetta": null,
+      "codice": "locale",
+      "baseline": {
+        "passati": 28,
+        "falliti": 1
+      },
+      "lockfileAggiornato": false
+    },
+    {
+      "progetto": "pwa-builder/pwabuilder",
+      "provenienza": {
+        "bacino": "E2EGit.db: repository con Playwright JS/TS e al massimo 100 test (155 candidati)",
+        "commit_dataset": "f624c42f688f1c38c2b8b95ca08ad29ad2467d1f",
+        "fascia": "suite_piccola",
+        "test_gui_dataset": 5
+      },
+      "classe": "da_provare",
+      "rischiDichiarati": [
+        "url_remoto_nei_test"
+      ],
+      "modoEsecuzione": "docker_generico",
+      "ricetta": null,
+      "codice": "sito_remoto",
+      "baseline": {
+        "passati": 4,
+        "falliti": 6
+      },
+      "lockfileAggiornato": false
+    },
+    {
+      "progetto": "quilljs/quill",
+      "provenienza": {
+        "bacino": "E2EGit.db: repository con Playwright JS/TS e al massimo 100 test (155 candidati)",
+        "commit_dataset": "d5ac3350dfb1f69f0c3591ba5c7e252a07b264fd",
+        "fascia": "suite_piccola",
+        "test_gui_dataset": 23
+      },
+      "classe": "da_provare",
+      "rischiDichiarati": [
+        "monorepo_workspace",
+        "lock_in_cartella_superiore"
+      ],
+      "modoEsecuzione": "docker_generico",
+      "ricetta": null,
+      "codice": "locale",
+      "baseline": {
+        "passati": 28,
+        "falliti": 0
+      },
+      "lockfileAggiornato": false
+    },
+    {
+      "progetto": "react-navigation/react-navigation",
+      "provenienza": {
+        "bacino": "E2EGit.db: repository con Playwright JS/TS e al massimo 100 test (155 candidati)",
+        "commit_dataset": "afcfd3587fe77e7eca05ffaf27600b9837d8da99",
+        "fascia": "suite_piccola",
+        "test_gui_dataset": 5
+      },
+      "classe": "da_provare",
+      "rischiDichiarati": [
+        "ricetta",
+        "monorepo_workspace",
+        "lock_in_cartella_superiore"
+      ],
+      "modoEsecuzione": "docker_con_ricetta",
+      "ricetta": {
+        "config": "example/e2e/playwright.config.ts",
+        "installazione": "yarn install --immutable",
+        "prima": [
+          "npm install -g sharp-cli@^2.1.0",
+          "yarn example expo export:web"
+        ],
+        "env": {
+          "COREPACK_ENABLE_DOWNLOAD_PROMPT": "0"
+        },
+        "budget": {
+          "buildMin": 25,
+          "baselineMin": 20,
+          "versioneMin": 30,
+          "appMin": 120
+        },
+        "note": "Config in example/ (cartella normalmente scartata). Yarn 4.0.1 con nodeLinker node-modules: installazione con --immutable. Con CI=true il webServer serve la cartella web-build, che nessuno costruiva (Timed out waiting 120000ms from config.webServer): la ricetta ripete i passi del job e2e di .github/workflows/ci.yml (npm install -g sharp-cli, yarn example expo export:web). Con la ricetta: 6 test, baseline avviata e 20 versioni storiche complete."
+      },
+      "codice": "locale",
+      "baseline": {
+        "passati": 6,
+        "falliti": 0
+      },
+      "lockfileAggiornato": false
+    },
+    {
+      "progetto": "relative-ci/bundle-stats",
+      "provenienza": {
+        "bacino": "E2EGit.db: repository con Playwright JS/TS e al massimo 100 test (155 candidati)",
+        "commit_dataset": "9c3a59eea168514335531a9b39f80ae0da3531ae",
+        "fascia": "suite_piccola",
+        "test_gui_dataset": 5
+      },
+      "classe": "da_provare",
+      "rischiDichiarati": [
+        "monorepo_workspace",
+        "lock_in_cartella_superiore",
+        "node_non_compatibile"
+      ],
+      "modoEsecuzione": "docker_con_ricetta",
+      "ricetta": {
+        "prima": [
+          "npm run build"
+        ],
+        "budget": {
+          "buildMin": 20,
+          "baselineMin": 30,
+          "versioneMin": 30,
+          "appMin": 120
+        },
+        "note": "Senza la ricetta il build dello strumento (solo packages/cli) si fermava: manca la build dei pacchetti fratelli (@bundle-stats/utils e altri). `npm run build` nella radice (lerna run build) li costruisce nell'ordine giusto, come la CI; serve rsync, che e nell'immagine. Provata il 17 novembre nel contenitore: baseline 5 test su 5 passati, 20 versioni storiche complete su 20, nessuna transizione."
+      },
+      "codice": "locale",
+      "baseline": {
+        "passati": 5,
+        "falliti": 0
+      },
+      "lockfileAggiornato": false
+    },
+    {
+      "progetto": "spacedriveapp/spacedrive",
+      "provenienza": {
+        "bacino": "E2EGit.db: repository con Playwright JS/TS e al massimo 100 test (155 candidati)",
+        "commit_dataset": "21a0ec086987efa936f59f5ebbec2b238247a335",
+        "fascia": "suite_piccola",
+        "test_gui_dataset": 4
+      },
+      "classe": "da_provare",
+      "rischiDichiarati": [
+        "monorepo_workspace",
+        "lock_in_cartella_superiore"
+      ],
+      "modoEsecuzione": "docker_generico",
+      "ricetta": null,
+      "codice": "locale",
+      "lockfileAggiornato": false,
+      "baseline": {
+        "passati": 2,
+        "falliti": 0
+      }
+    },
+    {
+      "progetto": "supabase/supabase",
+      "provenienza": {
+        "bacino": "E2EGit.db: repository con Playwright JS/TS e al massimo 100 test (155 candidati)",
+        "commit_dataset": "97887fd41497386484d1ac1f843c7ab24843dbc3",
+        "fascia": "suite_piccola",
+        "test_gui_dataset": 2
+      },
+      "classe": "da_provare",
+      "rischiDichiarati": [
+        "monorepo_workspace",
+        "lock_in_cartella_superiore"
+      ],
+      "modoEsecuzione": "docker_generico",
+      "ricetta": null,
+      "codice": "locale",
+      "lockfileAggiornato": false,
+      "baseline": {
+        "passati": 0,
+        "falliti": 1
+      }
+    },
+    {
+      "progetto": "valor-software/ngx-bootstrap",
+      "provenienza": {
+        "bacino": "E2EGit.db: repository con Playwright JS/TS e al massimo 100 test (155 candidati)",
+        "commit_dataset": "5c526057743588624fc27788082a4846fcebab03",
+        "fascia": "oltre_soglia",
+        "test_gui_dataset": 44
+      },
+      "classe": "da_provare",
+      "rischiDichiarati": [
+        "monorepo_workspace"
+      ],
+      "modoEsecuzione": "docker_generico",
+      "ricetta": null,
+      "codice": "locale",
+      "lockfileAggiornato": false,
+      "baseline": {
+        "passati": 167,
+        "falliti": 1
+      }
+    },
+    {
+      "progetto": "vercel/turbo",
+      "provenienza": {
+        "bacino": "E2EGit.db: repository con Playwright JS/TS e al massimo 100 test (155 candidati)",
+        "commit_dataset": "ad6b88b0a711f9851013a1780865215e363136ab",
+        "fascia": "suite_piccola",
+        "test_gui_dataset": 2
+      },
+      "classe": "da_provare",
+      "rischiDichiarati": [
+        "ricetta",
+        "monorepo_workspace",
+        "lock_in_cartella_superiore"
+      ],
+      "modoEsecuzione": "docker_con_ricetta",
+      "ricetta": {
+        "config": "examples/with-svelte/apps/web/playwright.config.ts",
+        "note": "Pilota manuale riuscito: l'esempio examples/with-svelte (due app, docs e web, un test ciascuna) con pnpm 8.9.0 frozen-lockfile e Node 18.18.0; 10 versioni, sempre passate. La config sta in examples/ (scartata dallo screening): la ricetta la sceglie. Qui solo l'app web (un test): l'altra app, docs, ha la sua configurazione. Con la ricerca predefinita (300 commit) ne toccano l'esempio solo 2: profonditaRicerca 3000.",
+        "budget": {
+          "profonditaRicerca": 3000
+        }
+      },
+      "codice": "locale",
+      "baseline": {
+        "passati": 1,
+        "falliti": 0
+      },
+      "lockfileAggiornato": false
+    }
+  ]
+}

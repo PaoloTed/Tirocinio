@@ -1,0 +1,51 @@
+{
+  "image": "e2e-slate",
+  "commit_sha": "e71e6ce2473a62b807104b1f2ea7bb2b1b5c6135",
+  "timestamp": "2026-12-15T18:14:45",
+  "reps": 3,
+  "results": [
+    {
+      "test_key": "[chromium] integration/examples/styling.test.ts :: integration/examples/styling.test.ts > styling example > applies styles to editor from className prop",
+      "file": "integration/examples/styling.test.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_112454_RANDOM_2_s102",
+      "prefix": [
+        "integration/examples/placeholder.test.ts",
+        "integration/examples/markdown-preview.test.ts",
+        "integration/examples/iframe.test.ts",
+        "integration/examples/code-highlighting.test.ts",
+        "integration/examples/plaintext.test.ts",
+        "integration/examples/embeds.test.ts",
+        "integration/examples/read-only.test.ts",
+        "integration/examples/editable-voids.test.ts",
+        "integration/examples/images.test.ts",
+        "integration/examples/check-lists.test.ts",
+        "integration/examples/shadow-dom.test.ts",
+        "integration/examples/paste-html.test.ts",
+        "integration/examples/huge-document.test.ts",
+        "integration/examples/inlines.test.ts",
+        "integration/examples/tables.test.ts",
+        "integration/examples/mentions.test.ts",
+        "integration/examples/search-highlighting.test.ts",
+        "integration/examples/richtext.test.ts",
+        "integration/examples/hovering-toolbar.test.ts",
+        "integration/examples/markdown-shortcuts.test.ts",
+        "integration/examples/select.test.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "ddmin_evals": 6
+    }
+  ]
+}

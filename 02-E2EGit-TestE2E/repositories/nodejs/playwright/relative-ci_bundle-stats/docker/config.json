@@ -1,0 +1,14 @@
+{
+  "repo_name": "relative-ci_bundle-stats",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-bundle-stats",
+  "container": "e2e-bundle-stats",
+  "install_cmd": "npm ci --no-audit --no-fund",
+  "build_cmd": "npm run build",
+  "app_cwd": "/app",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app/packages/cli",
+  "test_cmd": "npx playwright test --project=chromium --workers=1 --retries=0"
+}

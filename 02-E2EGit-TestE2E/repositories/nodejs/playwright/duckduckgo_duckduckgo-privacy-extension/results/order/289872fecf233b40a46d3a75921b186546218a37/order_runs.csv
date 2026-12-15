@@ -1,0 +1,8 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261215_163221_NORMAL_1,duckduckgo_duckduckgo-privacy-extension,289872fecf233b40a46d3a75921b186546218a37,NORMAL,,66,57,8,1,425104
+20261215_163221_NORMAL_3,duckduckgo_duckduckgo-privacy-extension,289872fecf233b40a46d3a75921b186546218a37,NORMAL,,66,57,8,1,428059
+20261215_163221_NORMAL_2,duckduckgo_duckduckgo-privacy-extension,289872fecf233b40a46d3a75921b186546218a37,NORMAL,,66,57,8,1,436324
+20261215_163933_RANDOM_1_s101,duckduckgo_duckduckgo-privacy-extension,289872fecf233b40a46d3a75921b186546218a37,RANDOM,101,66,57,8,1,420677
+20261215_163933_REVERSE,duckduckgo_duckduckgo-privacy-extension,289872fecf233b40a46d3a75921b186546218a37,REVERSE,,66,57,8,1,433670
+20261215_163940_RANDOM_2_s102,duckduckgo_duckduckgo-privacy-extension,289872fecf233b40a46d3a75921b186546218a37,RANDOM,102,66,57,8,1,430006
+20261215_164641_RANDOM_3_s103,duckduckgo_duckduckgo-privacy-extension,289872fecf233b40a46d3a75921b186546218a37,RANDOM,103,66,57,8,1,411854

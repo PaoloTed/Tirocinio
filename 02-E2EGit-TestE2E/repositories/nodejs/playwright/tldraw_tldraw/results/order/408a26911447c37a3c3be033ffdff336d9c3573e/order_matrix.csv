@@ -35,23 +35,23 @@ test,file,class,20261214_112809_NORMAL_2,20261214_112809_NORMAL_1,20261214_11280
 [chromium] test-api.spec.ts :: test-api.spec.ts > api > export as png,test-api.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [chromium] test-api.spec.ts :: test-api.spec.ts > api > export as svg,test-api.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [chromium] test-api.spec.ts :: test-api.spec.ts > api > export as webp,test-api.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
-[chromium] test-camera.spec.ts :: test-camera.spec.ts > camera > hand tool,test-camera.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
-[chromium] test-camera.spec.ts :: test-camera.spec.ts > camera > minimap,test-camera.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
-[chromium] test-camera.spec.ts :: test-camera.spec.ts > camera > panning,test-camera.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
-[chromium] test-camera.spec.ts :: test-camera.spec.ts > camera > pinching,test-camera.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
-[chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Canvas events > cancel,test-canvas-events.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
-[chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Canvas events > complete,test-canvas-events.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
-[chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Canvas events > interrupt,test-canvas-events.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-camera.spec.ts :: test-camera.spec.ts > camera > hand tool,test-camera.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-camera.spec.ts :: test-camera.spec.ts > camera > minimap,test-camera.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-camera.spec.ts :: test-camera.spec.ts > camera > panning,test-camera.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-camera.spec.ts :: test-camera.spec.ts > camera > pinching,test-camera.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Canvas events > cancel,test-canvas-events.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Canvas events > complete,test-canvas-events.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Canvas events > interrupt,test-canvas-events.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
 [chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Canvas events > pointer events > pointer down,test-canvas-events.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Canvas events > pointer events > pointer move,test-canvas-events.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Canvas events > pointer events > pointer up,test-canvas-events.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
-[chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Canvas events > wheel events,test-canvas-events.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Canvas events > wheel events,test-canvas-events.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
 [chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Shape events > pointer down,test-canvas-events.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Shape events > pointer move,test-canvas-events.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Shape events > pointer up,test-canvas-events.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
-[chromium] test-clipboard.spec.ts :: test-clipboard.spec.ts > clipboard tests > copy and paste from context menu,test-clipboard.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
-[chromium] test-clipboard.spec.ts :: test-clipboard.spec.ts > clipboard tests > copy and paste from keyboard shortcut,test-clipboard.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
-[chromium] test-clipboard.spec.ts :: test-clipboard.spec.ts > clipboard tests > copy and paste from main menu,test-clipboard.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-clipboard.spec.ts :: test-clipboard.spec.ts > clipboard tests > copy and paste from context menu,test-clipboard.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-clipboard.spec.ts :: test-clipboard.spec.ts > clipboard tests > copy and paste from keyboard shortcut,test-clipboard.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-clipboard.spec.ts :: test-clipboard.spec.ts > clipboard tests > copy and paste from main menu,test-clipboard.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
 [chromium] test-context-menu.spec.ts :: test-context-menu.spec.ts > Context menu > distribute horizontal,test-context-menu.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [chromium] test-context-menu.spec.ts :: test-context-menu.spec.ts > Context menu > distribute vertical,test-context-menu.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [chromium] test-focus.spec.ts :: test-focus.spec.ts > Focus > focus events,test-focus.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
@@ -158,8 +158,8 @@ test,file,class,20261214_112809_NORMAL_2,20261214_112809_NORMAL_1,20261214_11280
 [chromium] test-style-panel.spec.ts :: test-style-panel.spec.ts > Style selection behaviour > selecting a style changes the style of the shapes,test-style-panel.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [chromium] test-style-panel.spec.ts :: test-style-panel.spec.ts > Style selection behaviour > selecting a style hints the button,test-style-panel.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [chromium] test-style-panel.spec.ts :: test-style-panel.spec.ts > Style selection behaviour > the correct styles are exposed for the selected tool,test-style-panel.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
-[chromium] test-style-panel.spec.ts :: test-style-panel.spec.ts > mobile style panel > opens and closes as expected,test-style-panel.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
-[chromium] test-style-panel.spec.ts :: test-style-panel.spec.ts > mobile style panel > style menu button is disabled for the eraser tool,test-style-panel.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-style-panel.spec.ts :: test-style-panel.spec.ts > mobile style panel > opens and closes as expected,test-style-panel.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] test-style-panel.spec.ts :: test-style-panel.spec.ts > mobile style panel > style menu button is disabled for the eraser tool,test-style-panel.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
 [chromium] test-text.spec.ts :: test-text.spec.ts > text measurement > measures text,test-text.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [chromium] test-text.spec.ts :: test-text.spec.ts > text measurement > preserves whitespace at the end of unwrapped lines,test-text.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [chromium] test-text.spec.ts :: test-text.spec.ts > text measurement > preserves whitespace at the start of an unwrapped line,test-text.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

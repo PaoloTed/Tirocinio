@@ -1,13 +1,15 @@
 === Analisi Ordine: bead7eb840b3c6c074364c6a44d001ea561fee1f ===
-Run: 19 | Test unici: 357 | OD Rate: 4.76%
+Run: 19 | Test unici: 357 | OD Rate: 5.04%
 
   - CLEAN        : 300
   - ALWAYS_FAIL  : 21
   - NOD_FLAKY    : 6
   - OD_VICTIM    : 13
-  - OD_BRITTLE   : 4
+  - OD_BRITTLE   : 5
   - OD_CANDIDATE : 0
-  - OTHER        : 13
+  - SKIPPED      : 12
+  - OTHER        : 0
+  * Diagnostica  : filtrati_rank1=0 | od_solo_timeout=15 | universal_od=1
 
 [OD_VICTIM] (13):
   * [chrome] cypress/e2e/10-settings-log-streaming.cy.ts :: Log Streaming Settings should create a destination and delete it | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
@@ -24,11 +26,12 @@ Run: 19 | Test unici: 357 | OD Rate: 4.76%
   * [chrome] cypress/e2e/5-ndv.cy.ts :: NDV should not retrieve remote options when required params throw errors | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
   * [chrome] cypress/e2e/5-ndv.cy.ts :: NDV should retrieve remote options when non-required params throw errors | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
 
-[OD_BRITTLE] (4):
+[OD_BRITTLE] (5):
   * [chrome] cypress/e2e/16-webhook-node.cy.ts :: Webhook Trigger node should listen for a GET request with Header Authentication | normal=['PASS', 'PASS', 'PASS'] | iso=['FAIL']
   * [chrome] cypress/e2e/17-workflow-tags.cy.ts :: Workflow tags should detach a tag inline by clicking on X on tag pill | normal=['PASS', 'PASS', 'PASS'] | iso=['FAIL']
   * [chrome] cypress/e2e/17-workflow-tags.cy.ts :: Workflow tags should detach a tag inline by clicking on dropdown list item | normal=['PASS', 'PASS', 'PASS'] | iso=['FAIL']
   * [chrome] cypress/e2e/28-debug.cy.ts :: Debug should be able to debug executions | normal=['PASS', 'PASS', 'PASS'] | iso=['FAIL']
+  * [chrome] cypress/e2e/30-editor-after-route-changes.cy.ts :: Editor actions should work after switching between Editor and Executions | normal=['PASS', 'PASS', 'PASS'] | iso=['FAIL']
 
 [NOD_FLAKY] (6):
   * [chrome] cypress/e2e/12-canvas-actions.cy.ts :: Canvas Actions should not break lasso selection with multiple clicks on node action buttons | normal=['FAIL', 'PASS', 'PASS'] | iso=[]

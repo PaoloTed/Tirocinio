@@ -247,7 +247,7 @@ test,file,class,20261214_121121_NORMAL_1,20261214_121121_NORMAL_2,20261214_12112
 [] test/functional/inline.test.ts :: test/functional/inline.test.ts > chooses rect based on placement without any mouse coords top,test/functional/inline.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [] test/functional/inline.test.ts :: test/functional/inline.test.ts > chooses right client rect placed on bottom,test/functional/inline.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [] test/functional/inline.test.ts :: test/functional/inline.test.ts > chooses right client rect placed on the left,test/functional/inline.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
-[] test/functional/inline.test.ts :: test/functional/inline.test.ts > chooses right client rect placed on the right,test/functional/inline.test.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] test/functional/inline.test.ts :: test/functional/inline.test.ts > chooses right client rect placed on the right,test/functional/inline.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
 [] test/functional/inline.test.ts :: test/functional/inline.test.ts > chooses right client rect placed on top,test/functional/inline.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [] test/functional/inline.test.ts :: test/functional/inline.test.ts > connected placed on bottom,test/functional/inline.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [] test/functional/inline.test.ts :: test/functional/inline.test.ts > connected placed on left,test/functional/inline.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
@@ -818,14 +818,14 @@ test,file,class,20261214_121121_NORMAL_1,20261214_121121_NORMAL_2,20261214_12112
 "[] test/functional/top-layer.test.ts :: test/functional/top-layer.test.ts > top-layer, dialog, no transform [fixed]",test/functional/top-layer.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 "[] test/functional/top-layer.test.ts :: test/functional/top-layer.test.ts > top-layer, dialog, no transform, stack on dialog [absolute]",test/functional/top-layer.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 "[] test/functional/top-layer.test.ts :: test/functional/top-layer.test.ts > top-layer, dialog, no transform, stack on dialog [fixed]",test/functional/top-layer.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
-"[] test/functional/top-layer.test.ts :: test/functional/top-layer.test.ts > top-layer, dialog, no transform, stack on popover [absolute]",test/functional/top-layer.test.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
-"[] test/functional/top-layer.test.ts :: test/functional/top-layer.test.ts > top-layer, dialog, no transform, stack on popover [fixed]",test/functional/top-layer.test.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+"[] test/functional/top-layer.test.ts :: test/functional/top-layer.test.ts > top-layer, dialog, no transform, stack on popover [absolute]",test/functional/top-layer.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+"[] test/functional/top-layer.test.ts :: test/functional/top-layer.test.ts > top-layer, dialog, no transform, stack on popover [fixed]",test/functional/top-layer.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
 "[] test/functional/top-layer.test.ts :: test/functional/top-layer.test.ts > top-layer, dialog, transform [absolute]",test/functional/top-layer.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 "[] test/functional/top-layer.test.ts :: test/functional/top-layer.test.ts > top-layer, dialog, transform [fixed]",test/functional/top-layer.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 "[] test/functional/top-layer.test.ts :: test/functional/top-layer.test.ts > top-layer, dialog, transform, stack on dialog [absolute]",test/functional/top-layer.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 "[] test/functional/top-layer.test.ts :: test/functional/top-layer.test.ts > top-layer, dialog, transform, stack on dialog [fixed]",test/functional/top-layer.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
-"[] test/functional/top-layer.test.ts :: test/functional/top-layer.test.ts > top-layer, dialog, transform, stack on popover [absolute]",test/functional/top-layer.test.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
-"[] test/functional/top-layer.test.ts :: test/functional/top-layer.test.ts > top-layer, dialog, transform, stack on popover [fixed]",test/functional/top-layer.test.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+"[] test/functional/top-layer.test.ts :: test/functional/top-layer.test.ts > top-layer, dialog, transform, stack on popover [absolute]",test/functional/top-layer.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+"[] test/functional/top-layer.test.ts :: test/functional/top-layer.test.ts > top-layer, dialog, transform, stack on popover [fixed]",test/functional/top-layer.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
 "[] test/functional/top-layer.test.ts :: test/functional/top-layer.test.ts > top-layer, popover, no transform [absolute]",test/functional/top-layer.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 "[] test/functional/top-layer.test.ts :: test/functional/top-layer.test.ts > top-layer, popover, no transform [fixed]",test/functional/top-layer.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 "[] test/functional/top-layer.test.ts :: test/functional/top-layer.test.ts > top-layer, popover, no transform, stack on dialog [absolute]",test/functional/top-layer.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

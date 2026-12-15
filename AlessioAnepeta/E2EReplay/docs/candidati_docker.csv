@@ -1,0 +1,87 @@
+progetto,commit,priorita,porta_test,test_gui_dataset,motivo
+bigcapitalhq/bigcapital,22a016b56ed06ec0f989042cce7d22fa203c38cf,1,4000,13,screening: da_provare
+kong/insomnia,3feef4c85be961dc2ef9d3f3ac95c6a4bd44f526,1,4010,32,screening: da_provare
+Oneirocom/Magick,f8e6d7cab5a8876dbbbe80e7545c2c8e7cb2d436,1,4200,1,screening: da_provare
+spacedriveapp/spacedrive,21a0ec086987efa936f59f5ebbec2b238247a335,1,4173,4,screening: da_provare
+valor-software/ngx-bootstrap,5c526057743588624fc27788082a4846fcebab03,1,4200,44,screening: da_provare
+3liz/lizmap-web-client,9997c79d945ef8559669793e43cfd5ad2c29da1f,2,3000 8130,49,"screening: bloccata, la ricetta Docker potrebbe servire (app_non_avviabile_da_qui)"
+automattic/jetpack,e48829deb3b769372ed28d6a60e2391b53b51f0e,2,3000,11,"screening: bloccata, la ricetta Docker potrebbe servire (app_non_avviabile_da_qui)"
+azure/azure-sdk-tools,4599fbd1383b58e19d861bdd80c95be5117daf6d,2,3000,2,"screening: bloccata, la ricetta Docker potrebbe servire (app_non_avviabile_da_qui)"
+bram2w/baserow,0718276e60dd990553f1880ad9da1e4511da315d,2,3000 8000,3,"screening: bloccata, la ricetta Docker potrebbe servire (app_non_avviabile_da_qui)"
+exogee-technology/graphweaver,bba86f63ac271e97516d9acd6f2caab6a550ea0c,2,,22,"screening: bloccata, la ricetta Docker potrebbe servire (app_non_avviabile_da_qui)"
+getumbrel/umbrel,49d37581c8233f808fc5a79c2cd38810c6cd1b0b,2,3000,27,"screening: bloccata, la ricetta Docker potrebbe servire (app_non_avviabile_da_qui)"
+headlamp-k8s/headlamp,6e2809c231e5da188e5da73844c4cbe52f16a266,2,3000,18,"screening: bloccata, la ricetta Docker potrebbe servire (app_non_avviabile_da_qui)"
+mattermost/mattermost,f34fac77311fca817306c46b37e3933d02e1ae95,2,,11,"screening: bloccata, la ricetta Docker potrebbe servire (app_non_avviabile_da_qui)"
+mullvad/mullvadvpn-app,21cdeb172597b37aa894edc10ba3350876772604,2,,50,"screening: bloccata, la ricetta Docker potrebbe servire (app_non_avviabile_da_qui)"
+nhost/nhost,943831fe2e13f0669a12d95288157b7bb769242a,2,,47,"screening: bloccata, la ricetta Docker potrebbe servire (app_non_avviabile_da_qui)"
+oasisprotocol/oasis-wallet-web,338485e1c15ab6b9cdd74503fd940c29abef71bd,2,3000,82,"screening: bloccata, la ricetta Docker potrebbe servire (app_non_avviabile_da_qui)"
+oneuptime/oneuptime,1c3e1845664b0a6596c6878f28fec80b66f07774,2,3000,17,"screening: bloccata, la ricetta Docker potrebbe servire (app_non_avviabile_da_qui)"
+open-source-labs/reactype,1b917773d9cadedc1b664b2ec60975418a3707da,2,3000,2,"screening: bloccata, la ricetta Docker potrebbe servire (app_non_avviabile_da_qui)"
+primer/view_components,e7a8c2c4687412c45c93e5c912dbbac3261b5a44,2,4000,1,"screening: bloccata, la ricetta Docker potrebbe servire (comando_non_node)"
+pulsejet/memories,49e32fe65489dcaaf2f0f802c416602d1c21e578,2,3000,5,"screening: bloccata, la ricetta Docker potrebbe servire (app_non_avviabile_da_qui)"
+rolling-scopes/rsschool-app,45532e10421505072dd6d97bd250adc1ee58946d,2,3000,2,"screening: bloccata, la ricetta Docker potrebbe servire (app_non_avviabile_da_qui)"
+squidex/squidex,43b895ba8a3578ffbe9482f2dc67ebad19c8544b,2,5001,29,"screening: bloccata, la ricetta Docker potrebbe servire (app_non_avviabile_da_qui)"
+staltz/manyverse,1e3e33db788dcd603d32fa0ee413f0212ff99b58,2,,35,"screening: bloccata, la ricetta Docker potrebbe servire (app_non_avviabile_da_qui)"
+star-whale/starwhale,745eb5ff95deadd6a4ddd8407d212e6d0592be64,2,3000 5173,59,"screening: bloccata, la ricetta Docker potrebbe servire (app_non_avviabile_da_qui)"
+tagspaces/tagspaces,2601a6eb7b02088bbc18c54e8720b1790cf514ac,2,,19,"screening: bloccata, la ricetta Docker potrebbe servire (app_non_avviabile_da_qui)"
+thecodingmachine/workadventure,ea04fed7bcde37ef7ef9c7997dae0f5d271f9322,2,3000,80,"screening: bloccata, la ricetta Docker potrebbe servire (app_non_avviabile_da_qui)"
+woocommerce/woocommerce-gateway-stripe,883458a83dbbc95861584c1fc9021e44b1881665,2,,10,"screening: bloccata, la ricetta Docker potrebbe servire (app_non_avviabile_da_qui)"
+workadventure/workadventure,d9c15fd96822fde3c1415317c0b771c62ea674f0,2,,80,"screening: bloccata, la ricetta Docker potrebbe servire (app_non_avviabile_da_qui)"
+activepieces/activepieces,1f552e4468fc100437a11ffc30d632c08e359f0d,3,,2,"screening: bloccata per altro (config_assente), Docker non la risolve"
+altinn/altinn-studio,e99cde32165085db1880ecc94869aa8334b3b1ab,3,,36,"screening: bloccata per altro (yarn_moderno), Docker non la risolve"
+artilleryio/artillery,f0fd4055ac8f181dfb8e61a8ece8397200caeee2,3,,1,"screening: bloccata per altro (config_assente), Docker non la risolve"
+audiusproject/audius-protocol,d03df66386cb319206e9d2a295117a0f407dae14,3,3001 4173,29,"screening: bloccata per altro (config_ambigua), Docker non la risolve"
+automattic/sensei,df5a7d816545434460d81eee1ff98fdb855ed0ab,3,8889,13,"screening: bloccata per altro (wordpress_wp_env), Docker non la risolve"
+automattic/vip-go-mu-plugins,5dcdedd00dacf2983a4cb093a96014f0613891b5,3,,8,"screening: bloccata per altro (wordpress_wp_env), Docker non la risolve"
+automattic/woocommerce-payments,024f00b487417223aba2c844e69a5a4f27e30c3b,3,,11,"screening: bloccata per altro (config_assente), Docker non la risolve"
+AztecProtocol/aztec-packages,9ffe45719d7eee35c0241a5906e9d7c1ef7a162f,3,5173,2,"screening: bloccata per altro (config_ambigua), Docker non la risolve"
+backstage/backstage,34217c5d377991d05f724a4c01c44e33573e7812,3,3000 7007,5,"screening: bloccata per altro (yarn_moderno), Docker non la risolve"
+baptistearno/typebot.io,a0ba8c5c2a51668350f8a91ee077f61692090356,3,3000 3001,89,"screening: bloccata per altro (config_ambigua), Docker non la risolve"
+carbon-design-system/carbon,4e00640923b8c6eb9e3bb7ae34f0e2712b11ec1e,3,3000,71,"screening: bloccata per altro (yarn_moderno), Docker non la risolve"
+dxos/dxos,1ada56e1267f33f81433fbc19d807fcd33870e0d,3,,61,"screening: bloccata per altro (config_ambigua), Docker non la risolve"
+eclipse-theia/theia,52ac2a4855874fbf4661f591c3c72f8b28e24e99,3,,76,"screening: bloccata per altro (config_assente), Docker non la risolve"
+island-is/island.is,9e0e7a34c4621e1f941938d1bcb7889ea339f29c,3,3000,95,"screening: bloccata per altro (yarn_moderno), Docker non la risolve"
+janhq/jan,934ea00b0da0eb49d4ccc540e3d6b35ac04c25ad,3,,4,"screening: bloccata per altro (lockfile_assente), Docker non la risolve"
+kubeshop/tracetest,ace1f8c113dc2acfe45c50b50c65e90b61a8521e,3,,7,"screening: bloccata per altro (config_assente), Docker non la risolve"
+Laboratoria/curriculum,ed0367b481db5b6b1e251aed51a0f835cbf40898,3,3000,35,"screening: bloccata per altro (config_ambigua), Docker non la risolve"
+laurent22/joplin,3062f833671884b9b4707457a2ce7f9d8cfda2a3,3,3000,6,"screening: bloccata per altro (yarn_moderno), Docker non la risolve"
+microsoft/azuredatastudio,775c1dc7a330b824897a8d4abfb25795515e3733,3,,5,"screening: bloccata per altro (config_assente), Docker non la risolve"
+microsoft/vscode,8e386a6a9607d541a37f34a11a98e19c7f1f5829,3,,4,"screening: bloccata per altro (config_assente), Docker non la risolve"
+mystenlabs/sui,2b92a111557c9895430c95e7afdecbe5b7268568,3,3000 5181 9123,8,"screening: bloccata per altro (config_ambigua), Docker non la risolve"
+novuhq/novu,105725729496d85f82663c548b879166a59d9a58,3,,52,"screening: bloccata per altro (config_assente), Docker non la risolve"
+redwoodjs/redwood,e359e1c3d03c3b21d064aeb1db1d41eb6b38b426,3,8910 8911,53,"screening: bloccata per altro (config_ambigua), Docker non la risolve"
+replicatedhq/kots,c46faf5538817f5b38047711b57faefbc8ad91a5,3,,4,"screening: bloccata per altro (config_assente), Docker non la risolve"
+serenity-js/serenity-js,c2c138c04019be90d120b1167cdf8d302db6fb75,3,3000,29,"screening: bloccata per altro (config_ambigua), Docker non la risolve"
+steedos/steedos-platform,5ef34f7f844d1e0516376f0a0cdd1a8f88e5fcfc,3,,5,"screening: bloccata per altro (config_assente), Docker non la risolve"
+strapi/strapi,48f5eeadaf32e2ccfff33983c0e295f613c4b951,3,,24,"screening: bloccata per altro (yarn_moderno), Docker non la risolve"
+stripe-samples/accept-a-payment,f824031cd1e926aa68809518d3c3d3eda7c6462e,3,,45,"screening: bloccata per altro (config_assente), Docker non la risolve"
+tldraw/tldraw,408a26911447c37a3c3be033ffdff336d9c3573e,3,,65,"screening: bloccata per altro (config_assente), Docker non la risolve"
+trezor/trezor-suite,72a7776e6903b2109e3c18b61de99caa57220dba,3,,19,"screening: bloccata per altro (config_ambigua), Docker non la risolve"
+vercel/turbo,ad6b88b0a711f9851013a1780865215e363136ab,3,,2,"screening: bloccata per altro (config_assente), Docker non la risolve"
+vercel/vercel,8a16e8eb6531d354a4708a778345f3fb0262fc0e,3,,1,"screening: bloccata per altro (config_assente), Docker non la risolve"
+woocommerce/woocommerce,171b5cd941dd66b9b4bcc3db66753311dddfedf4,3,,41,"screening: bloccata per altro (config_ambigua), Docker non la risolve"
+woocommerce/woocommerce-blocks,03c7cfacb225be345ab30240ef483476c080bae8,3,,8,"screening: bloccata per altro (config_ambigua), Docker non la risolve"
+woocommerce/woocommerce-gutenberg-products-block,9dd3ac8443b9b8e1c1ee90c1a74d16dedf325f00,3,,8,"screening: bloccata per altro (config_assente), Docker non la risolve"
+wp-graphql/wp-graphql,c95087cd2358b5485618e208eecc3a554236c9cb,3,,6,"screening: bloccata per altro (wordpress_wp_env), Docker non la risolve"
+xdan/jodit,d8edda4d3ad5c695e0d99c94f2d50ca5df85aaae,3,,21,"screening: bloccata per altro (config_assente), Docker non la risolve"
+altair-graphql/altair,81414d4b7edf65efbef20f26890d59504dcd84e4,0,4200,11,il problema non e Docker
+documenso/documenso,369357aadd290ab705f141a79ccd40c9ddb70dca,0,3000,68,provata (la build si ferma a turbo prune)
+flipt-io/flipt,7578c102814de2d47cebb3184fd4456f36107884,0,5173,50,"provata (compose di sviluppo, ciclo in corso)"
+googlechrome/chromium-dashboard,d4c323f9216ecd3b9007f91839bd11f601ccf0d4,0,8080,15,stack pesante letto a mano
+grafana/oncall,e95125ae5f6981c4b859bdbd2d3d1a40ad036e4c,0,3000,1,stack pesante letto a mano
+gravitational/teleport,dd26ec365426f0c9b50d17b5eadd5148d300f2cf,0,3080,1,stack pesante letto a mano
+immich-app/immich,9b705e445076db9206bc7ee4b0a878372819de60,0,2283,6,stack pesante letto a mano
+opencast/opencast,4affd60663fb59e96884495b925905eed7caef8f,0,7070,7,solo infrastruttura o immagine pubblicata
+opengovsg/formsg,ac535661072f57782da8e5f32935cf0e815039b8,0,5000,3,stack pesante letto a mano
+orbitalapi/orbital,69112229227a21c1c3826daa7053f18745226100,0,3000 9022,1,stack pesante letto a mano
+osrd-project/osrd,a6faf4cf4c26c67ea0e4d8c58f5156526772e942,0,4000,21,stack pesante letto a mano
+paperless-ngx/paperless-ngx,41fc11efff7537433d26678da5b86022b3e69033,0,,29,gia funziona senza Docker
+parabolinc/parabol,538c95ce4dc7d4839b3e813006cb20e1b7d1d1c8,0,3000,24,stack pesante letto a mano
+podkrepi-bg/frontend,cd17003402e7f893e29c48719980fcdfe4525016,0,3040,26,provata (parte senza backend)
+pwa-builder/pwabuilder,f624c42f688f1c38c2b8b95ca08ad29ad2467d1f,0,3000,5,il problema non e Docker
+sefaria/sefaria-project,cb986ae329e066fa047e014f20883b34efcfdd67,0,3000,19,stack pesante letto a mano
+shieldbattery/shieldbattery,d1be5510ec40fff449f4bbdfa60bffeb6a3fb68c,0,5527,17,il problema non e Docker
+signoz/signoz,43ceb052d8647f75012cc90fc4d2cc6b4f3c635d,0,3301,25,stack pesante letto a mano
+startupjs/startupjs,8e617fac033534322b55dac1f8cd402038d5f26e,0,3000,3,il problema non e Docker
+supabase/supabase,97887fd41497386484d1ac1f843c7ab24843dbc3,0,8082,2,stack pesante letto a mano
+TobikoData/sqlmesh,c2899e1ab07e43391d46bb36d44f7d892b8398ba,0,8005,1,stack pesante letto a mano

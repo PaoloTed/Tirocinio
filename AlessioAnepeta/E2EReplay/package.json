@@ -1,0 +1,12 @@
+{
+  "name": "e2ereplay",
+  "version": "1.2.14",
+  "private": true,
+  "description": "E2EReplay: riesegue i test E2E Playwright di un progetto su versioni storiche e misura se continuano a passare quando il file del test non cambia (in Docker)",
+  "scripts": {
+    "test": "node --test \"test/*.test.cjs\""
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,5 +1,5 @@
 test,file,class,20261209_191718_REVERSE,20261209_191718_NORMAL_2,20261209_191718_NORMAL_3,20261209_191718_NORMAL_1,20261209_192023_RANDOM_2_s102,20261209_192020_RANDOM_1_s101,20261209_192023_RANDOM_4_s104,20261209_192023_RANDOM_3_s103,20261209_192316_RANDOM_5_s105
-[chromium] csp-react-error-overlay.spec.ts :: csp-react-error-overlay.spec.ts > Dev Content-Security-Policy should allow react-error-overlay,csp-react-error-overlay.spec.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] csp-react-error-overlay.spec.ts :: csp-react-error-overlay.spec.ts > Dev Content-Security-Policy should allow react-error-overlay,csp-react-error-overlay.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
 [chromium] extension.spec.ts :: extension.spec.ts > The extension popup should load > ask for USB permissions in ledger popup,extension.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [chromium] extension.spec.ts :: extension.spec.ts > The extension popup should load > get state from background page through webext-redux,extension.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [chromium] extension.spec.ts :: extension.spec.ts > The extension popup should load > should allow embedded Transak widget,extension.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL

@@ -88,7 +88,7 @@ test,file,class,20261215_040025_NORMAL_1,20261215_040025_NORMAL_3,20261215_04002
 [] components/Button.test.ts :: components/Button.test.ts > Button > Loading With Leading Visual > light > axe @aat,components/Button.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [] components/Button.test.ts :: components/Button.test.ts > Button > Loading With Trailing Action > light > axe @aat,components/Button.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [] components/Button.test.ts :: components/Button.test.ts > Button > Loading With Trailing Visual > light > axe @aat,components/Button.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
-[] components/Button.test.ts :: components/Button.test.ts > Button > Primary > light > axe @aat,components/Button.test.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] components/Button.test.ts :: components/Button.test.ts > Button > Primary > light > axe @aat,components/Button.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
 [] components/Button.test.ts :: components/Button.test.ts > Button > Trailing Action > light > axe @aat,components/Button.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [] components/Button.test.ts :: components/Button.test.ts > Button > Trailing Counter > light > axe @aat,components/Button.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [] components/Button.test.ts :: components/Button.test.ts > Button > Trailing Visual > light > axe @aat,components/Button.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
@@ -215,7 +215,7 @@ test,file,class,20261215_040025_NORMAL_1,20261215_040025_NORMAL_3,20261215_04002
 [] components/LinkButton.test.ts :: components/LinkButton.test.ts > LinkButton > Leading Visual > light > axe @aat,components/LinkButton.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [] components/LinkButton.test.ts :: components/LinkButton.test.ts > LinkButton > Medium > light > axe @aat,components/LinkButton.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [] components/LinkButton.test.ts :: components/LinkButton.test.ts > LinkButton > Playground > light > axe @aat,components/LinkButton.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
-[] components/LinkButton.test.ts :: components/LinkButton.test.ts > LinkButton > Primary > light > axe @aat,components/LinkButton.test.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] components/LinkButton.test.ts :: components/LinkButton.test.ts > LinkButton > Primary > light > axe @aat,components/LinkButton.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
 [] components/LinkButton.test.ts :: components/LinkButton.test.ts > LinkButton > Small > light > axe @aat,components/LinkButton.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [] components/LinkButton.test.ts :: components/LinkButton.test.ts > LinkButton > Trailing Visual > light > axe @aat,components/LinkButton.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
 [] components/LinkButton.test.ts :: components/LinkButton.test.ts > LinkButton > With React Router > light > axe @aat,components/LinkButton.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

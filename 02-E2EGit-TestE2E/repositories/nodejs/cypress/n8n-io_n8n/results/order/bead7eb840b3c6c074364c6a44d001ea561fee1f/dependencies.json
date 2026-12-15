@@ -1,0 +1,156 @@
+{
+  "image": "e2e-n8n",
+  "commit_sha": "bead7eb840b3c6c074364c6a44d001ea561fee1f",
+  "timestamp": "2026-12-15T20:32:10",
+  "reps": 3,
+  "results": [
+    {
+      "test_key": "[chrome] cypress/e2e/10-settings-log-streaming.cy.ts :: Log Streaming Settings should create a destination and delete it",
+      "file": "cypress/e2e/10-settings-log-streaming.cy.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261211_185057_RANDOM_3_s103",
+      "prefix": [
+        "cypress/e2e/16-form-trigger-node.cy.ts",
+        "cypress/e2e/1-workflows.cy.ts",
+        "cypress/e2e/13-pinning.cy.ts",
+        "cypress/e2e/17-sharing.cy.ts",
+        "cypress/e2e/30-workflow-filters.cy.ts",
+        "cypress/e2e/28-debug.cy.ts",
+        "cypress/e2e/27-cloud.cy.ts",
+        "cypress/e2e/29-sql-editor.cy.ts",
+        "cypress/e2e/20-workflow-executions.cy.ts",
+        "cypress/e2e/32-node-io-filter.cy.ts",
+        "cypress/e2e/24-ndv-paired-item.cy.ts",
+        "cypress/e2e/19-execution.cy.ts",
+        "cypress/e2e/31-demo.cy.ts",
+        "cypress/e2e/36-versions.cy.ts",
+        "cypress/e2e/36-suggested-templates.cy.ts",
+        "cypress/e2e/16-webhook-node.cy.ts",
+        "cypress/e2e/33-settings-personal.cy.ts",
+        "cypress/e2e/28-resource-mapper.cy.ts",
+        "cypress/e2e/38-custom-template-repository.cy.ts",
+        "cypress/e2e/30-if-node.cy.ts",
+        "cypress/e2e/29-templates.cy.ts",
+        "cypress/e2e/21-community-nodes.cy.ts",
+        "cypress/e2e/9-expression-editor-modal.cy.ts",
+        "cypress/e2e/32-worker-view.cy.ts",
+        "cypress/e2e/15-scheduler-node.cy.ts",
+        "cypress/e2e/2-credentials.cy.ts",
+        "cypress/e2e/23-variables.cy.ts",
+        "cypress/e2e/4-node-creator.cy.ts",
+        "cypress/e2e/26-resource-locator.cy.ts",
+        "cypress/e2e/11-inline-expression-editor.cy.ts",
+        "cypress/e2e/34-template-credentials-setup.cy.ts",
+        "cypress/e2e/10-undo-redo.cy.ts"
+      ],
+      "status": "CONFIRMED_VICTIM",
+      "effective_class": "OD_VICTIM",
+      "minimal_partners": [
+        "cypress/e2e/32-worker-view.cy.ts"
+      ],
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261211_185057_RANDOM_3_s103",
+          "prefix_len": 32,
+          "outcomes": [
+            "FAIL",
+            "FAIL",
+            "FAIL"
+          ]
+        }
+      ],
+      "minimal_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "ddmin_evals": 18
+    },
+    {
+      "test_key": "[chrome] cypress/e2e/12-canvas.cy.ts :: Canvas Node Manipulation and Navigation should preserve connections after rename & node-view switch",
+      "file": "cypress/e2e/12-canvas.cy.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261211_181838_RANDOM_1_s101",
+      "prefix": [
+        "cypress/e2e/33-settings-personal.cy.ts",
+        "cypress/e2e/29-sql-editor.cy.ts",
+        "cypress/e2e/1-workflows.cy.ts",
+        "cypress/e2e/14-mapping.cy.ts",
+        "cypress/e2e/28-resource-mapper.cy.ts",
+        "cypress/e2e/28-debug.cy.ts",
+        "cypress/e2e/23-variables.cy.ts",
+        "cypress/e2e/6-code-node.cy.ts",
+        "cypress/e2e/5-ndv.cy.ts",
+        "cypress/e2e/15-scheduler-node.cy.ts",
+        "cypress/e2e/7-workflow-actions.cy.ts",
+        "cypress/e2e/10-settings-log-streaming.cy.ts",
+        "cypress/e2e/4-node-creator.cy.ts",
+        "cypress/e2e/37-become-creator-cta.cy.ts",
+        "cypress/e2e/24-ndv-paired-item.cy.ts",
+        "cypress/e2e/9-expression-editor-modal.cy.ts",
+        "cypress/e2e/31-demo.cy.ts",
+        "cypress/e2e/27-cloud.cy.ts",
+        "cypress/e2e/32-worker-view.cy.ts",
+        "cypress/e2e/8-http-request-node.cy.ts",
+        "cypress/e2e/14-data-transformation-expressions.cy.ts",
+        "cypress/e2e/16-form-trigger-node.cy.ts",
+        "cypress/e2e/19-execution.cy.ts",
+        "cypress/e2e/30-if-node.cy.ts",
+        "cypress/e2e/16-webhook-node.cy.ts",
+        "cypress/e2e/20-workflow-executions.cy.ts",
+        "cypress/e2e/27-two-factor-authentication.cy.ts",
+        "cypress/e2e/36-suggested-templates.cy.ts",
+        "cypress/e2e/10-undo-redo.cy.ts"
+      ],
+      "status": "CONFIRMED_VICTIM",
+      "effective_class": "OD_VICTIM",
+      "minimal_partners": [
+        "cypress/e2e/32-worker-view.cy.ts"
+      ],
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261211_181905_RANDOM_2_s102",
+          "prefix_len": 22,
+          "outcomes": [
+            "PASS"
+          ]
+        },
+        {
+          "source_run": "20261211_181838_RANDOM_1_s101",
+          "prefix_len": 29,
+          "outcomes": [
+            "FAIL",
+            "FAIL",
+            "FAIL"
+          ]
+        }
+      ],
+      "minimal_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "ddmin_evals": 18
+    }
+  ]
+}

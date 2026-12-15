@@ -7,7 +7,8 @@ Run: 8 | Test unici: 20 | OD Rate: 5.00%
   - OD_VICTIM    : 0
   - OD_BRITTLE   : 1
   - OD_CANDIDATE : 0
-  - OTHER        : 1
+  - SKIPPED      : 1
+  - OTHER        : 0
 
 [OD_BRITTLE] (1):
   * [chromium] selection/multi-selection-in-groups/index.spec.ts :: selection/multi-selection-in-groups/index.spec.ts > Activeselection across interactive groups | normal=['PASS', 'PASS', 'PASS'] | iso=['FAIL']

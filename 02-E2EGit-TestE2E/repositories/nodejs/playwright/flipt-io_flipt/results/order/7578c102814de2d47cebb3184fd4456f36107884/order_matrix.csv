@@ -1,0 +1,49 @@
+test,file,class,20261215_155804_NORMAL_1,20261215_155804_NORMAL_3,20261215_155804_NORMAL_2,20261215_155944_REVERSE,20261215_155947_RANDOM_2_s102,20261215_155946_RANDOM_1_s101,20261215_160120_RANDOM_3_s103
+[chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not add variants to flag,flags.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not copy flag to new namespace,flags.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not create flag,flags.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not delete flag,flags.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not edit variant description,flags.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not update flag,flags.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] flags.spec.ts :: flags.spec.ts > Flags > can add variants to flag,flags.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] flags.spec.ts :: flags.spec.ts > Flags > can copy flag to new namespace,flags.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] flags.spec.ts :: flags.spec.ts > Flags > can create flag,flags.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] flags.spec.ts :: flags.spec.ts > Flags > can update flag,flags.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] index.spec.ts :: index.spec.ts > Root - Read Only > has title and readonly message,index.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] index.spec.ts :: index.spec.ts > Root > has title,index.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] namespaces.spec.ts :: namespaces.spec.ts > Namespaces - Read Only > can not create namespace,namespaces.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] namespaces.spec.ts :: namespaces.spec.ts > Namespaces - Read Only > can not delete namespace,namespaces.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] namespaces.spec.ts :: namespaces.spec.ts > Namespaces - Read Only > can not update namespace,namespaces.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] namespaces.spec.ts :: namespaces.spec.ts > Namespaces > can create namespace,namespaces.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] namespaces.spec.ts :: namespaces.spec.ts > Namespaces > can switch to newly created namespace,namespaces.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] namespaces.spec.ts :: namespaces.spec.ts > Namespaces > can update namespace,namespaces.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] namespaces.spec.ts :: namespaces.spec.ts > Namespaces > cannot delete default namespace,namespaces.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] namespaces.spec.ts :: namespaces.spec.ts > Namespaces > cannot delete namespace with flags,namespaces.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] namespaces.spec.ts :: namespaces.spec.ts > Namespaces > deleting current namespace switches to default namespace,namespaces.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] onboarding.spec.ts :: onboarding.spec.ts > Onboarding > on first run > can continue to dashboard,onboarding.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] onboarding.spec.ts :: onboarding.spec.ts > Onboarding > on first run > has expected content,onboarding.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] onboarding.spec.ts :: onboarding.spec.ts > Onboarding > user navigates to the onboarding page > has expected content,onboarding.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] preferences.spec.ts :: preferences.spec.ts > can change theme preferences,preferences.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] preferences.spec.ts :: preferences.spec.ts > can change timezone preferences,preferences.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts - Read Only > cannot create rollout,rollouts.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can create boolean flag,rollouts.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can create rollout,rollouts.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can delete rollout,rollouts.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can edit rollout,rollouts.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can quick edit rollout,rollouts.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] rules.spec.ts :: rules.spec.ts > Rules - Read Only > can not create rule,rules.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] rules.spec.ts :: rules.spec.ts > Rules - Read Only > can not delete rule,rules.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] rules.spec.ts :: rules.spec.ts > Rules - Read Only > can not update rule,rules.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] rules.spec.ts :: rules.spec.ts > Rules > can create rule,rules.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] segments.spec.ts :: segments.spec.ts > Segments - Read Only > can not add constraints to segment,segments.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] segments.spec.ts :: segments.spec.ts > Segments - Read Only > can not copy segment to new namespace,segments.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] segments.spec.ts :: segments.spec.ts > Segments - Read Only > can not create segment,segments.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] segments.spec.ts :: segments.spec.ts > Segments - Read Only > can not delete segment,segments.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] segments.spec.ts :: segments.spec.ts > Segments - Read Only > can not update segment,segments.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] segments.spec.ts :: segments.spec.ts > Segments > can add constraints to segment,segments.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] segments.spec.ts :: segments.spec.ts > Segments > can copy segment to new namespace,segments.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] segments.spec.ts :: segments.spec.ts > Segments > can create segment,segments.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] segments.spec.ts :: segments.spec.ts > Segments > can update segment,segments.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] tokens.spec.ts :: tokens.spec.ts > API Tokens > can create tokens > default token,tokens.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] tokens.spec.ts :: tokens.spec.ts > API Tokens > can create tokens > expiring/namespaced token,tokens.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] tokens.spec.ts :: tokens.spec.ts > API Tokens > can delete token,tokens.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

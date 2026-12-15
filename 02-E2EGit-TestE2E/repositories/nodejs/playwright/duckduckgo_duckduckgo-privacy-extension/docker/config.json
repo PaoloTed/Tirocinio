@@ -1,0 +1,14 @@
+{
+  "repo_name": "duckduckgo_duckduckgo-privacy-extension",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-duckduckgo",
+  "container": "e2e-duckduckgo",
+  "install_cmd": "npm ci --no-audit --no-fund",
+  "build_cmd": "make dev browser=chrome type=dev",
+  "app_cwd": "/app",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app",
+  "test_cmd": "xvfb-run -a npx playwright test --project=chromium --workers=1 --retries=0"
+}
