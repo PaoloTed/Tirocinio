@@ -1,0 +1,89 @@
+test,file,class,20261215_001338_NORMAL_2,20261215_001338_NORMAL_3,20261215_001338_NORMAL_1,20261215_001811_RANDOM_2_s102,20261215_001811_RANDOM_1_s101,20261215_001811_REVERSE,20261215_002232_RANDOM_3_s103
+[chrome] cypress/e2e/autoUnregister.cy.ts :: autoUnregister should keep all inputs data when inputs get unmounted,cypress/e2e/autoUnregister.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/basic.cy.ts :: basic form validation should validate the form and reset the form,cypress/e2e/basic.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/basic.cy.ts :: basic form validation should validate the form with onBlur mode and reset the form,cypress/e2e/basic.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/basic.cy.ts :: basic form validation should validate the form with onChange mode and reset the form,cypress/e2e/basic.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/basic.cy.ts :: basic form validation should validate the form with onTouched mode,cypress/e2e/basic.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/basicSchemaValidation.cy.ts :: basicSchemaValidation form validation should validate the form with onBlur mode,cypress/e2e/basicSchemaValidation.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/basicSchemaValidation.cy.ts :: basicSchemaValidation form validation should validate the form with onChange mode,cypress/e2e/basicSchemaValidation.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/basicSchemaValidation.cy.ts :: basicSchemaValidation form validation should validate the form with onSubmit mode,cypress/e2e/basicSchemaValidation.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/conditionalField.cy.ts :: ConditionalField should reflect correct form state and data collection,cypress/e2e/conditionalField.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/controller.cy.ts :: controller basic form validation should validate the form and reset the form,cypress/e2e/controller.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/controller.cy.ts :: controller basic form validation should validate the form with onBlur mode and reset the form,cypress/e2e/controller.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/controller.cy.ts :: controller basic form validation should validate the form with onChange mode and reset the form,cypress/e2e/controller.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/crossFrameRendering.cy.ts :: Cross-Frame rendering should work correctly when rendering inside frames,cypress/e2e/crossFrameRendering.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/customSchemaValidation.cy.ts :: customSchemaValidation form validation should validate the form with onBlur mode,cypress/e2e/customSchemaValidation.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/customSchemaValidation.cy.ts :: customSchemaValidation form validation should validate the form with onChange mode,cypress/e2e/customSchemaValidation.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/customSchemaValidation.cy.ts :: customSchemaValidation form validation should validate the form with onSubmit mode,cypress/e2e/customSchemaValidation.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/defaultValues.cy.ts :: defaultValues should populate defaultValue for inputs,cypress/e2e/defaultValues.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/defaultValuesAsync.cy.ts :: defaultValues async should populate defaultValue async for inputs,cypress/e2e/defaultValuesAsync.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/delayError.cy.ts :: delayError should delay from errors appear,cypress/e2e/delayError.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/formState.cy.ts :: form state should reset dirty value when inputs reset back to default with onBlur mode,cypress/e2e/formState.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/formState.cy.ts :: form state should reset dirty value when inputs reset back to default with onChange mode,cypress/e2e/formState.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/formState.cy.ts :: form state should reset dirty value when inputs reset back to default with onSubmit mode,cypress/e2e/formState.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/formState.cy.ts :: form state should return correct form state with onBlur mode,cypress/e2e/formState.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/formState.cy.ts :: form state should return correct form state with onChange mode,cypress/e2e/formState.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/formState.cy.ts :: form state should return correct form state with onSubmit mode,cypress/e2e/formState.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/formStateWithNestedFields.cy.ts :: form state with nested fields should reset dirty value when inputs reset back to default with onBlur mode,cypress/e2e/formStateWithNestedFields.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/formStateWithNestedFields.cy.ts :: form state with nested fields should reset dirty value when inputs reset back to default with onChange mode,cypress/e2e/formStateWithNestedFields.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/formStateWithNestedFields.cy.ts :: form state with nested fields should reset dirty value when inputs reset back to default with onSubmit mode,cypress/e2e/formStateWithNestedFields.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/formStateWithNestedFields.cy.ts :: form state with nested fields should return correct form state with onBlur mode,cypress/e2e/formStateWithNestedFields.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/formStateWithNestedFields.cy.ts :: form state with nested fields should return correct form state with onChange mode,cypress/e2e/formStateWithNestedFields.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/formStateWithNestedFields.cy.ts :: form state with nested fields should return correct form state with onSubmit mode,cypress/e2e/formStateWithNestedFields.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/formStateWithSchema.cy.ts :: form state with schema validation should reset dirty value when inputs reset back to default with onBlur mode,cypress/e2e/formStateWithSchema.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/formStateWithSchema.cy.ts :: form state with schema validation should reset dirty value when inputs reset back to default with onChange mode,cypress/e2e/formStateWithSchema.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/formStateWithSchema.cy.ts :: form state with schema validation should reset dirty value when inputs reset back to default with onSubmit mode,cypress/e2e/formStateWithSchema.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/formStateWithSchema.cy.ts :: form state with schema validation should return correct form state with onBlur mode,cypress/e2e/formStateWithSchema.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/formStateWithSchema.cy.ts :: form state with schema validation should return correct form state with onChange mode,cypress/e2e/formStateWithSchema.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/formStateWithSchema.cy.ts :: form state with schema validation should return correct form state with onSubmit mode,cypress/e2e/formStateWithSchema.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/isValid.cy.ts :: isValid should showing valid correctly with build in validation,cypress/e2e/isValid.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/isValid.cy.ts :: isValid should showing valid correctly with build in validation and default values supplied,cypress/e2e/isValid.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/isValid.cy.ts :: isValid should showing valid correctly with schema validation,cypress/e2e/isValid.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/isValid.cy.ts :: isValid should showing valid correctly with schema validation and default value supplied,cypress/e2e/isValid.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/manualRegisterForm.cy.ts :: manual register form validation should validate the form,cypress/e2e/manualRegisterForm.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/reValidateMode.cy.ts :: re-validate mode should re-validate the form onBlur only with mode onBlur and reValidateMode onBlur,cypress/e2e/reValidateMode.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/reValidateMode.cy.ts :: re-validate mode should re-validate the form onChange with mode onBlur and reValidateMode onChange,cypress/e2e/reValidateMode.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/reValidateMode.cy.ts :: re-validate mode should re-validate the form only onBlur with mode onSubmit and reValidateMode onBlur,cypress/e2e/reValidateMode.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/reValidateMode.cy.ts :: re-validate mode should re-validate the form only onSubmit with mode onBlur and reValidateMode onSubmit,cypress/e2e/reValidateMode.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/reValidateMode.cy.ts :: re-validate mode should re-validate the form only onSubmit with mode onChange and reValidateMode onSubmit,cypress/e2e/reValidateMode.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/reValidateMode.cy.ts :: re-validate mode should re-validate the form only onSubmit with mode onSubmit and reValidateMode onSubmit,cypress/e2e/reValidateMode.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/reset.cy.ts :: form reset should be able to re-populate the form while reset,cypress/e2e/reset.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/reset.cy.ts :: form reset should be able to re-populate the form while reset keeping dirty values,cypress/e2e/reset.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/setError.cy.ts :: form setError should clear an array of errors,cypress/e2e/setError.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/setError.cy.ts :: form setError should clear every errors,cypress/e2e/setError.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/setError.cy.ts :: form setError should clear individual error,cypress/e2e/setError.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/setError.cy.ts :: form setError should contain 3 errors when page land,cypress/e2e/setError.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/setFocus.cy.ts :: form setFocus should focus input,cypress/e2e/setFocus.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/setFocus.cy.ts :: form setFocus should focus textarea,cypress/e2e/setFocus.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/setFocus.cy.ts :: form setFocus should select input content,cypress/e2e/setFocus.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chrome] cypress/e2e/setValue.cy.ts :: form setValue should set input value, trigger validation and clear all errors",cypress/e2e/setValue.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/setValueAsyncStrictMode.cy.ts :: form setValueAsyncStrictMode should set async input value correctly,cypress/e2e/setValueAsyncStrictMode.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/setValueCustomRegister.cy.ts :: setValue with react native or web should only trigger re-render when form state changed or error triggered,cypress/e2e/setValueCustomRegister.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chrome] cypress/e2e/setValueWithSchema.cy.ts :: form setValue with schema should set input value, trigger validation and clear all errors",cypress/e2e/setValueWithSchema.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/setValueWithTrigger.cy.ts :: form setValue with trigger should set input value and trigger validation,cypress/e2e/setValueWithTrigger.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/triggerValidation.cy.ts :: form trigger should trigger input validation,cypress/e2e/triggerValidation.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/useFieldArray.cy.ts :: useFieldArray should behaviour correctly with defaultValue,cypress/e2e/useFieldArray.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/useFieldArray.cy.ts :: useFieldArray should behaviour correctly with defaultValue and without auto focus,cypress/e2e/useFieldArray.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/useFieldArray.cy.ts :: useFieldArray should behaviour correctly without defaultValues,cypress/e2e/useFieldArray.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/useFieldArray.cy.ts :: useFieldArray should display correct error with the inputs,cypress/e2e/useFieldArray.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/useFieldArray.cy.ts :: useFieldArray should display the correct dirty value with async default value,cypress/e2e/useFieldArray.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/useFieldArray.cy.ts :: useFieldArray should display the correct dirty value with default value,cypress/e2e/useFieldArray.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/useFieldArray.cy.ts :: useFieldArray should display the correct dirty value without default value,cypress/e2e/useFieldArray.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/useFieldArray.cy.ts :: useFieldArray should replace fields with new values,cypress/e2e/useFieldArray.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/useFieldArray.cy.ts :: useFieldArray should return correct isValid formState,cypress/e2e/useFieldArray.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/useFieldArray.cy.ts :: useFieldArray should return correct touched values,cypress/e2e/useFieldArray.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/useFieldArray.cy.ts :: useFieldArray should return correct touched values without autoFocus,cypress/e2e/useFieldArray.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/useFieldArrayAsync.cy.ts :: useFieldArray should behaviour correctly without defaultValues,cypress/e2e/useFieldArrayAsync.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/useFieldArrayNested.cy.ts :: useFieldArrayNested should work correctly with nested field array,cypress/e2e/useFieldArrayNested.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/useFieldArrayUnregister.cy.ts :: useFieldArrayUnregister should behaviour correctly,cypress/e2e/useFieldArrayUnregister.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/useFormState.cy.ts :: useFormState should subscribed to the form state without re-render the root,cypress/e2e/useFormState.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/useWatch.cy.ts :: useWatch should only trigger render when interact with input 1,cypress/e2e/useWatch.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/useWatch.cy.ts :: useWatch should only trigger render when interact with input 2,cypress/e2e/useWatch.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/useWatch.cy.ts :: useWatch should only trigger render when interact with input 3,cypress/e2e/useWatch.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/useWatchUseFieldArrayNested.cy.ts :: useWatchUseFieldArrayNested should watch the correct nested field array,cypress/e2e/useWatchUseFieldArrayNested.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chrome] cypress/e2e/validateFieldCriteria.cy.ts :: validate field criteria should validate the form, show all errors and clear all",cypress/e2e/validateFieldCriteria.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/watch.cy.ts :: watch form validation should watch all inputs,cypress/e2e/watch.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/watchDefaultValues.cy.ts :: watchDefaultValues should return default value with watch,cypress/e2e/watchDefaultValues.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/watchUseFieldArray.cy.ts :: watchUseFieldArray should behaviour correctly when watching the field array,cypress/e2e/watchUseFieldArray.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/watchUseFieldArray.cy.ts :: watchUseFieldArray should return empty when items been removed and defaultValues are supplied,cypress/e2e/watchUseFieldArray.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/watchUseFieldArrayNested.cy.ts :: watchUseFieldArrayNested should watch the correct nested field array,cypress/e2e/watchUseFieldArrayNested.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

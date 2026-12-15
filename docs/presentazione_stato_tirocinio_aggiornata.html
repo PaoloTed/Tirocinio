@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dipendenze d'Ordine nei Test E2E (Playwright &amp; Cypress)</title>
+<style>
+  :root {
+    --navy: #1F4073;
+    --dark: #1F1F1F;
+    --muted: #6B6B6B;
+    --rule: #D1D1D1;
+    --bg-tint: #F5F5F8;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #E8EBF0;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: var(--dark);
+  }
+  .toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 20px;
+    background: #1F4073;
+    color: #fff;
+    font-size: 13px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  }
+  .toolbar .group { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .toolbar button {
+    background: rgba(255,255,255,0.14);
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.28);
+    border-radius: 5px;
+    padding: 6px 12px;
+    font-size: 12.5px;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .toolbar button:hover { background: rgba(255,255,255,0.26); }
+  .toolbar button.active { background: #fff; color: #1F4073; font-weight: 700; }
+  .toolbar .hint { opacity: 0.85; font-size: 12px; }
+
+  .deck {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+    padding: 28px 16px 60px;
+  }
+  body.present-mode { background: #1a1d22; }
+  body.present-mode .deck { padding: 18px 0; min-height: calc(100vh - 46px); justify-content: center; }
+  body.present-mode .slide { display: none; }
+  body.present-mode .slide.current { display: flex; }
+
+  .slide {
+    width: 960px;
+    height: 540px;
+    background: #fff;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.12);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 36px 56px 46px;
+    overflow: hidden;
+  }
+  .slide.cover {
+    padding: 0 72px;
+    justify-content: center;
+  }
+  .cover .accent-bar {
+    width: 118px;
+    height: 3px;
+    background: var(--navy);
+    margin-bottom: 24px;
+  }
+  .cover h1 {
+    margin: 0 0 8px;
+    font-size: 34px;
+    font-weight: 700;
+    color: var(--navy);
+    line-height: 1.15;
+  }
+  .cover h2 {
+    margin: 0 0 28px;
+    font-size: 28px;
+    font-weight: 400;
+    color: var(--dark);
+    line-height: 1.2;
+  }
+  .cover .subtitle {
+    margin: 0 0 42px;
+    font-size: 15px;
+    color: var(--muted);
+  }
+  .cover .divider {
+    height: 1px;
+    background: var(--rule);
+    margin-bottom: 20px;
+  }
+  .cover .meta {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.85;
+  }
+
+  .slide-header {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 0 0 10px;
+    padding-bottom: 10px;
+    border-bottom: 1.4px solid var(--navy);
+  }
+  .slide-body {
+    flex: 1;
+    padding-top: 10px;
+  }
+  .slide-footer {
+    position: absolute;
+    left: 56px;
+    right: 56px;
+    bottom: 16px;
+    padding-top: 8px;
+    border-top: 0.8px solid var(--rule);
+    display: flex;
+    justify-content: space-between;
+    font-size: 10.5px;
+    color: var(--muted);
+  }
+
+  h3 {
+    margin: 10px 0 8px;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  ul {
+    list-style: none;
+    margin: 4px 0 12px;
+    padding: 0 0 0 8px;
+  }
+  li {
+    position: relative;
+    padding-left: 16px;
+    margin-bottom: 10px;
+    font-size: 13.4px;
+    line-height: 1.45;
+  }
+  li::before {
+    content: "-";
+    position: absolute;
+    left: 0;
+    color: var(--navy);
+    font-weight: 700;
+  }
+  .section-rule {
+    height: 1px;
+    background: var(--rule);
+    margin: 14px 0;
+  }
+  .note {
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-top: 10px;
+  }
+  .intro {
+    font-size: 13px;
+    margin: 2px 0 12px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 6px;
+    font-size: 11.8px;
+  }
+  th {
+    background: var(--bg-tint);
+    color: var(--navy);
+    font-weight: 700;
+    text-align: left;
+    padding: 7px 8px;
+    border-top: 1.2px solid var(--navy);
+    border-bottom: 0.9px solid var(--rule);
+  }
+  td {
+    padding: 7px 8px;
+    border-bottom: 0.6px solid var(--rule);
+    vertical-align: middle;
+    line-height: 1.35;
+  }
+  tr:last-child td { border-bottom: 0.9px solid var(--rule); }
+  tr.hl td { background: var(--bg-tint); }
+  tr.total td {
+    background: var(--bg-tint);
+    border-top: 0.9px solid var(--navy);
+    font-weight: 700;
+  }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .mono { font-family: "Courier New", Courier, monospace; color: var(--navy); font-weight: 700; font-size: 11.3px; }
+  .navy-b { color: var(--navy); font-weight: 700; }
+  .muted { color: var(--muted); }
+
+  body.edit-mode .slide [contenteditable="true"] {
+    outline: 1px dashed rgba(31, 64, 115, 0.35);
+    outline-offset: 2px;
+  }
+  body.edit-mode .slide [contenteditable="true"]:focus {
+    outline: 2px solid var(--navy);
+    background: rgba(31, 64, 115, 0.04);
+  }
+
+  @page {
+    size: 960px 540px;
+    margin: 0;
+  }
+  @media print {
+    html, body { background: #fff !important; }
+    .toolbar { display: none !important; }
+    .deck { padding: 0 !important; gap: 0 !important; display: block !important; }
+    .slide {
+      display: flex !important;
+      box-shadow: none !important;
+      page-break-after: always;
+      break-after: page;
+    }
+    .slide:last-child { page-break-after: auto; break-after: auto; }
+    * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+  }
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="group">
+    <button id="btnEdit" onclick="toggleEdit()">Modalità Modifica: OFF</button>
+    <button onclick="saveHtml()">Salva HTML modificato</button>
+    <button onclick="window.print()">Stampa / Esporta PDF</button>
+  </div>
+  <div class="group">
+    <button id="btnMode" onclick="togglePresent()">Vista Presentazione</button>
+    <button onclick="move(-1)">&#8592; Prec</button>
+    <span id="counter">1 / 8</span>
+    <button onclick="move(1)">Succ &#8594;</button>
+  </div>
+</div>
+
+<main class="deck">
+
+  <!-- SLIDE 1 -->
+  <section class="slide cover current">
+    <div class="accent-bar"></div>
+    <h1>Dipendenze d'Ordine nei Test E2E</h1>
+    <h2>nell'Ecosistema Node.js (Playwright &amp; Cypress)</h2>
+    <p class="subtitle">Stato attuale del tirocinio, cambio di approccio, risultati della Fase 1 e prossimi passi</p>
+    <div class="divider"></div>
+    <div class="meta">
+      <div>Dataset di riferimento: E2EGit (SQuIDS Lab &ndash; UniNA / SOFT Lab &ndash; VUB)</div>
+      <div>Ambito: 34 repository completate (23 Playwright + 11 Cypress) &nbsp;|&nbsp; 6.068 test unici analizzati</div>
+    </div>
+  </section>
+
+  <!-- SLIDE 2 -->
+  <section class="slide">
+    <div class="slide-header">1. Il Cambiamento di Approccio</div>
+    <div class="slide-body">
+      <ul>
+        <li><strong>Cambio di focus (Ricevimento 4):</strong> dallo studio lineare della stabilità su finestre di commit (caso pilota <code>tryghost/koenig</code>) all'analisi sistematica delle dipendenze d'ordine (Order-Dependence, OD) nei test E2E reali.</li>
+        <li><strong>Estensione del perimetro:</strong> inclusione di Playwright e Cypress (~85% del dataset Node.js) per un confronto diretto.</li>
+      </ul>
+      <table>
+        <thead>
+          <tr>
+            <th style="width:18%">Aspetto</th>
+            <th style="width:40%">Approccio precedente (novembre)</th>
+            <th style="width:42%">Nuovo approccio attuale</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Obiettivo</strong></td><td class="muted">Stabilità nel tempo su finestre [t0, tend]</td><td>Rilevamento e diagnosi dipendenze d'ordine (OD)</td></tr>
+          <tr><td><strong>Framework e scala</strong></td><td class="muted">Solo Playwright (1 repo pilota: koenig)</td><td>Playwright + Cypress (34 repository completate)</td></tr>
+          <tr><td><strong>Esecuzione suite</strong></td><td class="muted">Ordine default su 90+ commit consecutivi</td><td>Batteria: NORMAL &times;3, REVERSE, RANDOM &times;3, ISOLATED</td></tr>
+          <tr><td><strong>Vincoli sperimentali</strong></td><td class="muted">Configurazione standard della repository</td><td>--workers=1, --retries=0, ordine verificato e reset</td></tr>
+          <tr><td><strong>Analisi storica</strong></td><td class="muted">Intera suite eseguita linearmente sui commit</td><td>Bisezione mirata solo sulle coppie OD (Fase 3)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="slide-footer"><span>Stato avanzamento tirocinio &ndash; Test E2E (Node.js: Playwright &amp; Cypress)</span><span>2 / 8</span></div>
+  </section>
+
+  <!-- SLIDE 3 -->
+  <section class="slide">
+    <div class="slide-header">2. Stato Attuale e Infrastruttura Realizzata</div>
+    <div class="slide-body">
+      <h3>Architettura unificata di esecuzione (Docker + Python)</h3>
+      <ul>
+        <li><strong>Runner universale inter-file (runner.py):</strong> forza l'ordine effettivo dei file di test su Playwright (aggirando il riordinamento alfabetico CLI) e su Cypress tramite reporter JSON dedicato (cypress_json_reporter.js).</li>
+        <li><strong>Controllo rigoroso dell'ambiente:</strong> avvio automatico del server applicativo, timeout per singolo file (test_timeout_ms), --workers=1 e --retries=0 per separare le dipendenze d'ordine da concorrenza e retry.</li>
+        <li><strong>Classificatore automatico (analyzer.py):</strong> aggrega order_runs.csv e order_test_results.csv producendo la matrice Test &times; Run (order_matrix.csv) e il riepilogo sintetico (order_summary.txt) per ogni repo.</li>
+      </ul>
+      <div class="section-rule"></div>
+      <h3>Avanzamento della Fase 1 (Detection)</h3>
+      <ul>
+        <li><strong>Target iniziale (30&ndash;35 repo) raggiunto:</strong> completate 34 repository (23 Playwright + 11 Cypress), per un totale di 306 run eseguite (104 NORMAL, 35 REVERSE, 116 RANDOM, 51 ISOLATED) e 6.068 test unici classificati.</li>
+        <li><strong>Parallelizzazione hardware PC Fisso vs Laptop:</strong> repo full-stack/stateful con DB eseguite su PC fisso (16 GB RAM); repo frontend leggere single-container eseguite su Laptop (8 GB RAM) su liste disgiunte senza conflitti Git.</li>
+      </ul>
+    </div>
+    <div class="slide-footer"><span>Stato avanzamento tirocinio &ndash; Test E2E (Node.js: Playwright &amp; Cypress)</span><span>3 / 8</span></div>
+  </section>
+
+  <!-- SLIDE 4 -->
+  <section class="slide">
+    <div class="slide-header">3. Classificazione Automatica dei Test</div>
+    <div class="slide-body">
+      <p class="intro">Ogni test viene classificato automaticamente confrontando gli esiti tra run NORMAL (&times;3), riordinate (REVERSE/RANDOM) e ISOLATED:</p>
+      <table>
+        <thead>
+          <tr>
+            <th style="width:16%">Classe</th>
+            <th style="width:38%">Comportamento osservato</th>
+            <th style="width:46%">Significato operativo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="mono">CLEAN</td><td>PASS in tutte le run eseguite (NORMAL, REVERSE, RANDOM, ISOLATED).</td><td>Test indipendente dall'ordine, stabile e sicuro da riordinare o parallelizzare.</td></tr>
+          <tr><td class="mono">ALWAYS_FAIL</td><td>FAIL costante in tutte le run, indipendentemente dall'ordine.</td><td>Test già rotto al commit analizzato (bug, screenshot diff o ambiente); escluso dagli OD.</td></tr>
+          <tr><td class="mono">NOD_FLAKY</td><td>Esito variabile ripetendo lo stesso ordine NORMAL (o ripetendo ISOLATED).</td><td>Instabilità non deterministica (timing, rete, animazioni); filtrato per evitare falsi OD.</td></tr>
+          <tr class="hl"><td class="mono">OD_VICTIM</td><td>PASS in ISOLATED, ma FAIL in almeno un ordine (NORMAL / REVERSE / RANDOM).</td><td>Dipendente dall'ordine: un test precedente (Polluter) sporca uno stato condiviso.</td></tr>
+          <tr class="hl"><td class="mono">OD_BRITTLE</td><td>FAIL in ISOLATED, ma PASS in almeno un ordine della batteria.</td><td>Dipendente dall'ordine: richiede che un test precedente (State-Setter) prepari lo stato.</td></tr>
+          <tr><td class="mono">OTHER</td><td>Test SKIP o non eseguito in tutte le run (es. suite condizionali o file interrotti).</td><td>Esito incompleto per l'analisi d'ordine; tracciato separatamente nelle statistiche.</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Nota: un test che cambia esito tra ordini prima della verifica in ISOLATED viene marcato OD_CANDIDATE (0 rimasti sulle 34 repo).</p>
+    </div>
+    <div class="slide-footer"><span>Stato avanzamento tirocinio &ndash; Test E2E (Node.js: Playwright &amp; Cypress)</span><span>4 / 8</span></div>
+  </section>
+
+  <!-- SLIDE 5 -->
+  <section class="slide">
+    <div class="slide-header">4. Risultati dei Test in Breve (Numeri Globali)</div>
+    <div class="slide-body">
+      <table>
+        <thead>
+          <tr>
+            <th>Framework</th>
+            <th class="num">Repo</th>
+            <th class="num">Test</th>
+            <th class="num">Clean</th>
+            <th class="num">Always Fail</th>
+            <th class="num">NOD Flaky</th>
+            <th class="num">OD Victim</th>
+            <th class="num">OD Brittle</th>
+            <th class="num">Totale OD</th>
+            <th class="num">Repo &ge; 1 OD</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Playwright</strong></td><td class="num">23</td><td class="num">3.900</td><td class="num">2.974</td><td class="num">393</td><td class="num">27</td><td class="num">41</td><td class="num">6</td><td class="num navy-b">47 (1,21%)</td><td class="num navy-b">9 / 23 (39,1%)</td>
+          </tr>
+          <tr>
+            <td><strong>Cypress</strong></td><td class="num">11</td><td class="num">2.168</td><td class="num">2.036</td><td class="num">49</td><td class="num">8</td><td class="num">22</td><td class="num">4</td><td class="num navy-b">26 (1,20%)</td><td class="num navy-b">2 / 11 (18,2%)</td>
+          </tr>
+          <tr class="total">
+            <td class="navy-b">Totale</td><td class="num">34</td><td class="num">6.068</td><td class="num">5.010</td><td class="num">442</td><td class="num">35</td><td class="num">63</td><td class="num">10</td><td class="num navy-b">73 (1,20%)</td><td class="num navy-b">11 / 34 (32,4%)</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="note">Nota: i restanti 508 test sono classificati OTHER (459 Playwright, 49 Cypress), prevalentemente test skippati/condizionali.</p>
+      <h3 style="margin-top:20px;">Evidenze principali emerse</h3>
+      <ul>
+        <li><strong>Prevalenza trasversale:</strong> quasi 1 repository su 3 (32,4%) presenta almeno un test dipendente dall'ordine; l'OD Rate complessivo è sostanzialmente identico in Playwright (1,21%) e Cypress (1,20%).</li>
+        <li><strong>Netta dominanza degli OD_VICTIM (86,3%):</strong> 63 OD_VICTIM contro 10 OD_BRITTLE &rarr; la causa dominante è lo stato residuo sporcato da test precedenti (missing teardown), molto più frequente del setup mancante.</li>
+        <li><strong>Peso relativo rispetto alla flakiness:</strong> i test Order-Dependent (73) risultano oltre il doppio dei test NOD_FLAKY (35), confermando che l'ordine di esecuzione è una fonte primaria di instabilità nei test E2E.</li>
+      </ul>
+    </div>
+    <div class="slide-footer"><span>Stato avanzamento tirocinio &ndash; Test E2E (Node.js: Playwright &amp; Cypress)</span><span>5 / 8</span></div>
+  </section>
+
+  <!-- SLIDE 6 -->
+  <section class="slide">
+    <div class="slide-header">5. Distribuzione delle Dipendenze e Casi Principali</div>
+    <div class="slide-body">
+      <ul>
+        <li><strong>Stateful vs Frontend puro:</strong> le librerie UI/frontend senza backend (floating-ui, angular-slickgrid, swagger-ui, ng-bootstrap, milkdown, xyflow, turnilo, tldraw) risultano sempre CLEAN (0 OD). Le dipendenze emergono quasi esclusivamente in applicazioni full-stack, con database o IDE persistenti.</li>
+      </ul>
+      <table>
+        <thead>
+          <tr>
+            <th>Repository</th>
+            <th>Framework</th>
+            <th class="num">Test</th>
+            <th class="num">Victim</th>
+            <th class="num">Brittle</th>
+            <th class="num">Totale OD (%)</th>
+            <th>Profilo applicativo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="mono">nocodb/nocodb</td><td>Playwright</td><td class="num">158</td><td class="num">25</td><td class="num">2</td><td class="num navy-b">27 (17,1%)</td><td class="muted">No-code DB / backend</td></tr>
+          <tr><td class="mono">n8n-io/n8n</td><td>Cypress</td><td class="num">357</td><td class="num">13</td><td class="num">4</td><td class="num navy-b">17 (4,8%)</td><td class="muted">Workflow automation full-stack</td></tr>
+          <tr><td class="mono">gladysassistant/gladys</td><td>Cypress</td><td class="num">113</td><td class="num">9</td><td class="num">0</td><td class="num navy-b">9 (8,0%)</td><td class="muted">Domotica stateful con DB</td></tr>
+          <tr><td class="mono">jupyterlab/jupyterlab</td><td>Playwright</td><td class="num">435</td><td class="num">4</td><td class="num">2</td><td class="num navy-b">6 (1,4%)</td><td class="muted">IDE web con server persistente</td></tr>
+          <tr><td class="mono">workadventure</td><td>Playwright</td><td class="num">103</td><td class="num">3</td><td class="num">1</td><td class="num navy-b">4 (3,9%)</td><td class="muted">Web app multiplayer real-time</td></tr>
+          <tr><td class="mono">strapi/strapi</td><td>Playwright</td><td class="num">101</td><td class="num">3</td><td class="num">0</td><td class="num navy-b">3 (3,0%)</td><td class="muted">Headless CMS con database</td></tr>
+          <tr><td class="mono">eclipse-theia/theia</td><td>Playwright</td><td class="num">77</td><td class="num">2</td><td class="num">1</td><td class="num navy-b">3 (3,9%)</td><td class="muted">Cloud IDE estendibile</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Altre 4 repository Playwright presentano 1 test OD_VICTIM ciascuna: graphweaver (11,1%), jupyterlite (2,9%), slate (2,6%) e opensumi/core (1,9%).</p>
+    </div>
+    <div class="slide-footer"><span>Stato avanzamento tirocinio &ndash; Test E2E (Node.js: Playwright &amp; Cypress)</span><span>6 / 8</span></div>
+  </section>
+
+  <!-- SLIDE 7 -->
+  <section class="slide">
+    <div class="slide-header">6. Cosa Fare Dopo (Fasi 2, 3 e 4)</div>
+    <div class="slide-body">
+      <h3>Roadmap operativa post-detection</h3>
+      <ul>
+        <li><strong>1. Aggregazione globale (RQ1 &amp; RQ2):</strong> unire tutti gli order_runs.csv e order_summary.txt in un dataset unico (risultati_globali.csv) per confrontare Playwright vs Cypress e valutare l'efficacia relativa delle strategie di ordinamento (REVERSE vs RANDOM_1..3 vs ISOLATED).</li>
+        <li><strong>2. Fase 2 &ndash; Delta Debugging (ddmin):</strong> applicare ricerca binaria sui prefissi dei 73 test OD individuati per isolare le coppie minime Polluter &rarr; Victim e State-Setter &rarr; Brittle e costruire il grafo delle dipendenze (dependencies.json).</li>
+        <li><strong>3. Fase 3 &ndash; Bisezione storica sui commit (RQ3):</strong> su un sottoinsieme delle coppie minime trovate, eseguire ricerca binaria nella storia Git lanciando solo i 2 test della coppia per individuare il commit che ha introdotto la dipendenza e analizzare la correlazione con le finestre di commit.</li>
+        <li><strong>4. Fase 4 &ndash; Separazione, fix e relazione finale (RQ4):</strong> raggruppare e separare/fixare i test dipendenti su 2&ndash;3 repository pilota (es. nocodb, n8n, gladys, theia), verificare che diventino CLEAN e preparare tabelle, grafici e relazione finale di tirocinio.</li>
+      </ul>
+    </div>
+    <div class="slide-footer"><span>Stato avanzamento tirocinio &ndash; Test E2E (Node.js: Playwright &amp; Cypress)</span><span>7 / 8</span></div>
+  </section>
+
+  <!-- SLIDE 8 -->
+  <section class="slide">
+    <div class="slide-header">7. Punti Aperti e Decisioni da Confermare</div>
+    <div class="slide-body">
+      <h3>Chiusura definitiva della Fase 1 (opzionale)</h3>
+      <ul>
+        <li><strong>Estensione dataset:</strong> con 34 repository completate il target (30&ndash;35) è già raggiunto; decidere se aggiungere 1&ndash;2 repository stateful ulteriori (es. nasa/openmct già pronta, oppure lightdash / uwazi per rafforzare Cypress) o passare direttamente all'aggregazione e alla Fase 2.</li>
+      </ul>
+      <div class="section-rule"></div>
+      <h3>Decisioni metodologiche per le Fasi 2&ndash;4</h3>
+      <ul>
+        <li><strong>Perimetro di Delta Debugging e bisezione (Fasi 2&ndash;3):</strong> applicare ddmin a tutte le 11 repository con OD e concentrare la bisezione storica sulle coppie più significative (nocodb, n8n, gladys, jupyterlab, strapi, theia)?</li>
+        <li><strong>Livello di granularità:</strong> mantenere il focus sull'analisi inter-file (già ricca di 73 test OD) oppure affiancare anche un'analisi intra-file su un sottoinsieme ristretto di casi pilota?</li>
+        <li><strong>Selezione delle repository per i fix (Fase 4):</strong> scegliere 2&ndash;3 progetti rappresentativi (es. 1&ndash;2 Playwright e 1 Cypress) per validare l'eliminazione delle dipendenze e misurare il guadagno in parallelismo.</li>
+      </ul>
+    </div>
+    <div class="slide-footer"><span>Stato avanzamento tirocinio &ndash; Test E2E (Node.js: Playwright &amp; Cypress)</span><span>8 / 8</span></div>
+  </section>
+
+</main>
+
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  let idx = 0;
+  let editOn = false;
+
+  function showSlide(i) {
+    idx = Math.max(0, Math.min(slides.length - 1, i));
+    slides.forEach((s, k) => s.classList.toggle('current', k === idx));
+    document.getElementById('counter').textContent = `${idx + 1} / ${slides.length}`;
+    if (!document.body.classList.contains('present-mode')) {
+      slides[idx].scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+  function move(d) { showSlide(idx + d); }
+  function togglePresent() {
+    const on = document.body.classList.toggle('present-mode');
+    document.getElementById('btnMode').classList.toggle('active', on);
+    document.getElementById('btnMode').textContent = on ? 'Vista Tutte le Slide' : 'Vista Presentazione';
+    showSlide(idx);
+  }
+  function toggleEdit() {
+    editOn = !editOn;
+    document.body.classList.toggle('edit-mode', editOn);
+    const btn = document.getElementById('btnEdit');
+    btn.classList.toggle('active', editOn);
+    btn.textContent = editOn ? 'Modalità Modifica: ON' : 'Modalità Modifica: OFF';
+    document.querySelectorAll('.slide h1, .slide h2, .slide h3, .slide p, .slide li, .slide td, .slide th, .slide .slide-header, .slide .meta div, .slide .slide-footer span')
+      .forEach(el => el.setAttribute('contenteditable', editOn ? 'true' : 'false'));
+  }
+  function saveHtml() {
+    const wasEdit = editOn;
+    if (wasEdit) toggleEdit();
+    const docHtml = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+    const blob = new Blob([docHtml], { type: 'text/html;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'presentazione_stato_tirocinio_aggiornata.html';
+    a.click();
+    URL.revokeObjectURL(a.href);
+    if (wasEdit) toggleEdit();
+  }
+  document.addEventListener('keydown', e => {
+    if (editOn && document.activeElement && document.activeElement.isContentEditable) return;
+    if (e.key === 'ArrowRight' || e.key === 'PageDown') move(1);
+    if (e.key === 'ArrowLeft' || e.key === 'PageUp') move(-1);
+  });
+</script>
+</body>
+</html>

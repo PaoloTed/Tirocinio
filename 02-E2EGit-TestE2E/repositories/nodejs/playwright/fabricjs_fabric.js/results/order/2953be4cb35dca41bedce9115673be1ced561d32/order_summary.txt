@@ -1,0 +1,16 @@
+=== Analisi Ordine: 2953be4cb35dca41bedce9115673be1ced561d32 ===
+Run: 8 | Test unici: 20 | OD Rate: 5.00%
+
+  - CLEAN        : 17
+  - ALWAYS_FAIL  : 1
+  - NOD_FLAKY    : 0
+  - OD_VICTIM    : 0
+  - OD_BRITTLE   : 1
+  - OD_CANDIDATE : 0
+  - OTHER        : 1
+
+[OD_BRITTLE] (1):
+  * [chromium] selection/multi-selection-in-groups/index.spec.ts :: selection/multi-selection-in-groups/index.spec.ts > Activeselection across interactive groups | normal=['PASS', 'PASS', 'PASS'] | iso=['FAIL']
+
+File candidati OD:
+  - selection/multi-selection-in-groups/index.spec.ts

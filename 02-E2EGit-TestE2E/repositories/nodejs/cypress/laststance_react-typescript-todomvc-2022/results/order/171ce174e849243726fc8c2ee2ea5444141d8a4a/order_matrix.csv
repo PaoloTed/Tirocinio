@@ -1,0 +1,17 @@
+test,file,class,20261214_235217_NORMAL_3,20261214_235217_NORMAL_1,20261214_235217_NORMAL_2,20261214_235316_RANDOM_1_s101,20261214_235316_REVERSE,20261214_235316_RANDOM_2_s102,20261214_235412_RANDOM_3_s103
+[chrome] cypress/e2e/add_todo.cy.js :: Add Todo can add todo,cypress/e2e/add_todo.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/add_todo.cy.js :: Add Todo can not add space char only text to todo,cypress/e2e/add_todo.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chrome] cypress/e2e/check_todo.cy.js :: Check Todo No Exist Checked does not show ""Clear cmpleted"" button on footer",cypress/e2e/check_todo.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/check_todo.cy.js :: Check Todo No Exist Checked remain task counter can display correct number,cypress/e2e/check_todo.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/check_todo.cy.js :: Check Todo working check toggle each todo,cypress/e2e/check_todo.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/delete_todo.cy.js :: Delete Todo can delete mouse-hovering todo by push [x] button,cypress/e2e/delete_todo.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/edit_todo.cy.js :: Edit Todo can edit completed todo,cypress/e2e/edit_todo.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/edit_todo.cy.js :: Edit Todo can edit todo text,cypress/e2e/edit_todo.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/edit_todo.cy.js :: Edit Todo can not enter blank input,cypress/e2e/edit_todo.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chrome] cypress/e2e/filter.cy.js :: Filter should ""Active"" filter show un-completed todos and effect to url pathname",cypress/e2e/filter.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chrome] cypress/e2e/filter.cy.js :: Filter should ""All"" filter show all todos",cypress/e2e/filter.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chrome] cypress/e2e/filter.cy.js :: Filter should ""Completed"" filter show completed todos and effect to url pathname",cypress/e2e/filter.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/mobile_realworld_usecase.cy.js :: Mobile Real World Usecase will try all function in one session,cypress/e2e/mobile_realworld_usecase.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/not_found.cy.js :: Routing should show not found page,cypress/e2e/not_found.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/realworld_usecase.cy.js :: Real World Usecase will try all function in one session,cypress/e2e/realworld_usecase.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/toggle_all_button.cy.js :: Toggle All Button can check all task,cypress/e2e/toggle_all_button.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

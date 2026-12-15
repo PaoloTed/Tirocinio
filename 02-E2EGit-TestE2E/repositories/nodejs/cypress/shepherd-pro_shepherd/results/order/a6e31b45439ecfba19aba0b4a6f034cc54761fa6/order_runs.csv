@@ -1,0 +1,8 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261215_033922_NORMAL_1,shepherd-pro_shepherd,a6e31b45439ecfba19aba0b4a6f034cc54761fa6,NORMAL,,35,35,0,0,30637
+20261215_033922_NORMAL_2,shepherd-pro_shepherd,a6e31b45439ecfba19aba0b4a6f034cc54761fa6,NORMAL,,35,35,0,0,30731
+20261215_033922_NORMAL_3,shepherd-pro_shepherd,a6e31b45439ecfba19aba0b4a6f034cc54761fa6,NORMAL,,35,35,0,0,30957
+20261215_033954_RANDOM_1_s101,shepherd-pro_shepherd,a6e31b45439ecfba19aba0b4a6f034cc54761fa6,RANDOM,101,35,35,0,0,30444
+20261215_033954_REVERSE,shepherd-pro_shepherd,a6e31b45439ecfba19aba0b4a6f034cc54761fa6,REVERSE,,35,35,0,0,30460
+20261215_033954_RANDOM_2_s102,shepherd-pro_shepherd,a6e31b45439ecfba19aba0b4a6f034cc54761fa6,RANDOM,102,35,35,0,0,30478
+20261215_034026_RANDOM_3_s103,shepherd-pro_shepherd,a6e31b45439ecfba19aba0b4a6f034cc54761fa6,RANDOM,103,35,35,0,0,27953

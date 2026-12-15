@@ -1,0 +1,10 @@
+=== Analisi Ordine: 94cf5c59746b66cfb022c32ec514bcc9390cad48 ===
+Run: 7 | Test unici: 29 | OD Rate: 0.00%
+
+  - CLEAN        : 29
+  - ALWAYS_FAIL  : 0
+  - NOD_FLAKY    : 0
+  - OD_VICTIM    : 0
+  - OD_BRITTLE   : 0
+  - OD_CANDIDATE : 0
+  - OTHER        : 0

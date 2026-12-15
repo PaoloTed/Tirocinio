@@ -1,0 +1,40 @@
+test,file,class,20261215_042225_NORMAL_2,20261215_042225_NORMAL_3,20261215_042225_NORMAL_1,20261215_042307_RANDOM_1_s101,20261215_042307_RANDOM_2_s102,20261215_042306_REVERSE,20261215_042349_RANDOM_3_s103
+[chrome] test/cypress/integration/basic/component.cy.ts :: Single component preview section changes the render after code change,test/cypress/integration/basic/component.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/component.cy.ts :: Single component preview section does not show code initially,test/cypress/integration/basic/component.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/component.cy.ts :: Single component preview section has view code button,test/cypress/integration/basic/component.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/component.cy.ts :: Single component preview section renders component preview,test/cypress/integration/basic/component.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/component.cy.ts :: Single component preview section shows code on click,test/cypress/integration/basic/component.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chrome] test/cypress/integration/basic/component.cy.ts :: Single component props, methods, events & slots section does not show table initially",test/cypress/integration/basic/component.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chrome] test/cypress/integration/basic/component.cy.ts :: Single component props, methods, events & slots section is present",test/cypress/integration/basic/component.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chrome] test/cypress/integration/basic/component.cy.ts :: Single component props, methods, events & slots section shows the table on button click",test/cypress/integration/basic/component.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/core.cy.ts :: Styleguidist core loads the page,test/cypress/integration/basic/core.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/core.cy.ts :: Styleguidist core shows a table of contents,test/cypress/integration/basic/core.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/core.cy.ts :: Styleguidist core shows multiple components in normal mode,test/cypress/integration/basic/core.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/core.cy.ts :: Styleguidist core shows single component in isolated mode,test/cypress/integration/basic/core.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 1 : Push Me,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 10 : Push Me,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 11 : In the docs block,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 12 : Fire example event!,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 13 : Open,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 14 : 1,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 15 : Open Modal,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 16 : <img />,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 17 : <img />,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 18 : Default Example Usage,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 19 : ,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 2 : Second button,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 20 : world,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 21 : Medor,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 22 : <button />,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 23 : <button />,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 24 : Second item,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 3 : Push Me,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 4 : Next Dog Name,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 5 : Count: 42,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 6 : transparent!,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 7 : Reset,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 8 : option 1,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render check text item 9 : Fire example event!,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render extra classes should add extra class to ""I’m transparent!""",test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render other items image items,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/integration/basic/preview.cy.ts :: Preview render other items random buttons,test/cypress/integration/basic/preview.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

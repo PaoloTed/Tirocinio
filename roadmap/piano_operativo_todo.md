@@ -1,6 +1,6 @@
 # Piano Operativo e Lista Cose da Fare (TODO) — Divisione PC Fisso vs Laptop
 
-> Documento operativo aggiornato allo stato attuale del workspace (`34` repository completate con batteria d'ordine: `23` Playwright + `11` Cypress).
+> Documento operativo aggiornato allo stato attuale del workspace (`54` repository completate con batteria d'ordine: `31` Playwright + `23` Cypress).
 > Riferimenti: [roadmap.md](./roadmap.md), [ordine_esecuzione_e_dipendenze_test_e2e.md](../idee/ordine_esecuzione_e_dipendenze_test_e2e.md), [repo_avvio_rapido_nodejs.md](../02-E2EGit-TestE2E/repositories/nodejs/repo_avvio_rapido_nodejs.md), [guida_portatile_i5_8gb.md](../docs/guida_portatile_i5_8gb.md).
 
 ---
@@ -9,9 +9,9 @@
 
 | Framework | Repo completate | Test unici | Clean | Always Fail | NOD Flaky | OD Victim | OD Brittle | **Totale OD** | **Repo con ≥ 1 OD** |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **Playwright** | **23** | 3.900 | 2.974 | 393 | 27 | 41 | 6 | **47 (1,21%)** | **9 / 23 (39,1%)** |
-| **Cypress** | **11** | 2.168 | 2.036 | 49 | 8 | 22 | 4 | **26 (1,20%)** | **2 / 11 (18,2%)** |
-| **Totale** | **34** | **6.068** | **5.010** | **442** | **35** | **63** | **10** | **73 (1,20%)** | **11 / 34 (32,4%)** |
+| **Playwright** | **31** | 4.525 | 3.588 | 397 | 27 | 43 | 8 | **51 (1,13%)** | **11 / 31 (35,5%)** |
+| **Cypress** | **23** | 2.905 | 2.752 | 51 | 8 | 23 | 4 | **27 (0,93%)** | **3 / 23 (13,0%)** |
+| **Totale** | **54** | **7.430** | **6.340** | **448** | **35** | **66** | **12** | **78 (1,05%)** | **14 / 54 (25,9%)** |
 
 **Target consigliato per la Fase 1 (Detection):** arrivare a **30–35 repository complessive** (circa **22–26 Playwright** + **10–12 Cypress**), restando su **Playwright e Cypress** (85% del dataset Node.js; Puppeteer/Selenium hanno troppo poche repo idonee in `nodejs.csv` e richiederebbero nuovi runner/reporter dedicati).
 
@@ -46,7 +46,9 @@
 | [ ] | **[nhost/nhost](https://github.com/nhost/nhost)** | 47 (20f) | 7.468 | Backend-as-a-Service multi-servizio con 20 file Playwright. |
 | [ ] | **[parabolinc/parabol](https://github.com/parabolinc/parabol)** | 24 (3f) | 1.829 | Web app collaborativa real-time con stato condiviso. |
 | [ ] | **[oneuptime/oneuptime](https://github.com/oneuptime/oneuptime)** | 17 (9f) | 2.054 | Stack full-stack observability (pesante per 8 GB). |
-| [ ] | **[primer/react](https://github.com/primer/react)** | 652 (58f) | 2.909 | Design system GitHub, suite molto ampia (58 file, lunga su portatile). |
+| [x] | **[primer/react](https://github.com/primer/react)** | 415 (60f) | 2.909 | **Completata** (`e421f320`, 60 file tema `light` `@aat`, 7 run, 413 `CLEAN`, 2 `OTHER`/skip, 0 OD). |
+| [x] | **[mui/material-ui](https://github.com/mui/material-ui)** | 23 (6f) | 91.285 | **Completata** (`e1d94d5c`, `test/e2e-website` su `docs:dev`, 10 run incl. 3 `ISOLATED`, 23 test: 17 `CLEAN`, 3 `ALWAYS_FAIL`, **2 `OD_VICTIM` + 1 `OD_BRITTLE` = 3 OD [13,04%]**). |
+| [x] | **[master-co/css](https://github.com/master-co/css)** | 7 (5f) | 1.725 | **Completata** (`4157fb2f`, `packages/runtime` chromium, 7 run, 7/7 `CLEAN`, 0 OD). |
 | [ ] | **[epam/ketcher](https://github.com/epam/ketcher)** | 2.154 (169f) | 417 | Suite enorme (169 file): eventualmente eseguire su un subset stabile o in background. |
 
 ### C. Nuove Cypress pesanti / stateful (sceglierne 2–3 per bilanciare Cypress)
@@ -71,12 +73,12 @@
 | Stato | Repository | Test (file) | Stelle | Motivo assegnazione al Laptop |
 |---|---|---:|---:|---|
 | [x] | **[xyflow/xyflow](https://github.com/xyflow/xyflow)** | 124 (15f) | 20.615 | **Completata** (`2c590b90`, React Playwright, 7 run, 40/40 `CLEAN`, 0 OD). |
-| [ ] | **[valor-software/ngx-bootstrap](https://github.com/valor-software/ngx-bootstrap)** | 44 (6f) | 5.515 | Componenti Angular single-container (come `ng-bootstrap`), gestibile su 8 GB. |
-| [ ] | **[carbon-design-system/carbon](https://github.com/carbon-design-system/carbon)** | 71 (18f) | 7.433 | Design system frontend puro, 18 file Playwright, zero DB. |
-| [ ] | **[fabricjs/fabric.js](https://github.com/fabricjs/fabric.js)** | 11 (8f) | 27.279 | Libreria Canvas 2D leggera, 8 file di test, build rapida. |
-| [ ] | **[klembot/twinejs](https://github.com/klembot/twinejs)** | 6 (1f) | 1.741 | Tier 1 (`webServer` Vite nativo, zero build, istantanea). |
-| [ ] | **[mkosir/react-parallax-tilt](https://github.com/mkosir/react-parallax-tilt)** | 7 (2f) | 901 | Tier 1 (`webServer` Storybook/Vite, zero DB). |
-| [ ] | **[microsoftgraph/microsoft-graph-explorer-v4](https://github.com/microsoftgraph/microsoft-graph-explorer-v4)** | 54 (7f) | 194 | Single-repo Node con `start-server-and-test` (verificare che non dipenda da API live). |
+| [x] | **[valor-software/ngx-bootstrap](https://github.com/valor-software/ngx-bootstrap)** | 84 (6f) | 5.515 | **Completata** (`5b0fc2e5`, 7 run, 84/84 `CLEAN`, 0 OD). |
+| [x] | **[carbon-design-system/carbon](https://github.com/carbon-design-system/carbon)** | 61 (17f) | 7.433 | **Completata** (`203c3b9f`, subset 17 componenti tema `white`, 7 run, 61/61 `CLEAN`, 0 OD). |
+| [x] | **[fabricjs/fabric.js](https://github.com/fabricjs/fabric.js)** | 20 (11f) | 27.279 | **Completata** (`2953be4c`, 8 run incl. 1 `ISOLATED`, 20 test: 17 `CLEAN`, 1 `ALWAYS_FAIL`, **1 `OD_BRITTLE`** [5,00%], 1 `OTHER`). |
+| [x] | **[klembot/twinejs](https://github.com/klembot/twinejs)** | 6 (1f) | 1.741 | **Completata** (`55ca65db`, 7 run, 6/6 `CLEAN`, 0 OD). |
+| [x] | **[mkosir/react-parallax-tilt](https://github.com/mkosir/react-parallax-tilt)** | 9 (3f) | 901 | **Completata** (`0ec95fb9`, 7 run, 9/9 `CLEAN`, 0 OD). |
+| [~] | **[microsoftgraph/microsoft-graph-explorer-v4](https://github.com/microsoftgraph/microsoft-graph-explorer-v4)** | 54 (7f) | 194 | **NonFunz** (`b99029eb`, 64 `toMatchSnapshot()` solo `-win32.png` + URL esterni live MS/GitHub). |
 
 ### C. Nuove Cypress leggere / frontend (sceglierne 3–4 — Priorità Alta)
 
@@ -86,9 +88,18 @@
 | [x] | **[allegro/turnilo](https://github.com/allegro/turnilo)** | 185 (16f) | 694 | **Completata** (`baf83840`, 7 run, 183/183 `CLEAN`, 0 OD). |
 | [x] | **[swagger-api/swagger-ui](https://github.com/swagger-api/swagger-ui)** | 306 (85f) | 25.418 | **Completata** (`c0a1ca44`, 7 run, 474 test: 471 `CLEAN`, 3 `OTHER`/skip, 0 OD). |
 | [x] | **[milkdown/milkdown](https://github.com/milkdown/milkdown)** | 89 (12f) | 8.243 | **Completata** (`a1262cfa`, 7 run, 89/89 `CLEAN`, 0 OD). |
-| [ ] | **[bcakmakoglu/vue-flow](https://github.com/bcakmakoglu/vue-flow)** | 108 (37f) | 2.727 | Libreria UI Vue frontend pura, 37 file Cypress, zero DB. |
-| [ ] | **[react-hook-form/react-hook-form](https://github.com/react-hook-form/react-hook-form)** | 89 (37f) | 39.234 | Frontend puro (verificare al commit `t0` se usa Cypress o Playwright). |
-| [ ] | **[laststance/react-typescript-todomvc-2022](https://github.com/laststance/react-typescript-todomvc-2022)** | 16 (9f) | — | Piccola app Vite istantanea, ideale per test rapidissimi su 8 GB. |
+| [x] | **[bcakmakoglu/vue-flow](https://github.com/bcakmakoglu/vue-flow)** | 108 (37f) | 2.727 | **Completata** (`a90010b5`, 8 run incl. 1 `ISOLATED`, 108 test: 105 `CLEAN`, 2 `ALWAYS_FAIL`, **1 `OD_VICTIM`** [0,93%]). |
+| [x] | **[react-hook-form/react-hook-form](https://github.com/react-hook-form/react-hook-form)** | 89 (37f) | 39.234 | **Completata** (`79964dc6`, Cypress a $t_0$, 7 run, 88/88 `CLEAN`, 0 OD). |
+| [x] | **[laststance/react-typescript-todomvc-2022](https://github.com/laststance/react-typescript-todomvc-2022)** | 16 (9f) | — | **Completata** (`171ce174`, 7 run, 16/16 `CLEAN`, 0 OD). |
+| [x] | **[svg-edit/svgedit](https://github.com/svg-edit/svgedit)** | 236 (36f) | — | **Completata** (`29216f4f`, da `repo_avvio_rapido_nodejs.md`, 7 run, 235 `CLEAN`, 1 `OTHER`/skip, 0 OD). |
+| [x] | **[adaptlearning/adapt_framework](https://github.com/adaptlearning/adapt_framework)** | 29 (16f) | — | **Completata** (`94cf5c59`, da `repo_avvio_rapido_nodejs.md`, 7 run, 29/29 `CLEAN`, 0 OD). |
+| [x] | **[shepherd-pro/shepherd](https://github.com/shepherd-pro/shepherd)** | 35 (6f) | — | **Completata** (`a6e31b45`, da `nodejs.csv`, 7 run, 35/35 `CLEAN`, 0 OD). |
+| [x] | **[graphql/graphiql](https://github.com/graphql/graphiql)** | 58 (12f) | — | **Completata** (`c500e825`, da `nodejs.csv`, 7 run, 54 `CLEAN`, 4 `OTHER`/skip, 0 OD). |
+| [x] | **[vue-styleguidist/vue-styleguidist](https://github.com/vue-styleguidist/vue-styleguidist)** | 39 (3f) | — | **Completata** (`6158668d`, da `nodejs.csv`, 7 run, 39/39 `CLEAN`, 0 OD). |
+| [x] | **[verdaccio/verdaccio](https://github.com/verdaccio/verdaccio)** | 18 (3f) | — | **Completata** (`717fe79f`, da `nodejs.csv`, 7 run, 18/18 `CLEAN`, 0 OD). |
+| [x] | **[webpack/webpack.js.org](https://github.com/webpack/webpack.js.org)** | 17 (8f) | 2.142 | **Completata** (`f71118f2`, da `nodejs.csv`, 7 run, 17/17 `CLEAN`, 0 OD). |
+| [x] | **[rx-angular/rx-angular](https://github.com/rx-angular/rx-angular)** | 64 (3f) | 1.832 | **Completata** (`bb585460`, da `nodejs.csv`, Cypress component, 7 run, 63 `CLEAN`, 1 `OTHER`/skip, 0 OD). |
+| [x] | **[bpatrik/pigallery2](https://github.com/bpatrik/pigallery2)** | 29 (6f) | 1.613 | **Completata** (`fafab0db`, da `nodejs.csv`, Node/SQLite + Angular, 7 run, 17 `CLEAN`, 12 `OTHER`/skip, 0 OD). |
 
 ---
 

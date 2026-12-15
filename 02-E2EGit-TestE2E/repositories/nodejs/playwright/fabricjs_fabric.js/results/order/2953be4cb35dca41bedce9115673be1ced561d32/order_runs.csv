@@ -1,0 +1,9 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261215_010548_NORMAL_3,fabricjs_fabric.js,2953be4cb35dca41bedce9115673be1ced561d32,NORMAL,,20,18,1,1,58579
+20261215_010548_NORMAL_2,fabricjs_fabric.js,2953be4cb35dca41bedce9115673be1ced561d32,NORMAL,,20,18,1,1,58578
+20261215_010548_NORMAL_1,fabricjs_fabric.js,2953be4cb35dca41bedce9115673be1ced561d32,NORMAL,,20,18,1,1,58438
+20261215_010648_REVERSE,fabricjs_fabric.js,2953be4cb35dca41bedce9115673be1ced561d32,REVERSE,,20,17,2,1,58970
+20261215_010649_RANDOM_1_s101,fabricjs_fabric.js,2953be4cb35dca41bedce9115673be1ced561d32,RANDOM,101,20,18,1,1,58565
+20261215_010649_RANDOM_2_s102,fabricjs_fabric.js,2953be4cb35dca41bedce9115673be1ced561d32,RANDOM,102,20,17,2,1,58750
+20261215_010749_RANDOM_3_s103,fabricjs_fabric.js,2953be4cb35dca41bedce9115673be1ced561d32,RANDOM,103,20,17,2,1,56009
+20261215_010846_ISOLATED_selection_multi-selection-in-groups_index.spec.ts,fabricjs_fabric.js,2953be4cb35dca41bedce9115673be1ced561d32,ISOLATED,,1,0,1,0,4323

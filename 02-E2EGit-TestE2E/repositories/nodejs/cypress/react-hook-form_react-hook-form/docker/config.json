@@ -1,0 +1,17 @@
+{
+  "repo_name": "react-hook-form_react-hook-form",
+  "framework": "cypress",
+  "browser": "chrome",
+  "image": "e2e-react-hook-form",
+  "container": "e2e-react-hook-form",
+  "install_cmd": "pnpm install --frozen-lockfile && pnpm --dir ./app install",
+  "build_cmd": "pnpm build:esm",
+  "app_cwd": "/app/app",
+  "app_start_cmd": "/app/app/node_modules/.bin/vite --force --port 3000 --host",
+  "app_url": "http://localhost:3000/",
+  "server_timeout_s": 45,
+  "test_workdir": "/app",
+  "spec_glob": "cypress/e2e/**/*.cy.ts",
+  "test_cmd": "CI= /app/node_modules/.bin/cypress run --browser chrome --headless --config baseUrl=http://localhost:3000/,retries=0,video=false,screenshotOnRunFailure=false"
+}
+

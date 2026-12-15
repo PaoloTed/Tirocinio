@@ -1,0 +1,17 @@
+{
+  "repo_name": "webpack_webpack.js.org",
+  "framework": "cypress",
+  "browser": "chrome",
+  "image": "e2e-webpack-js-org",
+  "container": "e2e-webpack-js-org",
+  "install_cmd": "yarn install --frozen-lockfile",
+  "build_cmd": "yarn build",
+  "app_cwd": "/app",
+  "app_start_cmd": "/app/node_modules/.bin/http-server --port 4200 /app/dist",
+  "app_url": "http://localhost:4200",
+  "app_ready_timeout_s": 60,
+  "test_workdir": "/app",
+  "spec_glob": "cypress/e2e/**/*.cy.js",
+  "test_cmd": "CI= /app/node_modules/.bin/cypress run --browser chrome --headless --config retries=0,video=false,screenshotOnRunFailure=false"
+}
+

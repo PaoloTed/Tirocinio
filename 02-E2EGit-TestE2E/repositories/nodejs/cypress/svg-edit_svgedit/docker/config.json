@@ -1,0 +1,17 @@
+{
+  "repo_name": "svg-edit_svgedit",
+  "framework": "cypress",
+  "browser": "chrome",
+  "image": "e2e-svgedit",
+  "container": "e2e-svgedit",
+  "install_cmd": "npm ci",
+  "build_cmd": "npm run build --workspace=packages/svgcanvas",
+  "app_cwd": "/app",
+  "app_start_cmd": "/app/node_modules/.bin/web-dev-server --app-index src/editor/index.html --node-resolve --port 8000",
+  "app_url": "http://localhost:8000/src/editor/index.html",
+  "server_timeout_s": 45,
+  "test_workdir": "/app",
+  "spec_glob": "cypress/e2e/**/*.cy.js",
+  "test_cmd": "CI= /app/node_modules/.bin/cypress run --browser chrome --headless --config baseUrl=http://localhost:8000,retries=0,video=false,screenshotOnRunFailure=false"
+}
+

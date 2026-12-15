@@ -1,0 +1,10 @@
+test,file,class,20261215_005912_NORMAL_2,20261215_005912_NORMAL_3,20261215_005912_NORMAL_1,20261215_005929_RANDOM_1_s101,20261215_005929_REVERSE,20261215_005929_RANDOM_2_s102,20261215_005946_RANDOM_3_s103
+[chromium] events.spec.ts :: events.spec.ts > should trigger 'onEnter' event with 'mouseenter' event type when mouse enters tilt element,events.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] events.spec.ts :: events.spec.ts > should trigger 'onLeave' event with 'mouseleave' event type when mouse enters tilt element,events.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] events.spec.ts :: events.spec.ts > should trigger 'onMove' event with 'autoreset' event type when mouse leaves tilt element,events.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] events.spec.ts :: events.spec.ts > should trigger 'onMove' event with 'mousemove' event type when mouse hovers tilt element,events.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chromium] on-move-params.spec.ts :: on-move-params.spec.ts > should get move params half max values calculated within tolerance (to avoid test flakiness), when mouse is positioned in the middle of tilt element",on-move-params.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chromium] on-move-params.spec.ts :: on-move-params.spec.ts > should get move params max values calculated and rendered, when mouse is positioned at top left corner of tilt element",on-move-params.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chromium] on-move-params.spec.ts :: on-move-params.spec.ts > should get move params max values calculated within tolerance (to avoid test flakiness), when mouse is positioned at corners of tilt element",on-move-params.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[setup] events.spec.ts :: global.setup.ts > remove Storybook 'what's new' popup,events.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[setup] on-move-params.spec.ts :: global.setup.ts > remove Storybook 'what's new' popup,on-move-params.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

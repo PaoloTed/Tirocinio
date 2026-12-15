@@ -1,0 +1,13 @@
+{
+  "repo_name": "klembot_twinejs",
+  "image": "e2e-twinejs",
+  "container": "e2e-twinejs",
+  "install_cmd": "ELECTRON_SKIP_BINARY_DOWNLOAD=1 npm ci",
+  "build_cmd": "",
+  "app_cwd": "/app",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app",
+  "test_cmd": "npx playwright test --project=chromium --workers=1 --retries=0"
+}
+

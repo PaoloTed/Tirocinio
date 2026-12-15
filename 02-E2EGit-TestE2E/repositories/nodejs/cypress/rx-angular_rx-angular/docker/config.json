@@ -1,0 +1,16 @@
+{
+  "repo_name": "rx-angular_rx-angular",
+  "framework": "cypress",
+  "browser": "chrome",
+  "image": "e2e-rx-angular",
+  "container": "e2e-rx-angular",
+  "install_cmd": "yarn install --frozen-lockfile",
+  "build_cmd": "",
+  "app_cwd": "/app",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app/libs/template",
+  "spec_glob": "experimental/virtual-scrolling/tests/**/*.cy.ts",
+  "test_cmd": "CI= NX_DAEMON=false /app/node_modules/.bin/cypress run --component --browser chrome --headless --config retries=0,video=false,screenshotOnRunFailure=false"
+}
+

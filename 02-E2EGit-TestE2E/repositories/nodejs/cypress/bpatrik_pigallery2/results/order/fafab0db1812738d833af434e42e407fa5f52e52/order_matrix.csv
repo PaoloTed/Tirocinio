@@ -1,0 +1,30 @@
+test,file,class,20261215_052726_NORMAL_3,20261215_052726_NORMAL_1,20261215_052726_NORMAL_2,20261215_052826_RANDOM_1_s101,20261215_052826_RANDOM_2_s102,20261215_052825_REVERSE,20261215_052935_RANDOM_3_s103
+[chrome] test/cypress/e2e/docs-screens.cy.ts :: Docs generation Main page,test/cypress/e2e/docs-screens.cy.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] test/cypress/e2e/docs-screens.cy.ts :: Docs generation Map,test/cypress/e2e/docs-screens.cy.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] test/cypress/e2e/docs-screens.cy.ts :: Docs generation Search,test/cypress/e2e/docs-screens.cy.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] test/cypress/e2e/docs-screens.cy.ts :: Docs generation Sharing,test/cypress/e2e/docs-screens.cy.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] test/cypress/e2e/docs-screens.cy.ts :: Docs generation albums,test/cypress/e2e/docs-screens.cy.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] test/cypress/e2e/docs-screens.cy.ts :: Docs generation blog,test/cypress/e2e/docs-screens.cy.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] test/cypress/e2e/docs-screens.cy.ts :: Docs generation faces,test/cypress/e2e/docs-screens.cy.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] test/cypress/e2e/docs-screens.cy.ts :: Docs generation filters,test/cypress/e2e/docs-screens.cy.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] test/cypress/e2e/docs-screens.cy.ts :: Docs generation lightbox,test/cypress/e2e/docs-screens.cy.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] test/cypress/e2e/docs-screens.cy.ts :: Docs generation random link,test/cypress/e2e/docs-screens.cy.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] test/cypress/e2e/docs-screens.cy.ts :: Docs generation settings,test/cypress/e2e/docs-screens.cy.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] test/cypress/e2e/docs-screens.cy.ts :: Docs generation video,test/cypress/e2e/docs-screens.cy.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] test/cypress/e2e/faces.cy.ts :: Faces Faces should have photos,test/cypress/e2e/faces.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/e2e/faces.cy.ts :: Faces Show faces,test/cypress/e2e/faces.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/e2e/gallery.cy.ts :: Gallery - dont wait for content load Gallery should auto open lightbox for IMG_1252.jpg,test/cypress/e2e/gallery.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/e2e/gallery.cy.ts :: Gallery - dont wait for content load Gallery should auto open lightbox for IMG_5910.jpg,test/cypress/e2e/gallery.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/e2e/gallery.cy.ts :: Gallery Gallery should auto open lightbox for IMG_1252.jpg,test/cypress/e2e/gallery.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/e2e/gallery.cy.ts :: Gallery Gallery should auto open lightbox for IMG_5910.jpg,test/cypress/e2e/gallery.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/e2e/gallery.cy.ts :: Gallery Gallery should auto play in lightbox,test/cypress/e2e/gallery.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/e2e/gallery.cy.ts :: Gallery Gallery should filter,test/cypress/e2e/gallery.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/e2e/gallery.cy.ts :: Gallery Gallery should open,test/cypress/e2e/gallery.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/e2e/gallery.cy.ts :: Gallery Gallery should open lightbox,test/cypress/e2e/gallery.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/e2e/gallery.cy.ts :: Gallery Gallery should show infobar over photo,test/cypress/e2e/gallery.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/e2e/login.cy.ts :: Login Login,test/cypress/e2e/login.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/e2e/login.cy.ts :: Login Page opens,test/cypress/e2e/login.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/e2e/search.cy.ts :: Search Search builder should propagate to search bar,test/cypress/e2e/search.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/e2e/share.cy.ts :: Share Open no password sharing,test/cypress/e2e/share.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/e2e/share.cy.ts :: Share Open password protected sharing,test/cypress/e2e/share.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] test/cypress/e2e/share.cy.ts :: Share Open password protected sharing with logged in user,test/cypress/e2e/share.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

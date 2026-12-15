@@ -1,0 +1,14 @@
+{
+  "repo_name": "carbon-design-system_carbon",
+  "image": "e2e-carbon",
+  "container": "e2e-carbon",
+  "install_cmd": "YARN_ENABLE_HARDENED_MODE=0 yarn install --immutable --immutable-cache",
+  "build_cmd": "yarn lerna run build --scope=@carbon/react --include-dependencies && yarn workspace @carbon/react storybook:build",
+  "app_cwd": "/app",
+  "app_start_cmd": "serve -L -l 3000 /app/packages/react/storybook-static",
+  "app_url": "http://localhost:3000",
+  "server_timeout_s": 30,
+  "test_workdir": "/app",
+  "test_cmd": "CI=true /app/node_modules/.bin/playwright test --project=chromium --grep white.*@vrt --workers=1 --retries=0 --timeout=15000"
+}
+

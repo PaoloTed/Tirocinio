@@ -1,0 +1,237 @@
+test,file,class,20261215_003330_NORMAL_2,20261215_003330_NORMAL_1,20261215_003330_NORMAL_3,20261215_003849_RANDOM_1_s101,20261215_003848_RANDOM_2_s102,20261215_003848_REVERSE,20261215_004409_RANDOM_3_s103
+[chrome] cypress/e2e/ui/clipboard.cy.js :: UI - Clipboard Editor - Copy and paste,cypress/e2e/ui/clipboard.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/control-points.cy.js :: UI - Control Points Editor - No parameters: Drag control point of arc path,cypress/e2e/ui/control-points.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/export.cy.js :: UI - Export tests Editor - No parameters: Export button clicking; dialog opens,cypress/e2e/ui/export.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/export.cy.js :: UI - Export tests Editor - No parameters: Has export button,cypress/e2e/ui/export.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/issues/issue-359.cy.js :: Fix issue 359 can undo without throwing,cypress/e2e/ui/issues/issue-359.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/issues/issue-407.cy.js :: Fix issue 407 can enter edit on text child,cypress/e2e/ui/issues/issue-407.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/issues/issue-408.cy.js :: Fix issue 408 should not throw when showing/saving svg content,cypress/e2e/ui/issues/issue-408.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/issues/issue-423.cy.js :: Fix issue 423 should not throw when undoing the move,cypress/e2e/ui/issues/issue-423.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/issues/issue-660.cy.js :: Fix issue 660 can resize text,cypress/e2e/ui/issues/issue-660.cy.js,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] cypress/e2e/ui/issues/issue-699.cy.js :: Fix issue 699 should not throw error when undoing and redoing convert to path for a rectangle,cypress/e2e/ui/issues/issue-699.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/issues/issue-726.cy.js :: Fix issue 726 Send forward and send backward should move one layer at a time,cypress/e2e/ui/issues/issue-726.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/issues/issue-752.cy.js :: Fix issue 752 Moving an unsnapped shape will not cause selector box misalignment,cypress/e2e/ui/issues/issue-752.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_bold,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_clone,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_italic,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_length_adjust,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_letter_spacing,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_source,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_text,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_text_align_to_page,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_text_change_blur,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_text_change_class,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_text_change_font_family,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_text_change_font_size,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_text_change_id,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_text_change_opacity,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_text_change_rotation,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_text_change_stoke_fill_color,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_text_change_stroke_width,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_text_change_x_y_coordinate,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_text_decoration_linethrough,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_text_decoration_overline,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_text_decoration_underline,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_text_delete,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_text_length,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario.cy.js :: use text tools of svg-edit check tool_word_spacing,cypress/e2e/ui/scenario.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario1.cy.js :: check tool shape and image of svg-edit check tool_image,cypress/e2e/ui/scenario1.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario1.cy.js :: check tool shape and image of svg-edit check tool_shape,cypress/e2e/ui/scenario1.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario1.cy.js :: check tool shape and image of svg-edit check tool_source_set,cypress/e2e/ui/scenario1.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario2.cy.js :: use ellipse and circle of svg-edit check tool_circle,cypress/e2e/ui/scenario2.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario2.cy.js :: use ellipse and circle of svg-edit check tool_circle_change_fill_color,cypress/e2e/ui/scenario2.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario2.cy.js :: use ellipse and circle of svg-edit check tool_circle_change_opacity,cypress/e2e/ui/scenario2.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario2.cy.js :: use ellipse and circle of svg-edit check tool_ellipse,cypress/e2e/ui/scenario2.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario2.cy.js :: use ellipse and circle of svg-edit check tool_ellipse_bring_to_back,cypress/e2e/ui/scenario2.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario2.cy.js :: use ellipse and circle of svg-edit check tool_ellipse_bring_to_front,cypress/e2e/ui/scenario2.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario2.cy.js :: use ellipse and circle of svg-edit check tool_ellipse_change_blur,cypress/e2e/ui/scenario2.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario2.cy.js :: use ellipse and circle of svg-edit check tool_ellipse_change_cx_cy_coordinate,cypress/e2e/ui/scenario2.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario2.cy.js :: use ellipse and circle of svg-edit check tool_ellipse_change_rotation,cypress/e2e/ui/scenario2.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario2.cy.js :: use ellipse and circle of svg-edit check tool_ellipse_change_rx_ry_radius,cypress/e2e/ui/scenario2.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario2.cy.js :: use ellipse and circle of svg-edit check tool_ellipse_clone,cypress/e2e/ui/scenario2.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario2.cy.js :: use ellipse and circle of svg-edit check tool_fhellipse,cypress/e2e/ui/scenario2.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario2.cy.js :: use ellipse and circle of svg-edit check tool_source_set,cypress/e2e/ui/scenario2.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario3.cy.js :: use path tools of svg-edit check tool_path,cypress/e2e/ui/scenario3.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario3.cy.js :: use path tools of svg-edit check tool_path_change_clone_node,cypress/e2e/ui/scenario3.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario3.cy.js :: use path tools of svg-edit check tool_path_change_node_xy,cypress/e2e/ui/scenario3.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario3.cy.js :: use path tools of svg-edit check tool_path_change_seg_type,cypress/e2e/ui/scenario3.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario3.cy.js :: use path tools of svg-edit check tool_path_openclose,cypress/e2e/ui/scenario3.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario3.cy.js :: use path tools of svg-edit check tool_source_set,cypress/e2e/ui/scenario3.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario4.cy.js :: use rect/square tools of svg-edit check tool_fhrect,cypress/e2e/ui/scenario4.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario4.cy.js :: use rect/square tools of svg-edit check tool_fhrect_change_width_height,cypress/e2e/ui/scenario4.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario4.cy.js :: use rect/square tools of svg-edit check tool_fhrect_change_x_y_coordinate,cypress/e2e/ui/scenario4.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario4.cy.js :: use rect/square tools of svg-edit check tool_rect,cypress/e2e/ui/scenario4.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario4.cy.js :: use rect/square tools of svg-edit check tool_rect_change_blur,cypress/e2e/ui/scenario4.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario4.cy.js :: use rect/square tools of svg-edit check tool_rect_change_class,cypress/e2e/ui/scenario4.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario4.cy.js :: use rect/square tools of svg-edit check tool_rect_change_fill_color,cypress/e2e/ui/scenario4.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario4.cy.js :: use rect/square tools of svg-edit check tool_rect_change_id,cypress/e2e/ui/scenario4.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario4.cy.js :: use rect/square tools of svg-edit check tool_rect_change_opacity,cypress/e2e/ui/scenario4.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario4.cy.js :: use rect/square tools of svg-edit check tool_rect_change_rotation,cypress/e2e/ui/scenario4.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario4.cy.js :: use rect/square tools of svg-edit check tool_rect_change_to_path,cypress/e2e/ui/scenario4.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario4.cy.js :: use rect/square tools of svg-edit check tool_rect_delete,cypress/e2e/ui/scenario4.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario4.cy.js :: use rect/square tools of svg-edit check tool_source_set,cypress/e2e/ui/scenario4.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario4.cy.js :: use rect/square tools of svg-edit check tool_square,cypress/e2e/ui/scenario4.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario4.cy.js :: use rect/square tools of svg-edit check tool_square_bring_to_back,cypress/e2e/ui/scenario4.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario4.cy.js :: use rect/square tools of svg-edit check tool_square_bring_to_front,cypress/e2e/ui/scenario4.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario4.cy.js :: use rect/square tools of svg-edit check tool_square_change_corner_radius,cypress/e2e/ui/scenario4.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario4.cy.js :: use rect/square tools of svg-edit check tool_square_clone,cypress/e2e/ui/scenario4.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario5.cy.js :: use line tools of svg-edit check tool_line,cypress/e2e/ui/scenario5.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario5.cy.js :: use line tools of svg-edit check tool_line_align_to_page,cypress/e2e/ui/scenario5.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario5.cy.js :: use line tools of svg-edit check tool_line_bring_to_back,cypress/e2e/ui/scenario5.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario5.cy.js :: use line tools of svg-edit check tool_line_bring_to_front,cypress/e2e/ui/scenario5.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario5.cy.js :: use line tools of svg-edit check tool_line_change_blur,cypress/e2e/ui/scenario5.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario5.cy.js :: use line tools of svg-edit check tool_line_change_class,cypress/e2e/ui/scenario5.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario5.cy.js :: use line tools of svg-edit check tool_line_change_id,cypress/e2e/ui/scenario5.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario5.cy.js :: use line tools of svg-edit check tool_line_change_opacity,cypress/e2e/ui/scenario5.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario5.cy.js :: use line tools of svg-edit check tool_line_change_rotation,cypress/e2e/ui/scenario5.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario5.cy.js :: use line tools of svg-edit check tool_line_change_stoke_color,cypress/e2e/ui/scenario5.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario5.cy.js :: use line tools of svg-edit check tool_line_change_stroke_width,cypress/e2e/ui/scenario5.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario5.cy.js :: use line tools of svg-edit check tool_line_change_x_y_coordinate,cypress/e2e/ui/scenario5.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario5.cy.js :: use line tools of svg-edit check tool_line_clone,cypress/e2e/ui/scenario5.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario5.cy.js :: use line tools of svg-edit check tool_line_delete,cypress/e2e/ui/scenario5.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario5.cy.js :: use line tools of svg-edit check tool_source_set,cypress/e2e/ui/scenario5.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario6.cy.js :: use polygon tools of svg-edit check tool_polygon,cypress/e2e/ui/scenario6.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario6.cy.js :: use polygon tools of svg-edit check tool_polygon_align_to_page,cypress/e2e/ui/scenario6.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario6.cy.js :: use polygon tools of svg-edit check tool_polygon_bring_to_back,cypress/e2e/ui/scenario6.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario6.cy.js :: use polygon tools of svg-edit check tool_polygon_bring_to_front,cypress/e2e/ui/scenario6.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario6.cy.js :: use polygon tools of svg-edit check tool_polygon_change_blur,cypress/e2e/ui/scenario6.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario6.cy.js :: use polygon tools of svg-edit check tool_polygon_change_class,cypress/e2e/ui/scenario6.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario6.cy.js :: use polygon tools of svg-edit check tool_polygon_change_id,cypress/e2e/ui/scenario6.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario6.cy.js :: use polygon tools of svg-edit check tool_polygon_change_opacity,cypress/e2e/ui/scenario6.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario6.cy.js :: use polygon tools of svg-edit check tool_polygon_change_rotation,cypress/e2e/ui/scenario6.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario6.cy.js :: use polygon tools of svg-edit check tool_polygon_change_sides,cypress/e2e/ui/scenario6.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario6.cy.js :: use polygon tools of svg-edit check tool_polygon_change_stoke_fill_color,cypress/e2e/ui/scenario6.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario6.cy.js :: use polygon tools of svg-edit check tool_polygon_change_stroke_width,cypress/e2e/ui/scenario6.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario6.cy.js :: use polygon tools of svg-edit check tool_polygon_clone,cypress/e2e/ui/scenario6.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario6.cy.js :: use polygon tools of svg-edit check tool_polygon_delete,cypress/e2e/ui/scenario6.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario6.cy.js :: use polygon tools of svg-edit check tool_source_set,cypress/e2e/ui/scenario6.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario7.cy.js :: use star tools of svg-edit check tool_source_set,cypress/e2e/ui/scenario7.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario7.cy.js :: use star tools of svg-edit check tool_star,cypress/e2e/ui/scenario7.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario7.cy.js :: use star tools of svg-edit check tool_star_align_to_page,cypress/e2e/ui/scenario7.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario7.cy.js :: use star tools of svg-edit check tool_star_bring_to_back,cypress/e2e/ui/scenario7.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario7.cy.js :: use star tools of svg-edit check tool_star_bring_to_front,cypress/e2e/ui/scenario7.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario7.cy.js :: use star tools of svg-edit check tool_star_change_blur,cypress/e2e/ui/scenario7.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario7.cy.js :: use star tools of svg-edit check tool_star_change_class,cypress/e2e/ui/scenario7.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario7.cy.js :: use star tools of svg-edit check tool_star_change_id,cypress/e2e/ui/scenario7.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario7.cy.js :: use star tools of svg-edit check tool_star_change_opacity,cypress/e2e/ui/scenario7.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario7.cy.js :: use star tools of svg-edit check tool_star_change_rotation,cypress/e2e/ui/scenario7.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario7.cy.js :: use star tools of svg-edit check tool_star_change_sides,cypress/e2e/ui/scenario7.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario7.cy.js :: use star tools of svg-edit check tool_star_change_stoke_fill_color,cypress/e2e/ui/scenario7.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario7.cy.js :: use star tools of svg-edit check tool_star_change_stroke_width,cypress/e2e/ui/scenario7.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario7.cy.js :: use star tools of svg-edit check tool_star_clone,cypress/e2e/ui/scenario7.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/scenario7.cy.js :: use star tools of svg-edit check tool_star_delete,cypress/e2e/ui/scenario7.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/ui/tool-selection.cy.js :: UI - Tool selection should set rectangle selection by click,cypress/e2e/ui/tool-selection.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/browser-bugs/removeItem-setAttribute.cy.js :: Browser bugs removeItem and setAttribute test (Chromium 843901; now fixed),cypress/e2e/unit/browser-bugs/removeItem-setAttribute.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/contextmenu.cy.js :: contextmenu Test svgedit.contextmenu adds valid menu item,cypress/e2e/unit/contextmenu.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/contextmenu.cy.js :: contextmenu Test svgedit.contextmenu does not add invalid menu item,cypress/e2e/unit/contextmenu.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/contextmenu.cy.js :: contextmenu Test svgedit.contextmenu package,cypress/e2e/unit/contextmenu.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/contextmenu.cy.js :: contextmenu Test svgedit.contextmenu rejects valid duplicate menu item id,cypress/e2e/unit/contextmenu.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/coords.cy.js :: coords Test remapElement(scale) for circle,cypress/e2e/unit/coords.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/coords.cy.js :: coords Test remapElement(scale) for ellipse,cypress/e2e/unit/coords.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/coords.cy.js :: coords Test remapElement(scale) for line,cypress/e2e/unit/coords.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/coords.cy.js :: coords Test remapElement(scale) for rect,cypress/e2e/unit/coords.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/coords.cy.js :: coords Test remapElement(translate) for circle,cypress/e2e/unit/coords.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/coords.cy.js :: coords Test remapElement(translate) for ellipse,cypress/e2e/unit/coords.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/coords.cy.js :: coords Test remapElement(translate) for line,cypress/e2e/unit/coords.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/coords.cy.js :: coords Test remapElement(translate) for rect,cypress/e2e/unit/coords.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/coords.cy.js :: coords Test remapElement(translate) for text,cypress/e2e/unit/coords.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test cloneLayer(),cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test createLayer(),cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test deleteCurrentLayer(),cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test document creation,cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test draw module,cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test getCurrentLayer(),cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test getId() and getNextId() with nonce,cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test getId() and getNextId() with prefix with nonce,cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test getId() and getNextId() with prefix without nonce,cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test getId() and getNextId() without nonce,cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test getLayerName(),cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test getLayerOpacity(),cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test getLayerVisibility(),cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test getNumLayers,cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test hasLayer,cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test identifyLayers() with empty document,cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test identifyLayers() with some layers,cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test identifyLayers() with some layers and orphans,cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test mergeAllLayers(),cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test mergeLayer(),cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test mergeLayer() when no previous layer to merge,cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test nonce,cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test releaseId(),cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test setCurrentLayer() and getCurrentLayerName(),cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test setCurrentLayerName(),cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test setLayerOpacity(),cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test setLayerVisibility(),cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/draw.cy.js :: draw.Drawing Test svgedit.draw.randomizeIds(),cypress/e2e/unit/draw.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/history.cy.js :: history Test BatchCommand,cypress/e2e/unit/history.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/history.cy.js :: history Test ChangeElementCommand,cypress/e2e/unit/history.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/history.cy.js :: history Test InsertElementCommand,cypress/e2e/unit/history.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/history.cy.js :: history Test MoveElementCommand,cypress/e2e/unit/history.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/history.cy.js :: history Test RemoveElementCommand,cypress/e2e/unit/history.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/history.cy.js :: history Test UndoManager methods,cypress/e2e/unit/history.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/history.cy.js :: history Test UndoManager.addCommandToHistory() function,cypress/e2e/unit/history.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/history.cy.js :: history Test UndoManager.getNextRedoCommandText() function,cypress/e2e/unit/history.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/history.cy.js :: history Test UndoManager.getNextUndoCommandText() function,cypress/e2e/unit/history.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/history.cy.js :: history Test UndoManager.getUndoStackSize() and getRedoStackSize() functions,cypress/e2e/unit/history.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/history.cy.js :: history Test UndoManager.resetUndoStackSize() function,cypress/e2e/unit/history.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/history.cy.js :: history Test UndoManager.undo() and redo() functions,cypress/e2e/unit/history.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/history.cy.js :: history Test svgedit.history package,cypress/e2e/unit/history.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/math.cy.js :: math Test svgedit.math package,cypress/e2e/unit/math.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/math.cy.js :: math Test svgedit.math.isIdentity() function,cypress/e2e/unit/math.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/math.cy.js :: math Test svgedit.math.matrixMultiply() function,cypress/e2e/unit/math.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/math.cy.js :: math Test svgedit.math.transformBox() function,cypress/e2e/unit/math.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/math.cy.js :: math Test svgedit.math.transformPoint() function,cypress/e2e/unit/math.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/path.cy.js :: path Test svgedit.path.Segment.move,cypress/e2e/unit/path.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/path.cy.js :: path Test svgedit.path.Segment.moveCtrl,cypress/e2e/unit/path.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/path.cy.js :: path Test svgedit.path.Segment.setType simple,cypress/e2e/unit/path.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/path.cy.js :: path Test svgedit.path.Segment.setType with control points,cypress/e2e/unit/path.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/path.cy.js :: path Test svgedit.path.convertPath,cypress/e2e/unit/path.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/path.cy.js :: path Test svgedit.path.replacePathSeg,cypress/e2e/unit/path.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/recalculate.cy.js :: recalculate Test recalculateDimensions() on rect with identity matrix,cypress/e2e/unit/recalculate.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/recalculate.cy.js :: recalculate Test recalculateDimensions() on rect with simple translate,cypress/e2e/unit/recalculate.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/recalculate.cy.js :: recalculate Test recalculateDimensions() on text w/tspan with simple translate,cypress/e2e/unit/recalculate.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/sanitize.cy.js :: sanitize Test sanitizeSvg() strips ws from style attr,cypress/e2e/unit/sanitize.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/select.cy.js :: select Test Selector DOM structure,cypress/e2e/unit/select.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/select.cy.js :: select Test svgedit.select package,cypress/e2e/unit/select.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/test1.cy.js :: Basic Module Import Module Test import math elements inside a foreignObject,cypress/e2e/unit/test1.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/test1.cy.js :: Basic Module Import Module Test import use,cypress/e2e/unit/test1.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/test1.cy.js :: Basic Module Import Module Test importing SVG into existing drawing,cypress/e2e/unit/test1.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/test1.cy.js :: Basic Module Import Module Test importing SVG remaps IDs,cypress/e2e/unit/test1.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/test1.cy.js :: Basic Module Import Module Test importing/exporting namespaced attributes,cypress/e2e/unit/test1.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/test1.cy.js :: Basic Module Import Module Test invalid attribute,cypress/e2e/unit/test1.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/test1.cy.js :: Basic Module Path Module Test path conversion from absolute to relative,cypress/e2e/unit/test1.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/test1.cy.js :: Basic Module Test existence of SvgCanvas object,cypress/e2e/unit/test1.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/units.cy.js :: units Test svgedit.units package,cypress/e2e/unit/units.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/units.cy.js :: units Test svgedit.units.convertUnit(),cypress/e2e/unit/units.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/units.cy.js :: units Test svgedit.units.isValidUnit(),cypress/e2e/unit/units.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/units.cy.js :: units Test svgedit.units.shortFloat(),cypress/e2e/unit/units.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/utilities-bbox.cy.js :: utilities bbox Test getBBoxWithTransform and a rotation transform,cypress/e2e/unit/utilities-bbox.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/utilities-bbox.cy.js :: utilities bbox Test getBBoxWithTransform and no transform,cypress/e2e/unit/utilities-bbox.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/utilities-bbox.cy.js :: utilities bbox Test getBBoxWithTransform with rotation and matrix transforms,cypress/e2e/unit/utilities-bbox.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/utilities-bbox.cy.js :: utilities bbox Test getStrokedBBox with no stroke-width attribute,cypress/e2e/unit/utilities-bbox.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/utilities-bbox.cy.js :: utilities bbox Test getStrokedBBox with stroke-width 'none',cypress/e2e/unit/utilities-bbox.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/utilities-bbox.cy.js :: utilities bbox Test getStrokedBBox with stroke-width 10,cypress/e2e/unit/utilities-bbox.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/utilities-bbox.cy.js :: utilities bbox Test svgedit.utilities package,cypress/e2e/unit/utilities-bbox.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/utilities-performance.cy.js :: utilities performance Test svgCanvas.getStrokedBBox() performance with matrix transforms,cypress/e2e/unit/utilities-performance.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/utilities.cy.js :: utilities Test convertToPath rect,cypress/e2e/unit/utilities.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/utilities.cy.js :: utilities Test convertToPath unknown element,cypress/e2e/unit/utilities.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/utilities.cy.js :: utilities Test getBBoxOfElementAsPath,cypress/e2e/unit/utilities.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/utilities.cy.js :: utilities Test getPathDFromElement,cypress/e2e/unit/utilities.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/utilities.cy.js :: utilities Test getPathDFromSegments,cypress/e2e/unit/utilities.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/utilities.cy.js :: utilities Test getUrlFromAttr,cypress/e2e/unit/utilities.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/utilities.cy.js :: utilities Test svgedit.utilities package,cypress/e2e/unit/utilities.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/utilities.cy.js :: utilities Test svgedit.utilities.bboxToObj() function,cypress/e2e/unit/utilities.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/utilities.cy.js :: utilities Test svgedit.utilities.convertToXMLReferences() function,cypress/e2e/unit/utilities.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/utilities.cy.js :: utilities Test svgedit.utilities.decode64() function,cypress/e2e/unit/utilities.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/utilities.cy.js :: utilities Test svgedit.utilities.encode64() function,cypress/e2e/unit/utilities.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/utilities.cy.js :: utilities Test svgedit.utilities.toXml() function,cypress/e2e/unit/utilities.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/zoom.cy.js :: UI - Zoom tool should be able to close,cypress/e2e/unit/zoom.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/zoom.cy.js :: UI - Zoom tool should be able to decrement zoom level,cypress/e2e/unit/zoom.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/zoom.cy.js :: UI - Zoom tool should be able to increment zoom level,cypress/e2e/unit/zoom.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/zoom.cy.js :: UI - Zoom tool should be able to input zoom level,cypress/e2e/unit/zoom.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/zoom.cy.js :: UI - Zoom tool should be able to open,cypress/e2e/unit/zoom.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/zoom.cy.js :: UI - Zoom tool should be able to resize to fit the canvas,cypress/e2e/unit/zoom.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/zoom.cy.js :: UI - Zoom tool should be able to resize to fit the current content,cypress/e2e/unit/zoom.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/zoom.cy.js :: UI - Zoom tool should be able to resize to fit the current layer,cypress/e2e/unit/zoom.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/zoom.cy.js :: UI - Zoom tool should be able to resize to fit the current selection,cypress/e2e/unit/zoom.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/unit/zoom.cy.js :: UI - Zoom tool should be able to select from popup,cypress/e2e/unit/zoom.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

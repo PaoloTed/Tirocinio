@@ -1,0 +1,59 @@
+test,file,class,20261215_034938_NORMAL_2,20261215_034938_NORMAL_1,20261215_034938_NORMAL_3,20261215_035051_REVERSE,20261215_035051_RANDOM_2_s102,20261215_035051_RANDOM_1_s101,20261215_035201_RANDOM_3_s103
+[chrome] cypress/e2e/docs.cy.ts :: GraphQL DocExplorer - deprecated arguments should show deprecated arguments category title,cypress/e2e/docs.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/docs.cy.ts :: GraphQL DocExplorer - deprecated fields should show deprecated fields details when expanding,cypress/e2e/docs.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/docs.cy.ts :: GraphiQL DocExplorer - button Toggles doc pane back off,cypress/e2e/docs.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/docs.cy.ts :: GraphiQL DocExplorer - button Toggles doc pane on,cypress/e2e/docs.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/docs.cy.ts :: GraphiQL DocExplorer - search Allows searching fields within a type,cypress/e2e/docs.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/docs.cy.ts :: GraphiQL DocExplorer - search Closes popover when blurring input,cypress/e2e/docs.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/docs.cy.ts :: GraphiQL DocExplorer - search Navigates back,cypress/e2e/docs.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/docs.cy.ts :: GraphiQL DocExplorer - search Navigates to a docs entry on selecting a search result,cypress/e2e/docs.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/docs.cy.ts :: GraphiQL DocExplorer - search Searches docs for values,cypress/e2e/docs.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/docs.cy.ts :: GraphiQL DocExplorer - search Type fields link to their own docs entry,cypress/e2e/docs.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/errors.cy.ts :: Errors Should show an error when introspection fails,cypress/e2e/errors.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/errors.cy.ts :: Errors Should show an error when sending an invalid query,cypress/e2e/errors.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/errors.cy.ts :: Errors Should show an error when sending an invalid subscription,cypress/e2e/errors.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/errors.cy.ts :: Errors Should show an error when the HTTP request fails,cypress/e2e/errors.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/errors.cy.ts :: Errors Should show an error when the schema is invalid,cypress/e2e/errors.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/graphql-ws.cy.ts :: IncrementalDelivery support via fetcher When operation contains @stream Expects a subscription to resolve,cypress/e2e/graphql-ws.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[chrome] cypress/e2e/headers.cy.ts :: Headers `defaultHeaders` in case `headers` and `defaultHeaders` are set, `headers` should be on 1st tab and `defaultHeaders` for other opened tabs",cypress/e2e/headers.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/headers.cy.ts :: Headers `defaultHeaders` should have default headers while open new tabs,cypress/e2e/headers.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/history.cy.ts :: history defaults to closed history panel,cypress/e2e/history.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/history.cy.ts :: history should add/remove item to favorite,cypress/e2e/history.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/history.cy.ts :: history should remove all items,cypress/e2e/history.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/history.cy.ts :: history should remove individual item,cypress/e2e/history.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/history.cy.ts :: history will not save if new query is the same as previous query,cypress/e2e/history.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/history.cy.ts :: history will not save invalid queries,cypress/e2e/history.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/history.cy.ts :: history will save history item even when history panel is closed,cypress/e2e/history.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/history.cy.ts :: history will save if new query is different than previous query,cypress/e2e/history.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/history.cy.ts :: history will save query if the headers change,cypress/e2e/history.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/history.cy.ts :: history will save query if the variables change,cypress/e2e/history.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/incremental-delivery.cy.ts :: IncrementalDelivery support via fetcher When operating with @defer Excepts to see a slow response but path properly,cypress/e2e/incremental-delivery.cy.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] cypress/e2e/incremental-delivery.cy.ts :: IncrementalDelivery support via fetcher When operating with @defer Expects to merge types when members arrive at different times,cypress/e2e/incremental-delivery.cy.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] cypress/e2e/incremental-delivery.cy.ts :: IncrementalDelivery support via fetcher When operation contains @stream Expects a quick stream to resolve in a single increment,cypress/e2e/incremental-delivery.cy.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+"[chrome] cypress/e2e/incremental-delivery.cy.ts :: IncrementalDelivery support via fetcher When operation contains @stream Expects slower streams to resolve in several increments, and the payloads to patch properly",cypress/e2e/incremental-delivery.cy.ts,OTHER,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chrome] cypress/e2e/init.cy.ts :: GraphiQL On Initialization Executes a GraphQL query over HTTP that has the expected result,cypress/e2e/init.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/init.cy.ts :: GraphiQL On Initialization Renders default value without error,cypress/e2e/init.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/init.cy.ts :: GraphiQL On Initialization Shows the expected error when the schema is invalid,cypress/e2e/init.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/keyboard.cy.ts :: GraphiQL keyboard interactions Does not prevent the escape key from being handled outside the editor,cypress/e2e/keyboard.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/keyboard.cy.ts :: GraphiQL keyboard interactions Does prevent the escape key from being handled outside the editor if closing the autocomplete dialog,cypress/e2e/keyboard.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/lint.cy.ts :: Linting Does not mark valid fields,cypress/e2e/lint.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/lint.cy.ts :: Linting Marks GraphQL syntax errors as error,cypress/e2e/lint.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/lint.cy.ts :: Linting Marks deprecated fields as warning,cypress/e2e/lint.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/lint.cy.ts :: Linting Marks invalid fields as error,cypress/e2e/lint.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/lint.cy.ts :: Linting Marks invalid variable type as error,cypress/e2e/lint.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/lint.cy.ts :: Linting Marks syntax errors in variables JSON as error,cypress/e2e/lint.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/lint.cy.ts :: Linting Marks unused variables as error,cypress/e2e/lint.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/lint.cy.ts :: Linting Marks variables with non-object values for a input object type as error,cypress/e2e/lint.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/lint.cy.ts :: Linting Marks variables with null values for a non-nullable type as error,cypress/e2e/lint.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/prettify.cy.ts :: GraphiQL Prettify No crash on bad query,cypress/e2e/prettify.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/prettify.cy.ts :: GraphiQL Prettify No crash on bad variablesString,cypress/e2e/prettify.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/prettify.cy.ts :: GraphiQL Prettify Noop prettification,cypress/e2e/prettify.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/prettify.cy.ts :: GraphiQL Prettify Regular prettification,cypress/e2e/prettify.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/tabs.cy.ts :: Tabs Should store editor contents when switching between tabs,cypress/e2e/tabs.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/tabs.cy.ts :: Tabs confirmCloseTab() should close tab when `OK` was clicked,cypress/e2e/tabs.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/tabs.cy.ts :: Tabs confirmCloseTab() should keep tab when `Cancel` was clicked,cypress/e2e/tabs.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/theme.cy.ts :: Theme `defaultTheme` should have dark theme,cypress/e2e/theme.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/theme.cy.ts :: Theme `defaultTheme` should have light theme,cypress/e2e/theme.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/theme.cy.ts :: Theme `forcedTheme` Defaults to light theme when `forcedTheme` value is invalid,cypress/e2e/theme.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/theme.cy.ts :: Theme `forcedTheme` Switches to dark theme when `forcedTheme` is dark,cypress/e2e/theme.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/theme.cy.ts :: Theme `forcedTheme` Switches to light theme when `forcedTheme` is light,cypress/e2e/theme.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

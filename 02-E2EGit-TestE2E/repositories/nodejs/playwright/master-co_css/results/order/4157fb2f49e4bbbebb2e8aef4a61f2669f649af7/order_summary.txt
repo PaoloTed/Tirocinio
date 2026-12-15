@@ -1,0 +1,10 @@
+=== Analisi Ordine: 4157fb2f49e4bbbebb2e8aef4a61f2669f649af7 ===
+Run: 7 | Test unici: 7 | OD Rate: 0.00%
+
+  - CLEAN        : 7
+  - ALWAYS_FAIL  : 0
+  - NOD_FLAKY    : 0
+  - OD_VICTIM    : 0
+  - OD_BRITTLE   : 0
+  - OD_CANDIDATE : 0
+  - OTHER        : 0

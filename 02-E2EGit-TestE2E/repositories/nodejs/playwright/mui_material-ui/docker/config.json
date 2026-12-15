@@ -1,0 +1,17 @@
+{
+  "repo_name": "mui_material-ui",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-material-ui",
+  "container": "e2e-material-ui",
+  "install_cmd": "pnpm install --frozen-lockfile",
+  "build_cmd": "",
+  "app_cwd": "/app",
+  "app_start_cmd": "pnpm --filter docs dev -p 3000 -H 127.0.0.1",
+  "app_url": "http://127.0.0.1:3000",
+  "app_ready_timeout_s": 180,
+  "test_workdir": "/app/test/e2e-website",
+  "spec_glob": "*.spec.ts",
+  "test_cmd": "PLAYWRIGHT_TEST_BASE_URL=http://127.0.0.1:3000 /app/node_modules/.bin/playwright test --config /app/test/e2e-website/playwright.config.ts --workers=1 --retries=0 --timeout=90000"
+}
+

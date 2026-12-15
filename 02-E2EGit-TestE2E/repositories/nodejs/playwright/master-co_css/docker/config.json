@@ -1,0 +1,16 @@
+{
+  "repo_name": "master-co_css",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-master-css",
+  "container": "e2e-master-css",
+  "install_cmd": "pnpm install --frozen-lockfile --ignore-scripts",
+  "build_cmd": "pnpm --filter @master/css-runtime... build",
+  "app_cwd": "/app",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app/packages/runtime",
+  "spec_glob": "e2e/*.test.ts",
+  "test_cmd": "/app/packages/runtime/node_modules/.bin/playwright test --project=chromium --workers=1 --retries=0"
+}
+

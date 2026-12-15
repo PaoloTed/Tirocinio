@@ -1,0 +1,19 @@
+test,file,class,20261215_043257_NORMAL_2,20261215_043257_NORMAL_3,20261215_043257_NORMAL_1,20261215_043337_RANDOM_2_s102,20261215_043337_REVERSE,20261215_043337_RANDOM_1_s101,20261215_043415_RANDOM_3_s103
+[chrome] cypress/e2e/home.cy.ts :: home spec should close dialog settings tabs are present,cypress/e2e/home.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/home.cy.ts :: home spec should display instructions on help card,cypress/e2e/home.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/home.cy.ts :: home spec should expand npm dialog registry details,cypress/e2e/home.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/home.cy.ts :: home spec should expand pnpm dialog registry details,cypress/e2e/home.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/home.cy.ts :: home spec should expand yarn dialog registry details,cypress/e2e/home.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/home.cy.ts :: home spec should go to 404 page,cypress/e2e/home.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/home.cy.ts :: home spec should match title with no packages published,cypress/e2e/home.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/home.cy.ts :: home spec should open dialog settings tabs are present,cypress/e2e/home.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/home.cy.ts :: home spec title should be correct,cypress/e2e/home.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/home.cy.ts :: home spec version should be displayed,cypress/e2e/home.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/publish.cy.ts :: publish spec should click on dependencies tab,cypress/e2e/publish.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/publish.cy.ts :: publish spec should click on uplinks tab,cypress/e2e/publish.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/publish.cy.ts :: publish spec should click on versions tab,cypress/e2e/publish.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/publish.cy.ts :: publish spec should have one published package,cypress/e2e/publish.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/publish.cy.ts :: publish spec should have readme content,cypress/e2e/publish.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/publish.cy.ts :: publish spec should navigate to page detail,cypress/e2e/publish.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/signin.cy.ts :: sign spec should login user,cypress/e2e/signin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/signin.cy.ts :: sign spec should logout an user,cypress/e2e/signin.cy.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

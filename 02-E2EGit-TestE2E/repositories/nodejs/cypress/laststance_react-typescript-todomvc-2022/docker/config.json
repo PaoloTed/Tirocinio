@@ -1,0 +1,17 @@
+{
+  "repo_name": "laststance_react-typescript-todomvc-2022",
+  "framework": "cypress",
+  "browser": "chrome",
+  "image": "e2e-todomvc",
+  "container": "e2e-todomvc",
+  "install_cmd": "pnpm install --frozen-lockfile",
+  "build_cmd": "pnpm run build",
+  "app_cwd": "/app",
+  "app_start_cmd": "/app/node_modules/.bin/serve -s build -l 3000",
+  "app_url": "http://localhost:3000",
+  "server_timeout_s": 30,
+  "test_workdir": "/app",
+  "spec_glob": "cypress/e2e/**/*.cy.js",
+  "test_cmd": "CI= /app/node_modules/.bin/cypress run --browser chrome --headless --config baseUrl=http://localhost:3000,retries=0,video=false,screenshotOnRunFailure=false"
+}
+

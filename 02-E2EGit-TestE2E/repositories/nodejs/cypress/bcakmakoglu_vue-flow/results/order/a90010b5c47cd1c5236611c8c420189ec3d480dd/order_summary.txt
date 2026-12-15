@@ -1,0 +1,16 @@
+=== Analisi Ordine: a90010b5c47cd1c5236611c8c420189ec3d480dd ===
+Run: 8 | Test unici: 108 | OD Rate: 0.93%
+
+  - CLEAN        : 105
+  - ALWAYS_FAIL  : 2
+  - NOD_FLAKY    : 0
+  - OD_VICTIM    : 1
+  - OD_BRITTLE   : 0
+  - OD_CANDIDATE : 0
+  - OTHER        : 0
+
+[OD_VICTIM] (1):
+  * [chrome] cypress/component/1-store/elements/removeSelectedElements.cy.ts :: Store Action: `removeSelectedElements` removes passed elements from selected elements in store | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+
+File candidati OD:
+  - cypress/component/1-store/elements/removeSelectedElements.cy.ts

@@ -1,0 +1,17 @@
+{
+  "repo_name": "bpatrik_pigallery2",
+  "framework": "cypress",
+  "browser": "chrome",
+  "image": "e2e-pigallery2",
+  "container": "e2e-pigallery2",
+  "install_cmd": "npm ci",
+  "build_cmd": "npm run build",
+  "app_cwd": "/app",
+  "app_start_cmd": "npm run start-e2e-server",
+  "app_url": "http://localhost:8080",
+  "app_ready_timeout_s": 90,
+  "test_workdir": "/app",
+  "spec_glob": "test/cypress/e2e/**/*.cy.ts",
+  "test_cmd": "CI= /app/node_modules/.bin/cypress run --browser chrome --headless --config retries=0,video=false,screenshotOnRunFailure=false"
+}
+

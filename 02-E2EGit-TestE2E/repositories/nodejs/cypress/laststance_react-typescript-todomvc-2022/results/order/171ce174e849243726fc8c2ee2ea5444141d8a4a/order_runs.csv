@@ -1,0 +1,8 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261214_235217_NORMAL_3,laststance_react-typescript-todomvc-2022,171ce174e849243726fc8c2ee2ea5444141d8a4a,NORMAL,,16,16,0,0,55941
+20261214_235217_NORMAL_1,laststance_react-typescript-todomvc-2022,171ce174e849243726fc8c2ee2ea5444141d8a4a,NORMAL,,16,16,0,0,56029
+20261214_235217_NORMAL_2,laststance_react-typescript-todomvc-2022,171ce174e849243726fc8c2ee2ea5444141d8a4a,NORMAL,,16,16,0,0,56121
+20261214_235316_RANDOM_1_s101,laststance_react-typescript-todomvc-2022,171ce174e849243726fc8c2ee2ea5444141d8a4a,RANDOM,101,16,16,0,0,55118
+20261214_235316_REVERSE,laststance_react-typescript-todomvc-2022,171ce174e849243726fc8c2ee2ea5444141d8a4a,REVERSE,,16,16,0,0,55196
+20261214_235316_RANDOM_2_s102,laststance_react-typescript-todomvc-2022,171ce174e849243726fc8c2ee2ea5444141d8a4a,RANDOM,102,16,16,0,0,58919
+20261214_235412_RANDOM_3_s103,laststance_react-typescript-todomvc-2022,171ce174e849243726fc8c2ee2ea5444141d8a4a,RANDOM,103,16,16,0,0,49242

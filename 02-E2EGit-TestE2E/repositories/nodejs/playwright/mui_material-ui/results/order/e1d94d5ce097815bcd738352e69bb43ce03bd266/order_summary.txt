@@ -1,0 +1,22 @@
+=== Analisi Ordine: e1d94d5ce097815bcd738352e69bb43ce03bd266 ===
+Run: 10 | Test unici: 23 | OD Rate: 13.04%
+
+  - CLEAN        : 17
+  - ALWAYS_FAIL  : 3
+  - NOD_FLAKY    : 0
+  - OD_VICTIM    : 2
+  - OD_BRITTLE   : 1
+  - OD_CANDIDATE : 0
+  - OTHER        : 0
+
+[OD_VICTIM] (2):
+  * [] joy-docs.spec.ts :: joy-docs.spec.ts > Joy docs > should be able to see demos | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS']
+  * [] material-docs.spec.ts :: material-docs.spec.ts > Material docs > Demo page > should not have react- prefix for material-icons | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['PASS']
+
+[OD_BRITTLE] (1):
+  * [] material-icons.spec.ts :: material-icons.spec.ts > should see the selected icon popup that match the query | normal=['PASS', 'PASS', 'PASS'] | iso=['FAIL']
+
+File candidati OD:
+  - joy-docs.spec.ts
+  - material-docs.spec.ts
+  - material-icons.spec.ts

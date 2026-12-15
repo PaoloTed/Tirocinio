@@ -1,0 +1,14 @@
+{
+  "repo_name": "mkosir_react-parallax-tilt",
+  "image": "e2e-react-parallax-tilt",
+  "container": "e2e-react-parallax-tilt",
+  "install_cmd": "npm ci",
+  "build_cmd": "npm run storybook-build",
+  "app_cwd": "/app",
+  "app_start_cmd": "python3 -m http.server 9009 --directory /app/build-storybook-static",
+  "app_url": "http://localhost:9009",
+  "server_timeout_s": 30,
+  "test_workdir": "/app",
+  "test_cmd": "CI=false npx playwright test --project=chromium --workers=1 --retries=0 --timeout=15000"
+}
+

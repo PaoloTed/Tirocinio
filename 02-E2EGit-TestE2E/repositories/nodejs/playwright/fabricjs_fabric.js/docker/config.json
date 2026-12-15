@@ -1,0 +1,13 @@
+{
+  "repo_name": "fabricjs_fabric.js",
+  "image": "e2e-fabricjs",
+  "container": "e2e-fabricjs",
+  "install_cmd": "npm ci",
+  "build_cmd": "npm run build",
+  "app_cwd": "/app",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app",
+  "test_cmd": "npx playwright test --project=chromium --workers=1 --retries=0"
+}
+

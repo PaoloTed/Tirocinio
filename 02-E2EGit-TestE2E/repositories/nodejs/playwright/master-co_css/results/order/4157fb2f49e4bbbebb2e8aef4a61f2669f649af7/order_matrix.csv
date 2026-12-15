@@ -1,0 +1,8 @@
+test,file,class,20261215_051811_NORMAL_3,20261215_051811_NORMAL_1,20261215_051811_NORMAL_2,20261215_051824_REVERSE,20261215_051826_RANDOM_1_s101,20261215_051826_RANDOM_2_s102,20261215_051839_RANDOM_3_s103
+[chromium] complex.test.ts :: complex.test.ts > complex,complex.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] example.spec.ts :: example.spec.ts > get started link,example.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] example.spec.ts :: example.spec.ts > has title,example.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] keyframes.test.ts :: keyframes.test.ts > expects the animation output,keyframes.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] progressive.test.ts :: progressive.test.ts > progressive,progressive.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] variables.test.ts :: variables.test.ts > expects the variable output,variables.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] variables.test.ts :: variables.test.ts > make sure not to extend variables deeply,variables.test.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

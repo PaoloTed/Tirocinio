@@ -1,0 +1,14 @@
+{
+  "repo_name": "valor-software_ngx-bootstrap",
+  "image": "e2e-ngx-bootstrap",
+  "container": "e2e-ngx-bootstrap",
+  "install_cmd": "npm ci --legacy-peer-deps && npx playwright install chromium",
+  "build_cmd": "npx nx build ngx-bootstrap-docs",
+  "app_cwd": "/app",
+  "app_start_cmd": "python3 -m http.server 4200 --directory /app/dist/apps",
+  "app_url": "http://localhost:4200/ngx-bootstrap/",
+  "server_timeout_s": 30,
+  "test_workdir": "/app/apps/ngx-bootstrap-docs-e2e",
+  "test_cmd": "npx playwright test -c playwright.config.ts --project=chromium-all --workers=1 --retries=0"
+}
+

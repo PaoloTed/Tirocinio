@@ -1,0 +1,24 @@
+test,file,class,20261215_044255_NORMAL_2,20261215_044255_NORMAL_3,20261215_044255_NORMAL_1,20261215_044557_REVERSE,20261215_044600_RANDOM_1_s101,20261215_044601_RANDOM_2_s102,20261215_044903_RANDOM_3_s103,20261215_045149_ISOLATED_joy-docs.spec.ts,20261215_045149_ISOLATED_material-icons.spec.ts,20261215_045149_ISOLATED_material-docs.spec.ts
+[] joy-docs.spec.ts :: joy-docs.spec.ts > Joy docs > should be able to see demos,joy-docs.spec.ts,OD_VICTIM,PASS,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,
+[] joy-docs.spec.ts :: joy-docs.spec.ts > Joy docs > should have correct link with hash in the TOC,joy-docs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,
+[] material-color-playground.spec.ts :: material-color-playground.spec.ts > should be able to change color without crash,material-color-playground.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,
+[] material-docs.spec.ts :: material-docs.spec.ts > Material docs > API page > all the links in the main content should have correct prefix,material-docs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,PASS
+[] material-docs.spec.ts :: material-docs.spec.ts > Material docs > API page > should have correct link for sidebar anchor,material-docs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,PASS
+[] material-docs.spec.ts :: material-docs.spec.ts > Material docs > Demo page > should have correct API link when linking Base UI component ClickAwayListener,material-docs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,PASS
+[] material-docs.spec.ts :: material-docs.spec.ts > Material docs > Demo page > should have correct API link when linking Base UI component NoSsr,material-docs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,PASS
+[] material-docs.spec.ts :: material-docs.spec.ts > Material docs > Demo page > should have correct API link when linking Base UI component Portal,material-docs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,PASS
+[] material-docs.spec.ts :: material-docs.spec.ts > Material docs > Demo page > should have correct API link when linking Base UI component TextareaAutosize,material-docs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,PASS
+[] material-docs.spec.ts :: material-docs.spec.ts > Material docs > Demo page > should have correct API links when name of components conflicts with Base UI,material-docs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,PASS
+[] material-docs.spec.ts :: material-docs.spec.ts > Material docs > Demo page > should have correct link for API section,material-docs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,PASS
+[] material-docs.spec.ts :: material-docs.spec.ts > Material docs > Demo page > should have correct link for sidebar anchor,material-docs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,PASS
+[] material-docs.spec.ts :: material-docs.spec.ts > Material docs > Demo page > should have plural url for Breadcrumbs,material-docs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,PASS
+[] material-docs.spec.ts :: material-docs.spec.ts > Material docs > Demo page > should have plural url for Tabs,material-docs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,PASS
+[] material-docs.spec.ts :: material-docs.spec.ts > Material docs > Demo page > should not have react- prefix for icons,material-docs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,PASS
+[] material-docs.spec.ts :: material-docs.spec.ts > Material docs > Demo page > should not have react- prefix for material-icons,material-docs.spec.ts,OD_VICTIM,FAIL,FAIL,FAIL,PASS,PASS,PASS,FAIL,,,PASS
+[] material-docs.spec.ts :: material-docs.spec.ts > Material docs > Search > should have correct link when searching API,material-docs.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,,,FAIL
+[] material-docs.spec.ts :: material-docs.spec.ts > Material docs > Search > should have correct link when searching component,material-docs.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,,,FAIL
+[] material-docs.spec.ts :: material-docs.spec.ts > Material docs > [zh] should have correct link with hash in the TOC,material-docs.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,,,FAIL
+[] material-docs.spec.ts :: material-docs.spec.ts > Material docs > should have correct link with hash in the TOC,material-docs.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,PASS
+[] material-icons.spec.ts :: material-icons.spec.ts > should see the selected icon popup that match the query,material-icons.spec.ts,OD_BRITTLE,PASS,PASS,PASS,FAIL,FAIL,FAIL,PASS,,FAIL,
+[] products-drawer.spec.ts :: products-drawer.spec.ts > able to navigate between products,products-drawer.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,
+[] styles-legacy.spec.ts :: styles-legacy.spec.ts > should see legacy styles inside system,styles-legacy.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,

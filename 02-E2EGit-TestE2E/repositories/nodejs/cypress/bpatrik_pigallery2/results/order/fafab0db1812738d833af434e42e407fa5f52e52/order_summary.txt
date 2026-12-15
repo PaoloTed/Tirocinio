@@ -1,0 +1,10 @@
+=== Analisi Ordine: fafab0db1812738d833af434e42e407fa5f52e52 ===
+Run: 7 | Test unici: 29 | OD Rate: 0.00%
+
+  - CLEAN        : 17
+  - ALWAYS_FAIL  : 0
+  - NOD_FLAKY    : 0
+  - OD_VICTIM    : 0
+  - OD_BRITTLE   : 0
+  - OD_CANDIDATE : 0
+  - OTHER        : 12

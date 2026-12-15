@@ -1,0 +1,14 @@
+{
+  "repo_name": "primer_react",
+  "image": "e2e-primer-react",
+  "container": "e2e-primer-react",
+  "install_cmd": "npm ci",
+  "build_cmd": "npm run build && npm run build:storybook",
+  "app_cwd": "/app",
+  "app_start_cmd": "python3 -m http.server 6006 --directory /app/docs/public/storybook",
+  "app_url": "http://localhost:6006/iframe.html",
+  "server_timeout_s": 30,
+  "test_workdir": "/app",
+  "test_cmd": "CI= /app/node_modules/.bin/playwright test --grep 'light axe @aat' --workers=1 --retries=0"
+}
+

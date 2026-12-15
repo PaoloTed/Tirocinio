@@ -1,0 +1,18 @@
+test,file,class,20261215_050300_NORMAL_1,20261215_050300_NORMAL_2,20261215_050300_NORMAL_3,20261215_050340_REVERSE,20261215_050341_RANDOM_1_s101,20261215_050341_RANDOM_2_s102,20261215_050419_RANDOM_3_s103
+[chrome] cypress/e2e/check-server-side-rendering.cy.js :: server side rendered page should find html tag with lang,cypress/e2e/check-server-side-rendering.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/check-server-side-rendering.cy.js :: server side rendered page should find meta charset,cypress/e2e/check-server-side-rendering.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/check-server-side-rendering.cy.js :: server side rendered page should find meta description,cypress/e2e/check-server-side-rendering.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/check-server-side-rendering.cy.js :: server side rendered page should find the default meta description,cypress/e2e/check-server-side-rendering.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/check-server-side-rendering.cy.js :: server side rendered page should find title,cypress/e2e/check-server-side-rendering.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/check-sub-navigation.cy.js :: Detect sub navigation should not show sub navigation,cypress/e2e/check-sub-navigation.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/check-sub-navigation.cy.js :: Detect sub navigation should show sub navigation,cypress/e2e/check-sub-navigation.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/click-menu-scroll-top.cy.js :: Click menu scroll to top when menu clicked,cypress/e2e/click-menu-scroll-top.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/client-side-redirection.cy.js :: Redirect on client side should not redirect,cypress/e2e/client-side-redirection.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/client-side-redirection.cy.js :: Redirect on client side should redirect,cypress/e2e/client-side-redirection.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/pr_4435.cy.js :: Open page in new tab should not scroll to top when right clicked,cypress/e2e/pr_4435.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/scroll.cy.js :: Scroll Test scroll to fragment when accessing new page with fragment on iphone-6,cypress/e2e/scroll.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/scroll.cy.js :: Scroll Test scroll to fragment when accessing new page with fragment on macbook-15,cypress/e2e/scroll.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/scroll.cy.js :: Scroll Test scroll to top when accessing new page on iphone-6,cypress/e2e/scroll.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/scroll.cy.js :: Scroll Test scroll to top when accessing new page on macbook-15,cypress/e2e/scroll.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/search.cy.js :: Search should visit entry page,cypress/e2e/search.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chrome] cypress/e2e/toggle-dark-mode.cy.js :: Toggle dark mode should toggle .dark class for html element,cypress/e2e/toggle-dark-mode.cy.js,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
