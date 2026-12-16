@@ -1,0 +1,11 @@
+=== Analisi NIO / SELF_REPEAT (<F, F>): 55b565b5e88fb5d9715114686687517c465e8a8b ===
+Run SELF_REPEAT: 1 | Test con coppia (1o, 2o): 34 | NIO Rate: 0.00% | Durata: 2358.3s
+
+  - IDEMPOTENT_PASS   : 10
+  - NIO_SELF_POLLUTER : 0
+  - NIO_SELF_ENABLER  : 1
+  - ALWAYS_FAIL       : 23
+  - OTHER             : 0
+
+[NIO_SELF_ENABLER] (1):
+  * [chromium] test/contents.test.ts :: test/contents.test.ts > Contents Tests > Download a notebook | pairs=[('FAIL', 'PASS')]

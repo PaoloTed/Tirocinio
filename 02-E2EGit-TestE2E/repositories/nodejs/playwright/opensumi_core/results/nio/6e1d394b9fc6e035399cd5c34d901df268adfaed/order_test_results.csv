@@ -1,0 +1,109 @@
+run_id,test_id,file,project,requested_rank,start_time,status,duration_ms,error_summary
+20261216_101246_SELF_REPEAT_1,app.test.js > Application > should show main layout,../../src/tests/app.test.ts,,1,2026-12-16T10:13:18.188Z,passed,7459,
+20261216_101246_SELF_REPEAT_1,app.test.js > Application > should show main layout,../../src/tests/app.test.ts,,2,2026-12-16T10:13:26.998Z,passed,2530,
+20261216_101246_SELF_REPEAT_1,debug.test.js > OpenSumi Debug > Debug breakpoint editor glyph margin should be worked,../../src/tests/debug.test.ts,,3,2026-12-16T10:13:30.694Z,failed,8306,Error: expect(received).toBeDefined()
+20261216_101246_SELF_REPEAT_1,debug.test.js > OpenSumi Debug > Run Debug should be worked,../../src/tests/debug.test.ts,,3,2026-12-16T10:13:48.437Z,failed,14362,Error: expect(received).toBeDefined()
+20261216_101246_SELF_REPEAT_1,debug.test.js > OpenSumi Debug > ContextMenu on DebugConsole should be work,../../src/tests/debug.test.ts,,3,2026-12-16T10:14:11.952Z,failed,24943,Error: expect(received).toBeTruthy()
+20261216_101246_SELF_REPEAT_1,debug.test.js > OpenSumi Debug > Run Debug by Javascript Debug Terminal,../../src/tests/debug.test.ts,,3,2026-12-16T10:14:45.976Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261216_101246_SELF_REPEAT_1,debug.test.js > OpenSumi Debug > Debug breakpoint editor glyph margin should be worked,../../src/tests/debug.test.ts,,4,2026-12-16T10:16:11.213Z,failed,8283,Error: expect(received).toBeDefined()
+20261216_101246_SELF_REPEAT_1,debug.test.js > OpenSumi Debug > Run Debug should be worked,../../src/tests/debug.test.ts,,4,2026-12-16T10:16:34.841Z,failed,14382,Error: expect(received).toBeDefined()
+20261216_101246_SELF_REPEAT_1,debug.test.js > OpenSumi Debug > ContextMenu on DebugConsole should be work,../../src/tests/debug.test.ts,,4,2026-12-16T10:16:58.569Z,failed,25016,Error: expect(received).toBeTruthy()
+20261216_101246_SELF_REPEAT_1,debug.test.js > OpenSumi Debug > Run Debug by Javascript Debug Terminal,../../src/tests/debug.test.ts,,4,2026-12-16T10:17:32.615Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261216_101246_SELF_REPEAT_1,editor/undoRedo.test.js > OpenSumi Editor Undo Redo > simple editor undo/redo should work,../../src/tests/editor/undoRedo.test.ts,,5,2026-12-16T10:18:48.639Z,passed,9148,
+20261216_101246_SELF_REPEAT_1,editor/undoRedo.test.js > OpenSumi Editor Undo Redo > simple editor undo/redo should work,../../src/tests/editor/undoRedo.test.ts,,6,2026-12-16T10:19:13.943Z,passed,9105,
+20261216_101246_SELF_REPEAT_1,editor.test.js > OpenSumi Editor > open editor.js on the editor with preview,../../src/tests/editor.test.ts,,7,2026-12-16T10:19:32.648Z,passed,7246,
+20261216_101246_SELF_REPEAT_1,editor.test.js > OpenSumi Editor > open editor.js on the editor without preview,../../src/tests/editor.test.ts,,7,2026-12-16T10:19:48.588Z,passed,7213,
+20261216_101246_SELF_REPEAT_1,editor.test.js > OpenSumi Editor > editor dirty status should be update immediately after typing and saving,../../src/tests/editor.test.ts,,7,2026-12-16T10:19:55.802Z,passed,9969,
+20261216_101246_SELF_REPEAT_1,editor.test.js > OpenSumi Editor > File tree automatic location,../../src/tests/editor.test.ts,,7,2026-12-16T10:20:05.772Z,passed,16561,
+20261216_101246_SELF_REPEAT_1,editor.test.js > OpenSumi Editor > Close All Editors should be worked,../../src/tests/editor.test.ts,,7,2026-12-16T10:20:22.334Z,passed,16382,
+20261216_101246_SELF_REPEAT_1,editor.test.js > OpenSumi Editor > copy path from file explorer to the editor content,../../src/tests/editor.test.ts,,7,2026-12-16T10:20:38.717Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261216_101246_SELF_REPEAT_1,editor.test.js > OpenSumi Editor > Go to Symbol... should be worked,../../src/tests/editor.test.ts,,7,2026-12-16T10:21:39.231Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261216_101246_SELF_REPEAT_1,editor.test.js > OpenSumi Editor > open editor.js on the editor with preview,../../src/tests/editor.test.ts,,8,2026-12-16T10:22:49.399Z,passed,7232,
+20261216_101246_SELF_REPEAT_1,editor.test.js > OpenSumi Editor > open editor.js on the editor without preview,../../src/tests/editor.test.ts,,8,2026-12-16T10:23:11.503Z,passed,7226,
+20261216_101246_SELF_REPEAT_1,editor.test.js > OpenSumi Editor > editor dirty status should be update immediately after typing and saving,../../src/tests/editor.test.ts,,8,2026-12-16T10:23:18.730Z,passed,9947,
+20261216_101246_SELF_REPEAT_1,editor.test.js > OpenSumi Editor > File tree automatic location,../../src/tests/editor.test.ts,,8,2026-12-16T10:23:28.678Z,passed,16552,
+20261216_101246_SELF_REPEAT_1,editor.test.js > OpenSumi Editor > Close All Editors should be worked,../../src/tests/editor.test.ts,,8,2026-12-16T10:23:45.231Z,passed,16442,
+20261216_101246_SELF_REPEAT_1,editor.test.js > OpenSumi Editor > copy path from file explorer to the editor content,../../src/tests/editor.test.ts,,8,2026-12-16T10:24:01.674Z,timedOut,60001,Test timeout of 60000ms exceeded.
+20261216_101246_SELF_REPEAT_1,editor.test.js > OpenSumi Editor > Go to Symbol... should be worked,../../src/tests/editor.test.ts,,8,2026-12-16T10:25:02.708Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > should show file explorer,../../src/tests/explorer-view.test.ts,,9,2026-12-16T10:26:19.662Z,passed,6263,
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > can new single file by context menu,../../src/tests/explorer-view.test.ts,,9,2026-12-16T10:26:29.603Z,passed,2016,
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > can new folder by context menu,../../src/tests/explorer-view.test.ts,,9,2026-12-16T10:26:31.621Z,passed,2416,
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > can new file from toolbar,../../src/tests/explorer-view.test.ts,,9,2026-12-16T10:26:34.038Z,passed,2304,
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > can new folder from toolbar,../../src/tests/explorer-view.test.ts,,9,2026-12-16T10:26:36.343Z,passed,2643,
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > fileTree should be updated while create directory from terminal,../../src/tests/explorer-view.test.ts,,9,2026-12-16T10:26:38.987Z,passed,2143,
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > can filter files on the filetree,../../src/tests/explorer-view.test.ts,,9,2026-12-16T10:26:41.131Z,passed,1782,
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > should show opened files on the opened editor panel,../../src/tests/explorer-view.test.ts,,9,2026-12-16T10:26:42.913Z,passed,13845,
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > should show dirty icon on the opened editor panel,../../src/tests/explorer-view.test.ts,,9,2026-12-16T10:26:56.759Z,passed,16109,
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > the open state of the editor should be restored after refreshing,../../src/tests/explorer-view.test.ts,,9,2026-12-16T10:27:12.869Z,passed,33851,
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > split file on the editor should showing on two group,../../src/tests/explorer-view.test.ts,,9,2026-12-16T10:27:46.721Z,passed,15460,
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > create file with path,../../src/tests/explorer-view.test.ts,,9,2026-12-16T10:28:02.182Z,failed,13149,Error: expect(received).toBeDefined()
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > the visible state of outline panel should be restored after refreshing,../../src/tests/explorer-view.test.ts,,9,2026-12-16T10:28:15.703Z,passed,9875,
+20261216_101246_SELF_REPEAT_1,"explorer-view.test.js > OpenSumi Explorer Panel > when a new file is created in the folder, the rest of the expanded folders are still expanded",../../src/tests/explorer-view.test.ts,,9,2026-12-16T10:28:28.084Z,failed,9375,Error: expect(received).toBeTruthy()
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > should show file explorer,../../src/tests/explorer-view.test.ts,,10,2026-12-16T10:28:38.478Z,passed,6248,
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > can new single file by context menu,../../src/tests/explorer-view.test.ts,,10,2026-12-16T10:28:47.172Z,passed,2006,
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > can new folder by context menu,../../src/tests/explorer-view.test.ts,,10,2026-12-16T10:28:49.179Z,passed,2415,
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > can new file from toolbar,../../src/tests/explorer-view.test.ts,,10,2026-12-16T10:28:51.595Z,passed,2279,
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > can new folder from toolbar,../../src/tests/explorer-view.test.ts,,10,2026-12-16T10:28:53.875Z,passed,2649,
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > fileTree should be updated while create directory from terminal,../../src/tests/explorer-view.test.ts,,10,2026-12-16T10:28:56.525Z,passed,2122,
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > can filter files on the filetree,../../src/tests/explorer-view.test.ts,,10,2026-12-16T10:28:58.648Z,passed,1789,
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > should show opened files on the opened editor panel,../../src/tests/explorer-view.test.ts,,10,2026-12-16T10:29:00.437Z,passed,13815,
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > should show dirty icon on the opened editor panel,../../src/tests/explorer-view.test.ts,,10,2026-12-16T10:29:14.253Z,passed,16012,
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > the open state of the editor should be restored after refreshing,../../src/tests/explorer-view.test.ts,,10,2026-12-16T10:29:30.265Z,passed,33742,
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > split file on the editor should showing on two group,../../src/tests/explorer-view.test.ts,,10,2026-12-16T10:30:04.008Z,passed,15470,
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > create file with path,../../src/tests/explorer-view.test.ts,,10,2026-12-16T10:30:19.479Z,failed,13109,Error: expect(received).toBeDefined()
+20261216_101246_SELF_REPEAT_1,explorer-view.test.js > OpenSumi Explorer Panel > the visible state of outline panel should be restored after refreshing,../../src/tests/explorer-view.test.ts,,10,2026-12-16T10:30:33.143Z,passed,9831,
+20261216_101246_SELF_REPEAT_1,"explorer-view.test.js > OpenSumi Explorer Panel > when a new file is created in the folder, the rest of the expanded folders are still expanded",../../src/tests/explorer-view.test.ts,,10,2026-12-16T10:30:45.807Z,failed,9363,Error: expect(received).toBeTruthy()
+20261216_101246_SELF_REPEAT_1,extension.test.js > OpenSumi Extension > The scm TreeNode view need show,../../src/tests/extension.test.ts,,11,2026-12-16T10:30:56.143Z,failed,14439,Error: expect(received).toBeTruthy()
+20261216_101246_SELF_REPEAT_1,extension.test.js > OpenSumi Extension > The scm TreeNode view need reShow,../../src/tests/extension.test.ts,,11,2026-12-16T10:31:15.073Z,failed,23977,Error: expect(received).toBeTruthy()
+20261216_101246_SELF_REPEAT_1,extension.test.js > OpenSumi Extension > The scm TreeNode view need show,../../src/tests/extension.test.ts,,12,2026-12-16T10:31:49.042Z,failed,14300,Error: expect(received).toBeTruthy()
+20261216_101246_SELF_REPEAT_1,extension.test.js > OpenSumi Extension > The scm TreeNode view need reShow,../../src/tests/extension.test.ts,,12,2026-12-16T10:32:12.606Z,failed,22452,Error: expect(received).toBeTruthy()
+20261216_101246_SELF_REPEAT_1,file-search.test.js > OpenSumi File Search > open editor.js file,../../src/tests/file-search.test.ts,,13,2026-12-16T10:32:44.894Z,passed,21740,
+20261216_101246_SELF_REPEAT_1,file-search.test.js > OpenSumi File Search > open editor.js file,../../src/tests/file-search.test.ts,,14,2026-12-16T10:33:16.139Z,passed,21748,
+20261216_101246_SELF_REPEAT_1,keymaps.test.js > OpenSumi Keyboard Shortcuts > open Keyboard Settings by keybinding,../../src/tests/keymaps.test.ts,,15,2026-12-16T10:33:41.319Z,passed,1804,
+20261216_101246_SELF_REPEAT_1,keymaps.test.js > OpenSumi Keyboard Shortcuts > open Keyboard Settings by settings button,../../src/tests/keymaps.test.ts,,15,2026-12-16T10:33:45.608Z,passed,464,
+20261216_101246_SELF_REPEAT_1,keymaps.test.js > OpenSumi Keyboard Shortcuts > change 'Save Current File' keybinding to 'CMD+SHIFT+S',../../src/tests/keymaps.test.ts,,15,2026-12-16T10:33:46.073Z,passed,11148,
+20261216_101246_SELF_REPEAT_1,keymaps.test.js > OpenSumi Keyboard Shortcuts > open Keyboard Settings by keybinding,../../src/tests/keymaps.test.ts,,16,2026-12-16T10:33:58.028Z,passed,1843,
+20261216_101246_SELF_REPEAT_1,keymaps.test.js > OpenSumi Keyboard Shortcuts > open Keyboard Settings by settings button,../../src/tests/keymaps.test.ts,,16,2026-12-16T10:34:02.424Z,passed,431,
+20261216_101246_SELF_REPEAT_1,keymaps.test.js > OpenSumi Keyboard Shortcuts > change 'Save Current File' keybinding to 'CMD+SHIFT+S',../../src/tests/keymaps.test.ts,,16,2026-12-16T10:34:02.856Z,passed,10747,
+20261216_101246_SELF_REPEAT_1,language.test.js > OpenSumi Language > Go to Defination by cmd + click,../../src/tests/language.test.ts,,17,2026-12-16T10:34:14.972Z,failed,15545,Error: expect(received).toBeTruthy()
+20261216_101246_SELF_REPEAT_1,language.test.js > OpenSumi Language > Go to Defination by cmd + click,../../src/tests/language.test.ts,,18,2026-12-16T10:34:40.038Z,failed,15537,Error: expect(received).toBeTruthy()
+20261216_101246_SELF_REPEAT_1,output.test.js > OpenSumi Output View > should show file explorer and output panel,../../src/tests/output.test.ts,,19,2026-12-16T10:35:05.034Z,passed,6173,
+20261216_101246_SELF_REPEAT_1,output.test.js > OpenSumi Output View > get `TypeScript` channel output content,../../src/tests/output.test.ts,,19,2026-12-16T10:35:19.722Z,failed,1170,Error: expect(received).toBeTruthy()
+20261216_101246_SELF_REPEAT_1,output.test.js > OpenSumi Output View > can search text from output,../../src/tests/output.test.ts,,19,2026-12-16T10:35:21.212Z,passed,1694,
+20261216_101246_SELF_REPEAT_1,output.test.js > OpenSumi Output View > clean output content,../../src/tests/output.test.ts,,19,2026-12-16T10:35:25.398Z,failed,1178,Error: expect(received).toBeTruthy()
+20261216_101246_SELF_REPEAT_1,output.test.js > OpenSumi Output View > should show file explorer and output panel,../../src/tests/output.test.ts,,20,2026-12-16T10:35:27.478Z,passed,6209,
+20261216_101246_SELF_REPEAT_1,output.test.js > OpenSumi Output View > get `TypeScript` channel output content,../../src/tests/output.test.ts,,20,2026-12-16T10:35:36.150Z,failed,1174,Error: expect(received).toBeTruthy()
+20261216_101246_SELF_REPEAT_1,output.test.js > OpenSumi Output View > can search text from output,../../src/tests/output.test.ts,,20,2026-12-16T10:35:37.628Z,passed,1697,
+20261216_101246_SELF_REPEAT_1,output.test.js > OpenSumi Output View > clean output content,../../src/tests/output.test.ts,,20,2026-12-16T10:35:41.726Z,failed,1181,Error: expect(received).toBeTruthy()
+20261216_101246_SELF_REPEAT_1,"scm.test.js > OpenSumi SCM Panel > The ""U"" charset should on the files tail after git initialized",../../src/tests/scm.test.ts,,21,2026-12-16T10:35:43.768Z,failed,8395,Error: expect(received).toBe(expected) // Object.is equality
+20261216_101246_SELF_REPEAT_1,"scm.test.js > OpenSumi SCM Panel > The ""U"" charset should on the files tail on SCM view",../../src/tests/scm.test.ts,,21,2026-12-16T10:36:01.182Z,failed,14303,Error: expect(received).toBe(expected) // Object.is equality
+20261216_101246_SELF_REPEAT_1,scm.test.js > OpenSumi SCM Panel > Open file from context menu,../../src/tests/scm.test.ts,,21,2026-12-16T10:36:18.223Z,passed,13220,
+20261216_101246_SELF_REPEAT_1,scm.test.js > OpenSumi SCM Panel > Open file with diff editor,../../src/tests/scm.test.ts,,21,2026-12-16T10:36:40.102Z,passed,7105,
+20261216_101246_SELF_REPEAT_1,scm.test.js > OpenSumi SCM Panel > SCM list view mode is work,../../src/tests/scm.test.ts,,21,2026-12-16T10:36:47.208Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261216_101246_SELF_REPEAT_1,"scm.test.js > OpenSumi SCM Panel > The ""U"" charset should on the files tail after git initialized",../../src/tests/scm.test.ts,,22,2026-12-16T10:37:49.584Z,failed,8431,Error: expect(received).toBe(expected) // Object.is equality
+20261216_101246_SELF_REPEAT_1,"scm.test.js > OpenSumi SCM Panel > The ""U"" charset should on the files tail on SCM view",../../src/tests/scm.test.ts,,22,2026-12-16T10:38:07.294Z,failed,14339,Error: expect(received).toBe(expected) // Object.is equality
+20261216_101246_SELF_REPEAT_1,scm.test.js > OpenSumi SCM Panel > Open file from context menu,../../src/tests/scm.test.ts,,22,2026-12-16T10:38:24.459Z,passed,13199,
+20261216_101246_SELF_REPEAT_1,scm.test.js > OpenSumi SCM Panel > Open file with diff editor,../../src/tests/scm.test.ts,,22,2026-12-16T10:38:46.205Z,passed,7109,
+20261216_101246_SELF_REPEAT_1,scm.test.js > OpenSumi SCM Panel > SCM list view mode is work,../../src/tests/scm.test.ts,,22,2026-12-16T10:38:53.316Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261216_101246_SELF_REPEAT_1,search-view.test.js > OpenSumi Search Panel > Can search files by simple text,../../src/tests/search-view.test.ts,,23,2026-12-16T10:39:54.317Z,passed,1050,
+20261216_101246_SELF_REPEAT_1,search-view.test.js > OpenSumi Search Panel > Open file with editor,../../src/tests/search-view.test.ts,,23,2026-12-16T10:40:03.854Z,passed,2120,
+20261216_101246_SELF_REPEAT_1,search-view.test.js > OpenSumi Search Panel > Open file with diffEditor,../../src/tests/search-view.test.ts,,23,2026-12-16T10:40:05.975Z,passed,1223,
+20261216_101246_SELF_REPEAT_1,search-view.test.js > OpenSumi Search Panel > Open search rules view,../../src/tests/search-view.test.ts,,23,2026-12-16T10:40:07.200Z,passed,102,
+20261216_101246_SELF_REPEAT_1,search-view.test.js > OpenSumi Search Panel > Replace search result with RegExp,../../src/tests/search-view.test.ts,,23,2026-12-16T10:40:07.303Z,passed,3338,
+20261216_101246_SELF_REPEAT_1,search-view.test.js > OpenSumi Search Panel > Search content with MatchCase,../../src/tests/search-view.test.ts,,23,2026-12-16T10:40:10.642Z,passed,3088,
+20261216_101246_SELF_REPEAT_1,search-view.test.js > OpenSumi Search Panel > Search content with editor selection,../../src/tests/search-view.test.ts,,23,2026-12-16T10:40:13.731Z,passed,14573,
+20261216_101246_SELF_REPEAT_1,search-view.test.js > OpenSumi Search Panel > File content can not be search after deleted,../../src/tests/search-view.test.ts,,23,2026-12-16T10:40:28.306Z,passed,16722,
+20261216_101246_SELF_REPEAT_1,search-view.test.js > OpenSumi Search Panel > Can search files by simple text,../../src/tests/search-view.test.ts,,24,2026-12-16T10:40:45.934Z,passed,1070,
+20261216_101246_SELF_REPEAT_1,search-view.test.js > OpenSumi Search Panel > Open file with editor,../../src/tests/search-view.test.ts,,24,2026-12-16T10:40:49.877Z,passed,2104,
+20261216_101246_SELF_REPEAT_1,search-view.test.js > OpenSumi Search Panel > Open file with diffEditor,../../src/tests/search-view.test.ts,,24,2026-12-16T10:40:51.982Z,passed,1199,
+20261216_101246_SELF_REPEAT_1,search-view.test.js > OpenSumi Search Panel > Open search rules view,../../src/tests/search-view.test.ts,,24,2026-12-16T10:40:53.182Z,passed,104,
+20261216_101246_SELF_REPEAT_1,search-view.test.js > OpenSumi Search Panel > Replace search result with RegExp,../../src/tests/search-view.test.ts,,24,2026-12-16T10:40:53.287Z,passed,3329,
+20261216_101246_SELF_REPEAT_1,search-view.test.js > OpenSumi Search Panel > Search content with MatchCase,../../src/tests/search-view.test.ts,,24,2026-12-16T10:40:56.618Z,passed,3082,
+20261216_101246_SELF_REPEAT_1,search-view.test.js > OpenSumi Search Panel > Search content with editor selection,../../src/tests/search-view.test.ts,,24,2026-12-16T10:40:59.700Z,passed,14553,
+20261216_101246_SELF_REPEAT_1,search-view.test.js > OpenSumi Search Panel > File content can not be search after deleted,../../src/tests/search-view.test.ts,,24,2026-12-16T10:41:14.254Z,passed,16736,
+20261216_101246_SELF_REPEAT_1,settings.test.js > OpenSumi Shortcuts > open Settings by keybinding,../../src/tests/settings.test.ts,,25,2026-12-16T10:41:31.836Z,passed,1535,
+20261216_101246_SELF_REPEAT_1,settings.test.js > OpenSumi Shortcuts > open Settings by settings button,../../src/tests/settings.test.ts,,25,2026-12-16T10:41:41.884Z,passed,301,
+20261216_101246_SELF_REPEAT_1,settings.test.js > OpenSumi Shortcuts > edit settings in settings.json,../../src/tests/settings.test.ts,,25,2026-12-16T10:41:42.186Z,passed,3349,
+20261216_101246_SELF_REPEAT_1,settings.test.js > OpenSumi Shortcuts > open Settings by keybinding,../../src/tests/settings.test.ts,,26,2026-12-16T10:41:46.390Z,passed,1533,
+20261216_101246_SELF_REPEAT_1,settings.test.js > OpenSumi Shortcuts > open Settings by settings button,../../src/tests/settings.test.ts,,26,2026-12-16T10:41:56.385Z,passed,298,
+20261216_101246_SELF_REPEAT_1,settings.test.js > OpenSumi Shortcuts > edit settings in settings.json,../../src/tests/settings.test.ts,,26,2026-12-16T10:41:56.684Z,passed,3318,

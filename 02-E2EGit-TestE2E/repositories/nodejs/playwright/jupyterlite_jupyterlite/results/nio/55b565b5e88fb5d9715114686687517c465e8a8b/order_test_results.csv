@@ -1,0 +1,69 @@
+run_id,test_id,file,project,requested_rank,start_time,status,duration_ms,error_summary
+20261216_093234_SELF_REPEAT_1,test/contents.test.ts > Contents Tests > Open a file existing on the server,test/contents.test.ts,chromium,1,2026-12-16T09:32:41.577Z,timedOut,59998,Test timeout of 60000ms exceeded.
+20261216_093234_SELF_REPEAT_1,test/contents.test.ts > Contents Tests > Edit a file existing on the server should not create a duplicate,test/contents.test.ts,chromium,1,2026-12-16T09:33:44.686Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261216_093234_SELF_REPEAT_1,test/contents.test.ts > Contents Tests > Open a file in a subfolder existing on the server,test/contents.test.ts,chromium,1,2026-12-16T09:34:46.545Z,passed,5403,
+20261216_093234_SELF_REPEAT_1,"test/contents.test.ts > Contents Tests > Create a new notebook, edit and reload",test/contents.test.ts,chromium,1,2026-12-16T09:34:52.066Z,timedOut,119998,Test timeout of 120000ms exceeded.
+20261216_093234_SELF_REPEAT_1,test/contents.test.ts > Contents Tests > Create a new notebook and delete it,test/contents.test.ts,chromium,1,2026-12-16T09:36:54.082Z,passed,5878,
+20261216_093234_SELF_REPEAT_1,test/contents.test.ts > Contents Tests > Create a new folder with content and delete it,test/contents.test.ts,chromium,1,2026-12-16T09:37:00.080Z,passed,6569,
+20261216_093234_SELF_REPEAT_1,test/contents.test.ts > Contents Tests > Download a notebook,test/contents.test.ts,chromium,1,2026-12-16T09:37:06.651Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261216_093234_SELF_REPEAT_1,test/contents.test.ts > Copy shareable link > JupyterLab application > Copy shareable link in JupyterLab,test/contents.test.ts,chromium,1,2026-12-16T09:38:10.710Z,passed,3591,
+20261216_093234_SELF_REPEAT_1,test/contents.test.ts > Copy shareable link > Notebook application > Copy Shareable Link to a notebook file,test/contents.test.ts,chromium,1,2026-12-16T09:38:14.685Z,passed,2056,
+20261216_093234_SELF_REPEAT_1,test/contents.test.ts > Copy shareable link > Notebook application > Copy Shareable Link to a markdown file,test/contents.test.ts,chromium,1,2026-12-16T09:38:16.743Z,passed,1980,
+20261216_093234_SELF_REPEAT_1,test/contents.test.ts > Contents Tests > Open a file existing on the server,test/contents.test.ts,chromium,2,2026-12-16T09:38:26.454Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261216_093234_SELF_REPEAT_1,test/contents.test.ts > Contents Tests > Edit a file existing on the server should not create a duplicate,test/contents.test.ts,chromium,2,2026-12-16T09:39:28.552Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261216_093234_SELF_REPEAT_1,test/contents.test.ts > Contents Tests > Open a file in a subfolder existing on the server,test/contents.test.ts,chromium,2,2026-12-16T09:40:30.469Z,passed,5659,
+20261216_093234_SELF_REPEAT_1,"test/contents.test.ts > Contents Tests > Create a new notebook, edit and reload",test/contents.test.ts,chromium,2,2026-12-16T09:40:36.247Z,timedOut,120002,Test timeout of 120000ms exceeded.
+20261216_093234_SELF_REPEAT_1,test/contents.test.ts > Contents Tests > Create a new notebook and delete it,test/contents.test.ts,chromium,2,2026-12-16T09:42:40.301Z,passed,6219,
+20261216_093234_SELF_REPEAT_1,test/contents.test.ts > Contents Tests > Create a new folder with content and delete it,test/contents.test.ts,chromium,2,2026-12-16T09:42:46.747Z,passed,7049,
+20261216_093234_SELF_REPEAT_1,test/contents.test.ts > Contents Tests > Download a notebook,test/contents.test.ts,chromium,2,2026-12-16T09:42:53.796Z,passed,4710,
+20261216_093234_SELF_REPEAT_1,test/contents.test.ts > Copy shareable link > JupyterLab application > Copy shareable link in JupyterLab,test/contents.test.ts,chromium,2,2026-12-16T09:42:58.507Z,passed,3287,
+20261216_093234_SELF_REPEAT_1,test/contents.test.ts > Copy shareable link > Notebook application > Copy Shareable Link to a notebook file,test/contents.test.ts,chromium,2,2026-12-16T09:43:01.795Z,passed,2026,
+20261216_093234_SELF_REPEAT_1,test/contents.test.ts > Copy shareable link > Notebook application > Copy Shareable Link to a markdown file,test/contents.test.ts,chromium,2,2026-12-16T09:43:03.822Z,passed,1936,
+20261216_093234_SELF_REPEAT_1,test/embed.test.ts > Embed the REPL app > Page,test/embed.test.ts,chromium,3,2026-12-16T09:43:11.703Z,timedOut,59999,"Test timeout of 60000ms exceeded while running ""beforeEach"" hook."
+20261216_093234_SELF_REPEAT_1,test/embed.test.ts > Embed the REPL app > Page,test/embed.test.ts,chromium,4,2026-12-16T09:44:21.434Z,timedOut,59999,"Test timeout of 60000ms exceeded while running ""beforeEach"" hook."
+20261216_093234_SELF_REPEAT_1,test/general.test.ts > General Tests > Launch Screen,test/general.test.ts,chromium,5,2026-12-16T09:45:33.467Z,failed,3230,Screenshot comparison failed:
+20261216_093234_SELF_REPEAT_1,test/general.test.ts > General Tests > Enter Simple Mode,test/general.test.ts,chromium,5,2026-12-16T09:45:37.801Z,failed,3736,Screenshot comparison failed:
+20261216_093234_SELF_REPEAT_1,test/general.test.ts > General Tests > Toggle Dark theme,test/general.test.ts,chromium,5,2026-12-16T09:45:42.605Z,failed,5152,Screenshot comparison failed:
+20261216_093234_SELF_REPEAT_1,test/general.test.ts > General Tests > Toggle Light theme,test/general.test.ts,chromium,5,2026-12-16T09:45:48.818Z,passed,3415,
+20261216_093234_SELF_REPEAT_1,test/general.test.ts > General Tests > Toggle Federated Theme,test/general.test.ts,chromium,5,2026-12-16T09:45:52.438Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261216_093234_SELF_REPEAT_1,test/general.test.ts > General Tests > Launch Screen,test/general.test.ts,chromium,6,2026-12-16T09:47:02.935Z,failed,3240,Screenshot comparison failed:
+20261216_093234_SELF_REPEAT_1,test/general.test.ts > General Tests > Enter Simple Mode,test/general.test.ts,chromium,6,2026-12-16T09:47:07.260Z,failed,3700,Screenshot comparison failed:
+20261216_093234_SELF_REPEAT_1,test/general.test.ts > General Tests > Toggle Dark theme,test/general.test.ts,chromium,6,2026-12-16T09:47:12.023Z,failed,5163,Screenshot comparison failed:
+20261216_093234_SELF_REPEAT_1,test/general.test.ts > General Tests > Toggle Light theme,test/general.test.ts,chromium,6,2026-12-16T09:47:18.297Z,passed,3419,
+20261216_093234_SELF_REPEAT_1,test/general.test.ts > General Tests > Toggle Federated Theme,test/general.test.ts,chromium,6,2026-12-16T09:47:21.857Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261216_093234_SELF_REPEAT_1,test/kernels.spec.ts > Kernels > Basic code execution,test/kernels.spec.ts,chromium,7,2026-12-16T09:48:32.374Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261216_093234_SELF_REPEAT_1,test/kernels.spec.ts > Kernels > Default kernel name,test/kernels.spec.ts,chromium,7,2026-12-16T09:49:34.621Z,failed,3668,Screenshot comparison failed:
+20261216_093234_SELF_REPEAT_1,test/kernels.spec.ts > Kernels > Kernel shutdown,test/kernels.spec.ts,chromium,7,2026-12-16T09:49:40.213Z,timedOut,119999,Test timeout of 120000ms exceeded.
+20261216_093234_SELF_REPEAT_1,test/kernels.spec.ts > Kernels > Basic code execution,test/kernels.spec.ts,chromium,8,2026-12-16T09:51:54.674Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261216_093234_SELF_REPEAT_1,test/kernels.spec.ts > Kernels > Default kernel name,test/kernels.spec.ts,chromium,8,2026-12-16T09:52:56.760Z,failed,3447,Screenshot comparison failed:
+20261216_093234_SELF_REPEAT_1,test/kernels.spec.ts > Kernels > Kernel shutdown,test/kernels.spec.ts,chromium,8,2026-12-16T09:53:01.306Z,timedOut,119999,Test timeout of 120000ms exceeded.
+20261216_093234_SELF_REPEAT_1,test/notebook.test.ts > Notebook Tests > Tree Screen,test/notebook.test.ts,chromium,9,2026-12-16T09:55:14.656Z,failed,2483,Screenshot comparison failed:
+20261216_093234_SELF_REPEAT_1,test/notebook.test.ts > Notebook Tests > Toggle Dark theme,test/notebook.test.ts,chromium,9,2026-12-16T09:55:18.189Z,failed,2668,Screenshot comparison failed:
+20261216_093234_SELF_REPEAT_1,test/notebook.test.ts > Notebook Tests > Toggle Light theme,test/notebook.test.ts,chromium,9,2026-12-16T09:55:21.877Z,passed,2628,
+20261216_093234_SELF_REPEAT_1,test/notebook.test.ts > Notebook file opener > Open intro.ipynb with the JSON factory,test/notebook.test.ts,chromium,9,2026-12-16T09:55:24.635Z,failed,3576,Screenshot comparison failed:
+20261216_093234_SELF_REPEAT_1,test/notebook.test.ts > Notebook file opener > Open matplotlib.png with the Image factory,test/notebook.test.ts,chromium,9,2026-12-16T09:55:29.166Z,failed,4745,Screenshot comparison failed:
+20261216_093234_SELF_REPEAT_1,test/notebook.test.ts > Notebook file opener > Open iris.csv with the CSV Viewer factory,test/notebook.test.ts,chromium,9,2026-12-16T09:55:34.971Z,failed,4401,Screenshot comparison failed:
+20261216_093234_SELF_REPEAT_1,test/notebook.test.ts > Notebook favicons > Busy favicon when executing a cell,test/notebook.test.ts,chromium,9,2026-12-16T09:55:40.482Z,timedOut,119999,Test timeout of 120000ms exceeded.
+20261216_093234_SELF_REPEAT_1,test/notebook.test.ts > Switch between Notebook and JupyterLab > Open the notebook file browser,test/notebook.test.ts,chromium,9,2026-12-16T09:57:47.209Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261216_093234_SELF_REPEAT_1,test/notebook.test.ts > Switch between Notebook and JupyterLab > Open a notebook with JupyterLab,test/notebook.test.ts,chromium,9,2026-12-16T09:58:49.494Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261216_093234_SELF_REPEAT_1,test/notebook.test.ts > Switch between Notebook and JupyterLab > Open a notebook with Notebook,test/notebook.test.ts,chromium,9,2026-12-16T09:59:52.596Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261216_093234_SELF_REPEAT_1,test/notebook.test.ts > Notebook Tests > Tree Screen,test/notebook.test.ts,chromium,10,2026-12-16T10:01:00.959Z,failed,2389,Screenshot comparison failed:
+20261216_093234_SELF_REPEAT_1,test/notebook.test.ts > Notebook Tests > Toggle Dark theme,test/notebook.test.ts,chromium,10,2026-12-16T10:01:04.350Z,failed,2632,Screenshot comparison failed:
+20261216_093234_SELF_REPEAT_1,test/notebook.test.ts > Notebook Tests > Toggle Light theme,test/notebook.test.ts,chromium,10,2026-12-16T10:01:08.012Z,passed,2558,
+20261216_093234_SELF_REPEAT_1,test/notebook.test.ts > Notebook file opener > Open intro.ipynb with the JSON factory,test/notebook.test.ts,chromium,10,2026-12-16T10:01:10.703Z,failed,4600,Screenshot comparison failed:
+20261216_093234_SELF_REPEAT_1,test/notebook.test.ts > Notebook file opener > Open matplotlib.png with the Image factory,test/notebook.test.ts,chromium,10,2026-12-16T10:01:16.269Z,failed,3742,Screenshot comparison failed:
+20261216_093234_SELF_REPEAT_1,test/notebook.test.ts > Notebook file opener > Open iris.csv with the CSV Viewer factory,test/notebook.test.ts,chromium,10,2026-12-16T10:01:21.073Z,failed,6572,Screenshot comparison failed:
+20261216_093234_SELF_REPEAT_1,test/notebook.test.ts > Notebook favicons > Busy favicon when executing a cell,test/notebook.test.ts,chromium,10,2026-12-16T10:01:28.701Z,timedOut,120000,Test timeout of 120000ms exceeded.
+20261216_093234_SELF_REPEAT_1,test/notebook.test.ts > Switch between Notebook and JupyterLab > Open the notebook file browser,test/notebook.test.ts,chromium,10,2026-12-16T10:03:31.384Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261216_093234_SELF_REPEAT_1,test/notebook.test.ts > Switch between Notebook and JupyterLab > Open a notebook with JupyterLab,test/notebook.test.ts,chromium,10,2026-12-16T10:04:33.448Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261216_093234_SELF_REPEAT_1,test/notebook.test.ts > Switch between Notebook and JupyterLab > Open a notebook with Notebook,test/notebook.test.ts,chromium,10,2026-12-16T10:05:36.550Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261216_093234_SELF_REPEAT_1,test/renderers.test.ts > Renderers > MathJax,test/renderers.test.ts,chromium,11,2026-12-16T10:06:46.245Z,timedOut,120000,Test timeout of 120000ms exceeded.
+20261216_093234_SELF_REPEAT_1,test/renderers.test.ts > Renderers > MathJax,test/renderers.test.ts,chromium,12,2026-12-16T10:08:54.583Z,timedOut,120000,Test timeout of 120000ms exceeded.
+20261216_093234_SELF_REPEAT_1,test/repl.test.ts > REPL Tests > Page,test/repl.test.ts,chromium,13,2026-12-16T10:11:03.575Z,failed,2168,Screenshot comparison failed:
+20261216_093234_SELF_REPEAT_1,test/repl.test.ts > REPL Tests > Toggle Dark theme,test/repl.test.ts,chromium,13,2026-12-16T10:11:06.852Z,failed,2369,Screenshot comparison failed:
+20261216_093234_SELF_REPEAT_1,test/repl.test.ts > REPL Tests > Toggle Light theme,test/repl.test.ts,chromium,13,2026-12-16T10:11:10.320Z,passed,2273,
+20261216_093234_SELF_REPEAT_1,test/repl.test.ts > REPL Tests > Page,test/repl.test.ts,chromium,14,2026-12-16T10:11:19.741Z,failed,2199,Screenshot comparison failed:
+20261216_093234_SELF_REPEAT_1,test/repl.test.ts > REPL Tests > Toggle Dark theme,test/repl.test.ts,chromium,14,2026-12-16T10:11:23.047Z,failed,2361,Screenshot comparison failed:
+20261216_093234_SELF_REPEAT_1,test/repl.test.ts > REPL Tests > Toggle Light theme,test/repl.test.ts,chromium,14,2026-12-16T10:11:26.513Z,passed,2300,
+20261216_093234_SELF_REPEAT_1,test/translations.test.ts > Translation Tests > Switch to French,test/translations.test.ts,chromium,15,2026-12-16T10:11:36.129Z,passed,4902,
+20261216_093234_SELF_REPEAT_1,test/translations.test.ts > Translation Tests > Switch to French,test/translations.test.ts,chromium,16,2026-12-16T10:11:48.264Z,passed,4624,

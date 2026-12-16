@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261216_095210_SELF_REPEAT_1,oasisprotocol_oasis-wallet-web,338485e1c15ab6b9cdd74503fd940c29abef71bd,SELF_REPEAT,,104,90,12,2,310538

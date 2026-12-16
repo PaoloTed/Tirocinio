@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261216_092725_SELF_REPEAT_1,osrd-project_osrd,965f94fe5f1fa4f9cb5417acd8a533bf51150599,SELF_REPEAT,,28,0,28,0,550615

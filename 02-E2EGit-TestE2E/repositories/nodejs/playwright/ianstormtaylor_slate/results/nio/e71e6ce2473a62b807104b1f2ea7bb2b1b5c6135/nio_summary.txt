@@ -1,0 +1,11 @@
+=== Analisi NIO / SELF_REPEAT (<F, F>): e71e6ce2473a62b807104b1f2ea7bb2b1b5c6135 ===
+Run SELF_REPEAT: 1 | Test con coppia (1o, 2o): 38 | NIO Rate: 0.00% | Durata: 134.5s
+
+  - IDEMPOTENT_PASS   : 36
+  - NIO_SELF_POLLUTER : 0
+  - NIO_SELF_ENABLER  : 1
+  - ALWAYS_FAIL       : 0
+  - OTHER             : 1
+
+[NIO_SELF_ENABLER] (1):
+  * [chromium] integration/examples/placeholder.test.ts :: integration/examples/placeholder.test.ts > placeholder example > renders editor tall enough to fit placeholder | pairs=[('FAIL', 'PASS')]

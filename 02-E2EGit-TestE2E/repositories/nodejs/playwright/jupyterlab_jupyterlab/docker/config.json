@@ -8,6 +8,7 @@
   "app_url": "http://localhost:8888/lab",
   "test_workdir": "/app/galata",
   "_comment_test_cmd": "JupyterLab Galata E2E tests (progetto jupyterlab) con server JupyterLab su :8888.",
-  "test_cmd": "jlpm exec playwright test --project jupyterlab --workers=1"
+  "test_cmd": "jlpm exec playwright test --project jupyterlab --workers=1",
+  "test_timeout_ms": 90000
 }
 
