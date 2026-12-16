@@ -1,0 +1,13 @@
+run_id,test_id,file,project,requested_rank,start_time,status,duration_ms,error_summary
+20261216_094632_SELF_REPEAT_1,smoke-test.spec.ts > Shows welcome screen on first run,smoke-test.spec.ts,chromium,1,2026-12-16T09:46:35.708Z,passed,5507,
+20261216_094632_SELF_REPEAT_1,smoke-test.spec.ts > Doesn't show welcome screen after user finishes it,smoke-test.spec.ts,chromium,1,2026-12-16T09:46:42.390Z,passed,6390,
+20261216_094632_SELF_REPEAT_1,smoke-test.spec.ts > Can create a story,smoke-test.spec.ts,chromium,1,2026-12-16T09:46:48.782Z,passed,6742,
+20261216_094632_SELF_REPEAT_1,smoke-test.spec.ts > Persists passage edits,smoke-test.spec.ts,chromium,1,2026-12-16T09:46:55.526Z,passed,10435,
+20261216_094632_SELF_REPEAT_1,smoke-test.spec.ts > Persists passage renames,smoke-test.spec.ts,chromium,1,2026-12-16T09:47:05.962Z,passed,3461,
+20261216_094632_SELF_REPEAT_1,smoke-test.spec.ts > Creates a simple story and plays it,smoke-test.spec.ts,chromium,1,2026-12-16T09:47:09.424Z,passed,9789,
+20261216_094632_SELF_REPEAT_1,smoke-test.spec.ts > Shows welcome screen on first run,smoke-test.spec.ts,chromium,2,2026-12-16T09:47:22.248Z,passed,3819,
+20261216_094632_SELF_REPEAT_1,smoke-test.spec.ts > Doesn't show welcome screen after user finishes it,smoke-test.spec.ts,chromium,2,2026-12-16T09:47:26.287Z,passed,6377,
+20261216_094632_SELF_REPEAT_1,smoke-test.spec.ts > Can create a story,smoke-test.spec.ts,chromium,2,2026-12-16T09:47:32.666Z,passed,6386,
+20261216_094632_SELF_REPEAT_1,smoke-test.spec.ts > Persists passage edits,smoke-test.spec.ts,chromium,2,2026-12-16T09:47:39.054Z,passed,10279,
+20261216_094632_SELF_REPEAT_1,smoke-test.spec.ts > Persists passage renames,smoke-test.spec.ts,chromium,2,2026-12-16T09:47:49.335Z,passed,3458,
+20261216_094632_SELF_REPEAT_1,smoke-test.spec.ts > Creates a simple story and plays it,smoke-test.spec.ts,chromium,2,2026-12-16T09:47:52.794Z,passed,9186,

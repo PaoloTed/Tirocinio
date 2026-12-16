@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261216_105628_SELF_REPEAT_1,bcakmakoglu_vue-flow,a90010b5c47cd1c5236611c8c420189ec3d480dd,SELF_REPEAT,,216,212,4,0,339926

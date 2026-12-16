@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261216_095915_SELF_REPEAT_1,allegro_turnilo,baf83840ca3abff7026cc0333a157cd4fec8a895,SELF_REPEAT,,370,370,0,0,438639

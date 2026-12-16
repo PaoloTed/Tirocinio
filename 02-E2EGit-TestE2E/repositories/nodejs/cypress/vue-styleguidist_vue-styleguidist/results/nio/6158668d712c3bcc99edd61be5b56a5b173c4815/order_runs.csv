@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261216_102209_SELF_REPEAT_1,vue-styleguidist_vue-styleguidist,6158668d712c3bcc99edd61be5b56a5b173c4815,SELF_REPEAT,,78,78,0,0,168703

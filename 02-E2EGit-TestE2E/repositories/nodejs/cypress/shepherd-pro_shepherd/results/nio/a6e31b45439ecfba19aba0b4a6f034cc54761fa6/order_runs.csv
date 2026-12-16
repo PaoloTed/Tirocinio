@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261216_101227_SELF_REPEAT_1,shepherd-pro_shepherd,a6e31b45439ecfba19aba0b4a6f034cc54761fa6,SELF_REPEAT,,70,70,0,0,70461

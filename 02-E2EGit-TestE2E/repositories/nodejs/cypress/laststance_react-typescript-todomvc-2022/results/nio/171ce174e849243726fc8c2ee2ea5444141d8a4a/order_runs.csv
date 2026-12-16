@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261216_093923_SELF_REPEAT_1,laststance_react-typescript-todomvc-2022,171ce174e849243726fc8c2ee2ea5444141d8a4a,SELF_REPEAT,,32,32,0,0,126341

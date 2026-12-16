@@ -1,0 +1,65 @@
+{
+  "image": "e2e-vue-flow",
+  "commit_sha": "a90010b5c47cd1c5236611c8c420189ec3d480dd",
+  "timestamp": "2026-12-16T12:02:10",
+  "reps": 3,
+  "results": [
+    {
+      "test_key": "[chrome] cypress/component/1-store/elements/removeSelectedElements.cy.ts :: Store Action: `removeSelectedElements` removes passed elements from selected elements in store",
+      "file": "cypress/component/1-store/elements/removeSelectedElements.cy.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261215_000348_RANDOM_1_s101",
+      "prefix": [
+        "cypress/component/1-store/edges/addSelectedEdges.cy.ts",
+        "cypress/component/1-store/edges/findEdge.cy.ts",
+        "cypress/component/1-store/viewpane/selectionKeyCode.cy.ts",
+        "cypress/component/1-store/nodes/updateNodeData.cy.ts",
+        "cypress/component/2-vue-flow/customEdge.cy.ts",
+        "cypress/component/2-vue-flow/updateEdge.cy.ts",
+        "cypress/component/1-store/edges/addEdges.cy.ts",
+        "cypress/component/1-store/viewport-helper/fitView.cy.ts",
+        "cypress/component/2-vue-flow/customNode.cy.ts",
+        "cypress/component/2-vue-flow/isValidConnection.cy.ts",
+        "cypress/component/1-store/nodes/updateNode.cy.ts",
+        "cypress/component/1-store/state/setState.cy.ts",
+        "cypress/component/4-composables/useNodesInitialized.cy.ts",
+        "cypress/component/3-additional-components/controls/controls.cy.ts",
+        "cypress/component/3-additional-components/background/background.cy.ts",
+        "cypress/component/1-store/nodes/addNodes.cy.ts",
+        "cypress/component/2-vue-flow/customConnectionLine.cy.ts",
+        "cypress/component/1-store/viewpane/setMaxZoom.cy.ts",
+        "cypress/component/1-store/edges/removeEdges.cy.ts",
+        "cypress/component/2-vue-flow/basic.cy.ts",
+        "cypress/component/1-store/elements/addSelectedElements.cy.ts",
+        "cypress/component/1-store/edges/connection.cy.ts",
+        "cypress/component/1-store/nodes/removeNodes.cy.ts",
+        "cypress/component/1-store/elements/setElements.cy.ts",
+        "cypress/component/1-store/edges/removeSelectedEdges.cy.ts",
+        "cypress/component/2-vue-flow/connect.cy.ts",
+        "cypress/component/4-composables/useNodesData.cy.ts",
+        "cypress/component/1-store/nodes/removeSelectedNodes.cy.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261215_000348_RANDOM_1_s101",
+          "prefix_len": 28,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 4
+    }
+  ]
+}

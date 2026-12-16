@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261216_093324_SELF_REPEAT_1,verdaccio_verdaccio,717fe79fe064eacf0597edb08e4ad6d862f87744,SELF_REPEAT,,36,36,0,0,84587
