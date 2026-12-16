@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261216_121440_SELF_REPEAT_1,fabricjs_fabric.js,2953be4cb35dca41bedce9115673be1ced561d32,SELF_REPEAT,,40,36,2,2,151920

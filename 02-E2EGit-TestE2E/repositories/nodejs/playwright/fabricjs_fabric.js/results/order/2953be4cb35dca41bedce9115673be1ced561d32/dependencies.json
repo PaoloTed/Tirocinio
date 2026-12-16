@@ -1,0 +1,54 @@
+{
+  "image": "e2e-fabricjs",
+  "commit_sha": "2953be4cb35dca41bedce9115673be1ced561d32",
+  "timestamp": "2026-12-16T13:17:13",
+  "reps": 3,
+  "results": [
+    {
+      "test_key": "[chromium] selection/multi-selection-in-groups/index.spec.ts :: selection/multi-selection-in-groups/index.spec.ts > Activeselection across interactive groups",
+      "file": "selection/multi-selection-in-groups/index.spec.ts",
+      "original_class": "OD_BRITTLE",
+      "source_run": "20261215_010649_RANDOM_2_s102",
+      "prefix": [
+        "controls/hit-regions/index.spec.ts",
+        "template-with-node/index.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261215_010649_RANDOM_2_s102",
+          "prefix_len": 2,
+          "outcomes": [
+            "PASS"
+          ]
+        },
+        {
+          "source_run": "20261215_010648_REVERSE",
+          "prefix_len": 7,
+          "outcomes": [
+            "FAIL",
+            "PASS"
+          ]
+        },
+        {
+          "source_run": "20261215_010749_RANDOM_3_s103",
+          "prefix_len": 9,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 7
+    }
+  ]
+}

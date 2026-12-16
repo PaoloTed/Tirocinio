@@ -1,0 +1,56 @@
+{
+  "image": "e2e-material-ui",
+  "commit_sha": "e1d94d5ce097815bcd738352e69bb43ce03bd266",
+  "timestamp": "2026-12-16T12:28:57",
+  "reps": 3,
+  "results": [
+    {
+      "test_key": "[] joy-docs.spec.ts :: joy-docs.spec.ts > Joy docs > should be able to see demos",
+      "file": "joy-docs.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261215_044600_RANDOM_1_s101",
+      "prefix": [
+        "material-icons.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "unstable_in_isolated",
+      "isolated_outcomes": [
+        "UNRESOLVED"
+      ],
+      "ddmin_evals": 1
+    },
+    {
+      "test_key": "[] material-docs.spec.ts :: material-docs.spec.ts > Material docs > Demo page > should not have react- prefix for material-icons",
+      "file": "material-docs.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261215_044255_NORMAL_1",
+      "prefix": [
+        "joy-docs.spec.ts",
+        "material-color-playground.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "unstable_in_isolated",
+      "isolated_outcomes": [
+        "UNRESOLVED"
+      ],
+      "ddmin_evals": 1
+    },
+    {
+      "test_key": "[] material-icons.spec.ts :: material-icons.spec.ts > should see the selected icon popup that match the query",
+      "file": "material-icons.spec.ts",
+      "original_class": "OD_BRITTLE",
+      "source_run": "20261215_044255_NORMAL_1",
+      "prefix": [
+        "joy-docs.spec.ts",
+        "material-color-playground.spec.ts",
+        "material-docs.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "unstable_in_isolated",
+      "isolated_outcomes": [
+        "UNRESOLVED"
+      ],
+      "ddmin_evals": 1
+    }
+  ]
+}

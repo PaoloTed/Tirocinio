@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261216_123942_SELF_REPEAT_1,svg-edit_svgedit,29216f4f68975b0b989e60d1457803f28d630bcb,SELF_REPEAT,,472,470,0,2,802932

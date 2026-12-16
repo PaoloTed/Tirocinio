@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261216_125720_SELF_REPEAT_1,ghiscoding_angular-slickgrid,5d8d115651f209579be3a536cd8406ec830bb708,SELF_REPEAT,,1430,1426,0,4,874866

@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261216_111928_SELF_REPEAT_1,mkosir_react-parallax-tilt,0ec95fb9e1c53fb2af4963444f62545a7989ee02,SELF_REPEAT,,18,18,0,0,40419
