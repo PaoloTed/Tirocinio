@@ -14,6 +14,7 @@ playwright,master-co_css,4157fb2f49e4bbbebb2e8aef4a61f2669f649af7,1,25.43,7,7,0,
 playwright,mkosir_react-parallax-tilt,0ec95fb9e1c53fb2af4963444f62545a7989ee02,1,40.42,9,9,0,0,0,0,0.0
 playwright,modernweb-dev_web,cd6b0a27ad30db0fef88da02e79a7579059ecdde,1,22.95,11,11,0,0,0,0,0.0
 playwright,ng-bootstrap_ng-bootstrap,b5d5febde5691286211dd2401c2cb5334db0851f,1,215.01,186,185,0,0,0,1,0.0
+playwright,nhn_tui.calendar,b53e765e8d896ab7c63d9b9b9515904119a72f46,1,935.54,185,182,0,0,0,3,0.0
 playwright,oasisprotocol_oasis-wallet-web,338485e1c15ab6b9cdd74503fd940c29abef71bd,1,310.54,52,45,0,0,6,1,0.0
 playwright,opensumi_core,6e1d394b9fc6e035399cd5c34d901df268adfaed,1,1754.07,54,38,0,0,16,0,0.0
 playwright,osrd-project_osrd,965f94fe5f1fa4f9cb5417acd8a533bf51150599,1,550.62,14,0,0,0,14,0,0.0
@@ -21,6 +22,7 @@ playwright,pulsejet_memories,49e32fe65489dcaaf2f0f802c416602d1c21e578,1,47.83,5,
 playwright,quilljs_quill,d5ac3350dfb1f69f0c3591ba5c7e252a07b264fd,1,38.77,28,28,0,0,0,0,0.0
 playwright,react-navigation_react-navigation,afcfd3587fe77e7eca05ffaf27600b9837d8da99,1,37.3,6,6,0,0,0,0,0.0
 playwright,relative-ci_bundle-stats,9c3a59eea168514335531a9b39f80ae0da3531ae,1,6.99,5,5,0,0,0,0,0.0
+playwright,strapi_strapi,f6dca5adf05ef6bed9605a1535999ab0bbbf063e,1,1565.77,101,62,2,0,9,28,1.98
 playwright,tldraw_tldraw,408a26911447c37a3c3be033ffdff336d9c3573e,1,410.61,175,162,0,0,0,13,0.0
 playwright,valor-software_ngx-bootstrap,5b0fc2e5095d8365108d30fc17009d030a29ee64,1,207.46,84,84,0,0,0,0,0.0
 playwright,vercel_turbo,ad6b88b0a711f9851013a1780865215e363136ab,1,8.57,1,1,0,0,0,0,0.0

@@ -1,0 +1,97 @@
+run_id,test_rank,repeat_idx,test_id,file,project,start_time,status,duration_ms,error_summary
+20261216_155326_ENTIRE_SUITE,1,1,flags.spec.ts > Flags > can create flag,flags.spec.ts,chromium,2026-12-16T15:53:28.930Z,passed,2890,
+20261216_155326_ENTIRE_SUITE,1,2,flags.spec.ts > Flags > can create flag,flags.spec.ts,chromium,2026-12-16T15:53:33.933Z,failed,5763,Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+20261216_155326_ENTIRE_SUITE,2,1,flags.spec.ts > Flags > can update flag,flags.spec.ts,chromium,2026-12-16T15:53:41.011Z,passed,2041,
+20261216_155326_ENTIRE_SUITE,2,2,flags.spec.ts > Flags > can update flag,flags.spec.ts,chromium,2026-12-16T15:53:43.415Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_155326_ENTIRE_SUITE,3,1,flags.spec.ts > Flags > can add variants to flag,flags.spec.ts,chromium,2026-12-16T15:54:14.708Z,passed,4161,
+20261216_155326_ENTIRE_SUITE,3,2,flags.spec.ts > Flags > can add variants to flag,flags.spec.ts,chromium,2026-12-16T15:54:19.220Z,failed,6039,Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+20261216_155326_ENTIRE_SUITE,4,1,flags.spec.ts > Flags > can copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T15:54:26.555Z,passed,3460,
+20261216_155326_ENTIRE_SUITE,4,2,flags.spec.ts > Flags > can copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T15:54:30.372Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_155326_ENTIRE_SUITE,5,1,flags.spec.ts > Flags - Read Only > can not create flag,flags.spec.ts,chromium,2026-12-16T15:55:01.675Z,passed,1820,
+20261216_155326_ENTIRE_SUITE,5,2,flags.spec.ts > Flags - Read Only > can not create flag,flags.spec.ts,chromium,2026-12-16T15:55:03.843Z,passed,742,
+20261216_155326_ENTIRE_SUITE,6,1,flags.spec.ts > Flags - Read Only > can not update flag,flags.spec.ts,chromium,2026-12-16T15:55:05.892Z,passed,1829,
+20261216_155326_ENTIRE_SUITE,6,2,flags.spec.ts > Flags - Read Only > can not update flag,flags.spec.ts,chromium,2026-12-16T15:55:08.081Z,passed,872,
+20261216_155326_ENTIRE_SUITE,7,1,flags.spec.ts > Flags - Read Only > can not add variants to flag,flags.spec.ts,chromium,2026-12-16T15:55:10.234Z,passed,1900,
+20261216_155326_ENTIRE_SUITE,7,2,flags.spec.ts > Flags - Read Only > can not add variants to flag,flags.spec.ts,chromium,2026-12-16T15:55:12.479Z,passed,855,
+20261216_155326_ENTIRE_SUITE,8,1,flags.spec.ts > Flags - Read Only > can not edit variant description,flags.spec.ts,chromium,2026-12-16T15:55:14.626Z,passed,1857,
+20261216_155326_ENTIRE_SUITE,8,2,flags.spec.ts > Flags - Read Only > can not edit variant description,flags.spec.ts,chromium,2026-12-16T15:55:16.835Z,passed,707,
+20261216_155326_ENTIRE_SUITE,9,1,flags.spec.ts > Flags - Read Only > can not delete flag,flags.spec.ts,chromium,2026-12-16T15:55:18.835Z,passed,2316,
+20261216_155326_ENTIRE_SUITE,9,2,flags.spec.ts > Flags - Read Only > can not delete flag,flags.spec.ts,chromium,2026-12-16T15:55:21.499Z,passed,932,
+20261216_155326_ENTIRE_SUITE,10,1,flags.spec.ts > Flags - Read Only > can not copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T15:55:23.712Z,passed,2272,
+20261216_155326_ENTIRE_SUITE,10,2,flags.spec.ts > Flags - Read Only > can not copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T15:55:26.328Z,passed,1248,
+20261216_155326_ENTIRE_SUITE,11,1,index.spec.ts > Root > has title,index.spec.ts,chromium,2026-12-16T15:55:28.865Z,passed,1344,
+20261216_155326_ENTIRE_SUITE,11,2,index.spec.ts > Root > has title,index.spec.ts,chromium,2026-12-16T15:55:30.557Z,passed,291,
+20261216_155326_ENTIRE_SUITE,12,1,index.spec.ts > Root - Read Only > has title and readonly message,index.spec.ts,chromium,2026-12-16T15:55:32.159Z,passed,1751,
+20261216_155326_ENTIRE_SUITE,12,2,index.spec.ts > Root - Read Only > has title and readonly message,index.spec.ts,chromium,2026-12-16T15:55:34.269Z,passed,697,
+20261216_155326_ENTIRE_SUITE,13,1,namespaces.spec.ts > Namespaces > can create namespace,namespaces.spec.ts,chromium,2026-12-16T15:55:36.274Z,passed,2340,
+20261216_155326_ENTIRE_SUITE,13,2,namespaces.spec.ts > Namespaces > can create namespace,namespaces.spec.ts,chromium,2026-12-16T15:55:38.966Z,failed,6062,Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+20261216_155326_ENTIRE_SUITE,14,1,namespaces.spec.ts > Namespaces > can switch to newly created namespace,namespaces.spec.ts,chromium,2026-12-16T15:55:46.333Z,passed,1796,
+20261216_155326_ENTIRE_SUITE,14,2,namespaces.spec.ts > Namespaces > can switch to newly created namespace,namespaces.spec.ts,chromium,2026-12-16T15:55:48.486Z,passed,734,
+20261216_155326_ENTIRE_SUITE,15,1,namespaces.spec.ts > Namespaces > can update namespace,namespaces.spec.ts,chromium,2026-12-16T15:55:50.540Z,passed,2351,
+20261216_155326_ENTIRE_SUITE,15,2,namespaces.spec.ts > Namespaces > can update namespace,namespaces.spec.ts,chromium,2026-12-16T15:55:53.242Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_155326_ENTIRE_SUITE,16,1,namespaces.spec.ts > Namespaces > deleting current namespace switches to default namespace,namespaces.spec.ts,chromium,2026-12-16T15:56:24.546Z,passed,2344,
+20261216_155326_ENTIRE_SUITE,16,2,namespaces.spec.ts > Namespaces > deleting current namespace switches to default namespace,namespaces.spec.ts,chromium,2026-12-16T15:56:27.239Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_155326_ENTIRE_SUITE,17,1,namespaces.spec.ts > Namespaces > cannot delete default namespace,namespaces.spec.ts,chromium,2026-12-16T15:56:58.528Z,passed,1883,
+20261216_155326_ENTIRE_SUITE,17,2,namespaces.spec.ts > Namespaces > cannot delete default namespace,namespaces.spec.ts,chromium,2026-12-16T15:57:00.762Z,passed,729,
+20261216_155326_ENTIRE_SUITE,18,1,namespaces.spec.ts > Namespaces > cannot delete namespace with flags,namespaces.spec.ts,chromium,2026-12-16T15:57:02.775Z,passed,3270,
+20261216_155326_ENTIRE_SUITE,18,2,namespaces.spec.ts > Namespaces > cannot delete namespace with flags,namespaces.spec.ts,chromium,2026-12-16T15:57:06.420Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_155326_ENTIRE_SUITE,19,1,namespaces.spec.ts > Namespaces - Read Only > can not create namespace,namespaces.spec.ts,chromium,2026-12-16T15:57:37.717Z,passed,2211,
+20261216_155326_ENTIRE_SUITE,19,2,namespaces.spec.ts > Namespaces - Read Only > can not create namespace,namespaces.spec.ts,chromium,2026-12-16T15:57:40.299Z,passed,1075,
+20261216_155326_ENTIRE_SUITE,20,1,namespaces.spec.ts > Namespaces - Read Only > can not update namespace,namespaces.spec.ts,chromium,2026-12-16T15:57:42.763Z,passed,2083,
+20261216_155326_ENTIRE_SUITE,20,2,namespaces.spec.ts > Namespaces - Read Only > can not update namespace,namespaces.spec.ts,chromium,2026-12-16T15:57:45.193Z,passed,1034,
+20261216_155326_ENTIRE_SUITE,21,1,namespaces.spec.ts > Namespaces - Read Only > can not delete namespace,namespaces.spec.ts,chromium,2026-12-16T15:57:47.524Z,passed,2141,
+20261216_155326_ENTIRE_SUITE,21,2,namespaces.spec.ts > Namespaces - Read Only > can not delete namespace,namespaces.spec.ts,chromium,2026-12-16T15:57:50.018Z,passed,1041,
+20261216_155326_ENTIRE_SUITE,22,1,onboarding.spec.ts > Onboarding > on first run > has expected content,onboarding.spec.ts,chromium,2026-12-16T15:57:52.378Z,passed,1831,
+20261216_155326_ENTIRE_SUITE,22,2,onboarding.spec.ts > Onboarding > on first run > has expected content,onboarding.spec.ts,chromium,2026-12-16T15:57:54.561Z,passed,701,
+20261216_155326_ENTIRE_SUITE,23,1,onboarding.spec.ts > Onboarding > on first run > can continue to dashboard,onboarding.spec.ts,chromium,2026-12-16T15:57:56.597Z,passed,1896,
+20261216_155326_ENTIRE_SUITE,23,2,onboarding.spec.ts > Onboarding > on first run > can continue to dashboard,onboarding.spec.ts,chromium,2026-12-16T15:57:58.840Z,passed,653,
+20261216_155326_ENTIRE_SUITE,24,1,onboarding.spec.ts > Onboarding > user navigates to the onboarding page > has expected content,onboarding.spec.ts,chromium,2026-12-16T15:58:00.797Z,passed,2451,
+20261216_155326_ENTIRE_SUITE,24,2,onboarding.spec.ts > Onboarding > user navigates to the onboarding page > has expected content,onboarding.spec.ts,chromium,2026-12-16T15:58:03.610Z,passed,680,
+20261216_155326_ENTIRE_SUITE,25,1,preferences.spec.ts > can change timezone preferences,preferences.spec.ts,chromium,2026-12-16T15:58:05.628Z,passed,1897,
+20261216_155326_ENTIRE_SUITE,25,2,preferences.spec.ts > can change timezone preferences,preferences.spec.ts,chromium,2026-12-16T15:58:07.899Z,passed,792,
+20261216_155326_ENTIRE_SUITE,26,1,preferences.spec.ts > can change theme preferences,preferences.spec.ts,chromium,2026-12-16T15:58:09.988Z,passed,1869,
+20261216_155326_ENTIRE_SUITE,26,2,preferences.spec.ts > can change theme preferences,preferences.spec.ts,chromium,2026-12-16T15:58:12.226Z,passed,796,
+20261216_155326_ENTIRE_SUITE,27,1,rollouts.spec.ts > Rollouts > can create boolean flag,rollouts.spec.ts,chromium,2026-12-16T15:58:14.317Z,passed,2036,
+20261216_155326_ENTIRE_SUITE,27,2,rollouts.spec.ts > Rollouts > can create boolean flag,rollouts.spec.ts,chromium,2026-12-16T15:58:16.709Z,failed,5754,Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+20261216_155326_ENTIRE_SUITE,28,1,rollouts.spec.ts > Rollouts > can create rollout,rollouts.spec.ts,chromium,2026-12-16T15:58:23.761Z,passed,2533,
+20261216_155326_ENTIRE_SUITE,28,2,rollouts.spec.ts > Rollouts > can create rollout,rollouts.spec.ts,chromium,2026-12-16T15:58:26.635Z,failed,1184,"Error: expect.toBeVisible: Error: strict mode violation: getByRole('button', { name: 'Threshold Rollout' }) resolved to 2 elements:"
+20261216_155326_ENTIRE_SUITE,29,1,rollouts.spec.ts > Rollouts > can quick edit rollout,rollouts.spec.ts,chromium,2026-12-16T15:58:29.127Z,passed,2192,
+20261216_155326_ENTIRE_SUITE,29,2,rollouts.spec.ts > Rollouts > can quick edit rollout,rollouts.spec.ts,chromium,2026-12-16T15:58:31.673Z,timedOut,29998,Test timeout of 30000ms exceeded.
+20261216_155326_ENTIRE_SUITE,30,1,rollouts.spec.ts > Rollouts > can edit rollout,rollouts.spec.ts,chromium,2026-12-16T15:59:02.975Z,failed,1945,Error: locator.click: Error: strict mode violation: getByTestId('rollout-menu-button') resolved to 2 elements:
+20261216_155326_ENTIRE_SUITE,30,2,rollouts.spec.ts > Rollouts > can edit rollout,rollouts.spec.ts,chromium,2026-12-16T15:59:05.276Z,failed,736,Error: locator.click: Error: strict mode violation: getByTestId('rollout-menu-button') resolved to 2 elements:
+20261216_155326_ENTIRE_SUITE,31,1,rollouts.spec.ts > Rollouts > can delete rollout,rollouts.spec.ts,chromium,2026-12-16T15:59:07.335Z,failed,1930,Error: locator.click: Error: strict mode violation: getByTestId('rollout-menu-button') resolved to 2 elements:
+20261216_155326_ENTIRE_SUITE,31,2,rollouts.spec.ts > Rollouts > can delete rollout,rollouts.spec.ts,chromium,2026-12-16T15:59:09.624Z,failed,713,Error: locator.click: Error: strict mode violation: getByTestId('rollout-menu-button') resolved to 2 elements:
+20261216_155326_ENTIRE_SUITE,32,1,rollouts.spec.ts > Rollouts - Read Only > cannot create rollout,rollouts.spec.ts,chromium,2026-12-16T15:59:11.639Z,passed,1963,
+20261216_155326_ENTIRE_SUITE,32,2,rollouts.spec.ts > Rollouts - Read Only > cannot create rollout,rollouts.spec.ts,chromium,2026-12-16T15:59:13.948Z,passed,909,
+20261216_155326_ENTIRE_SUITE,33,1,rules.spec.ts > Rules > can create rule,rules.spec.ts,chromium,2026-12-16T15:59:16.150Z,passed,5597,
+20261216_155326_ENTIRE_SUITE,33,2,rules.spec.ts > Rules > can create rule,rules.spec.ts,chromium,2026-12-16T15:59:22.091Z,timedOut,29998,Test timeout of 30000ms exceeded.
+20261216_155326_ENTIRE_SUITE,34,1,rules.spec.ts > Rules - Read Only > can not create rule,rules.spec.ts,chromium,2026-12-16T15:59:53.407Z,passed,2242,
+20261216_155326_ENTIRE_SUITE,34,2,rules.spec.ts > Rules - Read Only > can not create rule,rules.spec.ts,chromium,2026-12-16T15:59:55.999Z,passed,930,
+20261216_155326_ENTIRE_SUITE,35,1,rules.spec.ts > Rules - Read Only > can not update rule,rules.spec.ts,chromium,2026-12-16T15:59:58.251Z,passed,2124,
+20261216_155326_ENTIRE_SUITE,35,2,rules.spec.ts > Rules - Read Only > can not update rule,rules.spec.ts,chromium,2026-12-16T16:00:00.731Z,passed,1002,
+20261216_155326_ENTIRE_SUITE,36,1,rules.spec.ts > Rules - Read Only > can not delete rule,rules.spec.ts,chromium,2026-12-16T16:00:03.068Z,passed,2202,
+20261216_155326_ENTIRE_SUITE,36,2,rules.spec.ts > Rules - Read Only > can not delete rule,rules.spec.ts,chromium,2026-12-16T16:00:05.641Z,passed,1036,
+20261216_155326_ENTIRE_SUITE,37,1,segments.spec.ts > Segments > can create segment,segments.spec.ts,chromium,2026-12-16T16:00:08.009Z,passed,1993,
+20261216_155326_ENTIRE_SUITE,37,2,segments.spec.ts > Segments > can create segment,segments.spec.ts,chromium,2026-12-16T16:00:10.352Z,failed,5746,Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+20261216_155326_ENTIRE_SUITE,38,1,segments.spec.ts > Segments > can update segment,segments.spec.ts,chromium,2026-12-16T16:00:17.398Z,passed,1934,
+20261216_155326_ENTIRE_SUITE,38,2,segments.spec.ts > Segments > can update segment,segments.spec.ts,chromium,2026-12-16T16:00:19.683Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_155326_ENTIRE_SUITE,39,1,segments.spec.ts > Segments > can add constraints to segment,segments.spec.ts,chromium,2026-12-16T16:00:50.994Z,passed,3005,
+20261216_155326_ENTIRE_SUITE,39,2,segments.spec.ts > Segments > can add constraints to segment,segments.spec.ts,chromium,2026-12-16T16:00:54.350Z,failed,1134,"Error: locator.click: Error: strict mode violation: getByRole('link', { name: 'Edit , foo' }) resolved to 2 elements:"
+20261216_155326_ENTIRE_SUITE,40,1,segments.spec.ts > Segments > can copy segment to new namespace,segments.spec.ts,chromium,2026-12-16T16:00:56.903Z,failed,3771,"Error: expect.toBeVisible: Error: strict mode violation: getByRole('cell', { name: 'foo', exact: true }) resolved to 2 elements:"
+20261216_155326_ENTIRE_SUITE,40,2,segments.spec.ts > Segments > can copy segment to new namespace,segments.spec.ts,chromium,2026-12-16T16:01:01.042Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_155326_ENTIRE_SUITE,41,1,segments.spec.ts > Segments - Read Only > can not create segment,segments.spec.ts,chromium,2026-12-16T16:01:32.376Z,passed,1809,
+20261216_155326_ENTIRE_SUITE,41,2,segments.spec.ts > Segments - Read Only > can not create segment,segments.spec.ts,chromium,2026-12-16T16:01:34.545Z,passed,791,
+20261216_155326_ENTIRE_SUITE,42,1,segments.spec.ts > Segments - Read Only > can not update segment,segments.spec.ts,chromium,2026-12-16T16:01:36.706Z,passed,1895,
+20261216_155326_ENTIRE_SUITE,42,2,segments.spec.ts > Segments - Read Only > can not update segment,segments.spec.ts,chromium,2026-12-16T16:01:38.959Z,passed,766,
+20261216_155326_ENTIRE_SUITE,43,1,segments.spec.ts > Segments - Read Only > can not add constraints to segment,segments.spec.ts,chromium,2026-12-16T16:01:41.047Z,passed,1834,
+20261216_155326_ENTIRE_SUITE,43,2,segments.spec.ts > Segments - Read Only > can not add constraints to segment,segments.spec.ts,chromium,2026-12-16T16:01:43.229Z,passed,735,
+20261216_155326_ENTIRE_SUITE,44,1,segments.spec.ts > Segments - Read Only > can not delete segment,segments.spec.ts,chromium,2026-12-16T16:01:45.254Z,passed,2310,
+20261216_155326_ENTIRE_SUITE,44,2,segments.spec.ts > Segments - Read Only > can not delete segment,segments.spec.ts,chromium,2026-12-16T16:01:47.909Z,passed,922,
+20261216_155326_ENTIRE_SUITE,45,1,segments.spec.ts > Segments - Read Only > can not copy segment to new namespace,segments.spec.ts,chromium,2026-12-16T16:01:50.124Z,passed,2320,
+20261216_155326_ENTIRE_SUITE,45,2,segments.spec.ts > Segments - Read Only > can not copy segment to new namespace,segments.spec.ts,chromium,2026-12-16T16:01:52.787Z,passed,935,
+20261216_155326_ENTIRE_SUITE,46,1,tokens.spec.ts > API Tokens > can delete token,tokens.spec.ts,chromium,2026-12-16T16:01:55.009Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_155326_ENTIRE_SUITE,46,2,tokens.spec.ts > API Tokens > can delete token,tokens.spec.ts,chromium,2026-12-16T16:02:25.355Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_155326_ENTIRE_SUITE,47,1,tokens.spec.ts > API Tokens > can create tokens > default token,tokens.spec.ts,chromium,2026-12-16T16:02:56.647Z,passed,2784,
+20261216_155326_ENTIRE_SUITE,47,2,tokens.spec.ts > API Tokens > can create tokens > default token,tokens.spec.ts,chromium,2026-12-16T16:02:59.773Z,failed,1472,"Error: locator.click: Error: strict mode violation: getByRole('cell', { name: 'abcdef', exact: true }) resolved to 2 elements:"
+20261216_155326_ENTIRE_SUITE,48,1,tokens.spec.ts > API Tokens > can create tokens > expiring/namespaced token,tokens.spec.ts,chromium,2026-12-16T16:03:02.534Z,passed,3075,
+20261216_155326_ENTIRE_SUITE,48,2,tokens.spec.ts > API Tokens > can create tokens > expiring/namespaced token,tokens.spec.ts,chromium,2026-12-16T16:03:05.962Z,failed,1710,"Error: locator.click: Error: strict mode violation: getByRole('cell', { name: 'fooo', exact: true }) resolved to 2 elements:"

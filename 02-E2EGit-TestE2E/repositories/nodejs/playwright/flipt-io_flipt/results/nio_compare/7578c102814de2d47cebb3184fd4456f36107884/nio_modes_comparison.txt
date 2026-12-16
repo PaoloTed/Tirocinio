@@ -1,0 +1,37 @@
+=== Confronto 3 Modalita' NIO (<t, t>, Wei et al. ICSE '22): 7578c102814de2d47cebb3184fd4456f36107884 ===
+Scope: flags.spec.ts, rollouts.spec.ts | Test confrontati: 16 (presenti in tutte e 3 le visioni: 16)
+
+Riepilogo per modalita' (sul set confrontato):
+  Modalita'        | Test | File | Wall(s) | ExecSet(s) | IDEMP | NIO | FAIL2 | F->P | OTHER
+  -----------------+------+------+---------+------------+-------+-----+-------+------+------
+  entire-suite     |   16 |    2 |  581.6* |      153.6 |     7 |   7 |     2 |    0 |     0
+  isolated-file    |   16 |    2 |   189.8 |      155.8 |     7 |   7 |     2 |    0 |     0
+  isolated-method  |   16 |    2 |   863.0 |      798.5 |     1 |   2 |    13 |    0 |     0
+  (* Wall(s) riferito all'intera run della modalita'; ExecSet(s) e' la somma dei soli test nel set confrontato)
+
+Diagnosi combinate (ES / IF / IM):
+  - PURE_NIO        : 2
+  - NIO_ON_BRITTLE  : 5
+  - PURE_BRITTLE    : 6
+  - IDEMPOTENT_ALL  : 1
+  - ALWAYS_FAIL_ALL : 2
+
+Dettaglio test per test:
+  ES     | IF     | IM     | Diagnosi        | Test
+  -------+--------+--------+-----------------+------------------------------------------------
+  NIO    | NIO    | NIO    | PURE_NIO        | flags.spec.ts > Flags > can create flag
+  NIO    | NIO    | FAIL2  | NIO_ON_BRITTLE  | flags.spec.ts > Flags > can update flag
+  NIO    | NIO    | FAIL2  | NIO_ON_BRITTLE  | flags.spec.ts > Flags > can add variants to flag
+  NIO    | NIO    | FAIL2  | NIO_ON_BRITTLE  | flags.spec.ts > Flags > can copy flag to new namespace
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | flags.spec.ts > Flags - Read Only > can not create flag
+  IDEMP  | IDEMP  | FAIL2  | PURE_BRITTLE    | flags.spec.ts > Flags - Read Only > can not update flag
+  IDEMP  | IDEMP  | FAIL2  | PURE_BRITTLE    | flags.spec.ts > Flags - Read Only > can not add variants to flag
+  IDEMP  | IDEMP  | FAIL2  | PURE_BRITTLE    | flags.spec.ts > Flags - Read Only > can not edit variant description
+  IDEMP  | IDEMP  | FAIL2  | PURE_BRITTLE    | flags.spec.ts > Flags - Read Only > can not delete flag
+  IDEMP  | IDEMP  | FAIL2  | PURE_BRITTLE    | flags.spec.ts > Flags - Read Only > can not copy flag to new namespace
+  NIO    | NIO    | NIO    | PURE_NIO        | rollouts.spec.ts > Rollouts > can create boolean flag
+  NIO    | NIO    | FAIL2  | NIO_ON_BRITTLE  | rollouts.spec.ts > Rollouts > can create rollout
+  NIO    | NIO    | FAIL2  | NIO_ON_BRITTLE  | rollouts.spec.ts > Rollouts > can quick edit rollout
+  FAIL2  | FAIL2  | FAIL2  | ALWAYS_FAIL_ALL | rollouts.spec.ts > Rollouts > can edit rollout
+  FAIL2  | FAIL2  | FAIL2  | ALWAYS_FAIL_ALL | rollouts.spec.ts > Rollouts > can delete rollout
+  IDEMP  | IDEMP  | FAIL2  | PURE_BRITTLE    | rollouts.spec.ts > Rollouts - Read Only > cannot create rollout

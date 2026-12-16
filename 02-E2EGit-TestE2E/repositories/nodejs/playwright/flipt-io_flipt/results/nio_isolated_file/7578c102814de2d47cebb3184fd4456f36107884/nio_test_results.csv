@@ -1,0 +1,33 @@
+run_id,test_rank,repeat_idx,test_id,file,project,start_time,status,duration_ms,error_summary
+20261216_171651_ISOLATED_FILE,1,1,flags.spec.ts > Flags > can create flag,flags.spec.ts,chromium,2026-12-16T16:16:55.435Z,passed,2096,
+20261216_171651_ISOLATED_FILE,1,2,flags.spec.ts > Flags > can create flag,flags.spec.ts,chromium,2026-12-16T16:16:58.015Z,failed,5787,Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+20261216_171651_ISOLATED_FILE,2,1,flags.spec.ts > Flags > can update flag,flags.spec.ts,chromium,2026-12-16T16:17:05.134Z,passed,2009,
+20261216_171651_ISOLATED_FILE,2,2,flags.spec.ts > Flags > can update flag,flags.spec.ts,chromium,2026-12-16T16:17:07.507Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_171651_ISOLATED_FILE,3,1,flags.spec.ts > Flags > can add variants to flag,flags.spec.ts,chromium,2026-12-16T16:17:38.826Z,passed,4124,
+20261216_171651_ISOLATED_FILE,3,2,flags.spec.ts > Flags > can add variants to flag,flags.spec.ts,chromium,2026-12-16T16:17:43.302Z,failed,6151,Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+20261216_171651_ISOLATED_FILE,4,1,flags.spec.ts > Flags > can copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T16:17:50.763Z,passed,4139,
+20261216_171651_ISOLATED_FILE,4,2,flags.spec.ts > Flags > can copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T16:17:55.270Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_171651_ISOLATED_FILE,5,1,flags.spec.ts > Flags - Read Only > can not create flag,flags.spec.ts,chromium,2026-12-16T16:18:26.636Z,passed,1906,
+20261216_171651_ISOLATED_FILE,5,2,flags.spec.ts > Flags - Read Only > can not create flag,flags.spec.ts,chromium,2026-12-16T16:18:28.902Z,passed,778,
+20261216_171651_ISOLATED_FILE,6,1,flags.spec.ts > Flags - Read Only > can not update flag,flags.spec.ts,chromium,2026-12-16T16:18:31.007Z,passed,1899,
+20261216_171651_ISOLATED_FILE,6,2,flags.spec.ts > Flags - Read Only > can not update flag,flags.spec.ts,chromium,2026-12-16T16:18:33.268Z,passed,1331,
+20261216_171651_ISOLATED_FILE,7,1,flags.spec.ts > Flags - Read Only > can not add variants to flag,flags.spec.ts,chromium,2026-12-16T16:18:35.913Z,passed,1980,
+20261216_171651_ISOLATED_FILE,7,2,flags.spec.ts > Flags - Read Only > can not add variants to flag,flags.spec.ts,chromium,2026-12-16T16:18:38.252Z,passed,873,
+20261216_171651_ISOLATED_FILE,8,1,flags.spec.ts > Flags - Read Only > can not edit variant description,flags.spec.ts,chromium,2026-12-16T16:18:40.434Z,passed,1875,
+20261216_171651_ISOLATED_FILE,8,2,flags.spec.ts > Flags - Read Only > can not edit variant description,flags.spec.ts,chromium,2026-12-16T16:18:42.677Z,passed,1309,
+20261216_171651_ISOLATED_FILE,9,1,flags.spec.ts > Flags - Read Only > can not delete flag,flags.spec.ts,chromium,2026-12-16T16:18:45.328Z,passed,2367,
+20261216_171651_ISOLATED_FILE,9,2,flags.spec.ts > Flags - Read Only > can not delete flag,flags.spec.ts,chromium,2026-12-16T16:18:48.051Z,passed,1321,
+20261216_171651_ISOLATED_FILE,10,1,flags.spec.ts > Flags - Read Only > can not copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T16:18:50.676Z,passed,2384,
+20261216_171651_ISOLATED_FILE,10,2,flags.spec.ts > Flags - Read Only > can not copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T16:18:53.405Z,passed,1313,
+20261216_171651_ISOLATED_FILE,11,1,rollouts.spec.ts > Rollouts > can create boolean flag,rollouts.spec.ts,chromium,2026-12-16T16:19:00.223Z,passed,2122,
+20261216_171651_ISOLATED_FILE,11,2,rollouts.spec.ts > Rollouts > can create boolean flag,rollouts.spec.ts,chromium,2026-12-16T16:19:02.743Z,failed,5738,Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+20261216_171651_ISOLATED_FILE,12,1,rollouts.spec.ts > Rollouts > can create rollout,rollouts.spec.ts,chromium,2026-12-16T16:19:09.799Z,passed,2532,
+20261216_171651_ISOLATED_FILE,12,2,rollouts.spec.ts > Rollouts > can create rollout,rollouts.spec.ts,chromium,2026-12-16T16:19:12.674Z,failed,1196,"Error: expect.toBeVisible: Error: strict mode violation: getByRole('button', { name: 'Threshold Rollout' }) resolved to 2 elements:"
+20261216_171651_ISOLATED_FILE,13,1,rollouts.spec.ts > Rollouts > can quick edit rollout,rollouts.spec.ts,chromium,2026-12-16T16:19:15.178Z,passed,2103,
+20261216_171651_ISOLATED_FILE,13,2,rollouts.spec.ts > Rollouts > can quick edit rollout,rollouts.spec.ts,chromium,2026-12-16T16:19:17.631Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_171651_ISOLATED_FILE,14,1,rollouts.spec.ts > Rollouts > can edit rollout,rollouts.spec.ts,chromium,2026-12-16T16:19:48.950Z,failed,1994,Error: locator.click: Error: strict mode violation: getByTestId('rollout-menu-button') resolved to 2 elements:
+20261216_171651_ISOLATED_FILE,14,2,rollouts.spec.ts > Rollouts > can edit rollout,rollouts.spec.ts,chromium,2026-12-16T16:19:51.305Z,failed,750,Error: locator.click: Error: strict mode violation: getByTestId('rollout-menu-button') resolved to 2 elements:
+20261216_171651_ISOLATED_FILE,15,1,rollouts.spec.ts > Rollouts > can delete rollout,rollouts.spec.ts,chromium,2026-12-16T16:19:53.343Z,failed,2115,Error: locator.click: Error: strict mode violation: getByTestId('rollout-menu-button') resolved to 2 elements:
+20261216_171651_ISOLATED_FILE,15,2,rollouts.spec.ts > Rollouts > can delete rollout,rollouts.spec.ts,chromium,2026-12-16T16:19:55.810Z,failed,741,Error: locator.click: Error: strict mode violation: getByTestId('rollout-menu-button') resolved to 2 elements:
+20261216_171651_ISOLATED_FILE,16,1,rollouts.spec.ts > Rollouts - Read Only > cannot create rollout,rollouts.spec.ts,chromium,2026-12-16T16:19:57.888Z,passed,2023,
+20261216_171651_ISOLATED_FILE,16,2,rollouts.spec.ts > Rollouts - Read Only > cannot create rollout,rollouts.spec.ts,chromium,2026-12-16T16:20:00.266Z,passed,890,

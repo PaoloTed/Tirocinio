@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261216_172001_ISOLATED_METHOD,flipt-io_flipt,7578c102814de2d47cebb3184fd4456f36107884,ISOLATED_METHOD,16,32,1,2,0,13,0,863040

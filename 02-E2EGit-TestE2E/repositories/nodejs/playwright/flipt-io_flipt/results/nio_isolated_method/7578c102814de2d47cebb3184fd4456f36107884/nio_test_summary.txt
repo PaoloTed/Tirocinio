@@ -1,0 +1,28 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 7578c102814de2d47cebb3184fd4456f36107884 ===
+Run registrate: 1 | Test unici: 16 | NIO Candidate Rate: 12.50% | Durata totale: 863.0s
+
+  - IDEMPOTENT_PASS : 1
+  - NIO_CANDIDATE   : 2
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 13
+  - MIXED_FLAKY     : 0
+  - OTHER           : 0
+
+[NIO_CANDIDATE] (2):
+  * [chromium] flags.spec.ts :: flags.spec.ts > Flags > can create flag | pairs=[('PASS', 'FAIL')] | err=Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+  * [chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can create boolean flag | pairs=[('PASS', 'FAIL')] | err=Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+
+[ALWAYS_FAIL] (13):
+  * [chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not add variants to flag | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not copy flag to new namespace | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not delete flag | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not edit variant description | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not update flag | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] flags.spec.ts :: flags.spec.ts > Flags > can add variants to flag | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] flags.spec.ts :: flags.spec.ts > Flags > can copy flag to new namespace | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] flags.spec.ts :: flags.spec.ts > Flags > can update flag | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts - Read Only > cannot create rollout | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded while running "beforeEach" hook.
+  * [chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can create rollout | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can delete rollout | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can edit rollout | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can quick edit rollout | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.

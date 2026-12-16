@@ -1,0 +1,33 @@
+run_id,test_rank,repeat_idx,test_id,file,project,start_time,status,duration_ms,error_summary
+20261216_172001_ISOLATED_METHOD,1,1,flags.spec.ts > Flags > can create flag,flags.spec.ts,chromium,2026-12-16T16:20:04.611Z,passed,2221,
+20261216_172001_ISOLATED_METHOD,1,2,flags.spec.ts > Flags > can create flag,flags.spec.ts,chromium,2026-12-16T16:20:07.250Z,failed,5767,Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+20261216_172001_ISOLATED_METHOD,2,1,flags.spec.ts > Flags > can update flag,flags.spec.ts,chromium,2026-12-16T16:20:16.562Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,2,2,flags.spec.ts > Flags > can update flag,flags.spec.ts,chromium,2026-12-16T16:20:46.992Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,3,1,flags.spec.ts > Flags > can add variants to flag,flags.spec.ts,chromium,2026-12-16T16:21:20.464Z,timedOut,29998,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,3,2,flags.spec.ts > Flags > can add variants to flag,flags.spec.ts,chromium,2026-12-16T16:21:50.878Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,4,1,flags.spec.ts > Flags > can copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T16:22:24.301Z,timedOut,29998,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,4,2,flags.spec.ts > Flags > can copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T16:22:54.712Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,5,1,flags.spec.ts > Flags - Read Only > can not create flag,flags.spec.ts,chromium,2026-12-16T16:23:28.161Z,passed,1936,
+20261216_172001_ISOLATED_METHOD,5,2,flags.spec.ts > Flags - Read Only > can not create flag,flags.spec.ts,chromium,2026-12-16T16:23:30.505Z,passed,777,
+20261216_172001_ISOLATED_METHOD,6,1,flags.spec.ts > Flags - Read Only > can not update flag,flags.spec.ts,chromium,2026-12-16T16:23:34.790Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,6,2,flags.spec.ts > Flags - Read Only > can not update flag,flags.spec.ts,chromium,2026-12-16T16:24:05.208Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,7,1,flags.spec.ts > Flags - Read Only > can not add variants to flag,flags.spec.ts,chromium,2026-12-16T16:24:38.553Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,7,2,flags.spec.ts > Flags - Read Only > can not add variants to flag,flags.spec.ts,chromium,2026-12-16T16:25:08.965Z,timedOut,29998,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,8,1,flags.spec.ts > Flags - Read Only > can not edit variant description,flags.spec.ts,chromium,2026-12-16T16:25:42.340Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,8,2,flags.spec.ts > Flags - Read Only > can not edit variant description,flags.spec.ts,chromium,2026-12-16T16:26:12.763Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,9,1,flags.spec.ts > Flags - Read Only > can not delete flag,flags.spec.ts,chromium,2026-12-16T16:26:46.248Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,9,2,flags.spec.ts > Flags - Read Only > can not delete flag,flags.spec.ts,chromium,2026-12-16T16:27:16.702Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,10,1,flags.spec.ts > Flags - Read Only > can not copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T16:27:50.147Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,10,2,flags.spec.ts > Flags - Read Only > can not copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T16:28:20.551Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,11,1,rollouts.spec.ts > Rollouts > can create boolean flag,rollouts.spec.ts,chromium,2026-12-16T16:28:55.337Z,passed,2079,
+20261216_172001_ISOLATED_METHOD,11,2,rollouts.spec.ts > Rollouts > can create boolean flag,rollouts.spec.ts,chromium,2026-12-16T16:28:57.805Z,failed,5719,Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+20261216_172001_ISOLATED_METHOD,12,1,rollouts.spec.ts > Rollouts > can create rollout,rollouts.spec.ts,chromium,2026-12-16T16:29:06.859Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,12,2,rollouts.spec.ts > Rollouts > can create rollout,rollouts.spec.ts,chromium,2026-12-16T16:29:37.252Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,13,1,rollouts.spec.ts > Rollouts > can quick edit rollout,rollouts.spec.ts,chromium,2026-12-16T16:30:10.631Z,timedOut,29998,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,13,2,rollouts.spec.ts > Rollouts > can quick edit rollout,rollouts.spec.ts,chromium,2026-12-16T16:30:41.035Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,14,1,rollouts.spec.ts > Rollouts > can edit rollout,rollouts.spec.ts,chromium,2026-12-16T16:31:14.444Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,14,2,rollouts.spec.ts > Rollouts > can edit rollout,rollouts.spec.ts,chromium,2026-12-16T16:31:44.840Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,15,1,rollouts.spec.ts > Rollouts > can delete rollout,rollouts.spec.ts,chromium,2026-12-16T16:32:18.248Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,15,2,rollouts.spec.ts > Rollouts > can delete rollout,rollouts.spec.ts,chromium,2026-12-16T16:32:48.654Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_172001_ISOLATED_METHOD,16,1,rollouts.spec.ts > Rollouts - Read Only > cannot create rollout,rollouts.spec.ts,chromium,2026-12-16T16:33:23.842Z,timedOut,30000,"Test timeout of 30000ms exceeded while running ""beforeEach"" hook."
+20261216_172001_ISOLATED_METHOD,16,2,rollouts.spec.ts > Rollouts - Read Only > cannot create rollout,rollouts.spec.ts,chromium,2026-12-16T16:33:54.254Z,timedOut,30000,"Test timeout of 30000ms exceeded while running ""beforeEach"" hook."

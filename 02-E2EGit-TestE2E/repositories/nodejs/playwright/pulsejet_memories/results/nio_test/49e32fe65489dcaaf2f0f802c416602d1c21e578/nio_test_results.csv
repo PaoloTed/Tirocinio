@@ -1,0 +1,11 @@
+run_id,test_rank,repeat_idx,test_id,file,project,start_time,status,duration_ms,error_summary
+20261216_160420_ENTIRE_SUITE,1,1,folders.spec.ts > Open > Look for Folders,folders.spec.ts,chromium,2026-12-16T16:04:22.562Z,passed,3188,
+20261216_160420_ENTIRE_SUITE,1,2,folders.spec.ts > Open > Look for Folders,folders.spec.ts,chromium,2026-12-16T16:04:26.101Z,passed,2921,
+20261216_160420_ENTIRE_SUITE,2,1,folders.spec.ts > Open > Open folder,folders.spec.ts,chromium,2026-12-16T16:04:29.844Z,passed,4855,
+20261216_160420_ENTIRE_SUITE,2,2,folders.spec.ts > Open > Open folder,folders.spec.ts,chromium,2026-12-16T16:04:34.959Z,passed,4877,
+20261216_160420_ENTIRE_SUITE,3,1,timeline.spec.ts > Open > Look for Images,timeline.spec.ts,chromium,2026-12-16T16:04:40.581Z,passed,2700,
+20261216_160420_ENTIRE_SUITE,3,2,timeline.spec.ts > Open > Look for Images,timeline.spec.ts,chromium,2026-12-16T16:04:43.549Z,passed,3589,
+20261216_160420_ENTIRE_SUITE,4,1,timeline.spec.ts > Open > Open one image,timeline.spec.ts,chromium,2026-12-16T16:04:47.917Z,passed,3912,
+20261216_160420_ENTIRE_SUITE,4,2,timeline.spec.ts > Open > Open one image,timeline.spec.ts,chromium,2026-12-16T16:04:52.083Z,passed,3966,
+20261216_160420_ENTIRE_SUITE,5,1,timeline.spec.ts > Open > Select two images and delete,timeline.spec.ts,chromium,2026-12-16T16:04:56.814Z,passed,7049,
+20261216_160420_ENTIRE_SUITE,5,2,timeline.spec.ts > Open > Select two images and delete,timeline.spec.ts,chromium,2026-12-16T16:05:04.119Z,passed,7148,
