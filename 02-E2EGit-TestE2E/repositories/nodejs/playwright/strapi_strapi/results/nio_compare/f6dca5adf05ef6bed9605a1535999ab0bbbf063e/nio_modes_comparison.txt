@@ -1,0 +1,22 @@
+=== Confronto 3 Modalita' NIO (<t, t>, Wei et al. ICSE '22): f6dca5adf05ef6bed9605a1535999ab0bbbf063e ===
+Scope: admin/login.spec.ts | Test confrontati: 4 (presenti in tutte e 3 le visioni: 0)
+
+Riepilogo per modalita' (sul set confrontato):
+  Modalita'        | Test | File | Wall(s) | ExecSet(s) | IDEMP | NIO | FAIL2 | F->P | OTHER
+  -----------------+------+------+---------+------------+-------+-----+-------+------+------
+  entire-suite     |    4 |    1 | 1613.9* |       23.1 |     3 |   1 |     0 |    0 |     0
+  isolated-file    |   -  |   -  |    -    |     -      |   -   |  -  |   -   |  -   |   -
+  isolated-method  |    4 |    1 |  433.0* |       71.9 |     3 |   1 |     0 |    0 |     0
+  (* Wall(s) riferito all'intera run della modalita'; ExecSet(s) e' la somma dei soli test nel set confrontato)
+
+Diagnosi combinate (ES / IF / IM):
+  - PURE_NIO        : 1
+  - OTHER_DIFF      : 3
+
+Dettaglio test per test:
+  ES     | IF     | IM     | Diagnosi        | Test
+  -------+--------+--------+-----------------+------------------------------------------------
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | admin/login.spec.ts > Login > Successful login > A user should be able to log in with or without making their authentication persistent
+  NIO    | -      | NIO    | PURE_NIO        | admin/login.spec.ts > Login > Rate limit > Should display a rate limit error message after 5 attempts to login
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | admin/login.spec.ts > Login > Validations > A user should see a validation errors when not passing in an email, a wrong email, not passing a password or a wrong password
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | admin/login.spec.ts > Login > Forgot password > A user should be able to access the forgot password page

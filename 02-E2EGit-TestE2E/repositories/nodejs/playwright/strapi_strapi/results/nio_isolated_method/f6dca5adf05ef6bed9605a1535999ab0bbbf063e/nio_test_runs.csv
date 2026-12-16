@@ -1,0 +1,4 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261216_192525_ISOLATED_METHOD_r1,strapi_strapi,f6dca5adf05ef6bed9605a1535999ab0bbbf063e,ISOLATED_METHOD,4,8,3,1,0,0,0,145075
+20261216_192525_ISOLATED_METHOD_r2,strapi_strapi,f6dca5adf05ef6bed9605a1535999ab0bbbf063e,ISOLATED_METHOD,4,8,3,1,0,0,0,143885
+20261216_192525_ISOLATED_METHOD_r3,strapi_strapi,f6dca5adf05ef6bed9605a1535999ab0bbbf063e,ISOLATED_METHOD,4,8,3,1,0,0,0,144040

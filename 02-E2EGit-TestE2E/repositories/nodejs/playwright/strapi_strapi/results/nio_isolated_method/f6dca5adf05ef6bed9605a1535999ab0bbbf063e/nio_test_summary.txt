@@ -1,0 +1,12 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): f6dca5adf05ef6bed9605a1535999ab0bbbf063e ===
+Run registrate: 3 | Test unici: 4 | NIO Candidate Rate: 25.00% | Durata totale: 433.0s
+
+  - IDEMPOTENT_PASS : 3
+  - NIO_CANDIDATE   : 1
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 0
+  - MIXED_FLAKY     : 0
+  - OTHER           : 0
+
+[NIO_CANDIDATE] (1):
+  * [chromium] admin/login.spec.ts :: admin/login.spec.ts > Login > Rate limit > Should display a rate limit error message after 5 attempts to login | pairs=[('PASS', 'FAIL'), ('PASS', 'FAIL'), ('PASS', 'FAIL')] | err=Error: locator.click: Test ended.
