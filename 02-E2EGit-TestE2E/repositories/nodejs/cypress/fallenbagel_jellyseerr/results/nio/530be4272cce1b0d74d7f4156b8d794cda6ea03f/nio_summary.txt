@@ -1,0 +1,11 @@
+=== Analisi NIO / SELF_REPEAT (<F, F>): 530be4272cce1b0d74d7f4156b8d794cda6ea03f ===
+Run SELF_REPEAT: 1 | Test con coppia (1o, 2o): 28 | NIO Rate: 0.00% | Durata: 237.9s
+
+  - IDEMPOTENT_PASS   : 27
+  - NIO_SELF_POLLUTER : 0
+  - NIO_SELF_ENABLER  : 1
+  - ALWAYS_FAIL       : 0
+  - OTHER             : 0
+
+[NIO_SELF_ENABLER] (1):
+  * [chrome] cypress/e2e/settings/discover-customization.cy.ts :: Discover Customization can create a new discover option and remove it | pairs=[('FAIL', 'PASS')]

@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261216_084105_SELF_REPEAT_1,marmelab_react-admin,91efd6815d4cf70163f7f3663f696bfafe087adf,SELF_REPEAT,,190,190,0,0,317782

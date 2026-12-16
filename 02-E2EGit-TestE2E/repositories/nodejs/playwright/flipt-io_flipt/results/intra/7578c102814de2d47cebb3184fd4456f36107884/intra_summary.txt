@@ -1,0 +1,29 @@
+=== Livello 2A (Intra-file ISOLATED): 7578c102814de2d47cebb3184fd4456f36107884 ===
+Test isolati: 48 | INTRA_OD_BRITTLE: 27 | INTRA_CLEAN: 21 | INTRA_NOD_FLAKY: 0 | UNRESOLVED: 0
+  * [INTRA_OD_BRITTLE] flags.spec.ts (#1) :: can not add variants to flag | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] flags.spec.ts (#2) :: can not copy flag to new namespace | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] flags.spec.ts (#4) :: can not delete flag | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] flags.spec.ts (#5) :: can not edit variant description | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] flags.spec.ts (#6) :: can not update flag | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] flags.spec.ts (#7) :: can add variants to flag | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] flags.spec.ts (#8) :: can copy flag to new namespace | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] flags.spec.ts (#10) :: can update flag | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] namespaces.spec.ts (#5) :: can switch to newly created namespace | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] namespaces.spec.ts (#6) :: can update namespace | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] namespaces.spec.ts (#9) :: deleting current namespace switches to default namespace | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] segments.spec.ts (#1) :: can not add constraints to segment | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] segments.spec.ts (#2) :: can not copy segment to new namespace | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] segments.spec.ts (#4) :: can not delete segment | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] segments.spec.ts (#5) :: can not update segment | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] segments.spec.ts (#6) :: can add constraints to segment | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] segments.spec.ts (#7) :: can copy segment to new namespace | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] segments.spec.ts (#9) :: can update segment | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] rollouts.spec.ts (#1) :: cannot create rollout | err=Test timeout of 30000ms exceeded while running "beforeEach" hook.
+  * [INTRA_OD_BRITTLE] rollouts.spec.ts (#3) :: can create rollout | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] rollouts.spec.ts (#4) :: can delete rollout | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] rollouts.spec.ts (#5) :: can edit rollout | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] rollouts.spec.ts (#6) :: can quick edit rollout | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] rules.spec.ts (#1) :: can not create rule | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] rules.spec.ts (#2) :: can not delete rule | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] rules.spec.ts (#3) :: can not update rule | err=Test timeout of 30000ms exceeded.
+  * [INTRA_OD_BRITTLE] tokens.spec.ts (#3) :: can delete token | err=Test timeout of 30000ms exceeded.

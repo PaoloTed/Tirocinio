@@ -1,0 +1,89 @@
+{
+  "image": "e2e-memories",
+  "commit_sha": "49e32fe65489dcaaf2f0f802c416602d1c21e578",
+  "timestamp": "2026-12-16T10:02:49",
+  "total_tested": 5,
+  "intra_od_brittle": 1,
+  "intra_clean": 4,
+  "intra_nod_flaky": 0,
+  "unresolved": 0,
+  "results": [
+    {
+      "test_key": "[chromium] timeline.spec.ts :: timeline.spec.ts > Open > Look for Images",
+      "file": "timeline.spec.ts",
+      "test_id": "timeline.spec.ts > Open > Look for Images",
+      "grep_str": "Open Look for Images",
+      "leaf_title": "Look for Images",
+      "index_in_file": 1,
+      "file_clean_count": 3,
+      "grep_regex": "Look\\ for\\ Images$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] timeline.spec.ts :: timeline.spec.ts > Open > Open one image",
+      "file": "timeline.spec.ts",
+      "test_id": "timeline.spec.ts > Open > Open one image",
+      "grep_str": "Open Open one image",
+      "leaf_title": "Open one image",
+      "index_in_file": 2,
+      "file_clean_count": 3,
+      "grep_regex": "Open\\ one\\ image$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] timeline.spec.ts :: timeline.spec.ts > Open > Select two images and delete",
+      "file": "timeline.spec.ts",
+      "test_id": "timeline.spec.ts > Open > Select two images and delete",
+      "grep_str": "Open Select two images and delete",
+      "leaf_title": "Select two images and delete",
+      "index_in_file": 3,
+      "file_clean_count": 3,
+      "grep_regex": "Select\\ two\\ images\\ and\\ delete$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Error: expect(received).toBe(expected) // Object.is equality"
+    },
+    {
+      "test_key": "[chromium] folders.spec.ts :: folders.spec.ts > Open > Look for Folders",
+      "file": "folders.spec.ts",
+      "test_id": "folders.spec.ts > Open > Look for Folders",
+      "grep_str": "Open Look for Folders",
+      "leaf_title": "Look for Folders",
+      "index_in_file": 1,
+      "file_clean_count": 2,
+      "grep_regex": "Look\\ for\\ Folders$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] folders.spec.ts :: folders.spec.ts > Open > Open folder",
+      "file": "folders.spec.ts",
+      "test_id": "folders.spec.ts > Open > Open folder",
+      "grep_str": "Open Open folder",
+      "leaf_title": "Open folder",
+      "index_in_file": 2,
+      "file_clean_count": 2,
+      "grep_regex": "Open\\ folder$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    }
+  ]
+}

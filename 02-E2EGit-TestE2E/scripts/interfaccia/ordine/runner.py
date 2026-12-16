@@ -19,7 +19,7 @@ import urllib.request
 
 from .analyzer import analyze_dir, is_fail, is_pass
 
-STRATEGIES = ("NORMAL", "REVERSE", "RANDOM")
+STRATEGIES = ("NORMAL", "REVERSE", "RANDOM", "SELF_REPEAT")
 RUNS_FIELDS = ["run_id", "repo", "commit_sha", "strategy", "seed", "total_tests", "passed", "failed", "skipped", "duration_ms"]
 RESULTS_FIELDS = ["run_id", "test_id", "file", "project", "requested_rank", "start_time", "status", "duration_ms", "error_summary"]
 
@@ -252,6 +252,8 @@ def build_order(files, strategy, seed=None):
     if s == "RANDOM":
         random.Random(seed).shuffle(out)
         return out
+    if s in ("SELF_REPEAT", "REPEAT2"):
+        return [f for f in out for _ in range(2)]
     raise ValueError(f"Strategia non valida: {strategy}")
 
 
@@ -350,6 +352,8 @@ def run_ordered_suite(cfg, test_dir, results_root, commit_sha, file_list, strate
                 else:
                     pattern = f"(?:^|/){re.escape(fname.replace(chr(92), '/').lstrip('./'))}$"
                     pw_flags = [*extra_args, shlex.quote(pattern), "--workers=1", "--retries=0", "--reporter=json"]
+                    if os.environ.get("E2E_PW_GREP"):
+                        pw_flags += ["-g", shlex.quote(os.environ["E2E_PW_GREP"])]
                     if test_timeout_ms:
                         pw_flags.append(f"--timeout={test_timeout_ms}")
                     cmd = _pw_cmd(_strip_pw_filters(cfg["test_cmd"]), pw_flags)
@@ -439,6 +443,11 @@ if __name__ == "__main__":
         else:
             files = [x.strip() for x in arg3.split(",") if x.strip()]
         seed = ""
+    elif strat in ("SELF_REPEAT", "REPEAT2"):
+        files = build_order(discover_files(cfg, test_dir), "SELF_REPEAT")
+        seed = ""
+        if len(sys.argv) <= 4:
+            out_root = "/opt/e2e/results/nio"
     else:
         seed = int(arg3) if strat == "RANDOM" and arg3 else ""
         files = build_order(discover_files(cfg, test_dir), strat, seed=seed if seed != "" else None)

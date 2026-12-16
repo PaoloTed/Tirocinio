@@ -1,0 +1,19 @@
+run_id,test_id,file,project,requested_rank,start_time,status,duration_ms,error_summary
+20261216_082517_SELF_REPEAT_1,components/selectbox.test.ts > Check Select field displays correct number of selected items based on initial values,components/selectbox.test.ts,chromium,1,2026-12-16T08:25:20.320Z,passed,2206,
+20261216_082517_SELF_REPEAT_1,components/selectbox.test.ts > Check Select field shows correct number of selected items after adding additional item to selection,components/selectbox.test.ts,chromium,1,2026-12-16T08:25:23.677Z,passed,2294,
+20261216_082517_SELF_REPEAT_1,components/selectbox.test.ts > Check adding additional item to OneToMany field and saving functions as expected,components/selectbox.test.ts,chromium,1,2026-12-16T08:25:25.972Z,passed,2574,
+20261216_082517_SELF_REPEAT_1,components/selectbox.test.ts > Should allow navigation around using a keyboard,components/selectbox.test.ts,chromium,1,2026-12-16T08:25:28.547Z,passed,2069,
+20261216_082517_SELF_REPEAT_1,components/selectbox.test.ts > Check Select field displays correct number of selected items based on initial values,components/selectbox.test.ts,chromium,2,2026-12-16T08:25:31.409Z,passed,645,
+20261216_082517_SELF_REPEAT_1,components/selectbox.test.ts > Check Select field shows correct number of selected items after adding additional item to selection,components/selectbox.test.ts,chromium,2,2026-12-16T08:25:32.121Z,failed,2592,"Error: locator.click: Error: strict mode violation: getByText('""40""') resolved to 2 elements:"
+20261216_082517_SELF_REPEAT_1,components/selectbox.test.ts > Check adding additional item to OneToMany field and saving functions as expected,components/selectbox.test.ts,chromium,2,2026-12-16T08:25:34.928Z,timedOut,19999,Test timeout of 20000ms exceeded.
+20261216_082517_SELF_REPEAT_1,components/selectbox.test.ts > Should allow navigation around using a keyboard,components/selectbox.test.ts,chromium,2,2026-12-16T08:25:55.191Z,passed,2306,
+20261216_082517_SELF_REPEAT_1,components/sidebar.test.ts > Expand datasource dropdown,components/sidebar.test.ts,chromium,3,2026-12-16T08:25:58.320Z,passed,405,
+20261216_082517_SELF_REPEAT_1,components/sidebar.test.ts > Expand datasource dropdown,components/sidebar.test.ts,chromium,4,2026-12-16T08:25:59.558Z,passed,404,
+20261216_082517_SELF_REPEAT_1,issues/gh192.test.ts > ensure toast is displayed with the name of the item after creation,issues/gh192.test.ts,chromium,5,2026-12-16T08:26:00.797Z,passed,2563,
+20261216_082517_SELF_REPEAT_1,issues/gh192.test.ts > ensure toast is displayed with the name of the item after creation,issues/gh192.test.ts,chromium,6,2026-12-16T08:26:04.191Z,timedOut,19998,Test timeout of 20000ms exceeded.
+20261216_082517_SELF_REPEAT_1,issues/gh218.test.ts > Ensure filtering by multiple items works,issues/gh218.test.ts,chromium,7,2026-12-16T08:26:25.025Z,passed,3332,
+20261216_082517_SELF_REPEAT_1,issues/gh218.test.ts > Ensure filtering by multiple items works,issues/gh218.test.ts,chromium,8,2026-12-16T08:26:29.172Z,passed,833,
+20261216_082517_SELF_REPEAT_1,issues/gh249.test.ts > Navigate to entity then click through to related entity from one of the records,issues/gh249.test.ts,chromium,9,2026-12-16T08:26:30.824Z,passed,576,
+20261216_082517_SELF_REPEAT_1,issues/gh249.test.ts > Navigate to entity then click through to related entity from one of the records,issues/gh249.test.ts,chromium,10,2026-12-16T08:26:32.221Z,passed,598,
+20261216_082517_SELF_REPEAT_1,issues/gh270.test.ts > should update number field from the detail panel,issues/gh270.test.ts,chromium,11,2026-12-16T08:26:33.666Z,passed,1008,
+20261216_082517_SELF_REPEAT_1,issues/gh270.test.ts > should update number field from the detail panel,issues/gh270.test.ts,chromium,12,2026-12-16T08:26:35.491Z,passed,971,

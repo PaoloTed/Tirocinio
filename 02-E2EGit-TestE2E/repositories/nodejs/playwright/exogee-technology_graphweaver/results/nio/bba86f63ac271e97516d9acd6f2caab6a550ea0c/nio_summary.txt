@@ -1,0 +1,13 @@
+=== Analisi NIO / SELF_REPEAT (<F, F>): bba86f63ac271e97516d9acd6f2caab6a550ea0c ===
+Run SELF_REPEAT: 1 | Test con coppia (1o, 2o): 9 | NIO Rate: 33.33% | Durata: 79.4s
+
+  - IDEMPOTENT_PASS   : 6
+  - NIO_SELF_POLLUTER : 3
+  - NIO_SELF_ENABLER  : 0
+  - ALWAYS_FAIL       : 0
+  - OTHER             : 0
+
+[NIO_SELF_POLLUTER] (3):
+  * [chromium] components/selectbox.test.ts :: components/selectbox.test.ts > Check Select field shows correct number of selected items after adding additional item to selection | pairs=[('PASS', 'FAIL')] | err=Error: locator.click: Error: strict mode violation: getByText('"40"') resolved to 2 elements:
+  * [chromium] components/selectbox.test.ts :: components/selectbox.test.ts > Check adding additional item to OneToMany field and saving functions as expected | pairs=[('PASS', 'FAIL')] | err=Test timeout of 20000ms exceeded.
+  * [chromium] issues/gh192.test.ts :: issues/gh192.test.ts > ensure toast is displayed with the name of the item after creation | pairs=[('PASS', 'FAIL')] | err=Test timeout of 20000ms exceeded.

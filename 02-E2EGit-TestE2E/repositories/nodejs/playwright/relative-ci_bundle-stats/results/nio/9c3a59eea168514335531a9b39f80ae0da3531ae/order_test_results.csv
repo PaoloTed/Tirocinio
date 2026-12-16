@@ -1,0 +1,11 @@
+run_id,test_id,file,project,requested_rank,start_time,status,duration_ms,error_summary
+20261216_072840_SELF_REPEAT_1,report.spec.js > should load overview panel,report.spec.js,chromium,1,2026-12-16T07:28:41.845Z,passed,402,
+20261216_072840_SELF_REPEAT_1,report.spec.js > should load assets panel,report.spec.js,chromium,1,2026-12-16T07:28:43.014Z,passed,214,
+20261216_072840_SELF_REPEAT_1,report.spec.js > should load modules panel,report.spec.js,chromium,1,2026-12-16T07:28:43.229Z,passed,294,
+20261216_072840_SELF_REPEAT_1,report.spec.js > should load packages panel,report.spec.js,chromium,1,2026-12-16T07:28:43.524Z,passed,190,
+20261216_072840_SELF_REPEAT_1,report.spec.js > should navigate to sections,report.spec.js,chromium,1,2026-12-16T07:28:43.717Z,passed,533,
+20261216_072840_SELF_REPEAT_1,report.spec.js > should load overview panel,report.spec.js,chromium,2,2026-12-16T07:28:45.798Z,passed,199,
+20261216_072840_SELF_REPEAT_1,report.spec.js > should load assets panel,report.spec.js,chromium,2,2026-12-16T07:28:46.055Z,passed,212,
+20261216_072840_SELF_REPEAT_1,report.spec.js > should load modules panel,report.spec.js,chromium,2,2026-12-16T07:28:46.269Z,passed,296,
+20261216_072840_SELF_REPEAT_1,report.spec.js > should load packages panel,report.spec.js,chromium,2,2026-12-16T07:28:46.566Z,passed,188,
+20261216_072840_SELF_REPEAT_1,report.spec.js > should navigate to sections,report.spec.js,chromium,2,2026-12-16T07:28:46.755Z,passed,526,

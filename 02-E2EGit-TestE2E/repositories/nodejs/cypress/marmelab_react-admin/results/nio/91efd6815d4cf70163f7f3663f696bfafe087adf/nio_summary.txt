@@ -1,0 +1,8 @@
+=== Analisi NIO / SELF_REPEAT (<F, F>): 91efd6815d4cf70163f7f3663f696bfafe087adf ===
+Run SELF_REPEAT: 1 | Test con coppia (1o, 2o): 95 | NIO Rate: 0.00% | Durata: 317.8s
+
+  - IDEMPOTENT_PASS   : 95
+  - NIO_SELF_POLLUTER : 0
+  - NIO_SELF_ENABLER  : 0
+  - ALWAYS_FAIL       : 0
+  - OTHER             : 0

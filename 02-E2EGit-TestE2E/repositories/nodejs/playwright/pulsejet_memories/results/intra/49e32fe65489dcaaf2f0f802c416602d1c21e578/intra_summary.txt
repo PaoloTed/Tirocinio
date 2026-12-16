@@ -1,0 +1,3 @@
+=== Livello 2A (Intra-file ISOLATED): 49e32fe65489dcaaf2f0f802c416602d1c21e578 ===
+Test isolati: 5 | INTRA_OD_BRITTLE: 1 | INTRA_CLEAN: 4 | INTRA_NOD_FLAKY: 0 | UNRESOLVED: 0
+  * [INTRA_OD_BRITTLE] timeline.spec.ts (#3) :: Select two images and delete | err=Error: expect(received).toBe(expected) // Object.is equality

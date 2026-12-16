@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261216_073005_SELF_REPEAT_1,react-navigation_react-navigation,afcfd3587fe77e7eca05ffaf27600b9837d8da99,SELF_REPEAT,,12,12,0,0,37305

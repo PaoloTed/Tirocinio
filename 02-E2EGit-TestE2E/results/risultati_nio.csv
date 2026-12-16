@@ -1,0 +1,12 @@
+framework,repo,commit_sha,runs,duration_s,total_paired_tests,idempotent_pass,nio_self_polluter,nio_self_enabler,always_fail,other,nio_rate_pct
+playwright,duckduckgo_duckduckgo-privacy-extension,289872fecf233b40a46d3a75921b186546218a37,1,794.92,66,57,0,0,8,1,0.0
+playwright,exogee-technology_graphweaver,bba86f63ac271e97516d9acd6f2caab6a550ea0c,1,79.43,9,6,3,0,0,0,33.33
+playwright,flipt-io_flipt,7578c102814de2d47cebb3184fd4456f36107884,1,339.0,48,36,12,0,0,0,25.0
+playwright,modernweb-dev_web,cd6b0a27ad30db0fef88da02e79a7579059ecdde,1,22.95,11,11,0,0,0,0,0.0
+playwright,pulsejet_memories,49e32fe65489dcaaf2f0f802c416602d1c21e578,1,47.83,5,5,0,0,0,0,0.0
+playwright,react-navigation_react-navigation,afcfd3587fe77e7eca05ffaf27600b9837d8da99,1,37.3,6,6,0,0,0,0,0.0
+playwright,relative-ci_bundle-stats,9c3a59eea168514335531a9b39f80ae0da3531ae,1,6.99,5,5,0,0,0,0,0.0
+cypress,fallenbagel_jellyseerr,530be4272cce1b0d74d7f4156b8d794cda6ea03f,1,237.92,28,27,0,1,0,0,0.0
+cypress,marmelab_react-admin,91efd6815d4cf70163f7f3663f696bfafe087adf,1,317.78,95,95,0,0,0,0,0.0
+cypress,owasp_threat-dragon,367ad65b6191dff0280d9925f1accd0e8440d460,1,272.56,79,51,0,0,0,28,0.0
+cypress,owncast_owncast,b4d361bbd88eceba2eb41bf3e4cdb97bb17e6e98,1,59.5,23,23,0,0,0,0,0.0

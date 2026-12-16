@@ -1,0 +1,786 @@
+{
+  "image": "e2e-flipt",
+  "commit_sha": "7578c102814de2d47cebb3184fd4456f36107884",
+  "timestamp": "2026-12-16T10:01:53",
+  "total_tested": 48,
+  "intra_od_brittle": 27,
+  "intra_clean": 21,
+  "intra_nod_flaky": 0,
+  "unresolved": 0,
+  "results": [
+    {
+      "test_key": "[chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not add variants to flag",
+      "file": "flags.spec.ts",
+      "test_id": "flags.spec.ts > Flags - Read Only > can not add variants to flag",
+      "grep_str": "Flags - Read Only can not add variants to flag",
+      "leaf_title": "can not add variants to flag",
+      "index_in_file": 1,
+      "file_clean_count": 10,
+      "grep_regex": "can\\ not\\ add\\ variants\\ to\\ flag$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not copy flag to new namespace",
+      "file": "flags.spec.ts",
+      "test_id": "flags.spec.ts > Flags - Read Only > can not copy flag to new namespace",
+      "grep_str": "Flags - Read Only can not copy flag to new namespace",
+      "leaf_title": "can not copy flag to new namespace",
+      "index_in_file": 2,
+      "file_clean_count": 10,
+      "grep_regex": "can\\ not\\ copy\\ flag\\ to\\ new\\ namespace$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not create flag",
+      "file": "flags.spec.ts",
+      "test_id": "flags.spec.ts > Flags - Read Only > can not create flag",
+      "grep_str": "Flags - Read Only can not create flag",
+      "leaf_title": "can not create flag",
+      "index_in_file": 3,
+      "file_clean_count": 10,
+      "grep_regex": "can\\ not\\ create\\ flag$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not delete flag",
+      "file": "flags.spec.ts",
+      "test_id": "flags.spec.ts > Flags - Read Only > can not delete flag",
+      "grep_str": "Flags - Read Only can not delete flag",
+      "leaf_title": "can not delete flag",
+      "index_in_file": 4,
+      "file_clean_count": 10,
+      "grep_regex": "can\\ not\\ delete\\ flag$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not edit variant description",
+      "file": "flags.spec.ts",
+      "test_id": "flags.spec.ts > Flags - Read Only > can not edit variant description",
+      "grep_str": "Flags - Read Only can not edit variant description",
+      "leaf_title": "can not edit variant description",
+      "index_in_file": 5,
+      "file_clean_count": 10,
+      "grep_regex": "can\\ not\\ edit\\ variant\\ description$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not update flag",
+      "file": "flags.spec.ts",
+      "test_id": "flags.spec.ts > Flags - Read Only > can not update flag",
+      "grep_str": "Flags - Read Only can not update flag",
+      "leaf_title": "can not update flag",
+      "index_in_file": 6,
+      "file_clean_count": 10,
+      "grep_regex": "can\\ not\\ update\\ flag$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] flags.spec.ts :: flags.spec.ts > Flags > can add variants to flag",
+      "file": "flags.spec.ts",
+      "test_id": "flags.spec.ts > Flags > can add variants to flag",
+      "grep_str": "Flags can add variants to flag",
+      "leaf_title": "can add variants to flag",
+      "index_in_file": 7,
+      "file_clean_count": 10,
+      "grep_regex": "can\\ add\\ variants\\ to\\ flag$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] flags.spec.ts :: flags.spec.ts > Flags > can copy flag to new namespace",
+      "file": "flags.spec.ts",
+      "test_id": "flags.spec.ts > Flags > can copy flag to new namespace",
+      "grep_str": "Flags can copy flag to new namespace",
+      "leaf_title": "can copy flag to new namespace",
+      "index_in_file": 8,
+      "file_clean_count": 10,
+      "grep_regex": "can\\ copy\\ flag\\ to\\ new\\ namespace$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] flags.spec.ts :: flags.spec.ts > Flags > can create flag",
+      "file": "flags.spec.ts",
+      "test_id": "flags.spec.ts > Flags > can create flag",
+      "grep_str": "Flags can create flag",
+      "leaf_title": "can create flag",
+      "index_in_file": 9,
+      "file_clean_count": 10,
+      "grep_regex": "can\\ create\\ flag$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] flags.spec.ts :: flags.spec.ts > Flags > can update flag",
+      "file": "flags.spec.ts",
+      "test_id": "flags.spec.ts > Flags > can update flag",
+      "grep_str": "Flags can update flag",
+      "leaf_title": "can update flag",
+      "index_in_file": 10,
+      "file_clean_count": 10,
+      "grep_regex": "can\\ update\\ flag$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] namespaces.spec.ts :: namespaces.spec.ts > Namespaces - Read Only > can not create namespace",
+      "file": "namespaces.spec.ts",
+      "test_id": "namespaces.spec.ts > Namespaces - Read Only > can not create namespace",
+      "grep_str": "Namespaces - Read Only can not create namespace",
+      "leaf_title": "can not create namespace",
+      "index_in_file": 1,
+      "file_clean_count": 9,
+      "grep_regex": "can\\ not\\ create\\ namespace$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] namespaces.spec.ts :: namespaces.spec.ts > Namespaces - Read Only > can not delete namespace",
+      "file": "namespaces.spec.ts",
+      "test_id": "namespaces.spec.ts > Namespaces - Read Only > can not delete namespace",
+      "grep_str": "Namespaces - Read Only can not delete namespace",
+      "leaf_title": "can not delete namespace",
+      "index_in_file": 2,
+      "file_clean_count": 9,
+      "grep_regex": "can\\ not\\ delete\\ namespace$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] namespaces.spec.ts :: namespaces.spec.ts > Namespaces - Read Only > can not update namespace",
+      "file": "namespaces.spec.ts",
+      "test_id": "namespaces.spec.ts > Namespaces - Read Only > can not update namespace",
+      "grep_str": "Namespaces - Read Only can not update namespace",
+      "leaf_title": "can not update namespace",
+      "index_in_file": 3,
+      "file_clean_count": 9,
+      "grep_regex": "can\\ not\\ update\\ namespace$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] namespaces.spec.ts :: namespaces.spec.ts > Namespaces > can create namespace",
+      "file": "namespaces.spec.ts",
+      "test_id": "namespaces.spec.ts > Namespaces > can create namespace",
+      "grep_str": "Namespaces can create namespace",
+      "leaf_title": "can create namespace",
+      "index_in_file": 4,
+      "file_clean_count": 9,
+      "grep_regex": "can\\ create\\ namespace$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] namespaces.spec.ts :: namespaces.spec.ts > Namespaces > can switch to newly created namespace",
+      "file": "namespaces.spec.ts",
+      "test_id": "namespaces.spec.ts > Namespaces > can switch to newly created namespace",
+      "grep_str": "Namespaces can switch to newly created namespace",
+      "leaf_title": "can switch to newly created namespace",
+      "index_in_file": 5,
+      "file_clean_count": 9,
+      "grep_regex": "can\\ switch\\ to\\ newly\\ created\\ namespace$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] namespaces.spec.ts :: namespaces.spec.ts > Namespaces > can update namespace",
+      "file": "namespaces.spec.ts",
+      "test_id": "namespaces.spec.ts > Namespaces > can update namespace",
+      "grep_str": "Namespaces can update namespace",
+      "leaf_title": "can update namespace",
+      "index_in_file": 6,
+      "file_clean_count": 9,
+      "grep_regex": "can\\ update\\ namespace$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] namespaces.spec.ts :: namespaces.spec.ts > Namespaces > cannot delete default namespace",
+      "file": "namespaces.spec.ts",
+      "test_id": "namespaces.spec.ts > Namespaces > cannot delete default namespace",
+      "grep_str": "Namespaces cannot delete default namespace",
+      "leaf_title": "cannot delete default namespace",
+      "index_in_file": 7,
+      "file_clean_count": 9,
+      "grep_regex": "cannot\\ delete\\ default\\ namespace$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] namespaces.spec.ts :: namespaces.spec.ts > Namespaces > cannot delete namespace with flags",
+      "file": "namespaces.spec.ts",
+      "test_id": "namespaces.spec.ts > Namespaces > cannot delete namespace with flags",
+      "grep_str": "Namespaces cannot delete namespace with flags",
+      "leaf_title": "cannot delete namespace with flags",
+      "index_in_file": 8,
+      "file_clean_count": 9,
+      "grep_regex": "cannot\\ delete\\ namespace\\ with\\ flags$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] namespaces.spec.ts :: namespaces.spec.ts > Namespaces > deleting current namespace switches to default namespace",
+      "file": "namespaces.spec.ts",
+      "test_id": "namespaces.spec.ts > Namespaces > deleting current namespace switches to default namespace",
+      "grep_str": "Namespaces deleting current namespace switches to default namespace",
+      "leaf_title": "deleting current namespace switches to default namespace",
+      "index_in_file": 9,
+      "file_clean_count": 9,
+      "grep_regex": "deleting\\ current\\ namespace\\ switches\\ to\\ default\\ namespace$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] segments.spec.ts :: segments.spec.ts > Segments - Read Only > can not add constraints to segment",
+      "file": "segments.spec.ts",
+      "test_id": "segments.spec.ts > Segments - Read Only > can not add constraints to segment",
+      "grep_str": "Segments - Read Only can not add constraints to segment",
+      "leaf_title": "can not add constraints to segment",
+      "index_in_file": 1,
+      "file_clean_count": 9,
+      "grep_regex": "can\\ not\\ add\\ constraints\\ to\\ segment$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] segments.spec.ts :: segments.spec.ts > Segments - Read Only > can not copy segment to new namespace",
+      "file": "segments.spec.ts",
+      "test_id": "segments.spec.ts > Segments - Read Only > can not copy segment to new namespace",
+      "grep_str": "Segments - Read Only can not copy segment to new namespace",
+      "leaf_title": "can not copy segment to new namespace",
+      "index_in_file": 2,
+      "file_clean_count": 9,
+      "grep_regex": "can\\ not\\ copy\\ segment\\ to\\ new\\ namespace$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] segments.spec.ts :: segments.spec.ts > Segments - Read Only > can not create segment",
+      "file": "segments.spec.ts",
+      "test_id": "segments.spec.ts > Segments - Read Only > can not create segment",
+      "grep_str": "Segments - Read Only can not create segment",
+      "leaf_title": "can not create segment",
+      "index_in_file": 3,
+      "file_clean_count": 9,
+      "grep_regex": "can\\ not\\ create\\ segment$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] segments.spec.ts :: segments.spec.ts > Segments - Read Only > can not delete segment",
+      "file": "segments.spec.ts",
+      "test_id": "segments.spec.ts > Segments - Read Only > can not delete segment",
+      "grep_str": "Segments - Read Only can not delete segment",
+      "leaf_title": "can not delete segment",
+      "index_in_file": 4,
+      "file_clean_count": 9,
+      "grep_regex": "can\\ not\\ delete\\ segment$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] segments.spec.ts :: segments.spec.ts > Segments - Read Only > can not update segment",
+      "file": "segments.spec.ts",
+      "test_id": "segments.spec.ts > Segments - Read Only > can not update segment",
+      "grep_str": "Segments - Read Only can not update segment",
+      "leaf_title": "can not update segment",
+      "index_in_file": 5,
+      "file_clean_count": 9,
+      "grep_regex": "can\\ not\\ update\\ segment$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] segments.spec.ts :: segments.spec.ts > Segments > can add constraints to segment",
+      "file": "segments.spec.ts",
+      "test_id": "segments.spec.ts > Segments > can add constraints to segment",
+      "grep_str": "Segments can add constraints to segment",
+      "leaf_title": "can add constraints to segment",
+      "index_in_file": 6,
+      "file_clean_count": 9,
+      "grep_regex": "can\\ add\\ constraints\\ to\\ segment$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] segments.spec.ts :: segments.spec.ts > Segments > can copy segment to new namespace",
+      "file": "segments.spec.ts",
+      "test_id": "segments.spec.ts > Segments > can copy segment to new namespace",
+      "grep_str": "Segments can copy segment to new namespace",
+      "leaf_title": "can copy segment to new namespace",
+      "index_in_file": 7,
+      "file_clean_count": 9,
+      "grep_regex": "can\\ copy\\ segment\\ to\\ new\\ namespace$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] segments.spec.ts :: segments.spec.ts > Segments > can create segment",
+      "file": "segments.spec.ts",
+      "test_id": "segments.spec.ts > Segments > can create segment",
+      "grep_str": "Segments can create segment",
+      "leaf_title": "can create segment",
+      "index_in_file": 8,
+      "file_clean_count": 9,
+      "grep_regex": "can\\ create\\ segment$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] segments.spec.ts :: segments.spec.ts > Segments > can update segment",
+      "file": "segments.spec.ts",
+      "test_id": "segments.spec.ts > Segments > can update segment",
+      "grep_str": "Segments can update segment",
+      "leaf_title": "can update segment",
+      "index_in_file": 9,
+      "file_clean_count": 9,
+      "grep_regex": "can\\ update\\ segment$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts - Read Only > cannot create rollout",
+      "file": "rollouts.spec.ts",
+      "test_id": "rollouts.spec.ts > Rollouts - Read Only > cannot create rollout",
+      "grep_str": "Rollouts - Read Only cannot create rollout",
+      "leaf_title": "cannot create rollout",
+      "index_in_file": 1,
+      "file_clean_count": 6,
+      "grep_regex": "cannot\\ create\\ rollout$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded while running \"beforeEach\" hook."
+    },
+    {
+      "test_key": "[chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can create boolean flag",
+      "file": "rollouts.spec.ts",
+      "test_id": "rollouts.spec.ts > Rollouts > can create boolean flag",
+      "grep_str": "Rollouts can create boolean flag",
+      "leaf_title": "can create boolean flag",
+      "index_in_file": 2,
+      "file_clean_count": 6,
+      "grep_regex": "can\\ create\\ boolean\\ flag$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can create rollout",
+      "file": "rollouts.spec.ts",
+      "test_id": "rollouts.spec.ts > Rollouts > can create rollout",
+      "grep_str": "Rollouts can create rollout",
+      "leaf_title": "can create rollout",
+      "index_in_file": 3,
+      "file_clean_count": 6,
+      "grep_regex": "can\\ create\\ rollout$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can delete rollout",
+      "file": "rollouts.spec.ts",
+      "test_id": "rollouts.spec.ts > Rollouts > can delete rollout",
+      "grep_str": "Rollouts can delete rollout",
+      "leaf_title": "can delete rollout",
+      "index_in_file": 4,
+      "file_clean_count": 6,
+      "grep_regex": "can\\ delete\\ rollout$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can edit rollout",
+      "file": "rollouts.spec.ts",
+      "test_id": "rollouts.spec.ts > Rollouts > can edit rollout",
+      "grep_str": "Rollouts can edit rollout",
+      "leaf_title": "can edit rollout",
+      "index_in_file": 5,
+      "file_clean_count": 6,
+      "grep_regex": "can\\ edit\\ rollout$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can quick edit rollout",
+      "file": "rollouts.spec.ts",
+      "test_id": "rollouts.spec.ts > Rollouts > can quick edit rollout",
+      "grep_str": "Rollouts can quick edit rollout",
+      "leaf_title": "can quick edit rollout",
+      "index_in_file": 6,
+      "file_clean_count": 6,
+      "grep_regex": "can\\ quick\\ edit\\ rollout$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] rules.spec.ts :: rules.spec.ts > Rules - Read Only > can not create rule",
+      "file": "rules.spec.ts",
+      "test_id": "rules.spec.ts > Rules - Read Only > can not create rule",
+      "grep_str": "Rules - Read Only can not create rule",
+      "leaf_title": "can not create rule",
+      "index_in_file": 1,
+      "file_clean_count": 4,
+      "grep_regex": "can\\ not\\ create\\ rule$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] rules.spec.ts :: rules.spec.ts > Rules - Read Only > can not delete rule",
+      "file": "rules.spec.ts",
+      "test_id": "rules.spec.ts > Rules - Read Only > can not delete rule",
+      "grep_str": "Rules - Read Only can not delete rule",
+      "leaf_title": "can not delete rule",
+      "index_in_file": 2,
+      "file_clean_count": 4,
+      "grep_regex": "can\\ not\\ delete\\ rule$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] rules.spec.ts :: rules.spec.ts > Rules - Read Only > can not update rule",
+      "file": "rules.spec.ts",
+      "test_id": "rules.spec.ts > Rules - Read Only > can not update rule",
+      "grep_str": "Rules - Read Only can not update rule",
+      "leaf_title": "can not update rule",
+      "index_in_file": 3,
+      "file_clean_count": 4,
+      "grep_regex": "can\\ not\\ update\\ rule$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] rules.spec.ts :: rules.spec.ts > Rules > can create rule",
+      "file": "rules.spec.ts",
+      "test_id": "rules.spec.ts > Rules > can create rule",
+      "grep_str": "Rules can create rule",
+      "leaf_title": "can create rule",
+      "index_in_file": 4,
+      "file_clean_count": 4,
+      "grep_regex": "can\\ create\\ rule$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] onboarding.spec.ts :: onboarding.spec.ts > Onboarding > on first run > can continue to dashboard",
+      "file": "onboarding.spec.ts",
+      "test_id": "onboarding.spec.ts > Onboarding > on first run > can continue to dashboard",
+      "grep_str": "Onboarding on first run can continue to dashboard",
+      "leaf_title": "can continue to dashboard",
+      "index_in_file": 1,
+      "file_clean_count": 3,
+      "grep_regex": "can\\ continue\\ to\\ dashboard$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] onboarding.spec.ts :: onboarding.spec.ts > Onboarding > on first run > has expected content",
+      "file": "onboarding.spec.ts",
+      "test_id": "onboarding.spec.ts > Onboarding > on first run > has expected content",
+      "grep_str": "Onboarding on first run has expected content",
+      "leaf_title": "has expected content",
+      "index_in_file": 2,
+      "file_clean_count": 3,
+      "grep_regex": "has\\ expected\\ content$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] onboarding.spec.ts :: onboarding.spec.ts > Onboarding > user navigates to the onboarding page > has expected content",
+      "file": "onboarding.spec.ts",
+      "test_id": "onboarding.spec.ts > Onboarding > user navigates to the onboarding page > has expected content",
+      "grep_str": "Onboarding user navigates to the onboarding page has expected content",
+      "leaf_title": "has expected content",
+      "index_in_file": 3,
+      "file_clean_count": 3,
+      "grep_regex": "has\\ expected\\ content$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] tokens.spec.ts :: tokens.spec.ts > API Tokens > can create tokens > default token",
+      "file": "tokens.spec.ts",
+      "test_id": "tokens.spec.ts > API Tokens > can create tokens > default token",
+      "grep_str": "API Tokens can create tokens default token",
+      "leaf_title": "default token",
+      "index_in_file": 1,
+      "file_clean_count": 3,
+      "grep_regex": "default\\ token$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] tokens.spec.ts :: tokens.spec.ts > API Tokens > can create tokens > expiring/namespaced token",
+      "file": "tokens.spec.ts",
+      "test_id": "tokens.spec.ts > API Tokens > can create tokens > expiring/namespaced token",
+      "grep_str": "API Tokens can create tokens expiring/namespaced token",
+      "leaf_title": "expiring/namespaced token",
+      "index_in_file": 2,
+      "file_clean_count": 3,
+      "grep_regex": "expiring/namespaced\\ token$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] tokens.spec.ts :: tokens.spec.ts > API Tokens > can delete token",
+      "file": "tokens.spec.ts",
+      "test_id": "tokens.spec.ts > API Tokens > can delete token",
+      "grep_str": "API Tokens can delete token",
+      "leaf_title": "can delete token",
+      "index_in_file": 3,
+      "file_clean_count": 3,
+      "grep_regex": "can\\ delete\\ token$",
+      "outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "verdict": "INTRA_OD_BRITTLE",
+      "error_summary": "Test timeout of 30000ms exceeded."
+    },
+    {
+      "test_key": "[chromium] index.spec.ts :: index.spec.ts > Root - Read Only > has title and readonly message",
+      "file": "index.spec.ts",
+      "test_id": "index.spec.ts > Root - Read Only > has title and readonly message",
+      "grep_str": "Root - Read Only has title and readonly message",
+      "leaf_title": "has title and readonly message",
+      "index_in_file": 1,
+      "file_clean_count": 2,
+      "grep_regex": "has\\ title\\ and\\ readonly\\ message$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] index.spec.ts :: index.spec.ts > Root > has title",
+      "file": "index.spec.ts",
+      "test_id": "index.spec.ts > Root > has title",
+      "grep_str": "Root has title",
+      "leaf_title": "has title",
+      "index_in_file": 2,
+      "file_clean_count": 2,
+      "grep_regex": "has\\ title$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] preferences.spec.ts :: preferences.spec.ts > can change theme preferences",
+      "file": "preferences.spec.ts",
+      "test_id": "preferences.spec.ts > can change theme preferences",
+      "grep_str": "can change theme preferences",
+      "leaf_title": "can change theme preferences",
+      "index_in_file": 1,
+      "file_clean_count": 2,
+      "grep_regex": "can\\ change\\ theme\\ preferences$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] preferences.spec.ts :: preferences.spec.ts > can change timezone preferences",
+      "file": "preferences.spec.ts",
+      "test_id": "preferences.spec.ts > can change timezone preferences",
+      "grep_str": "can change timezone preferences",
+      "leaf_title": "can change timezone preferences",
+      "index_in_file": 2,
+      "file_clean_count": 2,
+      "grep_regex": "can\\ change\\ timezone\\ preferences$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    }
+  ]
+}

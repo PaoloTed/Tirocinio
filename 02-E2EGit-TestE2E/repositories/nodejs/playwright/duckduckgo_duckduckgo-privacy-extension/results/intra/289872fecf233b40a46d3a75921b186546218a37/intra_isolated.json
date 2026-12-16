@@ -1,0 +1,192 @@
+{
+  "image": "e2e-duckduckgo",
+  "commit_sha": "289872fecf233b40a46d3a75921b186546218a37",
+  "timestamp": "2026-12-16T09:13:12",
+  "total_tested": 12,
+  "intra_od_brittle": 0,
+  "intra_clean": 12,
+  "intra_nod_flaky": 0,
+  "unresolved": 0,
+  "results": [
+    {
+      "test_key": "[chromium] click-attribution.spec.js :: click-attribution.spec.js > Ad click blocking > Single-site, new-tab, session",
+      "file": "click-attribution.spec.js",
+      "test_id": "click-attribution.spec.js > Ad click blocking > Single-site, new-tab, session",
+      "grep_str": "Ad click blocking Single-site, new-tab, session",
+      "leaf_title": "Single-site, new-tab, session",
+      "index_in_file": 1,
+      "file_clean_count": 10,
+      "grep_regex": "Single\\-site,\\ new\\-tab,\\ session$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] click-attribution.spec.js :: click-attribution.spec.js > Ad click blocking > Single-site, new-tab, session, variant two",
+      "file": "click-attribution.spec.js",
+      "test_id": "click-attribution.spec.js > Ad click blocking > Single-site, new-tab, session, variant two",
+      "grep_str": "Ad click blocking Single-site, new-tab, session, variant two",
+      "leaf_title": "Single-site, new-tab, session, variant two",
+      "index_in_file": 2,
+      "file_clean_count": 10,
+      "grep_regex": "Single\\-site,\\ new\\-tab,\\ session,\\ variant\\ two$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] click-attribution.spec.js :: click-attribution.spec.js > Ad click blocking > m.js ad-company-provided; ad_domain provided (dsl not needed)",
+      "file": "click-attribution.spec.js",
+      "test_id": "click-attribution.spec.js > Ad click blocking > m.js ad-company-provided; ad_domain provided (dsl not needed)",
+      "grep_str": "Ad click blocking m.js ad-company-provided; ad_domain provided (dsl not needed)",
+      "leaf_title": "m.js ad-company-provided; ad_domain provided (dsl not needed)",
+      "index_in_file": 3,
+      "file_clean_count": 10,
+      "grep_regex": "m\\.js\\ ad\\-company\\-provided;\\ ad_domain\\ provided\\ \\(dsl\\ not\\ needed\\)$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] click-attribution.spec.js :: click-attribution.spec.js > Ad click blocking > m.js heuristic; ad_domain provided, but empty (dsl not needed)",
+      "file": "click-attribution.spec.js",
+      "test_id": "click-attribution.spec.js > Ad click blocking > m.js heuristic; ad_domain provided, but empty (dsl not needed)",
+      "grep_str": "Ad click blocking m.js heuristic; ad_domain provided, but empty (dsl not needed)",
+      "leaf_title": "m.js heuristic; ad_domain provided, but empty (dsl not needed)",
+      "index_in_file": 4,
+      "file_clean_count": 10,
+      "grep_regex": "m\\.js\\ heuristic;\\ ad_domain\\ provided,\\ but\\ empty\\ \\(dsl\\ not\\ needed\\)$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] click-attribution.spec.js :: click-attribution.spec.js > Ad click blocking > m.js heuristic; no ad_domain param, but missing dsl param",
+      "file": "click-attribution.spec.js",
+      "test_id": "click-attribution.spec.js > Ad click blocking > m.js heuristic; no ad_domain param, but missing dsl param",
+      "grep_str": "Ad click blocking m.js heuristic; no ad_domain param, but missing dsl param",
+      "leaf_title": "m.js heuristic; no ad_domain param, but missing dsl param",
+      "index_in_file": 5,
+      "file_clean_count": 10,
+      "grep_regex": "m\\.js\\ heuristic;\\ no\\ ad_domain\\ param,\\ but\\ missing\\ dsl\\ param$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] click-attribution.spec.js :: click-attribution.spec.js > Ad click blocking > m.js heuristic; no ad_domain param; dsl param included",
+      "file": "click-attribution.spec.js",
+      "test_id": "click-attribution.spec.js > Ad click blocking > m.js heuristic; no ad_domain param; dsl param included",
+      "grep_str": "Ad click blocking m.js heuristic; no ad_domain param; dsl param included",
+      "leaf_title": "m.js heuristic; no ad_domain param; dsl param included",
+      "index_in_file": 6,
+      "file_clean_count": 10,
+      "grep_regex": "m\\.js\\ heuristic;\\ no\\ ad_domain\\ param;\\ dsl\\ param\\ included$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] click-attribution.spec.js :: click-attribution.spec.js > Ad click blocking > y.js ad-company-provided; ad_domain provided (u3 not needed)",
+      "file": "click-attribution.spec.js",
+      "test_id": "click-attribution.spec.js > Ad click blocking > y.js ad-company-provided; ad_domain provided (u3 not needed)",
+      "grep_str": "Ad click blocking y.js ad-company-provided; ad_domain provided (u3 not needed)",
+      "leaf_title": "y.js ad-company-provided; ad_domain provided (u3 not needed)",
+      "index_in_file": 7,
+      "file_clean_count": 10,
+      "grep_regex": "y\\.js\\ ad\\-company\\-provided;\\ ad_domain\\ provided\\ \\(u3\\ not\\ needed\\)$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] click-attribution.spec.js :: click-attribution.spec.js > Ad click blocking > y.js heuristic; ad_domain provided, but empty (u3 not needed)",
+      "file": "click-attribution.spec.js",
+      "test_id": "click-attribution.spec.js > Ad click blocking > y.js heuristic; ad_domain provided, but empty (u3 not needed)",
+      "grep_str": "Ad click blocking y.js heuristic; ad_domain provided, but empty (u3 not needed)",
+      "leaf_title": "y.js heuristic; ad_domain provided, but empty (u3 not needed)",
+      "index_in_file": 8,
+      "file_clean_count": 10,
+      "grep_regex": "y\\.js\\ heuristic;\\ ad_domain\\ provided,\\ but\\ empty\\ \\(u3\\ not\\ needed\\)$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] click-attribution.spec.js :: click-attribution.spec.js > Ad click blocking > y.js heuristic; no ad_domain param, but missing u3 param",
+      "file": "click-attribution.spec.js",
+      "test_id": "click-attribution.spec.js > Ad click blocking > y.js heuristic; no ad_domain param, but missing u3 param",
+      "grep_str": "Ad click blocking y.js heuristic; no ad_domain param, but missing u3 param",
+      "leaf_title": "y.js heuristic; no ad_domain param, but missing u3 param",
+      "index_in_file": 9,
+      "file_clean_count": 10,
+      "grep_regex": "y\\.js\\ heuristic;\\ no\\ ad_domain\\ param,\\ but\\ missing\\ u3\\ param$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] click-attribution.spec.js :: click-attribution.spec.js > Ad click blocking > y.js heuristic; no ad_domain param; u3 param included",
+      "file": "click-attribution.spec.js",
+      "test_id": "click-attribution.spec.js > Ad click blocking > y.js heuristic; no ad_domain param; u3 param included",
+      "grep_str": "Ad click blocking y.js heuristic; no ad_domain param; u3 param included",
+      "leaf_title": "y.js heuristic; no ad_domain param; u3 param included",
+      "index_in_file": 10,
+      "file_clean_count": 10,
+      "grep_regex": "y\\.js\\ heuristic;\\ no\\ ad_domain\\ param;\\ u3\\ param\\ included$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] storage-blocking.spec.js :: storage-blocking.spec.js > Storage blocking Tests > Blocks storage correctly on https://privacy-test-pages.site/privacy-protections/storage-blocking/",
+      "file": "storage-blocking.spec.js",
+      "test_id": "storage-blocking.spec.js > Storage blocking Tests > Blocks storage correctly on https://privacy-test-pages.site/privacy-protections/storage-blocking/",
+      "grep_str": "Storage blocking Tests Blocks storage correctly on https://privacy-test-pages.site/privacy-protections/storage-blocking/",
+      "leaf_title": "Blocks storage correctly on https://privacy-test-pages.site/privacy-protections/storage-blocking/",
+      "index_in_file": 1,
+      "file_clean_count": 8,
+      "grep_regex": "Blocks\\ storage\\ correctly\\ on\\ https://privacy\\-test\\-pages\\.site/privacy\\-protections/storage\\-blocking/$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] storage-blocking.spec.js :: storage-blocking.spec.js > Storage blocking Tests > Cookie blocking tests > On broken.third-party.site does not block iFrame tracker cookies from same entity",
+      "file": "storage-blocking.spec.js",
+      "test_id": "storage-blocking.spec.js > Storage blocking Tests > Cookie blocking tests > On broken.third-party.site does not block iFrame tracker cookies from same entity",
+      "grep_str": "Storage blocking Tests Cookie blocking tests On broken.third-party.site does not block iFrame tracker cookies from same entity",
+      "leaf_title": "On broken.third-party.site does not block iFrame tracker cookies from same entity",
+      "index_in_file": 2,
+      "file_clean_count": 8,
+      "grep_regex": "On\\ broken\\.third\\-party\\.site\\ does\\ not\\ block\\ iFrame\\ tracker\\ cookies\\ from\\ same\\ entity$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    }
+  ]
+}
