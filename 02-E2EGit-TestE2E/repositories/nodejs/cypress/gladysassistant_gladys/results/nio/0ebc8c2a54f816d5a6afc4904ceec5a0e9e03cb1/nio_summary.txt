@@ -1,0 +1,19 @@
+=== Analisi NIO / SELF_REPEAT (<F, F>): 0ebc8c2a54f816d5a6afc4904ceec5a0e9e03cb1 ===
+Run SELF_REPEAT: 1 | Test con coppia (1o, 2o): 110 | NIO Rate: 8.18% | Durata: 654.4s
+
+  - IDEMPOTENT_PASS   : 98
+  - NIO_SELF_POLLUTER : 9
+  - NIO_SELF_ENABLER  : 0
+  - ALWAYS_FAIL       : 0
+  - OTHER             : 3
+
+[NIO_SELF_POLLUTER] (9):
+  * [chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Create new account - check page | pairs=[('PASS', 'FAIL')] | err=Timed out retrying after 30000ms: Expected to find content: 'Create local account' but never did.
+  * [chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Create new account - done | pairs=[('PASS', 'FAIL')] | err=`cy.clear()` failed because it requires a DOM element.
+  * [chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Create new account - empty form | pairs=[('PASS', 'FAIL')] | err=Timed out retrying after 30000ms: Expected to find content: 'Create Account' within the selector: 'button' but never did
+  * [chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Create new account - not same password | pairs=[('PASS', 'FAIL')] | err=`cy.clear()` failed because it requires a DOM element.
+  * [chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Create new account - too short password | pairs=[('PASS', 'FAIL')] | err=`cy.type()` failed because it requires a DOM element.
+  * [chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Setup house - done | pairs=[('PASS', 'FAIL')] | err=Timed out retrying after 30000ms: Expected to find content: 'Add' within the selector: 'button' but never did.
+  * [chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Setup preferences - done | pairs=[('PASS', 'FAIL')] | err=Timed out retrying after 30000ms: Expected to find content: 'Save settings' within the selector: 'button' but never did.
+  * [chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Setup success - done | pairs=[('PASS', 'FAIL')] | err=Timed out retrying after 30000ms: Expected to find content: 'Go to the Dashboard' but never did.
+  * [chrome] cypress/e2e/routes/0-signup/SignUp.cy.js :: Sign-up Sign-Up - Check   page | pairs=[('PASS', 'FAIL')] | err=Timed out retrying after 30000ms: expected '/login' to equal '/signup'
