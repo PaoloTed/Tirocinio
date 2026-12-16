@@ -1,0 +1,12 @@
+=== Analisi NIO / SELF_REPEAT (<F, F>): f6dca5adf05ef6bed9605a1535999ab0bbbf063e ===
+Run SELF_REPEAT: 1 | Test con coppia (1o, 2o): 101 | NIO Rate: 1.98% | Durata: 1565.8s
+
+  - IDEMPOTENT_PASS   : 62
+  - NIO_SELF_POLLUTER : 2
+  - NIO_SELF_ENABLER  : 0
+  - ALWAYS_FAIL       : 9
+  - OTHER             : 28
+
+[NIO_SELF_POLLUTER] (2):
+  * [chromium] admin/login.spec.ts :: admin/login.spec.ts > Login > Rate limit > Should display a rate limit error message after 5 attempts to login | pairs=[('PASS', 'FAIL')] | err=Error: locator.click: Test ended.
+  * [chromium] content-type-builder/collection-type/edit-collection-type.spec.ts :: content-type-builder/collection-type/edit-collection-type.spec.ts > Edit collection type > Can update relation of type manyToOne to oneToOne | pairs=[('PASS', 'FAIL')] | err=Error: Timed out 20000ms waiting for expect(locator).toBeVisible()

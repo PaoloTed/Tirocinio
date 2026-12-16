@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261216_111813_SELF_REPEAT_1,nhn_tui.calendar,b53e765e8d896ab7c63d9b9b9515904119a72f46,SELF_REPEAT,,370,364,0,6,935539
