@@ -1,0 +1,12 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): e71e6ce2473a62b807104b1f2ea7bb2b1b5c6135 ===
+Run registrate: 1 | Test unici: 38 | NIO Candidate Rate: 0.00% | Durata totale: 197.2s
+
+  - IDEMPOTENT_PASS : 37
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 0
+  - MIXED_FLAKY     : 0
+  - OTHER           : 1
+
+[OTHER] (1):
+  * [chromium] integration/examples/inlines.test.ts :: integration/examples/inlines.test.ts > Inlines example > arrow keys skip over read-only inline | pairs=[('SKIP', 'SKIP')] | note=
