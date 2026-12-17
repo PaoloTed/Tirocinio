@@ -1,0 +1,13 @@
+run_id,test_rank,repeat_idx,test_id,file,project,start_time,status,duration_ms,error_summary
+20261217_014650_ENTIRE_SUITE,1,1,smoke-test.spec.ts > Shows welcome screen on first run,smoke-test.spec.ts,chromium,2026-12-17T01:46:54.266Z,passed,8772,
+20261217_014650_ENTIRE_SUITE,1,2,smoke-test.spec.ts > Shows welcome screen on first run,smoke-test.spec.ts,chromium,2026-12-17T01:47:04.713Z,passed,2992,
+20261217_014650_ENTIRE_SUITE,2,1,smoke-test.spec.ts > Doesn't show welcome screen after user finishes it,smoke-test.spec.ts,chromium,2026-12-17T01:47:11.927Z,passed,14064,
+20261217_014650_ENTIRE_SUITE,2,2,smoke-test.spec.ts > Doesn't show welcome screen after user finishes it,smoke-test.spec.ts,chromium,2026-12-17T01:47:27.443Z,passed,8996,
+20261217_014650_ENTIRE_SUITE,3,1,smoke-test.spec.ts > Can create a story,smoke-test.spec.ts,chromium,2026-12-17T01:47:40.612Z,passed,15830,
+20261217_014650_ENTIRE_SUITE,3,2,smoke-test.spec.ts > Can create a story,smoke-test.spec.ts,chromium,2026-12-17T01:47:58.085Z,passed,9103,
+20261217_014650_ENTIRE_SUITE,4,1,smoke-test.spec.ts > Persists passage edits,smoke-test.spec.ts,chromium,2026-12-17T01:48:11.360Z,passed,20142,
+20261217_014650_ENTIRE_SUITE,4,2,smoke-test.spec.ts > Persists passage edits,smoke-test.spec.ts,chromium,2026-12-17T01:48:32.362Z,passed,10376,
+20261217_014650_ENTIRE_SUITE,5,1,smoke-test.spec.ts > Persists passage renames,smoke-test.spec.ts,chromium,2026-12-17T01:48:46.618Z,passed,13848,
+20261217_014650_ENTIRE_SUITE,5,2,smoke-test.spec.ts > Persists passage renames,smoke-test.spec.ts,chromium,2026-12-17T01:49:02.036Z,passed,9142,
+20261217_014650_ENTIRE_SUITE,6,1,smoke-test.spec.ts > Creates a simple story and plays it,smoke-test.spec.ts,chromium,2026-12-17T01:49:15.426Z,passed,22924,
+20261217_014650_ENTIRE_SUITE,6,2,smoke-test.spec.ts > Creates a simple story and plays it,smoke-test.spec.ts,chromium,2026-12-17T01:49:39.116Z,passed,10367,
