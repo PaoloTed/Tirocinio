@@ -1,0 +1,13 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): bba86f63ac271e97516d9acd6f2caab6a550ea0c ===
+Run registrate: 1 | Test unici: 9 | NIO Candidate Rate: 22.22% | Durata totale: 110.2s
+
+  - IDEMPOTENT_PASS : 7
+  - NIO_CANDIDATE   : 2
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 0
+  - MIXED_FLAKY     : 0
+  - OTHER           : 0
+
+[NIO_CANDIDATE] (2):
+  * [chromium] components/selectbox.test.ts :: components/selectbox.test.ts > Check adding additional item to OneToMany field and saving functions as expected | pairs=[('PASS', 'FAIL')] | err=Test timeout of 20000ms exceeded.
+  * [chromium] issues/gh192.test.ts :: issues/gh192.test.ts > ensure toast is displayed with the name of the item after creation | pairs=[('PASS', 'FAIL')] | err=Test timeout of 20000ms exceeded.
