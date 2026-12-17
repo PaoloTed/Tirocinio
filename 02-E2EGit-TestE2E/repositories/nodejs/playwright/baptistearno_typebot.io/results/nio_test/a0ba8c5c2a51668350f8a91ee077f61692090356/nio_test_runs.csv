@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261217_085232_ENTIRE_SUITE,baptistearno_typebot.io,a0ba8c5c2a51668350f8a91ee077f61692090356,ENTIRE_SUITE,87,174,6,0,0,81,0,5640891
