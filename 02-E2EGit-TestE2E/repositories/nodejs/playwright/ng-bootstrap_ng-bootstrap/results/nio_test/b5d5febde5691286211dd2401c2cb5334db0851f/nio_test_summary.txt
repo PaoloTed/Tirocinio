@@ -1,0 +1,12 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): b5d5febde5691286211dd2401c2cb5334db0851f ===
+Run registrate: 1 | Test unici: 186 | NIO Candidate Rate: 0.00% | Durata totale: 498.6s
+
+  - IDEMPOTENT_PASS : 185
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 0
+  - MIXED_FLAKY     : 0
+  - OTHER           : 1
+
+[OTHER] (1):
+  * [chromium] app/offcanvas/focus/offcanvas-focus.e2e-spec.ts :: app/offcanvas/focus/offcanvas-focus.e2e-spec.ts > Offcanvas > should focus offcanvas panel if there is no focusable content after opening | pairs=[('SKIP', 'SKIP')] | note=

@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261217_023927_ENTIRE_SUITE,ng-bootstrap_ng-bootstrap,b5d5febde5691286211dd2401c2cb5334db0851f,ENTIRE_SUITE,186,372,185,0,0,0,1,498590
