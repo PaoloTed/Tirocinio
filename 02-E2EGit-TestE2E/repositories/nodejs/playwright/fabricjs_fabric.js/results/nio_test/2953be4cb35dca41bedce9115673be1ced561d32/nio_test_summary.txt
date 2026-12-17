@@ -1,0 +1,13 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 2953be4cb35dca41bedce9115673be1ced561d32 ===
+Run registrate: 1 | Test unici: 20 | NIO Candidate Rate: 0.00% | Durata totale: 142.6s
+
+  - IDEMPOTENT_PASS : 18
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 2
+  - MIXED_FLAKY     : 0
+  - OTHER           : 0
+
+[ALWAYS_FAIL] (2):
+  * [chromium] text/adding-text/index.spec.ts :: text/adding-text/index.spec.ts > adding new lines and copy paste - splitByGrapheme: false | pairs=[('FAIL', 'FAIL')] | err=Screenshot comparison failed:
+  * [chromium] text/adding-text/index.spec.ts :: text/adding-text/index.spec.ts > adding new lines and copy paste - splitByGrapheme: true | pairs=[('FAIL', 'FAIL')] | err=Screenshot comparison failed:
