@@ -1,0 +1,40 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 55b565b5e88fb5d9715114686687517c465e8a8b ===
+Run registrate: 1 | Test unici: 34 | NIO Candidate Rate: 0.00% | Durata totale: 2043.8s
+
+  - IDEMPOTENT_PASS : 9
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 1
+  - ALWAYS_FAIL     : 20
+  - MIXED_FLAKY     : 0
+  - OTHER           : 4
+
+[FAIL_THEN_PASS - NON NIO (brittle/flaky al 1o giro)] (1):
+  * [chromium] test/contents.test.ts :: test/contents.test.ts > Contents Tests > Download a notebook | pairs=[('FAIL', 'PASS')]
+
+[ALWAYS_FAIL] (20):
+  * [chromium] test/contents.test.ts :: test/contents.test.ts > Contents Tests > Create a new notebook and delete it | pairs=[('FAIL', 'FAIL')] | err=page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/lab/index.html
+  * [chromium] test/contents.test.ts :: test/contents.test.ts > Contents Tests > Edit a file existing on the server should not create a duplicate | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chromium] test/contents.test.ts :: test/contents.test.ts > Contents Tests > Open a file existing on the server | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chromium] test/embed.test.ts :: test/embed.test.ts > Embed the REPL app > Page | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded while running "beforeEach" hook.
+  * [chromium] test/general.test.ts :: test/general.test.ts > General Tests > Enter Simple Mode | pairs=[('FAIL', 'FAIL')] | err=Screenshot comparison failed:
+  * [chromium] test/general.test.ts :: test/general.test.ts > General Tests > Launch Screen | pairs=[('FAIL', 'FAIL')] | err=Screenshot comparison failed:
+  * [chromium] test/general.test.ts :: test/general.test.ts > General Tests > Toggle Dark theme | pairs=[('FAIL', 'FAIL')] | err=Screenshot comparison failed:
+  * [chromium] test/general.test.ts :: test/general.test.ts > General Tests > Toggle Federated Theme | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chromium] test/kernels.spec.ts :: test/kernels.spec.ts > Kernels > Basic code execution | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chromium] test/kernels.spec.ts :: test/kernels.spec.ts > Kernels > Default kernel name | pairs=[('FAIL', 'FAIL')] | err=Screenshot comparison failed:
+  * [chromium] test/notebook.test.ts :: test/notebook.test.ts > Notebook Tests > Toggle Dark theme | pairs=[('FAIL', 'FAIL')] | err=Screenshot comparison failed:
+  * [chromium] test/notebook.test.ts :: test/notebook.test.ts > Notebook Tests > Tree Screen | pairs=[('FAIL', 'FAIL')] | err=page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/tree/index.html
+  * [chromium] test/notebook.test.ts :: test/notebook.test.ts > Notebook file opener > Open intro.ipynb with the JSON factory | pairs=[('FAIL', 'FAIL')] | err=Screenshot comparison failed:
+  * [chromium] test/notebook.test.ts :: test/notebook.test.ts > Notebook file opener > Open iris.csv with the CSV Viewer factory | pairs=[('FAIL', 'FAIL')] | err=Screenshot comparison failed:
+  * [chromium] test/notebook.test.ts :: test/notebook.test.ts > Notebook file opener > Open matplotlib.png with the Image factory | pairs=[('FAIL', 'FAIL')] | err=Screenshot comparison failed:
+  * [chromium] test/notebook.test.ts :: test/notebook.test.ts > Switch between Notebook and JupyterLab > Open a notebook with JupyterLab | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chromium] test/notebook.test.ts :: test/notebook.test.ts > Switch between Notebook and JupyterLab > Open a notebook with Notebook | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chromium] test/notebook.test.ts :: test/notebook.test.ts > Switch between Notebook and JupyterLab > Open the notebook file browser | pairs=[('FAIL', 'FAIL')] | err=page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/lab/index.html
+  * [chromium] test/repl.test.ts :: test/repl.test.ts > REPL Tests > Page | pairs=[('FAIL', 'FAIL')] | err=page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/repl/index.html?toolbar=1&kernel=javascript
+  * [chromium] test/repl.test.ts :: test/repl.test.ts > REPL Tests > Toggle Dark theme | pairs=[('FAIL', 'FAIL')] | err=Screenshot comparison failed:
+
+[OTHER] (4):
+  * [chromium] test/contents.test.ts :: test/contents.test.ts > Contents Tests > Create a new notebook, edit and reload | pairs=[] | note=missing_repeat_execution
+  * [chromium] test/kernels.spec.ts :: test/kernels.spec.ts > Kernels > Kernel shutdown | pairs=[] | note=missing_repeat_execution
+  * [chromium] test/notebook.test.ts :: test/notebook.test.ts > Notebook favicons > Busy favicon when executing a cell | pairs=[] | note=missing_repeat_execution
+  * [chromium] test/renderers.test.ts :: test/renderers.test.ts > Renderers > MathJax | pairs=[] | note=missing_repeat_execution
