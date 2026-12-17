@@ -1,0 +1,24 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 408a26911447c37a3c3be033ffdff336d9c3573e ===
+Run registrate: 1 | Test unici: 175 | NIO Candidate Rate: 0.00% | Durata totale: 621.9s
+
+  - IDEMPOTENT_PASS : 162
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 0
+  - MIXED_FLAKY     : 0
+  - OTHER           : 13
+
+[OTHER] (13):
+  * [chromium] test-camera.spec.ts :: test-camera.spec.ts > camera > hand tool | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] test-camera.spec.ts :: test-camera.spec.ts > camera > minimap | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] test-camera.spec.ts :: test-camera.spec.ts > camera > panning | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] test-camera.spec.ts :: test-camera.spec.ts > camera > pinching | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Canvas events > cancel | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Canvas events > complete | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Canvas events > interrupt | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] test-canvas-events.spec.ts :: test-canvas-events.spec.ts > Canvas events > wheel events | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] test-clipboard.spec.ts :: test-clipboard.spec.ts > clipboard tests > copy and paste from context menu | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] test-clipboard.spec.ts :: test-clipboard.spec.ts > clipboard tests > copy and paste from keyboard shortcut | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] test-clipboard.spec.ts :: test-clipboard.spec.ts > clipboard tests > copy and paste from main menu | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] test-style-panel.spec.ts :: test-style-panel.spec.ts > mobile style panel > opens and closes as expected | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] test-style-panel.spec.ts :: test-style-panel.spec.ts > mobile style panel > style menu button is disabled for the eraser tool | pairs=[('SKIP', 'SKIP')] | note=

@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261217_061116_ENTIRE_SUITE,xtermjs_xterm.js,53bc9f8442994d75ad522a117a0c2ffd78e50781,ENTIRE_SUITE,463,869,129,0,0,0,334,357013

@@ -1,0 +1,22 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 289872fecf233b40a46d3a75921b186546218a37 ===
+Run registrate: 1 | Test unici: 66 | NIO Candidate Rate: 0.00% | Durata totale: 861.1s
+
+  - IDEMPOTENT_PASS : 57
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 8
+  - MIXED_FLAKY     : 0
+  - OTHER           : 1
+
+[ALWAYS_FAIL] (8):
+  * [chromium] amp-protection.spec.js :: amp-protection.spec.js > Test AMP link protection > Redirects AMP URLs correctly | pairs=[('FAIL', 'FAIL')] | err=Error: google.com AMP Links: *Simple link
+  * [chromium] click-to-load-youtube.spec.js :: click-to-load-youtube.spec.js > Test YouTube Click To Load > CTL: YouTube Preview | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBe(expected) // Object.is equality
+  * [chromium] click-to-load-youtube.spec.js :: click-to-load-youtube.spec.js > Test YouTube Click To Load > CTL: YouTube interacting with iframe API | pairs=[('FAIL', 'FAIL')] | err=Error: page.waitForFunction: EvalError: Refused to evaluate a string as JavaScript because 'unsafe-eval' is not an allow
+  * [chromium] facebook-sdk-schema.spec.js :: facebook-sdk-schema.spec.js > Facebook SDK schema > CTL: Facebook SDK schema hasn't changed | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toEqual(expected) // deep equality
+  * [chromium] fire-button.spec.js :: fire-button.spec.js > Fire Button > burn > clear data without clearing tabs | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toEqual(expected) // deep equality
+  * [chromium] fire-button.spec.js :: fire-button.spec.js > Fire Button > burn > clears all browser storage | pairs=[('FAIL', 'FAIL')] | err=Error: localStorage data should be cleared
+  * [chromium] fire-button.spec.js :: fire-button.spec.js > Fire Button > burn > clears tabs and storage | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toEqual(expected) // deep equality
+  * [chromium] fire-button.spec.js :: fire-button.spec.js > Fire Button > burn > exempts duckduckgo.com cookies | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toMatchObject(expected)
+
+[OTHER] (1):
+  * [chromium] atb.spec.js :: atb.spec.js > install workflow > atb storage should retreive stored ATB value on reload | pairs=[('SKIP', 'SKIP')] | note=

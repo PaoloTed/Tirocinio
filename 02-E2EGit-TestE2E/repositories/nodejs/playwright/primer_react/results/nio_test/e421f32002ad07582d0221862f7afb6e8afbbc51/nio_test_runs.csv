@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261217_050349_ENTIRE_SUITE,primer_react,e421f32002ad07582d0221862f7afb6e8afbbc51,ENTIRE_SUITE,415,830,413,0,0,0,2,952342

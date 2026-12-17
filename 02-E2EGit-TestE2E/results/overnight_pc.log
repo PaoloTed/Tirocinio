@@ -52,3 +52,10 @@ $ python3 -u scripts/interfaccia/run_nio_test_docker.py e2e-duckduckgo /home/pao
   [44/66] PASS -> PASS   | https-loop-protection.spec.js > Loop protection > Loop protection page should prevent loading https:// infinately
   [45/66] PASS -> PASS   | navigator-interface.spec.js > navigatorInterface > injects navigator.duckduckgo interface into pages
   [46/66] PASS -> PASS   | navigator-interface.spec.js > navigatorInterface > does not inject into localhost
+  [47/66] PASS -> PASS   | onboarding.spec.js > onboarding > should manage the onboarding state and inject a script that calls window.onFirstSearchPostExtensionInstall on the first search post extension
+  [48/66] PASS -> PASS   | onboarding.spec.js > onboarding > should allow the site to perform extension health checks (Chrome only)
+  [49/66] PASS -> PASS   | onboarding.spec.js > onboarding > should allow the site to reschedule the counter messaging (Chrome only)
+  [50/66] PASS -> PASS   | privacy-dashboard.spec.js > Test privacy dashboard > Should load the dashboard with correct link text
+  [51/66] PASS -> PASS   | request-blocking.spec.js > Test request blocking > Should block all the test tracking requests
+  [52/66] PASS -> PASS   | request-blocking.spec.js > Test request blocking > serviceworkerInitiatedRequests exceptions should disable service worker blocking
+  [53/66] PASS -> PASS   | request-blocking.spec.js > Test request blocking > Blocking should not run on localhost

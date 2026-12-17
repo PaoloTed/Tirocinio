@@ -1,0 +1,13 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): e421f32002ad07582d0221862f7afb6e8afbbc51 ===
+Run registrate: 1 | Test unici: 415 | NIO Candidate Rate: 0.00% | Durata totale: 952.3s
+
+  - IDEMPOTENT_PASS : 413
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 0
+  - MIXED_FLAKY     : 0
+  - OTHER           : 2
+
+[OTHER] (2):
+  * [] components/Button.test.ts :: components/Button.test.ts > Button > Primary > light > axe @aat | pairs=[('SKIP', 'SKIP')] | note=
+  * [] components/LinkButton.test.ts :: components/LinkButton.test.ts > LinkButton > Primary > light > axe @aat | pairs=[('SKIP', 'SKIP')] | note=

@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261217_061912_ENTIRE_SUITE,floating-ui_floating-ui,25bba7d2d7a4366ab94964680b09ab3c83fc513b,ENTIRE_SUITE,854,1708,849,0,0,0,5,1540743

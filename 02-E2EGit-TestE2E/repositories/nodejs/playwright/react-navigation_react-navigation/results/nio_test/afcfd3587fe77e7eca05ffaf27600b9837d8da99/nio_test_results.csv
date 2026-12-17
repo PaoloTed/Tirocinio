@@ -1,0 +1,13 @@
+run_id,test_rank,repeat_idx,test_id,file,project,start_time,status,duration_ms,error_summary
+20261217_001840_ENTIRE_SUITE,1,1,index.test.ts > loads the example app,index.test.ts,Chromium,2026-12-17T00:18:52.481Z,passed,471,
+20261217_001840_ENTIRE_SUITE,1,2,index.test.ts > loads the example app,index.test.ts,Chromium,2026-12-17T00:18:53.825Z,passed,241,
+20261217_001840_ENTIRE_SUITE,2,1,Link.test.ts > loads the article screen,Link.test.ts,Chromium,2026-12-17T00:18:58.004Z,passed,327,
+20261217_001840_ENTIRE_SUITE,2,2,Link.test.ts > loads the article screen,Link.test.ts,Chromium,2026-12-17T00:18:59.254Z,passed,323,
+20261217_001840_ENTIRE_SUITE,3,1,Link.test.ts > goes to the album screen and goes back,Link.test.ts,Chromium,2026-12-17T00:19:04.052Z,passed,545,
+20261217_001840_ENTIRE_SUITE,3,2,Link.test.ts > goes to the album screen and goes back,Link.test.ts,Chromium,2026-12-17T00:19:05.061Z,passed,536,
+20261217_001840_ENTIRE_SUITE,4,1,Link.test.ts > replaces article with the album screen,Link.test.ts,Chromium,2026-12-17T00:19:09.369Z,passed,801,
+20261217_001840_ENTIRE_SUITE,4,2,Link.test.ts > replaces article with the album screen,Link.test.ts,Chromium,2026-12-17T00:19:10.456Z,passed,788,
+20261217_001840_ENTIRE_SUITE,5,1,Link.test.ts > preserves hash for navigation,Link.test.ts,Chromium,2026-12-17T00:19:15.069Z,passed,658,
+20261217_001840_ENTIRE_SUITE,5,2,Link.test.ts > preserves hash for navigation,Link.test.ts,Chromium,2026-12-17T00:19:16.009Z,passed,660,
+20261217_001840_ENTIRE_SUITE,6,1,server.test.ts > renders the home page,server.test.ts,Chromium,2026-12-17T00:19:20.553Z,passed,77,
+20261217_001840_ENTIRE_SUITE,6,2,server.test.ts > renders the home page,server.test.ts,Chromium,2026-12-17T00:19:20.855Z,passed,76,

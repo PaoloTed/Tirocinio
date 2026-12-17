@@ -1,0 +1,13 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): ae2f0429962798b61cad23143295bac20585fec6 ===
+Run registrate: 1 | Test unici: 111 | NIO Candidate Rate: 0.00% | Durata totale: 459.4s
+
+  - IDEMPOTENT_PASS : 109
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 2
+  - MIXED_FLAKY     : 0
+  - OTHER           : 0
+
+[ALWAYS_FAIL] (2):
+  * [webkit] mouse.spec.ts :: mouse.spec.ts > context menu select all and cut | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBe(expected) // Object.is equality
+  * [webkit] physical-keyboard.spec.ts :: physical-keyboard.spec.ts > keyboard cut and paste | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBe(expected) // Object.is equality

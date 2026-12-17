@@ -1,0 +1,11 @@
+run_id,test_rank,repeat_idx,test_id,file,project,start_time,status,duration_ms,error_summary
+20261217_001927_ENTIRE_SUITE,1,1,report.spec.js > should load overview panel,report.spec.js,chromium,2026-12-17T00:19:29.959Z,passed,191,
+20261217_001927_ENTIRE_SUITE,1,2,report.spec.js > should load overview panel,report.spec.js,chromium,2026-12-17T00:19:30.688Z,passed,190,
+20261217_001927_ENTIRE_SUITE,2,1,report.spec.js > should load assets panel,report.spec.js,chromium,2026-12-17T00:19:32.674Z,passed,229,
+20261217_001927_ENTIRE_SUITE,2,2,report.spec.js > should load assets panel,report.spec.js,chromium,2026-12-17T00:19:33.329Z,passed,224,
+20261217_001927_ENTIRE_SUITE,3,1,report.spec.js > should load modules panel,report.spec.js,chromium,2026-12-17T00:19:35.260Z,passed,309,
+20261217_001927_ENTIRE_SUITE,3,2,report.spec.js > should load modules panel,report.spec.js,chromium,2026-12-17T00:19:35.866Z,passed,307,
+20261217_001927_ENTIRE_SUITE,4,1,report.spec.js > should load packages panel,report.spec.js,chromium,2026-12-17T00:19:37.875Z,passed,206,
+20261217_001927_ENTIRE_SUITE,4,2,report.spec.js > should load packages panel,report.spec.js,chromium,2026-12-17T00:19:38.528Z,passed,203,
+20261217_001927_ENTIRE_SUITE,5,1,report.spec.js > should navigate to sections,report.spec.js,chromium,2026-12-17T00:19:40.496Z,passed,546,
+20261217_001927_ENTIRE_SUITE,5,2,report.spec.js > should navigate to sections,report.spec.js,chromium,2026-12-17T00:19:41.284Z,passed,535,

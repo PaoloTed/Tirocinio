@@ -1,0 +1,36 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 25bc8a514eb8b080a4ed23959ac4229f18cb3cff ===
+Run registrate: 1 | Test unici: 574 | NIO Candidate Rate: 0.00% | Durata totale: 2480.6s
+
+  - IDEMPOTENT_PASS : 553
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 1
+  - ALWAYS_FAIL     : 1
+  - MIXED_FLAKY     : 0
+  - OTHER           : 19
+
+[FAIL_THEN_PASS - NON NIO (brittle/flaky al 1o giro)] (1):
+  * [chromium] cards/html-card.test.js :: cards/html-card.test.js > Html card > can undo/redo content in html editor | pairs=[('FAIL', 'PASS')]
+
+[ALWAYS_FAIL] (1):
+  * [chromium] card-behaviour.test.js :: card-behaviour.test.js > Card behaviour > UP > moving through paragraph to card | pairs=[('FAIL', 'FAIL')] | err=expect(received).toEqual(expected) // deep equality
+
+[OTHER] (19):
+  * [chromium] card-behaviour.test.js :: card-behaviour.test.js > Card behaviour > CMD+BACKSPACE > on an populated paragraph after a card | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] card-behaviour.test.js :: card-behaviour.test.js > Card behaviour > CMD+BACKSPACE > on the first line of a multi-line paragraph after a card | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] card-behaviour.test.js :: card-behaviour.test.js > Card behaviour > inner editors > codemirror > can copy/paste | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] cards/bookmark-card.test.js :: cards/bookmark-card.test.js > Bookmark card > Error Handling > paste as link button removes card and inserts text node link | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] cards/embed-card.test.js :: cards/embed-card.test.js > Embed card > Error Handling > paste as link button removes card and inserts text node link | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] cards/embed-card.test.js :: cards/embed-card.test.js > Embed card > can delete and undo without losing caption | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] cards/image-card.test.js :: cards/image-card.test.js > Image card > can paste html to caption | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] cards/signup-card.test.js :: cards/signup-card.test.js > Signup card > changes the layout options from the settings panel | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] modals/UnsplashSelector.test.js :: modals/UnsplashSelector.test.js > Modals > can click like button, opens in new tab | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] modals/UnsplashSelector.test.js :: modals/UnsplashSelector.test.js > Modals > can close selector | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] modals/UnsplashSelector.test.js :: modals/UnsplashSelector.test.js > Modals > can download image | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] modals/UnsplashSelector.test.js :: modals/UnsplashSelector.test.js > Modals > can open selector | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] modals/UnsplashSelector.test.js :: modals/UnsplashSelector.test.js > Modals > can search for photos | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] modals/UnsplashSelector.test.js :: modals/UnsplashSelector.test.js > Modals > can select / zoom image | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] modals/UnsplashSelector.test.js :: modals/UnsplashSelector.test.js > Modals > closes a zoomed image when searching | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] modals/UnsplashSelector.test.js :: modals/UnsplashSelector.test.js > Modals > empty image card removed when closing model | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] modals/UnsplashSelector.test.js :: modals/UnsplashSelector.test.js > Modals > renders (empty) image card under container | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] modals/UnsplashSelector.test.js :: modals/UnsplashSelector.test.js > Modals > renders unsplash gallery | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] text-transforms/headings.test.js :: text-transforms/headings.test.js > Text transforms > Headings > on lists > "# " before list item converts list to h1 | pairs=[('SKIP', 'SKIP')] | note=

@@ -1,0 +1,34 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 6e1d394b9fc6e035399cd5c34d901df268adfaed ===
+Run registrate: 1 | Test unici: 54 | NIO Candidate Rate: 0.00% | Durata totale: 1967.7s
+
+  - IDEMPOTENT_PASS : 31
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 23
+  - MIXED_FLAKY     : 0
+  - OTHER           : 0
+
+[ALWAYS_FAIL] (23):
+  * [] ../../src/tests/debug.test.ts :: debug.test.js > OpenSumi Debug > ContextMenu on DebugConsole should be work | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBeTruthy()
+  * [] ../../src/tests/debug.test.ts :: debug.test.js > OpenSumi Debug > Debug breakpoint editor glyph margin should be worked | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBeDefined()
+  * [] ../../src/tests/debug.test.ts :: debug.test.js > OpenSumi Debug > Run Debug by Javascript Debug Terminal | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [] ../../src/tests/debug.test.ts :: debug.test.js > OpenSumi Debug > Run Debug should be worked | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBeDefined()
+  * [] ../../src/tests/editor.test.ts :: editor.test.js > OpenSumi Editor > Go to Symbol... should be worked | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [] ../../src/tests/editor.test.ts :: editor.test.js > OpenSumi Editor > copy path from file explorer to the editor content | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [] ../../src/tests/explorer-view.test.ts :: explorer-view.test.js > OpenSumi Explorer Panel > can filter files on the filetree | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBeDefined()
+  * [] ../../src/tests/explorer-view.test.ts :: explorer-view.test.js > OpenSumi Explorer Panel > can new file from toolbar | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBeDefined()
+  * [] ../../src/tests/explorer-view.test.ts :: explorer-view.test.js > OpenSumi Explorer Panel > can new folder by context menu | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBeDefined()
+  * [] ../../src/tests/explorer-view.test.ts :: explorer-view.test.js > OpenSumi Explorer Panel > can new folder from toolbar | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBeDefined()
+  * [] ../../src/tests/explorer-view.test.ts :: explorer-view.test.js > OpenSumi Explorer Panel > create file with path | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBeDefined()
+  * [] ../../src/tests/explorer-view.test.ts :: explorer-view.test.js > OpenSumi Explorer Panel > fileTree should be updated while create directory from terminal | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBeDefined()
+  * [] ../../src/tests/explorer-view.test.ts :: explorer-view.test.js > OpenSumi Explorer Panel > when a new file is created in the folder, the rest of the expanded folders are still expanded | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBeTruthy()
+  * [] ../../src/tests/extension.test.ts :: extension.test.js > OpenSumi Extension > The scm TreeNode view need reShow | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBeTruthy()
+  * [] ../../src/tests/extension.test.ts :: extension.test.js > OpenSumi Extension > The scm TreeNode view need show | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBeTruthy()
+  * [] ../../src/tests/language.test.ts :: language.test.js > OpenSumi Language > Go to Defination by cmd + click | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBeTruthy()
+  * [] ../../src/tests/output.test.ts :: output.test.js > OpenSumi Output View > clean output content | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBeTruthy()
+  * [] ../../src/tests/output.test.ts :: output.test.js > OpenSumi Output View > get `TypeScript` channel output content | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBeTruthy()
+  * [] ../../src/tests/scm.test.ts :: scm.test.js > OpenSumi SCM Panel > SCM list view mode is work | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [] ../../src/tests/scm.test.ts :: scm.test.js > OpenSumi SCM Panel > The "U" charset should on the files tail after git initialized | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBe(expected) // Object.is equality
+  * [] ../../src/tests/scm.test.ts :: scm.test.js > OpenSumi SCM Panel > The "U" charset should on the files tail on SCM view | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBe(expected) // Object.is equality
+  * [] ../../src/tests/search-view.test.ts :: search-view.test.js > OpenSumi Search Panel > File content can not be search after deleted | pairs=[('FAIL', 'FAIL')] | err=TypeError: Cannot read properties of undefined (reading 'isVisible')
+  * [] ../../src/tests/search-view.test.ts :: search-view.test.js > OpenSumi Search Panel > Open file with diffEditor | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBeDefined()

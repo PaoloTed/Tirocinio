@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261217_000108_ENTIRE_SUITE,duckduckgo_duckduckgo-privacy-extension,289872fecf233b40a46d3a75921b186546218a37,ENTIRE_SUITE,66,132,57,0,0,8,1,861118

@@ -1,0 +1,15 @@
+[2026-12-17 00:17:32Z] duckduckgo_duckduckgo-privacy-extension | 987.4s | ES: tot=66 idemp=57 nio=0 fail2=8 | IM3x: skipped
+[2026-12-17 00:18:38Z] modernweb-dev_web | 65.4s | ES: tot=11 idemp=11 nio=0 fail2=0 | IM3x: skipped
+[2026-12-17 00:19:25Z] react-navigation_react-navigation | 47.0s | ES: tot=6 idemp=6 nio=0 fail2=0 | IM3x: skipped
+[2026-12-17 00:19:45Z] relative-ci_bundle-stats | 20.3s | ES: tot=5 idemp=5 nio=0 fail2=0 | IM3x: skipped
+[2026-12-17 00:19:54Z] vercel_turbo | 8.4s | ES: tot=1 idemp=1 nio=0 fail2=0 | IM3x: skipped
+[2026-12-17 00:59:59Z] opensumi_core | 2405.3s | ES: tot=54 idemp=31 nio=0 fail2=23 | IM3x: skipped
+[2026-12-17 02:18:04Z] nocodb_nocodb | 4685.1s | ES: tot=158 idemp=68 nio=0 fail2=0 | IM3x: skipped
+[2026-12-17 04:24:10Z] jupyterlab_jupyterlab | 7566.3s | ES: none | IM3x: skipped | ERR=TimeoutExpired: Command '['python3', '-u', 'scripts/interfaccia/run_nio_test_docker.py', 'e2e-jupyterlab', '/home/paolo/Scrivania/Universita/Tirocinio/02-E2EGit-TestE2E/repositories/nodejs/playwri
+[2026-12-17 04:33:11Z] arnog_mathlive | 540.8s | ES: tot=111 idemp=109 nio=0 fail2=2 | IM3x: skipped
+[2026-12-17 04:45:53Z] tldraw_tldraw | 762.2s | ES: tot=175 idemp=162 nio=0 fail2=0 | IM3x: skipped
+[2026-12-17 04:58:02Z] mui_material-ui | 728.8s | ES: tot=23 idemp=20 nio=0 fail2=2 | IM3x: skipped
+[2026-12-17 05:19:49Z] primer_react | 1306.8s | ES: tot=415 idemp=413 nio=0 fail2=0 | IM3x: skipped
+[2026-12-17 06:05:55Z] tryghost_koenig | 2766.2s | ES: tot=574 idemp=553 nio=0 fail2=1 | IM3x: skipped
+[2026-12-17 06:17:17Z] xtermjs_xterm.js | 682.2s | ES: tot=463 idemp=129 nio=0 fail2=0 | IM3x: skipped
+[2026-12-17 06:44:58Z] floating-ui_floating-ui | 1660.8s | ES: tot=854 idemp=849 nio=0 fail2=0 | IM3x: skipped

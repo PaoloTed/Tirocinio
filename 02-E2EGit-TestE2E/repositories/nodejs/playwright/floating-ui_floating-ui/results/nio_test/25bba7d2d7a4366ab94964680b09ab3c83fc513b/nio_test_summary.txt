@@ -1,0 +1,16 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 25bba7d2d7a4366ab94964680b09ab3c83fc513b ===
+Run registrate: 1 | Test unici: 854 | NIO Candidate Rate: 0.00% | Durata totale: 1540.7s
+
+  - IDEMPOTENT_PASS : 849
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 0
+  - MIXED_FLAKY     : 0
+  - OTHER           : 5
+
+[OTHER] (5):
+  * [] test/functional/inline.test.ts :: test/functional/inline.test.ts > chooses right client rect placed on the right | pairs=[('SKIP', 'SKIP')] | note=
+  * [] test/functional/top-layer.test.ts :: test/functional/top-layer.test.ts > top-layer, dialog, no transform, stack on popover [absolute] | pairs=[('SKIP', 'SKIP')] | note=
+  * [] test/functional/top-layer.test.ts :: test/functional/top-layer.test.ts > top-layer, dialog, no transform, stack on popover [fixed] | pairs=[('SKIP', 'SKIP')] | note=
+  * [] test/functional/top-layer.test.ts :: test/functional/top-layer.test.ts > top-layer, dialog, transform, stack on popover [absolute] | pairs=[('SKIP', 'SKIP')] | note=
+  * [] test/functional/top-layer.test.ts :: test/functional/top-layer.test.ts > top-layer, dialog, transform, stack on popover [fixed] | pairs=[('SKIP', 'SKIP')] | note=
