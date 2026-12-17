@@ -1,0 +1,22 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 52ac2a4855874fbf4661f591c3c72f8b28e24e99 ===
+Run registrate: 1 | Test unici: 77 | NIO Candidate Rate: 0.00% | Durata totale: 1441.2s
+
+  - IDEMPOTENT_PASS : 68
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 8
+  - MIXED_FLAKY     : 0
+  - OTHER           : 1
+
+[ALWAYS_FAIL] (8):
+  * [] ../../src/tests/theia-explorer-view.test.ts :: theia-explorer-view.test.js > Theia Explorer View > should delete compact folder "sampleDirectoryCompact/nestedFolder1" | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [] ../../src/tests/theia-explorer-view.test.ts :: theia-explorer-view.test.js > Theia Explorer View > should delete nested folder "sampleDirectoryCompact/nestedFolder1/nestedFolder2" | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [] ../../src/tests/theia-output-view.test.ts :: theia-output-view.test.js > Theia Output View > should be closable | pairs=[('FAIL', 'FAIL')] | err=TypeError: Cannot read properties of undefined (reading 'isClosable')
+  * [] ../../src/tests/theia-output-view.test.ts :: theia-output-view.test.js > Theia Output View > should be opened at the bottom and have the title "Output" | pairs=[('FAIL', 'FAIL')] | err=TypeError: Cannot read properties of undefined (reading 'isInSidePanel')
+  * [] ../../src/tests/theia-output-view.test.ts :: theia-output-view.test.js > Theia Output View > should check if the output view of the test output channel | pairs=[('FAIL', 'FAIL')] | err=TypeError: Cannot read properties of undefined (reading 'isOutputChannelSelected')
+  * [] ../../src/tests/theia-output-view.test.ts :: theia-output-view.test.js > Theia Output View > should check if the output view test channel shows the test output | pairs=[('FAIL', 'FAIL')] | err=TypeError: Cannot read properties of undefined (reading 'numberOfLines')
+  * [] ../../src/tests/theia-preference-view.test.ts :: theia-preference-view.test.js > Preference View > should be able to read, set, and reset Options preferences | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [] ../../src/tests/theia-text-editor.test.ts :: theia-text-editor.test.js > Theia Text Editor > should delete the line with line number 2 | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBe(expected) // Object.is equality
+
+[OTHER] (1):
+  * [] ../../src/tests/theia-application-shell.test.ts :: theia-application-shell.test.js > Theia Application Shell > should open and close a text editor many times | pairs=[('SKIP', 'SKIP')] | note=
