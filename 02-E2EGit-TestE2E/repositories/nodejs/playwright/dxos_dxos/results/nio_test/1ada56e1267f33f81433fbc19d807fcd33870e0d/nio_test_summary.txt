@@ -1,0 +1,19 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 1ada56e1267f33f81433fbc19d807fcd33870e0d ===
+Run registrate: 1 | Test unici: 26 | NIO Candidate Rate: 0.00% | Durata totale: 1003.4s
+
+  - IDEMPOTENT_PASS : 20
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 5
+  - MIXED_FLAKY     : 0
+  - OTHER           : 1
+
+[ALWAYS_FAIL] (5):
+  * [] collaboration.spec.ts :: collaboration.spec.ts > Collaboration tests > guest can jump to document host is viewing | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [] collaboration.spec.ts :: collaboration.spec.ts > Collaboration tests > guest joins host’s space | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [] collaboration.spec.ts :: collaboration.spec.ts > Collaboration tests > host and guest can see each others’ changes in same document | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [] collaboration.spec.ts :: collaboration.spec.ts > Collaboration tests > host and guest can see each others’ presence when same document is in focus | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [] halo.spec.ts :: halo.spec.ts > HALO tests > join new identity | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+
+[OTHER] (1):
+  * [] comments.spec.ts :: comments.spec.ts > Comments tests > cut & paste comment | pairs=[('SKIP', 'SKIP')] | note=

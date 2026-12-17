@@ -1,0 +1,53 @@
+run_id,test_rank,repeat_idx,test_id,file,project,start_time,status,duration_ms,error_summary
+20261217_111353_ENTIRE_SUITE,1,1,"basic.spec.ts > Basic tests > create identity, space is created by default",basic.spec.ts,,2026-12-17T11:13:54.980Z,passed,5583,
+20261217_111353_ENTIRE_SUITE,1,2,"basic.spec.ts > Basic tests > create identity, space is created by default",basic.spec.ts,,2026-12-17T11:14:03.124Z,passed,5514,
+20261217_111353_ENTIRE_SUITE,2,1,"basic.spec.ts > Basic tests > create space, which is displayed in tree",basic.spec.ts,,2026-12-17T11:14:10.260Z,passed,5775,
+20261217_111353_ENTIRE_SUITE,2,2,"basic.spec.ts > Basic tests > create space, which is displayed in tree",basic.spec.ts,,2026-12-17T11:14:16.869Z,passed,5860,
+20261217_111353_ENTIRE_SUITE,3,1,basic.spec.ts > Basic tests > create document,basic.spec.ts,,2026-12-17T11:14:24.320Z,passed,6996,
+20261217_111353_ENTIRE_SUITE,3,2,basic.spec.ts > Basic tests > create document,basic.spec.ts,,2026-12-17T11:14:32.132Z,passed,7191,
+20261217_111353_ENTIRE_SUITE,4,1,basic.spec.ts > Basic tests > error boundary is rendered on invalid storage version,basic.spec.ts,,2026-12-17T11:14:40.959Z,passed,9231,
+20261217_111353_ENTIRE_SUITE,4,2,basic.spec.ts > Basic tests > error boundary is rendered on invalid storage version,basic.spec.ts,,2026-12-17T11:14:51.037Z,passed,9324,
+20261217_111353_ENTIRE_SUITE,5,1,basic.spec.ts > Basic tests > reset device,basic.spec.ts,,2026-12-17T11:15:02.034Z,passed,16520,
+20261217_111353_ENTIRE_SUITE,5,2,basic.spec.ts > Basic tests > reset device,basic.spec.ts,,2026-12-17T11:15:19.386Z,passed,16440,
+20261217_111353_ENTIRE_SUITE,6,1,collaboration.spec.ts > Collaboration tests > guest joins host’s space,collaboration.spec.ts,,2026-12-17T11:15:37.424Z,timedOut,59998,Test timeout of 60000ms exceeded.
+20261217_111353_ENTIRE_SUITE,6,2,collaboration.spec.ts > Collaboration tests > guest joins host’s space,collaboration.spec.ts,,2026-12-17T11:16:39.259Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261217_111353_ENTIRE_SUITE,7,1,collaboration.spec.ts > Collaboration tests > host and guest can see each others’ presence when same document is in focus,collaboration.spec.ts,,2026-12-17T11:17:41.965Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261217_111353_ENTIRE_SUITE,7,2,collaboration.spec.ts > Collaboration tests > host and guest can see each others’ presence when same document is in focus,collaboration.spec.ts,,2026-12-17T11:18:43.854Z,timedOut,60002,Test timeout of 60000ms exceeded.
+20261217_111353_ENTIRE_SUITE,8,1,collaboration.spec.ts > Collaboration tests > host and guest can see each others’ changes in same document,collaboration.spec.ts,,2026-12-17T11:19:46.483Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261217_111353_ENTIRE_SUITE,8,2,collaboration.spec.ts > Collaboration tests > host and guest can see each others’ changes in same document,collaboration.spec.ts,,2026-12-17T11:20:48.367Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261217_111353_ENTIRE_SUITE,9,1,collaboration.spec.ts > Collaboration tests > guest can jump to document host is viewing,collaboration.spec.ts,,2026-12-17T11:21:51.073Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261217_111353_ENTIRE_SUITE,9,2,collaboration.spec.ts > Collaboration tests > guest can jump to document host is viewing,collaboration.spec.ts,,2026-12-17T11:22:52.872Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261217_111353_ENTIRE_SUITE,10,1,comments.spec.ts > Comments tests > create,comments.spec.ts,,2026-12-17T11:23:55.586Z,passed,7504,
+20261217_111353_ENTIRE_SUITE,10,2,comments.spec.ts > Comments tests > create,comments.spec.ts,,2026-12-17T11:24:03.913Z,passed,7650,
+20261217_111353_ENTIRE_SUITE,11,1,comments.spec.ts > Comments tests > edit message,comments.spec.ts,,2026-12-17T11:24:13.175Z,passed,7159,
+20261217_111353_ENTIRE_SUITE,11,2,comments.spec.ts > Comments tests > edit message,comments.spec.ts,,2026-12-17T11:24:21.171Z,passed,7309,
+20261217_111353_ENTIRE_SUITE,12,1,comments.spec.ts > Comments tests > delete message,comments.spec.ts,,2026-12-17T11:24:30.174Z,passed,7617,
+20261217_111353_ENTIRE_SUITE,12,2,comments.spec.ts > Comments tests > delete message,comments.spec.ts,,2026-12-17T11:24:38.620Z,passed,8160,
+20261217_111353_ENTIRE_SUITE,13,1,comments.spec.ts > Comments tests > delete thread,comments.spec.ts,,2026-12-17T11:24:48.378Z,passed,7791,
+20261217_111353_ENTIRE_SUITE,13,2,comments.spec.ts > Comments tests > delete thread,comments.spec.ts,,2026-12-17T11:24:57.043Z,passed,7399,
+20261217_111353_ENTIRE_SUITE,14,1,comments.spec.ts > Comments tests > undo delete thread,comments.spec.ts,,2026-12-17T11:25:06.059Z,passed,7637,
+20261217_111353_ENTIRE_SUITE,14,2,comments.spec.ts > Comments tests > undo delete thread,comments.spec.ts,,2026-12-17T11:25:14.560Z,passed,8148,
+20261217_111353_ENTIRE_SUITE,15,1,comments.spec.ts > Comments tests > selecting comment highlights thread and vice versa,comments.spec.ts,,2026-12-17T11:25:24.319Z,passed,8976,
+20261217_111353_ENTIRE_SUITE,15,2,comments.spec.ts > Comments tests > selecting comment highlights thread and vice versa,comments.spec.ts,,2026-12-17T11:25:34.153Z,passed,8620,
+20261217_111353_ENTIRE_SUITE,16,1,comments.spec.ts > Comments tests > cut & paste comment,comments.spec.ts,,2026-12-17T11:25:43.683Z,skipped,0,
+20261217_111353_ENTIRE_SUITE,16,2,comments.spec.ts > Comments tests > cut & paste comment,comments.spec.ts,,2026-12-17T11:25:43.684Z,skipped,0,
+20261217_111353_ENTIRE_SUITE,17,1,folders.spec.ts > Folder tests > create folder,folders.spec.ts,,2026-12-17T11:25:45.180Z,passed,6668,
+20261217_111353_ENTIRE_SUITE,17,2,folders.spec.ts > Folder tests > create folder,folders.spec.ts,,2026-12-17T11:25:52.704Z,passed,6336,
+20261217_111353_ENTIRE_SUITE,18,1,folders.spec.ts > Folder tests > re-order folders,folders.spec.ts,,2026-12-17T11:26:00.635Z,passed,10112,
+20261217_111353_ENTIRE_SUITE,18,2,folders.spec.ts > Folder tests > re-order folders,folders.spec.ts,,2026-12-17T11:26:11.606Z,passed,9981,
+20261217_111353_ENTIRE_SUITE,19,1,folders.spec.ts > Folder tests > drag object into folder,folders.spec.ts,,2026-12-17T11:26:23.178Z,passed,8256,
+20261217_111353_ENTIRE_SUITE,19,2,folders.spec.ts > Folder tests > drag object into folder,folders.spec.ts,,2026-12-17T11:26:32.249Z,passed,8086,
+20261217_111353_ENTIRE_SUITE,20,1,folders.spec.ts > Folder tests > deleting folder > moves item out of folder,folders.spec.ts,,2026-12-17T11:26:41.989Z,passed,9302,
+20261217_111353_ENTIRE_SUITE,20,2,folders.spec.ts > Folder tests > deleting folder > moves item out of folder,folders.spec.ts,,2026-12-17T11:26:52.086Z,passed,8392,
+20261217_111353_ENTIRE_SUITE,21,1,folders.spec.ts > Folder tests > deleting folder > moves folder with item out of folder,folders.spec.ts,,2026-12-17T11:27:02.073Z,passed,9125,
+20261217_111353_ENTIRE_SUITE,21,2,folders.spec.ts > Folder tests > deleting folder > moves folder with item out of folder,folders.spec.ts,,2026-12-17T11:27:12.054Z,passed,9036,
+20261217_111353_ENTIRE_SUITE,22,1,halo.spec.ts > HALO tests > join new identity,halo.spec.ts,,2026-12-17T11:27:22.737Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261217_111353_ENTIRE_SUITE,22,2,halo.spec.ts > HALO tests > join new identity,halo.spec.ts,,2026-12-17T11:28:24.159Z,timedOut,59998,Test timeout of 60000ms exceeded.
+20261217_111353_ENTIRE_SUITE,23,1,stack.spec.ts > Stack tests > create,stack.spec.ts,,2026-12-17T11:29:26.404Z,passed,6454,
+20261217_111353_ENTIRE_SUITE,23,2,stack.spec.ts > Stack tests > create,stack.spec.ts,,2026-12-17T11:29:33.694Z,passed,6310,
+20261217_111353_ENTIRE_SUITE,24,1,stack.spec.ts > Stack tests > create new document section,stack.spec.ts,,2026-12-17T11:29:41.657Z,passed,7534,
+20261217_111353_ENTIRE_SUITE,24,2,stack.spec.ts > Stack tests > create new document section,stack.spec.ts,,2026-12-17T11:29:50.007Z,passed,7581,
+20261217_111353_ENTIRE_SUITE,25,1,stack.spec.ts > Stack tests > create section from existing document,stack.spec.ts,,2026-12-17T11:29:59.208Z,passed,8162,
+20261217_111353_ENTIRE_SUITE,25,2,stack.spec.ts > Stack tests > create section from existing document,stack.spec.ts,,2026-12-17T11:30:08.226Z,passed,8283,
+20261217_111353_ENTIRE_SUITE,26,1,stack.spec.ts > Stack tests > reorder sections,stack.spec.ts,,2026-12-17T11:30:18.144Z,passed,8365,
+20261217_111353_ENTIRE_SUITE,26,2,stack.spec.ts > Stack tests > reorder sections,stack.spec.ts,,2026-12-17T11:30:27.351Z,passed,8862,
