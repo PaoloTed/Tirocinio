@@ -1,0 +1,4 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261217_000047_ISOLATED_METHOD_r1,documenso_documenso,369357aadd290ab705f141a79ccd40c9ddb70dca,ISOLATED_METHOD,4,8,2,1,0,1,0,171553
+20261217_000047_ISOLATED_METHOD_r2,documenso_documenso,369357aadd290ab705f141a79ccd40c9ddb70dca,ISOLATED_METHOD,4,8,2,1,0,1,0,170997
+20261217_000047_ISOLATED_METHOD_r3,documenso_documenso,369357aadd290ab705f141a79ccd40c9ddb70dca,ISOLATED_METHOD,4,8,2,1,0,1,0,171546

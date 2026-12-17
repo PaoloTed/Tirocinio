@@ -1,0 +1,22 @@
+=== Confronto 3 Modalita' NIO (<t, t>, Wei et al. ICSE '22): 369357aadd290ab705f141a79ccd40c9ddb70dca ===
+Scope: pr-711-deletion-of-documents.spec.ts | Test confrontati: 4 (presenti in tutte e 3 le visioni: 0)
+
+Riepilogo per modalita' (sul set confrontato):
+  Modalita'        | Test | File | Wall(s) | ExecSet(s) | IDEMP | NIO | FAIL2 | F->P | OTHER
+  -----------------+------+------+---------+------------+-------+-----+-------+------+------
+  entire-suite     |    4 |    1 | 1015.7* |      121.1 |     2 |   1 |     1 |    0 |     0
+  isolated-file    |   -  |   -  |    -    |     -      |   -   |  -  |   -   |  -   |   -
+  isolated-method  |    4 |    1 |  514.1* |      373.9 |     2 |   1 |     1 |    0 |     0
+  (* Wall(s) riferito all'intera run della modalita'; ExecSet(s) e' la somma dei soli test nel set confrontato)
+
+Diagnosi combinate (ES / IF / IM):
+  - PURE_NIO        : 1
+  - OTHER_DIFF      : 3
+
+Dettaglio test per test:
+  ES     | IF     | IM     | Diagnosi        | Test
+  -------+--------+--------+-----------------+------------------------------------------------
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | pr-711-deletion-of-documents.spec.ts > [PR-711]: seeded documents should be visible
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | pr-711-deletion-of-documents.spec.ts > [PR-711]: deleting a completed document should not remove it from recipients
+  FAIL2  | -      | FAIL2  | OTHER_DIFF      | pr-711-deletion-of-documents.spec.ts > [PR-711]: deleting a pending document should remove it from recipients
+  NIO    | -      | NIO    | PURE_NIO        | pr-711-deletion-of-documents.spec.ts > [PR-711]: deleting a draft document should remove it without additional prompting

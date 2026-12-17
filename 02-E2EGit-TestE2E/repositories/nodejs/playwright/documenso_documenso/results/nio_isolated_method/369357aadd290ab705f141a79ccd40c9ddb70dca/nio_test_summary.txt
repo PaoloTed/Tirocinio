@@ -1,0 +1,15 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 369357aadd290ab705f141a79ccd40c9ddb70dca ===
+Run registrate: 3 | Test unici: 4 | NIO Candidate Rate: 25.00% | Durata totale: 514.1s
+
+  - IDEMPOTENT_PASS : 2
+  - NIO_CANDIDATE   : 1
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 1
+  - MIXED_FLAKY     : 0
+  - OTHER           : 0
+
+[NIO_CANDIDATE] (1):
+  * [chromium] pr-711-deletion-of-documents.spec.ts :: pr-711-deletion-of-documents.spec.ts > [PR-711]: deleting a draft document should remove it without additional prompting | pairs=[('PASS', 'FAIL'), ('PASS', 'FAIL'), ('PASS', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+
+[ALWAYS_FAIL] (1):
+  * [chromium] pr-711-deletion-of-documents.spec.ts :: pr-711-deletion-of-documents.spec.ts > [PR-711]: deleting a pending document should remove it from recipients | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
