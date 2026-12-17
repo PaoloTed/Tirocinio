@@ -1,0 +1,4 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261216_202535_ISOLATED_METHOD_r1,exogee-technology_graphweaver,bba86f63ac271e97516d9acd6f2caab6a550ea0c,ISOLATED_METHOD,5,10,3,2,0,0,0,82419
+20261216_202535_ISOLATED_METHOD_r2,exogee-technology_graphweaver,bba86f63ac271e97516d9acd6f2caab6a550ea0c,ISOLATED_METHOD,5,10,3,2,0,0,0,77978
+20261216_202535_ISOLATED_METHOD_r3,exogee-technology_graphweaver,bba86f63ac271e97516d9acd6f2caab6a550ea0c,ISOLATED_METHOD,5,10,3,2,0,0,0,77919

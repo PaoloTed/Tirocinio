@@ -1,0 +1,20 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 338485e1c15ab6b9cdd74503fd940c29abef71bd ===
+Run registrate: 1 | Test unici: 52 | NIO Candidate Rate: 0.00% | Durata totale: 341.4s
+
+  - IDEMPOTENT_PASS : 45
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 6
+  - MIXED_FLAKY     : 0
+  - OTHER           : 1
+
+[ALWAYS_FAIL] (6):
+  * [chromium] extension.spec.ts :: extension.spec.ts > The extension popup should load > should allow embedded Transak widget | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).not.toMatchObject(expected)
+  * [chromium] fiat.spec.ts :: fiat.spec.ts > Fiat on-ramp > Content-Security-Policy should allow embedded Transak widget | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).not.toMatchObject(expected)
+  * [chromium] fiat.spec.ts :: fiat.spec.ts > Fiat on-ramp > Content-Security-Policy should block unknown iframe and fail | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).not.toMatchObject(expected)
+  * [chromium] fiat.spec.ts :: fiat.spec.ts > Fiat on-ramp > Sandbox should block top-navigation from iframe and fail | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).not.toMatchObject(expected)
+  * [chromium] migrating-v0-ext-persisted-state.spec.ts :: migrating-v0-ext-persisted-state.spec.ts > Migrate from V0 extension persisted state to valid RootState | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toEqual(expected) // deep equality
+  * [chromium] validators.spec.ts :: validators.spec.ts > Validators > Content-Security-Policy should allow validator icons | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).not.toMatchObject(expected)
+
+[OTHER] (1):
+  * [chromium] csp-react-error-overlay.spec.ts :: csp-react-error-overlay.spec.ts > Dev Content-Security-Policy should allow react-error-overlay | pairs=[('SKIP', 'SKIP')] | note=

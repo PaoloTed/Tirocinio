@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261216_165914_ENTIRE_SUITE,nasa_openmct,a3fb84ad4386b7349af1410b667eb58605b7ae3d,ENTIRE_SUITE,294,587,196,0,0,21,77,4612468

@@ -1,28 +1,48 @@
 === Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 7578c102814de2d47cebb3184fd4456f36107884 ===
-Run registrate: 1 | Test unici: 16 | NIO Candidate Rate: 12.50% | Durata totale: 863.0s
+Run registrate: 4 | Test unici: 41 | NIO Candidate Rate: 19.51% | Durata totale: 6579.9s
 
-  - IDEMPOTENT_PASS : 1
-  - NIO_CANDIDATE   : 2
+  - IDEMPOTENT_PASS : 6
+  - NIO_CANDIDATE   : 8
   - FAIL_THEN_PASS  : 0
-  - ALWAYS_FAIL     : 13
+  - ALWAYS_FAIL     : 27
   - MIXED_FLAKY     : 0
   - OTHER           : 0
 
-[NIO_CANDIDATE] (2):
-  * [chromium] flags.spec.ts :: flags.spec.ts > Flags > can create flag | pairs=[('PASS', 'FAIL')] | err=Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
-  * [chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can create boolean flag | pairs=[('PASS', 'FAIL')] | err=Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+[NIO_CANDIDATE] (8):
+  * [chromium] flags.spec.ts :: flags.spec.ts > Flags > can create flag | pairs=[('PASS', 'FAIL'), ('PASS', 'FAIL'), ('PASS', 'FAIL'), ('PASS', 'FAIL')] | err=Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+  * [chromium] namespaces.spec.ts :: namespaces.spec.ts > Namespaces > can create namespace | pairs=[('PASS', 'FAIL'), ('PASS', 'FAIL'), ('PASS', 'FAIL')] | err=Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+  * [chromium] namespaces.spec.ts :: namespaces.spec.ts > Namespaces > cannot delete namespace with flags | pairs=[('PASS', 'FAIL'), ('PASS', 'FAIL'), ('PASS', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can create boolean flag | pairs=[('PASS', 'FAIL'), ('PASS', 'FAIL'), ('PASS', 'FAIL'), ('PASS', 'FAIL')] | err=Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+  * [chromium] rules.spec.ts :: rules.spec.ts > Rules > can create rule | pairs=[('PASS', 'FAIL'), ('PASS', 'FAIL'), ('PASS', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] segments.spec.ts :: segments.spec.ts > Segments > can create segment | pairs=[('PASS', 'FAIL'), ('PASS', 'FAIL'), ('PASS', 'FAIL')] | err=Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+  * [chromium] tokens.spec.ts :: tokens.spec.ts > API Tokens > can create tokens > default token | pairs=[('PASS', 'FAIL'), ('PASS', 'FAIL'), ('PASS', 'FAIL')] | err=Error: locator.click: Error: strict mode violation: getByRole('cell', { name: 'abcdef', exact: true }) resolved to 2 ele
+  * [chromium] tokens.spec.ts :: tokens.spec.ts > API Tokens > can create tokens > expiring/namespaced token | pairs=[('PASS', 'FAIL'), ('PASS', 'FAIL'), ('PASS', 'FAIL')] | err=Error: locator.click: Error: strict mode violation: getByRole('cell', { name: 'fooo', exact: true }) resolved to 2 eleme
 
-[ALWAYS_FAIL] (13):
-  * [chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not add variants to flag | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
-  * [chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not copy flag to new namespace | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
-  * [chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not delete flag | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
-  * [chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not edit variant description | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
-  * [chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not update flag | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
-  * [chromium] flags.spec.ts :: flags.spec.ts > Flags > can add variants to flag | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
-  * [chromium] flags.spec.ts :: flags.spec.ts > Flags > can copy flag to new namespace | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
-  * [chromium] flags.spec.ts :: flags.spec.ts > Flags > can update flag | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
-  * [chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts - Read Only > cannot create rollout | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded while running "beforeEach" hook.
-  * [chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can create rollout | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
-  * [chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can delete rollout | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
-  * [chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can edit rollout | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
-  * [chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can quick edit rollout | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+[ALWAYS_FAIL] (27):
+  * [chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not add variants to flag | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not copy flag to new namespace | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not delete flag | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not edit variant description | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] flags.spec.ts :: flags.spec.ts > Flags - Read Only > can not update flag | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] flags.spec.ts :: flags.spec.ts > Flags > can add variants to flag | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] flags.spec.ts :: flags.spec.ts > Flags > can copy flag to new namespace | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] flags.spec.ts :: flags.spec.ts > Flags > can update flag | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] namespaces.spec.ts :: namespaces.spec.ts > Namespaces > can switch to newly created namespace | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] namespaces.spec.ts :: namespaces.spec.ts > Namespaces > can update namespace | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] namespaces.spec.ts :: namespaces.spec.ts > Namespaces > deleting current namespace switches to default namespace | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts - Read Only > cannot create rollout | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded while running "beforeEach" hook.
+  * [chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can create rollout | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can delete rollout | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can edit rollout | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] rollouts.spec.ts :: rollouts.spec.ts > Rollouts > can quick edit rollout | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] rules.spec.ts :: rules.spec.ts > Rules - Read Only > can not create rule | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] rules.spec.ts :: rules.spec.ts > Rules - Read Only > can not delete rule | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] rules.spec.ts :: rules.spec.ts > Rules - Read Only > can not update rule | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] segments.spec.ts :: segments.spec.ts > Segments - Read Only > can not add constraints to segment | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] segments.spec.ts :: segments.spec.ts > Segments - Read Only > can not copy segment to new namespace | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] segments.spec.ts :: segments.spec.ts > Segments - Read Only > can not delete segment | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] segments.spec.ts :: segments.spec.ts > Segments - Read Only > can not update segment | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] segments.spec.ts :: segments.spec.ts > Segments > can add constraints to segment | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] segments.spec.ts :: segments.spec.ts > Segments > can copy segment to new namespace | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] segments.spec.ts :: segments.spec.ts > Segments > can update segment | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] tokens.spec.ts :: tokens.spec.ts > API Tokens > can delete token | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.

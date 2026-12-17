@@ -1,20 +1,21 @@
 === Confronto 3 Modalita' NIO (<t, t>, Wei et al. ICSE '22): 7578c102814de2d47cebb3184fd4456f36107884 ===
-Scope: flags.spec.ts, rollouts.spec.ts | Test confrontati: 16 (presenti in tutte e 3 le visioni: 16)
+Scope: flags.spec.ts, namespaces.spec.ts, rollouts.spec.ts, rules.spec.ts, segments.spec.ts, tokens.spec.ts | Test confrontati: 41 (presenti in tutte e 3 le visioni: 16)
 
 Riepilogo per modalita' (sul set confrontato):
   Modalita'        | Test | File | Wall(s) | ExecSet(s) | IDEMP | NIO | FAIL2 | F->P | OTHER
   -----------------+------+------+---------+------------+-------+-----+-------+------+------
-  entire-suite     |   16 |    2 |  581.6* |      153.6 |     7 |   7 |     2 |    0 |     0
+  entire-suite     |   41 |    6 |  581.6* |      480.8 |    20 |  17 |     4 |    0 |     0
   isolated-file    |   16 |    2 |   189.8 |      155.8 |     7 |   7 |     2 |    0 |     0
-  isolated-method  |   16 |    2 |   863.0 |      798.5 |     1 |   2 |    13 |    0 |     0
+  isolated-method  |   41 |    6 | 5716.9* |     5239.8 |     6 |   8 |    27 |    0 |     0
   (* Wall(s) riferito all'intera run della modalita'; ExecSet(s) e' la somma dei soli test nel set confrontato)
 
 Diagnosi combinate (ES / IF / IM):
-  - PURE_NIO        : 2
-  - NIO_ON_BRITTLE  : 5
-  - PURE_BRITTLE    : 6
+  - PURE_NIO        : 8
+  - NIO_ON_BRITTLE  : 9
+  - PURE_BRITTLE    : 14
   - IDEMPOTENT_ALL  : 1
   - ALWAYS_FAIL_ALL : 2
+  - OTHER_DIFF      : 7
 
 Dettaglio test per test:
   ES     | IF     | IM     | Diagnosi        | Test
@@ -29,9 +30,34 @@ Dettaglio test per test:
   IDEMP  | IDEMP  | FAIL2  | PURE_BRITTLE    | flags.spec.ts > Flags - Read Only > can not edit variant description
   IDEMP  | IDEMP  | FAIL2  | PURE_BRITTLE    | flags.spec.ts > Flags - Read Only > can not delete flag
   IDEMP  | IDEMP  | FAIL2  | PURE_BRITTLE    | flags.spec.ts > Flags - Read Only > can not copy flag to new namespace
+  NIO    | -      | NIO    | PURE_NIO        | namespaces.spec.ts > Namespaces > can create namespace
   NIO    | NIO    | NIO    | PURE_NIO        | rollouts.spec.ts > Rollouts > can create boolean flag
+  IDEMP  | -      | FAIL2  | PURE_BRITTLE    | namespaces.spec.ts > Namespaces > can switch to newly created namespace
   NIO    | NIO    | FAIL2  | NIO_ON_BRITTLE  | rollouts.spec.ts > Rollouts > can create rollout
+  NIO    | -      | FAIL2  | NIO_ON_BRITTLE  | namespaces.spec.ts > Namespaces > can update namespace
   NIO    | NIO    | FAIL2  | NIO_ON_BRITTLE  | rollouts.spec.ts > Rollouts > can quick edit rollout
+  NIO    | -      | FAIL2  | NIO_ON_BRITTLE  | namespaces.spec.ts > Namespaces > deleting current namespace switches to default namespace
   FAIL2  | FAIL2  | FAIL2  | ALWAYS_FAIL_ALL | rollouts.spec.ts > Rollouts > can edit rollout
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | namespaces.spec.ts > Namespaces > cannot delete default namespace
   FAIL2  | FAIL2  | FAIL2  | ALWAYS_FAIL_ALL | rollouts.spec.ts > Rollouts > can delete rollout
+  NIO    | -      | NIO    | PURE_NIO        | namespaces.spec.ts > Namespaces > cannot delete namespace with flags
   IDEMP  | IDEMP  | FAIL2  | PURE_BRITTLE    | rollouts.spec.ts > Rollouts - Read Only > cannot create rollout
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | namespaces.spec.ts > Namespaces - Read Only > can not create namespace
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | namespaces.spec.ts > Namespaces - Read Only > can not update namespace
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | namespaces.spec.ts > Namespaces - Read Only > can not delete namespace
+  NIO    | -      | NIO    | PURE_NIO        | rules.spec.ts > Rules > can create rule
+  IDEMP  | -      | FAIL2  | PURE_BRITTLE    | rules.spec.ts > Rules - Read Only > can not create rule
+  IDEMP  | -      | FAIL2  | PURE_BRITTLE    | rules.spec.ts > Rules - Read Only > can not update rule
+  IDEMP  | -      | FAIL2  | PURE_BRITTLE    | rules.spec.ts > Rules - Read Only > can not delete rule
+  NIO    | -      | NIO    | PURE_NIO        | segments.spec.ts > Segments > can create segment
+  NIO    | -      | FAIL2  | NIO_ON_BRITTLE  | segments.spec.ts > Segments > can update segment
+  NIO    | -      | FAIL2  | NIO_ON_BRITTLE  | segments.spec.ts > Segments > can add constraints to segment
+  FAIL2  | -      | FAIL2  | OTHER_DIFF      | segments.spec.ts > Segments > can copy segment to new namespace
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | segments.spec.ts > Segments - Read Only > can not create segment
+  IDEMP  | -      | FAIL2  | PURE_BRITTLE    | segments.spec.ts > Segments - Read Only > can not update segment
+  IDEMP  | -      | FAIL2  | PURE_BRITTLE    | segments.spec.ts > Segments - Read Only > can not add constraints to segment
+  IDEMP  | -      | FAIL2  | PURE_BRITTLE    | segments.spec.ts > Segments - Read Only > can not delete segment
+  IDEMP  | -      | FAIL2  | PURE_BRITTLE    | segments.spec.ts > Segments - Read Only > can not copy segment to new namespace
+  FAIL2  | -      | FAIL2  | OTHER_DIFF      | tokens.spec.ts > API Tokens > can delete token
+  NIO    | -      | NIO    | PURE_NIO        | tokens.spec.ts > API Tokens > can create tokens > default token
+  NIO    | -      | NIO    | PURE_NIO        | tokens.spec.ts > API Tokens > can create tokens > expiring/namespaced token

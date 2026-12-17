@@ -31,3 +31,249 @@ run_id,test_rank,repeat_idx,test_id,file,project,start_time,status,duration_ms,e
 20261216_172001_ISOLATED_METHOD,15,2,rollouts.spec.ts > Rollouts > can delete rollout,rollouts.spec.ts,chromium,2026-12-16T16:32:48.654Z,timedOut,30000,Test timeout of 30000ms exceeded.
 20261216_172001_ISOLATED_METHOD,16,1,rollouts.spec.ts > Rollouts - Read Only > cannot create rollout,rollouts.spec.ts,chromium,2026-12-16T16:33:23.842Z,timedOut,30000,"Test timeout of 30000ms exceeded while running ""beforeEach"" hook."
 20261216_172001_ISOLATED_METHOD,16,2,rollouts.spec.ts > Rollouts - Read Only > cannot create rollout,rollouts.spec.ts,chromium,2026-12-16T16:33:54.254Z,timedOut,30000,"Test timeout of 30000ms exceeded while running ""beforeEach"" hook."
+20261216_203723_ISOLATED_METHOD_r1,1,1,flags.spec.ts > Flags > can create flag,flags.spec.ts,chromium,2026-12-16T19:37:26.231Z,passed,2278,
+20261216_203723_ISOLATED_METHOD_r1,1,2,flags.spec.ts > Flags > can create flag,flags.spec.ts,chromium,2026-12-16T19:37:29.325Z,failed,5744,Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+20261216_203723_ISOLATED_METHOD_r1,2,1,flags.spec.ts > Flags > can update flag,flags.spec.ts,chromium,2026-12-16T19:37:38.544Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,2,2,flags.spec.ts > Flags > can update flag,flags.spec.ts,chromium,2026-12-16T19:38:08.962Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,3,1,flags.spec.ts > Flags > can add variants to flag,flags.spec.ts,chromium,2026-12-16T19:38:42.254Z,timedOut,29998,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,3,2,flags.spec.ts > Flags > can add variants to flag,flags.spec.ts,chromium,2026-12-16T19:39:12.656Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,4,1,flags.spec.ts > Flags > can copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T19:39:47.646Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,4,2,flags.spec.ts > Flags > can copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T19:40:18.063Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,5,1,flags.spec.ts > Flags - Read Only > can not create flag,flags.spec.ts,chromium,2026-12-16T19:40:51.384Z,passed,2275,
+20261216_203723_ISOLATED_METHOD_r1,5,2,flags.spec.ts > Flags - Read Only > can not create flag,flags.spec.ts,chromium,2026-12-16T19:40:54.059Z,passed,750,
+20261216_203723_ISOLATED_METHOD_r1,6,1,flags.spec.ts > Flags - Read Only > can not update flag,flags.spec.ts,chromium,2026-12-16T19:40:58.217Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,6,2,flags.spec.ts > Flags - Read Only > can not update flag,flags.spec.ts,chromium,2026-12-16T19:41:28.619Z,timedOut,29998,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,7,1,flags.spec.ts > Flags - Read Only > can not add variants to flag,flags.spec.ts,chromium,2026-12-16T19:42:01.932Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,7,2,flags.spec.ts > Flags - Read Only > can not add variants to flag,flags.spec.ts,chromium,2026-12-16T19:42:32.325Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,8,1,flags.spec.ts > Flags - Read Only > can not edit variant description,flags.spec.ts,chromium,2026-12-16T19:43:05.651Z,timedOut,29998,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,8,2,flags.spec.ts > Flags - Read Only > can not edit variant description,flags.spec.ts,chromium,2026-12-16T19:43:36.052Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,9,1,flags.spec.ts > Flags - Read Only > can not delete flag,flags.spec.ts,chromium,2026-12-16T19:44:09.377Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,9,2,flags.spec.ts > Flags - Read Only > can not delete flag,flags.spec.ts,chromium,2026-12-16T19:44:39.769Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,10,1,flags.spec.ts > Flags - Read Only > can not copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T19:45:14.892Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,10,2,flags.spec.ts > Flags - Read Only > can not copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T19:45:45.290Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,11,1,namespaces.spec.ts > Namespaces > can create namespace,namespaces.spec.ts,chromium,2026-12-16T19:46:18.612Z,passed,2238,
+20261216_203723_ISOLATED_METHOD_r1,11,2,namespaces.spec.ts > Namespaces > can create namespace,namespaces.spec.ts,chromium,2026-12-16T19:46:21.243Z,failed,6043,Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+20261216_203723_ISOLATED_METHOD_r1,12,1,namespaces.spec.ts > Namespaces > can switch to newly created namespace,namespaces.spec.ts,chromium,2026-12-16T19:46:30.645Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,12,2,namespaces.spec.ts > Namespaces > can switch to newly created namespace,namespaces.spec.ts,chromium,2026-12-16T19:47:01.037Z,timedOut,29998,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,13,1,namespaces.spec.ts > Namespaces > can update namespace,namespaces.spec.ts,chromium,2026-12-16T19:47:34.373Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,13,2,namespaces.spec.ts > Namespaces > can update namespace,namespaces.spec.ts,chromium,2026-12-16T19:48:04.790Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,14,1,namespaces.spec.ts > Namespaces > deleting current namespace switches to default namespace,namespaces.spec.ts,chromium,2026-12-16T19:48:38.198Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,14,2,namespaces.spec.ts > Namespaces > deleting current namespace switches to default namespace,namespaces.spec.ts,chromium,2026-12-16T19:49:08.590Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,15,1,namespaces.spec.ts > Namespaces > cannot delete default namespace,namespaces.spec.ts,chromium,2026-12-16T19:49:41.897Z,passed,1905,
+20261216_203723_ISOLATED_METHOD_r1,15,2,namespaces.spec.ts > Namespaces > cannot delete default namespace,namespaces.spec.ts,chromium,2026-12-16T19:49:44.275Z,passed,718,
+20261216_203723_ISOLATED_METHOD_r1,16,1,namespaces.spec.ts > Namespaces > cannot delete namespace with flags,namespaces.spec.ts,chromium,2026-12-16T19:49:48.446Z,passed,2941,
+20261216_203723_ISOLATED_METHOD_r1,16,2,namespaces.spec.ts > Namespaces > cannot delete namespace with flags,namespaces.spec.ts,chromium,2026-12-16T19:49:51.815Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,17,1,namespaces.spec.ts > Namespaces - Read Only > can not create namespace,namespaces.spec.ts,chromium,2026-12-16T19:50:25.131Z,passed,2048,
+20261216_203723_ISOLATED_METHOD_r1,17,2,namespaces.spec.ts > Namespaces - Read Only > can not create namespace,namespaces.spec.ts,chromium,2026-12-16T19:50:27.574Z,passed,958,
+20261216_203723_ISOLATED_METHOD_r1,18,1,namespaces.spec.ts > Namespaces - Read Only > can not update namespace,namespaces.spec.ts,chromium,2026-12-16T19:50:33.836Z,passed,2055,
+20261216_203723_ISOLATED_METHOD_r1,18,2,namespaces.spec.ts > Namespaces - Read Only > can not update namespace,namespaces.spec.ts,chromium,2026-12-16T19:50:36.635Z,passed,998,
+20261216_203723_ISOLATED_METHOD_r1,19,1,namespaces.spec.ts > Namespaces - Read Only > can not delete namespace,namespaces.spec.ts,chromium,2026-12-16T19:50:43.014Z,passed,2060,
+20261216_203723_ISOLATED_METHOD_r1,19,2,namespaces.spec.ts > Namespaces - Read Only > can not delete namespace,namespaces.spec.ts,chromium,2026-12-16T19:50:45.860Z,passed,990,
+20261216_203723_ISOLATED_METHOD_r1,20,1,rollouts.spec.ts > Rollouts > can create boolean flag,rollouts.spec.ts,chromium,2026-12-16T19:50:51.915Z,passed,2057,
+20261216_203723_ISOLATED_METHOD_r1,20,2,rollouts.spec.ts > Rollouts > can create boolean flag,rollouts.spec.ts,chromium,2026-12-16T19:50:54.497Z,failed,5693,Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+20261216_203723_ISOLATED_METHOD_r1,21,1,rollouts.spec.ts > Rollouts > can create rollout,rollouts.spec.ts,chromium,2026-12-16T19:51:03.475Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,21,2,rollouts.spec.ts > Rollouts > can create rollout,rollouts.spec.ts,chromium,2026-12-16T19:51:34.012Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,22,1,rollouts.spec.ts > Rollouts > can quick edit rollout,rollouts.spec.ts,chromium,2026-12-16T19:52:07.233Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,22,2,rollouts.spec.ts > Rollouts > can quick edit rollout,rollouts.spec.ts,chromium,2026-12-16T19:52:37.754Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,23,1,rollouts.spec.ts > Rollouts > can edit rollout,rollouts.spec.ts,chromium,2026-12-16T19:53:11.047Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,23,2,rollouts.spec.ts > Rollouts > can edit rollout,rollouts.spec.ts,chromium,2026-12-16T19:53:41.561Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,24,1,rollouts.spec.ts > Rollouts > can delete rollout,rollouts.spec.ts,chromium,2026-12-16T19:54:14.768Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,24,2,rollouts.spec.ts > Rollouts > can delete rollout,rollouts.spec.ts,chromium,2026-12-16T19:54:45.243Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,25,1,rollouts.spec.ts > Rollouts - Read Only > cannot create rollout,rollouts.spec.ts,chromium,2026-12-16T19:55:20.205Z,timedOut,29999,"Test timeout of 30000ms exceeded while running ""beforeEach"" hook."
+20261216_203723_ISOLATED_METHOD_r1,25,2,rollouts.spec.ts > Rollouts - Read Only > cannot create rollout,rollouts.spec.ts,chromium,2026-12-16T19:55:50.788Z,timedOut,30000,"Test timeout of 30000ms exceeded while running ""beforeEach"" hook."
+20261216_203723_ISOLATED_METHOD_r1,26,1,rules.spec.ts > Rules > can create rule,rules.spec.ts,chromium,2026-12-16T19:56:24.179Z,passed,5497,
+20261216_203723_ISOLATED_METHOD_r1,26,2,rules.spec.ts > Rules > can create rule,rules.spec.ts,chromium,2026-12-16T19:56:30.111Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,27,1,rules.spec.ts > Rules - Read Only > can not create rule,rules.spec.ts,chromium,2026-12-16T19:57:03.477Z,timedOut,29998,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,27,2,rules.spec.ts > Rules - Read Only > can not create rule,rules.spec.ts,chromium,2026-12-16T19:57:33.935Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,28,1,rules.spec.ts > Rules - Read Only > can not update rule,rules.spec.ts,chromium,2026-12-16T19:58:07.253Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,28,2,rules.spec.ts > Rules - Read Only > can not update rule,rules.spec.ts,chromium,2026-12-16T19:58:37.690Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,29,1,rules.spec.ts > Rules - Read Only > can not delete rule,rules.spec.ts,chromium,2026-12-16T19:59:11.060Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,29,2,rules.spec.ts > Rules - Read Only > can not delete rule,rules.spec.ts,chromium,2026-12-16T19:59:41.461Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,30,1,segments.spec.ts > Segments > can create segment,segments.spec.ts,chromium,2026-12-16T20:00:14.739Z,passed,2045,
+20261216_203723_ISOLATED_METHOD_r1,30,2,segments.spec.ts > Segments > can create segment,segments.spec.ts,chromium,2026-12-16T20:00:17.176Z,failed,5706,Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+20261216_203723_ISOLATED_METHOD_r1,31,1,segments.spec.ts > Segments > can update segment,segments.spec.ts,chromium,2026-12-16T20:00:26.256Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,31,2,segments.spec.ts > Segments > can update segment,segments.spec.ts,chromium,2026-12-16T20:00:56.651Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,32,1,segments.spec.ts > Segments > can add constraints to segment,segments.spec.ts,chromium,2026-12-16T20:01:29.973Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,32,2,segments.spec.ts > Segments > can add constraints to segment,segments.spec.ts,chromium,2026-12-16T20:02:00.366Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,33,1,segments.spec.ts > Segments > can copy segment to new namespace,segments.spec.ts,chromium,2026-12-16T20:02:33.708Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,33,2,segments.spec.ts > Segments > can copy segment to new namespace,segments.spec.ts,chromium,2026-12-16T20:03:04.107Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,34,1,segments.spec.ts > Segments - Read Only > can not create segment,segments.spec.ts,chromium,2026-12-16T20:03:37.353Z,passed,2304,
+20261216_203723_ISOLATED_METHOD_r1,34,2,segments.spec.ts > Segments - Read Only > can not create segment,segments.spec.ts,chromium,2026-12-16T20:03:40.063Z,passed,1259,
+20261216_203723_ISOLATED_METHOD_r1,35,1,segments.spec.ts > Segments - Read Only > can not update segment,segments.spec.ts,chromium,2026-12-16T20:03:44.638Z,timedOut,29998,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,35,2,segments.spec.ts > Segments - Read Only > can not update segment,segments.spec.ts,chromium,2026-12-16T20:04:15.039Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,36,1,segments.spec.ts > Segments - Read Only > can not add constraints to segment,segments.spec.ts,chromium,2026-12-16T20:04:48.369Z,timedOut,29998,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,36,2,segments.spec.ts > Segments - Read Only > can not add constraints to segment,segments.spec.ts,chromium,2026-12-16T20:05:18.772Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,37,1,segments.spec.ts > Segments - Read Only > can not delete segment,segments.spec.ts,chromium,2026-12-16T20:05:52.045Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,37,2,segments.spec.ts > Segments - Read Only > can not delete segment,segments.spec.ts,chromium,2026-12-16T20:06:22.448Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,38,1,segments.spec.ts > Segments - Read Only > can not copy segment to new namespace,segments.spec.ts,chromium,2026-12-16T20:06:55.744Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,38,2,segments.spec.ts > Segments - Read Only > can not copy segment to new namespace,segments.spec.ts,chromium,2026-12-16T20:07:26.142Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,39,1,tokens.spec.ts > API Tokens > can delete token,tokens.spec.ts,chromium,2026-12-16T20:07:59.489Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,39,2,tokens.spec.ts > API Tokens > can delete token,tokens.spec.ts,chromium,2026-12-16T20:08:29.878Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r1,40,1,tokens.spec.ts > API Tokens > can create tokens > default token,tokens.spec.ts,chromium,2026-12-16T20:09:03.185Z,passed,2749,
+20261216_203723_ISOLATED_METHOD_r1,40,2,tokens.spec.ts > API Tokens > can create tokens > default token,tokens.spec.ts,chromium,2026-12-16T20:09:06.323Z,failed,1430,"Error: locator.click: Error: strict mode violation: getByRole('cell', { name: 'abcdef', exact: true }) resolved to 2 elements:"
+20261216_203723_ISOLATED_METHOD_r1,41,1,tokens.spec.ts > API Tokens > can create tokens > expiring/namespaced token,tokens.spec.ts,chromium,2026-12-16T20:09:11.101Z,passed,2851,
+20261216_203723_ISOLATED_METHOD_r1,41,2,tokens.spec.ts > API Tokens > can create tokens > expiring/namespaced token,tokens.spec.ts,chromium,2026-12-16T20:09:14.339Z,failed,1667,"Error: locator.click: Error: strict mode violation: getByRole('cell', { name: 'fooo', exact: true }) resolved to 2 elements:"
+20261216_203723_ISOLATED_METHOD_r2,1,1,flags.spec.ts > Flags > can create flag,flags.spec.ts,chromium,2026-12-16T20:09:19.403Z,passed,1881,
+20261216_203723_ISOLATED_METHOD_r2,1,2,flags.spec.ts > Flags > can create flag,flags.spec.ts,chromium,2026-12-16T20:09:21.677Z,failed,5726,Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+20261216_203723_ISOLATED_METHOD_r2,2,1,flags.spec.ts > Flags > can update flag,flags.spec.ts,chromium,2026-12-16T20:09:30.781Z,timedOut,29998,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,2,2,flags.spec.ts > Flags > can update flag,flags.spec.ts,chromium,2026-12-16T20:10:01.178Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,3,1,flags.spec.ts > Flags > can add variants to flag,flags.spec.ts,chromium,2026-12-16T20:10:34.556Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,3,2,flags.spec.ts > Flags > can add variants to flag,flags.spec.ts,chromium,2026-12-16T20:11:04.965Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,4,1,flags.spec.ts > Flags > can copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T20:11:38.276Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,4,2,flags.spec.ts > Flags > can copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T20:12:08.682Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,5,1,flags.spec.ts > Flags - Read Only > can not create flag,flags.spec.ts,chromium,2026-12-16T20:12:42.579Z,passed,1785,
+20261216_203723_ISOLATED_METHOD_r2,5,2,flags.spec.ts > Flags - Read Only > can not create flag,flags.spec.ts,chromium,2026-12-16T20:12:44.755Z,passed,761,
+20261216_203723_ISOLATED_METHOD_r2,6,1,flags.spec.ts > Flags - Read Only > can not update flag,flags.spec.ts,chromium,2026-12-16T20:12:48.912Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,6,2,flags.spec.ts > Flags - Read Only > can not update flag,flags.spec.ts,chromium,2026-12-16T20:13:19.307Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,7,1,flags.spec.ts > Flags - Read Only > can not add variants to flag,flags.spec.ts,chromium,2026-12-16T20:13:52.655Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,7,2,flags.spec.ts > Flags - Read Only > can not add variants to flag,flags.spec.ts,chromium,2026-12-16T20:14:23.057Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,8,1,flags.spec.ts > Flags - Read Only > can not edit variant description,flags.spec.ts,chromium,2026-12-16T20:14:56.375Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,8,2,flags.spec.ts > Flags - Read Only > can not edit variant description,flags.spec.ts,chromium,2026-12-16T20:15:26.776Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,9,1,flags.spec.ts > Flags - Read Only > can not delete flag,flags.spec.ts,chromium,2026-12-16T20:16:00.091Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,9,2,flags.spec.ts > Flags - Read Only > can not delete flag,flags.spec.ts,chromium,2026-12-16T20:16:30.481Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,10,1,flags.spec.ts > Flags - Read Only > can not copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T20:17:04.009Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,10,2,flags.spec.ts > Flags - Read Only > can not copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T20:17:34.406Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,11,1,namespaces.spec.ts > Namespaces > can create namespace,namespaces.spec.ts,chromium,2026-12-16T20:18:08.007Z,passed,2220,
+20261216_203723_ISOLATED_METHOD_r2,11,2,namespaces.spec.ts > Namespaces > can create namespace,namespaces.spec.ts,chromium,2026-12-16T20:18:10.614Z,failed,6048,Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+20261216_203723_ISOLATED_METHOD_r2,12,1,namespaces.spec.ts > Namespaces > can switch to newly created namespace,namespaces.spec.ts,chromium,2026-12-16T20:18:20.025Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,12,2,namespaces.spec.ts > Namespaces > can switch to newly created namespace,namespaces.spec.ts,chromium,2026-12-16T20:18:50.416Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,13,1,namespaces.spec.ts > Namespaces > can update namespace,namespaces.spec.ts,chromium,2026-12-16T20:19:23.740Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,13,2,namespaces.spec.ts > Namespaces > can update namespace,namespaces.spec.ts,chromium,2026-12-16T20:19:54.139Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,14,1,namespaces.spec.ts > Namespaces > deleting current namespace switches to default namespace,namespaces.spec.ts,chromium,2026-12-16T20:20:27.426Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,14,2,namespaces.spec.ts > Namespaces > deleting current namespace switches to default namespace,namespaces.spec.ts,chromium,2026-12-16T20:20:57.815Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,15,1,namespaces.spec.ts > Namespaces > cannot delete default namespace,namespaces.spec.ts,chromium,2026-12-16T20:21:31.855Z,passed,1992,
+20261216_203723_ISOLATED_METHOD_r2,15,2,namespaces.spec.ts > Namespaces > cannot delete default namespace,namespaces.spec.ts,chromium,2026-12-16T20:21:34.241Z,passed,783,
+20261216_203723_ISOLATED_METHOD_r2,16,1,namespaces.spec.ts > Namespaces > cannot delete namespace with flags,namespaces.spec.ts,chromium,2026-12-16T20:21:38.410Z,passed,3602,
+20261216_203723_ISOLATED_METHOD_r2,16,2,namespaces.spec.ts > Namespaces > cannot delete namespace with flags,namespaces.spec.ts,chromium,2026-12-16T20:21:42.412Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,17,1,namespaces.spec.ts > Namespaces - Read Only > can not create namespace,namespaces.spec.ts,chromium,2026-12-16T20:22:15.700Z,passed,2007,
+20261216_203723_ISOLATED_METHOD_r2,17,2,namespaces.spec.ts > Namespaces - Read Only > can not create namespace,namespaces.spec.ts,chromium,2026-12-16T20:22:18.096Z,passed,948,
+20261216_203723_ISOLATED_METHOD_r2,18,1,namespaces.spec.ts > Namespaces - Read Only > can not update namespace,namespaces.spec.ts,chromium,2026-12-16T20:22:22.423Z,passed,2038,
+20261216_203723_ISOLATED_METHOD_r2,18,2,namespaces.spec.ts > Namespaces - Read Only > can not update namespace,namespaces.spec.ts,chromium,2026-12-16T20:22:24.861Z,passed,992,
+20261216_203723_ISOLATED_METHOD_r2,19,1,namespaces.spec.ts > Namespaces - Read Only > can not delete namespace,namespaces.spec.ts,chromium,2026-12-16T20:22:29.295Z,passed,2013,
+20261216_203723_ISOLATED_METHOD_r2,19,2,namespaces.spec.ts > Namespaces - Read Only > can not delete namespace,namespaces.spec.ts,chromium,2026-12-16T20:22:31.712Z,passed,1498,
+20261216_203723_ISOLATED_METHOD_r2,20,1,rollouts.spec.ts > Rollouts > can create boolean flag,rollouts.spec.ts,chromium,2026-12-16T20:22:36.617Z,passed,2057,
+20261216_203723_ISOLATED_METHOD_r2,20,2,rollouts.spec.ts > Rollouts > can create boolean flag,rollouts.spec.ts,chromium,2026-12-16T20:22:39.059Z,failed,5722,Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+20261216_203723_ISOLATED_METHOD_r2,21,1,rollouts.spec.ts > Rollouts > can create rollout,rollouts.spec.ts,chromium,2026-12-16T20:22:48.208Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,21,2,rollouts.spec.ts > Rollouts > can create rollout,rollouts.spec.ts,chromium,2026-12-16T20:23:18.603Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,22,1,rollouts.spec.ts > Rollouts > can quick edit rollout,rollouts.spec.ts,chromium,2026-12-16T20:23:51.904Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,22,2,rollouts.spec.ts > Rollouts > can quick edit rollout,rollouts.spec.ts,chromium,2026-12-16T20:24:22.301Z,timedOut,29998,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,23,1,rollouts.spec.ts > Rollouts > can edit rollout,rollouts.spec.ts,chromium,2026-12-16T20:24:55.622Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,23,2,rollouts.spec.ts > Rollouts > can edit rollout,rollouts.spec.ts,chromium,2026-12-16T20:25:26.018Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,24,1,rollouts.spec.ts > Rollouts > can delete rollout,rollouts.spec.ts,chromium,2026-12-16T20:25:59.403Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,24,2,rollouts.spec.ts > Rollouts > can delete rollout,rollouts.spec.ts,chromium,2026-12-16T20:26:29.792Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,25,1,rollouts.spec.ts > Rollouts - Read Only > cannot create rollout,rollouts.spec.ts,chromium,2026-12-16T20:27:03.171Z,timedOut,29999,"Test timeout of 30000ms exceeded while running ""beforeEach"" hook."
+20261216_203723_ISOLATED_METHOD_r2,25,2,rollouts.spec.ts > Rollouts - Read Only > cannot create rollout,rollouts.spec.ts,chromium,2026-12-16T20:27:33.565Z,timedOut,30000,"Test timeout of 30000ms exceeded while running ""beforeEach"" hook."
+20261216_203723_ISOLATED_METHOD_r2,26,1,rules.spec.ts > Rules > can create rule,rules.spec.ts,chromium,2026-12-16T20:28:06.862Z,passed,5516,
+20261216_203723_ISOLATED_METHOD_r2,26,2,rules.spec.ts > Rules > can create rule,rules.spec.ts,chromium,2026-12-16T20:28:12.771Z,timedOut,29998,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,27,1,rules.spec.ts > Rules - Read Only > can not create rule,rules.spec.ts,chromium,2026-12-16T20:28:46.064Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,27,2,rules.spec.ts > Rules - Read Only > can not create rule,rules.spec.ts,chromium,2026-12-16T20:29:16.458Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,28,1,rules.spec.ts > Rules - Read Only > can not update rule,rules.spec.ts,chromium,2026-12-16T20:29:49.783Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,28,2,rules.spec.ts > Rules - Read Only > can not update rule,rules.spec.ts,chromium,2026-12-16T20:30:20.180Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,29,1,rules.spec.ts > Rules - Read Only > can not delete rule,rules.spec.ts,chromium,2026-12-16T20:30:53.491Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,29,2,rules.spec.ts > Rules - Read Only > can not delete rule,rules.spec.ts,chromium,2026-12-16T20:31:23.885Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,30,1,segments.spec.ts > Segments > can create segment,segments.spec.ts,chromium,2026-12-16T20:31:57.272Z,passed,1927,
+20261216_203723_ISOLATED_METHOD_r2,30,2,segments.spec.ts > Segments > can create segment,segments.spec.ts,chromium,2026-12-16T20:31:59.578Z,failed,5684,Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+20261216_203723_ISOLATED_METHOD_r2,31,1,segments.spec.ts > Segments > can update segment,segments.spec.ts,chromium,2026-12-16T20:32:08.683Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,31,2,segments.spec.ts > Segments > can update segment,segments.spec.ts,chromium,2026-12-16T20:32:39.079Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,32,1,segments.spec.ts > Segments > can add constraints to segment,segments.spec.ts,chromium,2026-12-16T20:33:12.636Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,32,2,segments.spec.ts > Segments > can add constraints to segment,segments.spec.ts,chromium,2026-12-16T20:33:43.041Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,33,1,segments.spec.ts > Segments > can copy segment to new namespace,segments.spec.ts,chromium,2026-12-16T20:34:16.313Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,33,2,segments.spec.ts > Segments > can copy segment to new namespace,segments.spec.ts,chromium,2026-12-16T20:34:46.708Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,34,1,segments.spec.ts > Segments - Read Only > can not create segment,segments.spec.ts,chromium,2026-12-16T20:35:20.019Z,passed,2278,
+20261216_203723_ISOLATED_METHOD_r2,34,2,segments.spec.ts > Segments - Read Only > can not create segment,segments.spec.ts,chromium,2026-12-16T20:35:22.691Z,passed,751,
+20261216_203723_ISOLATED_METHOD_r2,35,1,segments.spec.ts > Segments - Read Only > can not update segment,segments.spec.ts,chromium,2026-12-16T20:35:26.767Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,35,2,segments.spec.ts > Segments - Read Only > can not update segment,segments.spec.ts,chromium,2026-12-16T20:35:57.161Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,36,1,segments.spec.ts > Segments - Read Only > can not add constraints to segment,segments.spec.ts,chromium,2026-12-16T20:36:30.462Z,timedOut,29998,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,36,2,segments.spec.ts > Segments - Read Only > can not add constraints to segment,segments.spec.ts,chromium,2026-12-16T20:37:00.852Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,37,1,segments.spec.ts > Segments - Read Only > can not delete segment,segments.spec.ts,chromium,2026-12-16T20:37:34.176Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,37,2,segments.spec.ts > Segments - Read Only > can not delete segment,segments.spec.ts,chromium,2026-12-16T20:38:04.564Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,38,1,segments.spec.ts > Segments - Read Only > can not copy segment to new namespace,segments.spec.ts,chromium,2026-12-16T20:38:37.858Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,38,2,segments.spec.ts > Segments - Read Only > can not copy segment to new namespace,segments.spec.ts,chromium,2026-12-16T20:39:08.252Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,39,1,tokens.spec.ts > API Tokens > can delete token,tokens.spec.ts,chromium,2026-12-16T20:39:41.651Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,39,2,tokens.spec.ts > API Tokens > can delete token,tokens.spec.ts,chromium,2026-12-16T20:40:12.044Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r2,40,1,tokens.spec.ts > API Tokens > can create tokens > default token,tokens.spec.ts,chromium,2026-12-16T20:40:45.412Z,passed,2759,
+20261216_203723_ISOLATED_METHOD_r2,40,2,tokens.spec.ts > API Tokens > can create tokens > default token,tokens.spec.ts,chromium,2026-12-16T20:40:48.560Z,failed,1436,"Error: locator.click: Error: strict mode violation: getByRole('cell', { name: 'abcdef', exact: true }) resolved to 2 elements:"
+20261216_203723_ISOLATED_METHOD_r2,41,1,tokens.spec.ts > API Tokens > can create tokens > expiring/namespaced token,tokens.spec.ts,chromium,2026-12-16T20:40:53.440Z,passed,2945,
+20261216_203723_ISOLATED_METHOD_r2,41,2,tokens.spec.ts > API Tokens > can create tokens > expiring/namespaced token,tokens.spec.ts,chromium,2026-12-16T20:40:56.774Z,failed,1586,"Error: locator.click: Error: strict mode violation: getByRole('cell', { name: 'fooo', exact: true }) resolved to 2 elements:"
+20261216_203723_ISOLATED_METHOD_r3,1,1,flags.spec.ts > Flags > can create flag,flags.spec.ts,chromium,2026-12-16T20:41:01.777Z,passed,1928,
+20261216_203723_ISOLATED_METHOD_r3,1,2,flags.spec.ts > Flags > can create flag,flags.spec.ts,chromium,2026-12-16T20:41:04.106Z,failed,5686,Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+20261216_203723_ISOLATED_METHOD_r3,2,1,flags.spec.ts > Flags > can update flag,flags.spec.ts,chromium,2026-12-16T20:41:13.116Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,2,2,flags.spec.ts > Flags > can update flag,flags.spec.ts,chromium,2026-12-16T20:41:43.522Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,3,1,flags.spec.ts > Flags > can add variants to flag,flags.spec.ts,chromium,2026-12-16T20:42:16.894Z,timedOut,29998,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,3,2,flags.spec.ts > Flags > can add variants to flag,flags.spec.ts,chromium,2026-12-16T20:42:47.284Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,4,1,flags.spec.ts > Flags > can copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T20:43:20.629Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,4,2,flags.spec.ts > Flags > can copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T20:43:51.023Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,5,1,flags.spec.ts > Flags - Read Only > can not create flag,flags.spec.ts,chromium,2026-12-16T20:44:24.348Z,passed,1811,
+20261216_203723_ISOLATED_METHOD_r3,5,2,flags.spec.ts > Flags - Read Only > can not create flag,flags.spec.ts,chromium,2026-12-16T20:44:26.539Z,passed,753,
+20261216_203723_ISOLATED_METHOD_r3,6,1,flags.spec.ts > Flags - Read Only > can not update flag,flags.spec.ts,chromium,2026-12-16T20:44:30.648Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,6,2,flags.spec.ts > Flags - Read Only > can not update flag,flags.spec.ts,chromium,2026-12-16T20:45:01.049Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,7,1,flags.spec.ts > Flags - Read Only > can not add variants to flag,flags.spec.ts,chromium,2026-12-16T20:45:34.605Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,7,2,flags.spec.ts > Flags - Read Only > can not add variants to flag,flags.spec.ts,chromium,2026-12-16T20:46:05.003Z,timedOut,29998,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,8,1,flags.spec.ts > Flags - Read Only > can not edit variant description,flags.spec.ts,chromium,2026-12-16T20:46:38.419Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,8,2,flags.spec.ts > Flags - Read Only > can not edit variant description,flags.spec.ts,chromium,2026-12-16T20:47:08.813Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,9,1,flags.spec.ts > Flags - Read Only > can not delete flag,flags.spec.ts,chromium,2026-12-16T20:47:42.175Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,9,2,flags.spec.ts > Flags - Read Only > can not delete flag,flags.spec.ts,chromium,2026-12-16T20:48:12.574Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,10,1,flags.spec.ts > Flags - Read Only > can not copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T20:48:46.122Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,10,2,flags.spec.ts > Flags - Read Only > can not copy flag to new namespace,flags.spec.ts,chromium,2026-12-16T20:49:16.514Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,11,1,namespaces.spec.ts > Namespaces > can create namespace,namespaces.spec.ts,chromium,2026-12-16T20:49:49.818Z,passed,2248,
+20261216_203723_ISOLATED_METHOD_r3,11,2,namespaces.spec.ts > Namespaces > can create namespace,namespaces.spec.ts,chromium,2026-12-16T20:49:52.453Z,failed,6063,Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+20261216_203723_ISOLATED_METHOD_r3,12,1,namespaces.spec.ts > Namespaces > can switch to newly created namespace,namespaces.spec.ts,chromium,2026-12-16T20:50:01.877Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,12,2,namespaces.spec.ts > Namespaces > can switch to newly created namespace,namespaces.spec.ts,chromium,2026-12-16T20:50:32.273Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,13,1,namespaces.spec.ts > Namespaces > can update namespace,namespaces.spec.ts,chromium,2026-12-16T20:51:05.612Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,13,2,namespaces.spec.ts > Namespaces > can update namespace,namespaces.spec.ts,chromium,2026-12-16T20:51:36.009Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,14,1,namespaces.spec.ts > Namespaces > deleting current namespace switches to default namespace,namespaces.spec.ts,chromium,2026-12-16T20:52:09.356Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,14,2,namespaces.spec.ts > Namespaces > deleting current namespace switches to default namespace,namespaces.spec.ts,chromium,2026-12-16T20:52:39.758Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,15,1,namespaces.spec.ts > Namespaces > cannot delete default namespace,namespaces.spec.ts,chromium,2026-12-16T20:53:13.071Z,passed,1870,
+20261216_203723_ISOLATED_METHOD_r3,15,2,namespaces.spec.ts > Namespaces > cannot delete default namespace,namespaces.spec.ts,chromium,2026-12-16T20:53:15.337Z,passed,727,
+20261216_203723_ISOLATED_METHOD_r3,16,1,namespaces.spec.ts > Namespaces > cannot delete namespace with flags,namespaces.spec.ts,chromium,2026-12-16T20:53:19.453Z,passed,2976,
+20261216_203723_ISOLATED_METHOD_r3,16,2,namespaces.spec.ts > Namespaces > cannot delete namespace with flags,namespaces.spec.ts,chromium,2026-12-16T20:53:22.814Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,17,1,namespaces.spec.ts > Namespaces - Read Only > can not create namespace,namespaces.spec.ts,chromium,2026-12-16T20:53:56.134Z,passed,2017,
+20261216_203723_ISOLATED_METHOD_r3,17,2,namespaces.spec.ts > Namespaces - Read Only > can not create namespace,namespaces.spec.ts,chromium,2026-12-16T20:53:58.554Z,passed,994,
+20261216_203723_ISOLATED_METHOD_r3,18,1,namespaces.spec.ts > Namespaces - Read Only > can not update namespace,namespaces.spec.ts,chromium,2026-12-16T20:54:03.139Z,passed,2032,
+20261216_203723_ISOLATED_METHOD_r3,18,2,namespaces.spec.ts > Namespaces - Read Only > can not update namespace,namespaces.spec.ts,chromium,2026-12-16T20:54:05.566Z,passed,998,
+20261216_203723_ISOLATED_METHOD_r3,19,1,namespaces.spec.ts > Namespaces - Read Only > can not delete namespace,namespaces.spec.ts,chromium,2026-12-16T20:54:10.224Z,passed,2023,
+20261216_203723_ISOLATED_METHOD_r3,19,2,namespaces.spec.ts > Namespaces - Read Only > can not delete namespace,namespaces.spec.ts,chromium,2026-12-16T20:54:12.634Z,passed,1007,
+20261216_203723_ISOLATED_METHOD_r3,20,1,rollouts.spec.ts > Rollouts > can create boolean flag,rollouts.spec.ts,chromium,2026-12-16T20:54:17.330Z,passed,1970,
+20261216_203723_ISOLATED_METHOD_r3,20,2,rollouts.spec.ts > Rollouts > can create boolean flag,rollouts.spec.ts,chromium,2026-12-16T20:54:19.685Z,failed,5685,Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+20261216_203723_ISOLATED_METHOD_r3,21,1,rollouts.spec.ts > Rollouts > can create rollout,rollouts.spec.ts,chromium,2026-12-16T20:54:29.027Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,21,2,rollouts.spec.ts > Rollouts > can create rollout,rollouts.spec.ts,chromium,2026-12-16T20:54:59.420Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,22,1,rollouts.spec.ts > Rollouts > can quick edit rollout,rollouts.spec.ts,chromium,2026-12-16T20:55:32.697Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,22,2,rollouts.spec.ts > Rollouts > can quick edit rollout,rollouts.spec.ts,chromium,2026-12-16T20:56:03.093Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,23,1,rollouts.spec.ts > Rollouts > can edit rollout,rollouts.spec.ts,chromium,2026-12-16T20:56:36.373Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,23,2,rollouts.spec.ts > Rollouts > can edit rollout,rollouts.spec.ts,chromium,2026-12-16T20:57:06.766Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,24,1,rollouts.spec.ts > Rollouts > can delete rollout,rollouts.spec.ts,chromium,2026-12-16T20:57:40.069Z,timedOut,29998,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,24,2,rollouts.spec.ts > Rollouts > can delete rollout,rollouts.spec.ts,chromium,2026-12-16T20:58:10.470Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,25,1,rollouts.spec.ts > Rollouts - Read Only > cannot create rollout,rollouts.spec.ts,chromium,2026-12-16T20:58:43.753Z,timedOut,30000,"Test timeout of 30000ms exceeded while running ""beforeEach"" hook."
+20261216_203723_ISOLATED_METHOD_r3,25,2,rollouts.spec.ts > Rollouts - Read Only > cannot create rollout,rollouts.spec.ts,chromium,2026-12-16T20:59:14.143Z,timedOut,29999,"Test timeout of 30000ms exceeded while running ""beforeEach"" hook."
+20261216_203723_ISOLATED_METHOD_r3,26,1,rules.spec.ts > Rules > can create rule,rules.spec.ts,chromium,2026-12-16T20:59:47.381Z,passed,5601,
+20261216_203723_ISOLATED_METHOD_r3,26,2,rules.spec.ts > Rules > can create rule,rules.spec.ts,chromium,2026-12-16T20:59:53.374Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,27,1,rules.spec.ts > Rules - Read Only > can not create rule,rules.spec.ts,chromium,2026-12-16T21:00:26.702Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,27,2,rules.spec.ts > Rules - Read Only > can not create rule,rules.spec.ts,chromium,2026-12-16T21:00:57.108Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,28,1,rules.spec.ts > Rules - Read Only > can not update rule,rules.spec.ts,chromium,2026-12-16T21:01:30.415Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,28,2,rules.spec.ts > Rules - Read Only > can not update rule,rules.spec.ts,chromium,2026-12-16T21:02:00.813Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,29,1,rules.spec.ts > Rules - Read Only > can not delete rule,rules.spec.ts,chromium,2026-12-16T21:02:35.115Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,29,2,rules.spec.ts > Rules - Read Only > can not delete rule,rules.spec.ts,chromium,2026-12-16T21:03:05.520Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,30,1,segments.spec.ts > Segments > can create segment,segments.spec.ts,chromium,2026-12-16T21:03:38.818Z,passed,1908,
+20261216_203723_ISOLATED_METHOD_r3,30,2,segments.spec.ts > Segments > can create segment,segments.spec.ts,chromium,2026-12-16T21:03:41.115Z,failed,5690,Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+20261216_203723_ISOLATED_METHOD_r3,31,1,segments.spec.ts > Segments > can update segment,segments.spec.ts,chromium,2026-12-16T21:03:50.178Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,31,2,segments.spec.ts > Segments > can update segment,segments.spec.ts,chromium,2026-12-16T21:04:20.576Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,32,1,segments.spec.ts > Segments > can add constraints to segment,segments.spec.ts,chromium,2026-12-16T21:04:53.991Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,32,2,segments.spec.ts > Segments > can add constraints to segment,segments.spec.ts,chromium,2026-12-16T21:05:24.380Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,33,1,segments.spec.ts > Segments > can copy segment to new namespace,segments.spec.ts,chromium,2026-12-16T21:05:57.690Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,33,2,segments.spec.ts > Segments > can copy segment to new namespace,segments.spec.ts,chromium,2026-12-16T21:06:28.085Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,34,1,segments.spec.ts > Segments - Read Only > can not create segment,segments.spec.ts,chromium,2026-12-16T21:07:01.363Z,passed,2288,
+20261216_203723_ISOLATED_METHOD_r3,34,2,segments.spec.ts > Segments - Read Only > can not create segment,segments.spec.ts,chromium,2026-12-16T21:07:04.052Z,passed,749,
+20261216_203723_ISOLATED_METHOD_r3,35,1,segments.spec.ts > Segments - Read Only > can not update segment,segments.spec.ts,chromium,2026-12-16T21:07:08.242Z,timedOut,30000,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,35,2,segments.spec.ts > Segments - Read Only > can not update segment,segments.spec.ts,chromium,2026-12-16T21:07:38.643Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,36,1,segments.spec.ts > Segments - Read Only > can not add constraints to segment,segments.spec.ts,chromium,2026-12-16T21:08:11.996Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,36,2,segments.spec.ts > Segments - Read Only > can not add constraints to segment,segments.spec.ts,chromium,2026-12-16T21:08:42.388Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,37,1,segments.spec.ts > Segments - Read Only > can not delete segment,segments.spec.ts,chromium,2026-12-16T21:09:15.863Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,37,2,segments.spec.ts > Segments - Read Only > can not delete segment,segments.spec.ts,chromium,2026-12-16T21:09:46.252Z,timedOut,29998,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,38,1,segments.spec.ts > Segments - Read Only > can not copy segment to new namespace,segments.spec.ts,chromium,2026-12-16T21:10:19.560Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,38,2,segments.spec.ts > Segments - Read Only > can not copy segment to new namespace,segments.spec.ts,chromium,2026-12-16T21:10:49.954Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,39,1,tokens.spec.ts > API Tokens > can delete token,tokens.spec.ts,chromium,2026-12-16T21:11:23.239Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,39,2,tokens.spec.ts > API Tokens > can delete token,tokens.spec.ts,chromium,2026-12-16T21:11:53.630Z,timedOut,29999,Test timeout of 30000ms exceeded.
+20261216_203723_ISOLATED_METHOD_r3,40,1,tokens.spec.ts > API Tokens > can create tokens > default token,tokens.spec.ts,chromium,2026-12-16T21:12:26.917Z,passed,2763,
+20261216_203723_ISOLATED_METHOD_r3,40,2,tokens.spec.ts > API Tokens > can create tokens > default token,tokens.spec.ts,chromium,2026-12-16T21:12:30.070Z,failed,1467,"Error: locator.click: Error: strict mode violation: getByRole('cell', { name: 'abcdef', exact: true }) resolved to 2 elements:"
+20261216_203723_ISOLATED_METHOD_r3,41,1,tokens.spec.ts > API Tokens > can create tokens > expiring/namespaced token,tokens.spec.ts,chromium,2026-12-16T21:12:34.910Z,passed,2887,
+20261216_203723_ISOLATED_METHOD_r3,41,2,tokens.spec.ts > API Tokens > can create tokens > expiring/namespaced token,tokens.spec.ts,chromium,2026-12-16T21:12:38.184Z,failed,1622,"Error: locator.click: Error: strict mode violation: getByRole('cell', { name: 'fooo', exact: true }) resolved to 2 elements:"

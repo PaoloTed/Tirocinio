@@ -1,0 +1,54 @@
+=== AVVIO OVERNIGHT [PC] | repo=15 | stop_utc=2026-12-17T08:00:00+00:00 ===
+
+================ [1/15] duckduckgo_duckduckgo-privacy-extension (289872fecf) ================
+Immagine e2e-duckduckgo gia' presente in locale.
+$ python3 -u scripts/interfaccia/run_nio_test_docker.py e2e-duckduckgo /home/paolo/Scrivania/Universita/Tirocinio/02-E2EGit-TestE2E/repositories/nodejs/playwright/duckduckgo_duckduckgo-privacy-extension/results
+[AVVIO NIO TEST] e2e-duckduckgo (289872fecf) | mode=entire-suite
+
+>>> Run NIO Singolo Test [20261217_000108_ENTIRE_SUITE] | mode=ENTIRE_SUITE | test=66 | server_esterno=False
+  [ 1/66] FAIL -> FAIL   | amp-protection.spec.js > Test AMP link protection > Redirects AMP URLs correctly
+  [ 2/66] PASS -> PASS   | atb.spec.js > install workflow > postinstall page: should open the postinstall page correctly
+  [ 3/66] SKIP -> SKIP   | atb.spec.js > install workflow > atb storage should retreive stored ATB value on reload
+  [ 4/66] PASS -> PASS   | atb.spec.js > install workflow > atb values > should get its ATB param from atb.js when there's no install success page
+  [ 5/66] PASS -> PASS   | atb.spec.js > install workflow > atb values > should get its ATB param from the success page when one is present
+  [ 6/66] PASS -> PASS   | atb.spec.js > search workflow > should not update set_atb if a repeat search is made on the same day
+  [ 7/66] PASS -> PASS   | atb.spec.js > search workflow > should update set_atb if a repeat search is made on a different day
+  [ 8/66] PASS -> PASS   | atb.spec.js > search workflow > should update atb if the server passes back updateVersion
+  [ 9/66] PASS -> PASS   | click-attribution.spec.js > Ad click blocking > y.js heuristic; no ad_domain param; u3 param included
+  [10/66] PASS -> PASS   | click-attribution.spec.js > Ad click blocking > m.js heuristic; no ad_domain param; dsl param included
+  [11/66] PASS -> PASS   | click-attribution.spec.js > Ad click blocking > y.js heuristic; no ad_domain param, but missing u3 param
+  [12/66] PASS -> PASS   | click-attribution.spec.js > Ad click blocking > m.js heuristic; no ad_domain param, but missing dsl param
+  [13/66] PASS -> PASS   | click-attribution.spec.js > Ad click blocking > y.js heuristic; ad_domain provided, but empty (u3 not needed)
+  [14/66] PASS -> PASS   | click-attribution.spec.js > Ad click blocking > m.js heuristic; ad_domain provided, but empty (dsl not needed)
+  [15/66] PASS -> PASS   | click-attribution.spec.js > Ad click blocking > y.js ad-company-provided; ad_domain provided (u3 not needed)
+  [16/66] PASS -> PASS   | click-attribution.spec.js > Ad click blocking > m.js ad-company-provided; ad_domain provided (dsl not needed)
+  [17/66] PASS -> PASS   | click-attribution.spec.js > Ad click blocking > Single-site, new-tab, session
+  [18/66] PASS -> PASS   | click-attribution.spec.js > Ad click blocking > Single-site, new-tab, session, variant two
+  [19/66] PASS -> PASS   | click-to-load-facebook.spec.js > Test Facebook Click To Load > CTL: Facebook request blocking/redirecting
+  [20/66] PASS -> PASS   | click-to-load-youtube.spec.js > Test YouTube Click To Load > CTL: YouTube request blocking/redirecting
+  [21/66] FAIL -> FAIL   | click-to-load-youtube.spec.js > Test YouTube Click To Load > CTL: YouTube interacting with iframe API
+  [22/66] FAIL -> FAIL   | click-to-load-youtube.spec.js > Test YouTube Click To Load > CTL: YouTube Preview
+  [23/66] FAIL -> FAIL   | facebook-sdk-schema.spec.js > Facebook SDK schema > CTL: Facebook SDK schema hasn't changed
+  [24/66] PASS -> PASS   | fingerprint-protection.spec.js > Fingerprint Defense Tests > duckduckgo.com should include anti-fingerprinting code
+  [25/66] PASS -> PASS   | fingerprint-protection.spec.js > Fingerprint Defense Tests > example.com should include anti-fingerprinting code
+  [26/66] PASS -> PASS   | fingerprint-protection.spec.js > First Party Fingerprint Randomization > Fingerprints should not change amongst page loads: duckduckgo.com
+  [27/66] PASS -> PASS   | fingerprint-protection.spec.js > First Party Fingerprint Randomization > Fingerprints should not change amongst page loads: example.com
+  [28/66] PASS -> PASS   | fingerprint-protection.spec.js > First Party Fingerprint Randomization > Fingerprints should not match across first parties
+  [29/66] PASS -> PASS   | fingerprint-protection.spec.js > Verify injected script is not visible to the page > sjcl is not exposed to page scope: duckduckgo.com
+  [30/66] PASS -> PASS   | fingerprint-protection.spec.js > Verify injected script is not visible to the page > sjcl is not exposed to page scope: example.com
+  [31/66] PASS -> PASS   | fingerprint-randomization.spec.js > First Party Fingerprint Randomization > Embedded same/cross-origin frames should match parent (frame: http://test.example:8081)
+  [32/66] PASS -> PASS   | fingerprint-randomization.spec.js > First Party Fingerprint Randomization > Embedded same/cross-origin frames should match parent (frame: http://test.example:8080)
+  [33/66] PASS -> PASS   | fire-button.spec.js > Fire Button > Fire animation
+  [34/66] PASS -> PASS   | fire-button.spec.js > Fire Button > getBurnOptions
+  [35/66] PASS -> PASS   | fire-button.spec.js > Fire Button > Tab clearing > clearing all tabs
+  [36/66] PASS -> PASS   | fire-button.spec.js > Fire Button > Tab clearing > clearing no tabs
+  [37/66] PASS -> PASS   | fire-button.spec.js > Fire Button > Tab clearing > clearing specific origins
+  [38/66] FAIL -> FAIL   | fire-button.spec.js > Fire Button > burn > clears tabs and storage
+  [39/66] FAIL -> FAIL   | fire-button.spec.js > Fire Button > burn > exempts duckduckgo.com cookies
+  [40/66] PASS -> PASS   | fire-button.spec.js > Fire Button > burn > clearing for a specific site
+  [41/66] FAIL -> FAIL   | fire-button.spec.js > Fire Button > burn > clears all browser storage
+  [42/66] FAIL -> FAIL   | fire-button.spec.js > Fire Button > burn > clear data without clearing tabs
+  [43/66] PASS -> PASS   | gpc.spec.js > Ensure GPC is injected into frames
+  [44/66] PASS -> PASS   | https-loop-protection.spec.js > Loop protection > Loop protection page should prevent loading https:// infinately
+  [45/66] PASS -> PASS   | navigator-interface.spec.js > navigatorInterface > injects navigator.duckduckgo interface into pages
+  [46/66] PASS -> PASS   | navigator-interface.spec.js > navigatorInterface > does not inject into localhost
