@@ -1,0 +1,12 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 0ec95fb9e1c53fb2af4963444f62545a7989ee02 ===
+Run registrate: 1 | Test unici: 8 | NIO Candidate Rate: 0.00% | Durata totale: 43.4s
+
+  - IDEMPOTENT_PASS : 7
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 0
+  - MIXED_FLAKY     : 0
+  - OTHER           : 1
+
+[OTHER] (1):
+  * [setup] global.setup.ts :: global.setup.ts > remove Storybook 'what's new' popup | pairs=[] | note=missing_repeat_execution

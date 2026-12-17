@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261217_015813_ENTIRE_SUITE,mkosir_react-parallax-tilt,0ec95fb9e1c53fb2af4963444f62545a7989ee02,ENTIRE_SUITE,8,15,7,0,0,0,1,43391
