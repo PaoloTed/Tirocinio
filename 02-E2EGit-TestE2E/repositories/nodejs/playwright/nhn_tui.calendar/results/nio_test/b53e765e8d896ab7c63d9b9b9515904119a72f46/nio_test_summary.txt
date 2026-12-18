@@ -1,0 +1,14 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): b53e765e8d896ab7c63d9b9b9515904119a72f46 ===
+Run registrate: 1 | Test unici: 185 | NIO Candidate Rate: 0.00% | Durata totale: 1186.6s
+
+  - IDEMPOTENT_PASS : 182
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 0
+  - MIXED_FLAKY     : 0
+  - OTHER           : 3
+
+[OTHER] (3):
+  * [Chromium] day/timeGridSelection.e2e.ts :: day/timeGridSelection.e2e.ts > TimeGrid Selection > should be able to select a time slot with double clicking | pairs=[('SKIP', 'SKIP')] | note=
+  * [Chromium] month/gridSelection.e2e.ts :: month/gridSelection.e2e.ts > select a cell by double clicking. | pairs=[('SKIP', 'SKIP')] | note=
+  * [Chromium] week/timeGridSelection.e2e.ts :: week/timeGridSelection.e2e.ts > Time Grid Selection - Default Options > should be able to select a time slot with double clicking | pairs=[('SKIP', 'SKIP')] | note=

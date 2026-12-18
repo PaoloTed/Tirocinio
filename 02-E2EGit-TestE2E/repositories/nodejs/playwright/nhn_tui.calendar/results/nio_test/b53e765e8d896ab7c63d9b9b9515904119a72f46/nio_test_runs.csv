@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261218_173550_ENTIRE_SUITE,nhn_tui.calendar,b53e765e8d896ab7c63d9b9b9515904119a72f46,ENTIRE_SUITE,185,370,182,0,0,0,3,1186578
