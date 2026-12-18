@@ -1,0 +1,55 @@
+=== Confronto 3 Modalita' NIO (<t, t>, Wei et al. ICSE '22): f42ef9daf27d95dba542b54b3bcc93843d3acbc8 ===
+Scope: test/jupyterlab/inline-completer.test.ts, test/jupyterlab/notebook-scroll-no-windowing.test.ts, test/jupyterlab/windowed-notebook.test.ts | Test confrontati: 38 (presenti in tutte e 3 le visioni: 0)
+
+Riepilogo per modalita' (sul set confrontato):
+  Modalita'        | Test | File | Wall(s) | ExecSet(s) | IDEMP | NIO | FAIL2 | F->P | OTHER
+  -----------------+------+------+---------+------------+-------+-----+-------+------+------
+  entire-suite     |   38 |    3 | 8405.5* |     1467.0 |    27 |   4 |     2 |    1 |     4
+  isolated-file    |   -  |   -  |    -    |     -      |   -   |  -  |   -   |  -   |   -
+  isolated-method  |   38 |    3 | 3305.8* |     2227.6 |    28 |   0 |     3 |    5 |     0
+  (* Wall(s) riferito all'intera run della modalita'; ExecSet(s) e' la somma dei soli test nel set confrontato)
+
+Diagnosi combinate (ES / IF / IM):
+  - OTHER_DIFF      : 38
+
+Dettaglio test per test:
+  ES     | IF     | IM     | Diagnosi        | Test
+  -------+--------+--------+-----------------+------------------------------------------------
+  FAIL2  | -      | FAIL2  | OTHER_DIFF      | test/jupyterlab/inline-completer.test.ts > Inline Completer > Widget "onHover", shortcuts on > Widget shows up on hover
+  FAIL2  | -      | FAIL2  | OTHER_DIFF      | test/jupyterlab/inline-completer.test.ts > Inline Completer > Widget "always", shortcuts off > Widget shows up on typing, hides on blur
+  NIO    | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/inline-completer.test.ts > Inline Completer > Widget "always", shortcuts off > Focusing on widget does not hide it
+  F->P   | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/inline-completer.test.ts > Inline Completer > Widget "always", shortcuts off > Shows up on invoke command
+  OTHER  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/inline-completer.test.ts > Inline Completer > Invoke on Tab > Shows up on Tab
+  OTHER  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/inline-completer.test.ts > Inline Completer > Accept on Tab > Accepts suggestion on Tab
+  OTHER  | -      | FAIL2  | OTHER_DIFF      | test/jupyterlab/inline-completer.test.ts > Inline Completer > Ghost text > Ghost text updates on typing
+  OTHER  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/inline-completer.test.ts > Inline Completer > Ghost text > Empty space is retained to avoid jitter
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on navigation (no windowing) > Scroll to penultimate cell using heading, legacy format
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on navigation (no windowing) > Scroll to penultimate cell using heading, explicit fragment
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on navigation (no windowing) > Scroll to last cell using heading, legacy format
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on navigation (no windowing) > Scroll to last cell using heading, explicit fragment
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on navigation (no windowing) > Scroll to last cell using cell identifier
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on dragging cells (no windowing) > Scroll down on dragging cell to the bottom edge
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on dragging cells (no windowing) > Scroll up on dragging cell to the top edge
+  NIO    | -      | MIXED  | OTHER_DIFF      | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on execution (no windowing) > should scroll when advancing if top is only marginally visible
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on execution (no windowing) > should not scroll when advancing if top is non-marginally visible
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on execution (no windowing) > should not scroll when running in-place
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll over long outputs (no windowing) > should scroll smoothly without snapping to headings
+  IDEMP  | -      | F->P   | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should update window height on resize
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should not update height when hiding
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should hide first inactive code cell when scrolling down
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should reattached inactive code cell when scrolling back into the viewport
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should not detach active code cell input when scrolling down
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should scroll back to the active code cell on typing
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should scroll back to the active markdown cell on typing
+  NIO    | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should detach a markdown code cell when scrolling out of the viewport
+  IDEMP  | -      | MIXED  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should reattach a markdown code cell when scrolling back into the viewport
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should remove all cells including hidden outputs artifacts
+  IDEMP  | -      | F->P   | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should center on next cell after rendering markdown cell and advancing
+  IDEMP  | -      | F->P   | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should rendered injected styles of out-of-viewport cells
+  IDEMP  | -      | F->P   | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should rendered injected HTML scripts of out-of-viewport cells
+  NIO    | -      | F->P   | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should rendered injected JavaScript snippets of out-of-viewport cells
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should navigate to a search hit in a out-of-viewport cell
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > Scrolling on keyboard interaction when active editor is above the viewport > Show second cell on pressing ArrowDown 1 times
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > Scrolling on keyboard interaction when active editor is above the viewport > Show neither cell on pressing Alt 10 times
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > Scrolling on keyboard interaction when active editor is above the viewport > Show first cell on pressing PageDown 1 times
+  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > Scrolling on keyboard interaction when active editor is above the viewport > Show neither cell on pressing PageDown 10 times

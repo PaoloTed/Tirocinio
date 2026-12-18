@@ -1,0 +1,25 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): f42ef9daf27d95dba542b54b3bcc93843d3acbc8 ===
+Run registrate: 3 | Test unici: 38 | NIO Candidate Rate: 0.00% | Durata totale: 3305.8s
+
+  - IDEMPOTENT_PASS : 28
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 5
+  - ALWAYS_FAIL     : 3
+  - MIXED_FLAKY     : 2
+  - OTHER           : 0
+
+[FAIL_THEN_PASS - NON NIO (brittle/flaky al 1o giro)] (5):
+  * [jupyterlab] test/jupyterlab/windowed-notebook.test.ts :: test/jupyterlab/windowed-notebook.test.ts > should center on next cell after rendering markdown cell and advancing | pairs=[('FAIL', 'PASS'), ('FAIL', 'PASS'), ('FAIL', 'PASS')]
+  * [jupyterlab] test/jupyterlab/windowed-notebook.test.ts :: test/jupyterlab/windowed-notebook.test.ts > should rendered injected HTML scripts of out-of-viewport cells | pairs=[('FAIL', 'PASS'), ('FAIL', 'PASS'), ('FAIL', 'PASS')]
+  * [jupyterlab] test/jupyterlab/windowed-notebook.test.ts :: test/jupyterlab/windowed-notebook.test.ts > should rendered injected JavaScript snippets of out-of-viewport cells | pairs=[('FAIL', 'PASS'), ('FAIL', 'PASS'), ('FAIL', 'PASS')]
+  * [jupyterlab] test/jupyterlab/windowed-notebook.test.ts :: test/jupyterlab/windowed-notebook.test.ts > should rendered injected styles of out-of-viewport cells | pairs=[('FAIL', 'PASS'), ('FAIL', 'PASS'), ('FAIL', 'PASS')]
+  * [jupyterlab] test/jupyterlab/windowed-notebook.test.ts :: test/jupyterlab/windowed-notebook.test.ts > should update window height on resize | pairs=[('FAIL', 'PASS'), ('FAIL', 'PASS'), ('FAIL', 'PASS')]
+
+[ALWAYS_FAIL] (3):
+  * [jupyterlab] test/jupyterlab/inline-completer.test.ts :: test/jupyterlab/inline-completer.test.ts > Inline Completer > Ghost text > Ghost text updates on typing | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Error: Screenshot comparison failed:
+  * [jupyterlab] test/jupyterlab/inline-completer.test.ts :: test/jupyterlab/inline-completer.test.ts > Inline Completer > Widget "always", shortcuts off > Widget shows up on typing, hides on blur | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Error: Screenshot comparison failed:
+  * [jupyterlab] test/jupyterlab/inline-completer.test.ts :: test/jupyterlab/inline-completer.test.ts > Inline Completer > Widget "onHover", shortcuts on > Widget shows up on hover | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=Error: Screenshot comparison failed:
+
+[MIXED_FLAKY] (2):
+  * [jupyterlab] test/jupyterlab/notebook-scroll-no-windowing.test.ts :: test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on execution (no windowing) > should scroll when advancing if top is only marginally visible | pairs=[('PASS', 'FAIL'), ('PASS', 'PASS'), ('PASS', 'FAIL')]
+  * [jupyterlab] test/jupyterlab/windowed-notebook.test.ts :: test/jupyterlab/windowed-notebook.test.ts > should reattach a markdown code cell when scrolling back into the viewport | pairs=[('PASS', 'PASS'), ('PASS', 'PASS'), ('PASS', 'FAIL')]

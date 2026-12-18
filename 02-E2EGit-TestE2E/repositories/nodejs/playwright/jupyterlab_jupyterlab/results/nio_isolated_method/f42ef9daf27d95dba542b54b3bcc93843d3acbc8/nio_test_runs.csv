@@ -1,0 +1,4 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261218_163525_ISOLATED_METHOD_r1,jupyterlab_jupyterlab,f42ef9daf27d95dba542b54b3bcc93843d3acbc8,ISOLATED_METHOD,38,76,29,1,5,3,0,1013546
+20261218_163525_ISOLATED_METHOD_r2,jupyterlab_jupyterlab,f42ef9daf27d95dba542b54b3bcc93843d3acbc8,ISOLATED_METHOD,38,76,30,0,5,3,0,1094084
+20261218_163525_ISOLATED_METHOD_r3,jupyterlab_jupyterlab,f42ef9daf27d95dba542b54b3bcc93843d3acbc8,ISOLATED_METHOD,38,76,28,2,5,3,0,1198219
