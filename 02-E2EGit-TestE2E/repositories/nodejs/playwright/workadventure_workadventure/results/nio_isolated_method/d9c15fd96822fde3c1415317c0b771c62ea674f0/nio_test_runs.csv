@@ -1,0 +1,4 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261219_184247_ISOLATED_METHOD_r1,workadventure_workadventure,d9c15fd96822fde3c1415317c0b771c62ea674f0,ISOLATED_METHOD,2,4,0,0,0,2,0,4173
+20261219_184247_ISOLATED_METHOD_r2,workadventure_workadventure,d9c15fd96822fde3c1415317c0b771c62ea674f0,ISOLATED_METHOD,2,4,0,0,0,2,0,3887
+20261219_184247_ISOLATED_METHOD_r3,workadventure_workadventure,d9c15fd96822fde3c1415317c0b771c62ea674f0,ISOLATED_METHOD,2,4,0,0,0,2,0,3900

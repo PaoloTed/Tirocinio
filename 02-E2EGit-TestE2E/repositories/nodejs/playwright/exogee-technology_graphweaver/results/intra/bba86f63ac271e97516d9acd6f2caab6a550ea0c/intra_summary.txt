@@ -1,0 +1,2 @@
+=== Livello 2A (Intra-file ISOLATED): bba86f63ac271e97516d9acd6f2caab6a550ea0c ===
+Test isolati: 4 | INTRA_OD_BRITTLE: 0 | INTRA_CLEAN: 4 | INTRA_NOD_FLAKY: 0 | UNRESOLVED: 0

@@ -1,0 +1,48 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): d9c15fd96822fde3c1415317c0b771c62ea674f0 ===
+Run registrate: 1 | Test unici: 103 | NIO Candidate Rate: 1.94% | Durata totale: 589.0s
+
+  - IDEMPOTENT_PASS : 70
+  - NIO_CANDIDATE   : 2
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 29
+  - MIXED_FLAKY     : 0
+  - OTHER           : 2
+
+[NIO_CANDIDATE] (2):
+  * [chromium] map_storage_upload.spec.ts :: map_storage_upload.spec.ts > Map-storage Upload API > copy a folder | pairs=[('PASS', 'FAIL')] | err=expect(received).toBeTruthy()
+  * [chromium] map_storage_upload.spec.ts :: map_storage_upload.spec.ts > Map-storage Upload API > move a folder | pairs=[('PASS', 'FAIL')] | err=expect(received).toBeTruthy()
+
+[ALWAYS_FAIL] (29):
+  * [chromium] chat.spec.ts :: chat.spec.ts > Chat @chat > main | pairs=[('FAIL', 'FAIL')] | err=connect ENOENT /var/run/docker.sock
+  * [chromium] map_editor.spec.ts :: map_editor.spec.ts > Map editor @oidc > Successfully set "SpeakerZone" in the map editor | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] map_editor.spec.ts :: map_editor.spec.ts > Map editor @oidc > Successfully set GoogleWorkspace's application entity in the map editor | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] map_editor.spec.ts :: map_editor.spec.ts > Map editor @oidc > Successfully set GoogleWorkspace's applications in the area in the map editor | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] map_editor.spec.ts :: map_editor.spec.ts > Map editor @oidc > Successfully set Klaxoon's application entity in the map editor @local | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] map_editor.spec.ts :: map_editor.spec.ts > Map editor @oidc > Successfully set Klaxoon's application in the area in the map editor | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] map_editor.spec.ts :: map_editor.spec.ts > Map editor @oidc > Successfully set and working exit area in the map editor | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] map_editor.spec.ts :: map_editor.spec.ts > Map editor @oidc > Successfully set searchable processus for entity and zone | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] map_editor.spec.ts :: map_editor.spec.ts > Map editor @oidc > Successfully set start area in the map editor | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] map_editor.spec.ts :: map_editor.spec.ts > Map editor @oidc > Successfully set the megaphone feature | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] map_editor.spec.ts :: map_editor.spec.ts > Map editor @oidc > Successfully test global message text and sound feature | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] map_editor.spec.ts :: map_editor.spec.ts > Map editor @oidc > Successfully upload a custom entity | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] map_editor.spec.ts :: map_editor.spec.ts > Map editor @oidc > Successfully upload and edit asset name | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] map_editor.spec.ts :: map_editor.spec.ts > Map editor @oidc > Successfully upload and remove custom entity | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] map_editor.spec.ts :: map_editor.spec.ts > Map editor @oidc > Successfully upload and use custom entity in the map | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] map_editor_thematics.spec.ts :: map_editor_thematics.spec.ts > Map editor thematics @oidc > Area with restricted write access : Trying to add an object | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] map_editor_thematics.spec.ts :: map_editor_thematics.spec.ts > Map editor thematics @oidc > Area with restricted write access : Trying to add an object with write access | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] map_editor_thematics.spec.ts :: map_editor_thematics.spec.ts > Map editor thematics @oidc > Area with restricted write access : Trying to read an object | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] map_editor_thematics.spec.ts :: map_editor_thematics.spec.ts > Map editor thematics @oidc > Area with restricted write access : Trying to read an object with read/write access | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] map_editor_thematics.spec.ts :: map_editor_thematics.spec.ts > Map editor thematics @oidc > Area with restricted write access : Trying to remove an object | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] map_editor_thematics.spec.ts :: map_editor_thematics.spec.ts > Map editor thematics @oidc > Area with restricted write access : Trying to remove an object outside the area | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] map_editor_thematics.spec.ts :: map_editor_thematics.spec.ts > Map editor thematics @oidc > Area with restricted write access : Trying to remove an object with write access | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] map_editor_thematics.spec.ts :: map_editor_thematics.spec.ts > Map editor thematics @oidc > MapEditor is disabled for basic user because there are no thematics | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] map_editor_thematics.spec.ts :: map_editor_thematics.spec.ts > Map editor thematics @oidc > Set area as personal area | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] map_editor_thematics.spec.ts :: map_editor_thematics.spec.ts > Map editor thematics @oidc > Successfully set Area with right access | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] meeting.spec.ts :: meeting.spec.ts > Meeting actions test > Jitsi meeting action to mute microphone & video @oidc | pairs=[('FAIL', 'FAIL')] | err=apiRequestContext.post: ENOENT: no such file or directory, open '../map-storage/tests/assets.zip'
+  * [chromium] reconnect.spec.ts :: reconnect.spec.ts > Connection > can succeed even if WorkAdventure starts while pusher is down @docker | pairs=[('FAIL', 'FAIL')] | err=connect ENOENT /var/run/docker.sock
+  * [chromium] variables.spec.ts :: variables.spec.ts > Variables > cache doesnt prevent setting a variable in case the map changes @local | pairs=[('FAIL', 'FAIL')] | err=Timed out 10000ms waiting for expect(received).toBeVisible()
+  * [chromium] variables.spec.ts :: variables.spec.ts > Variables > storage works @docker | pairs=[('FAIL', 'FAIL')] | err=Command failed: docker-compose -f docker-compose.yaml -f docker-compose-oidc.yaml  stop redis
+
+[OTHER] (2):
+  * [chromium] mobile.spec.ts :: mobile.spec.ts > Mobile > Successfully bubble discussion with mobile device | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] mobile.spec.ts :: mobile.spec.ts > Mobile > Successfully jitsi cowebsite with mobile device | pairs=[('SKIP', 'SKIP')] | note=

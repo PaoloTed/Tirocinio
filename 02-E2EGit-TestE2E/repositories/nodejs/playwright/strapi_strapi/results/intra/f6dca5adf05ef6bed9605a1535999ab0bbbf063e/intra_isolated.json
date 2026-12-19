@@ -1,0 +1,387 @@
+{
+  "image": "e2e-strapi",
+  "commit_sha": "f6dca5adf05ef6bed9605a1535999ab0bbbf063e",
+  "timestamp": "2026-12-19T17:28:36",
+  "total_tested": 25,
+  "intra_od_brittle": 0,
+  "intra_clean": 25,
+  "intra_nod_flaky": 0,
+  "unresolved": 0,
+  "results": [
+    {
+      "test_key": "[chromium] content-manager/uniqueness.spec.ts :: content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the ComponentEmail repeatable component field value in the same content type and dimensions (locale + publication state).",
+      "file": "content-manager/uniqueness.spec.ts",
+      "test_id": "content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the ComponentEmail repeatable component field value in the same content type and dimensions (locale + publication state).",
+      "grep_str": "Uniqueness A user should not be able to duplicate the ComponentEmail repeatable component field value in the same content type and dimensions (locale + publication state).",
+      "leaf_title": "A user should not be able to duplicate the ComponentEmail repeatable component field value in the same content type and dimensions (locale + publication state).",
+      "index_in_file": 1,
+      "file_clean_count": 14,
+      "grep_regex": "A\\ user\\ should\\ not\\ be\\ able\\ to\\ duplicate\\ the\\ ComponentEmail\\ repeatable\\ component\\ field\\ value\\ in\\ the\\ same\\ content\\ type\\ and\\ dimensions\\ \\(locale\\ \\+\\ publication\\ state\\)\\.$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] content-manager/uniqueness.spec.ts :: content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the ComponentEmail single component field value in the same content type and dimensions (locale + publication state).",
+      "file": "content-manager/uniqueness.spec.ts",
+      "test_id": "content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the ComponentEmail single component field value in the same content type and dimensions (locale + publication state).",
+      "grep_str": "Uniqueness A user should not be able to duplicate the ComponentEmail single component field value in the same content type and dimensions (locale + publication state).",
+      "leaf_title": "A user should not be able to duplicate the ComponentEmail single component field value in the same content type and dimensions (locale + publication state).",
+      "index_in_file": 2,
+      "file_clean_count": 14,
+      "grep_regex": "A\\ user\\ should\\ not\\ be\\ able\\ to\\ duplicate\\ the\\ ComponentEmail\\ single\\ component\\ field\\ value\\ in\\ the\\ same\\ content\\ type\\ and\\ dimensions\\ \\(locale\\ \\+\\ publication\\ state\\)\\.$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] content-manager/uniqueness.spec.ts :: content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the ComponentNumberFloat repeatable component field value in the same content type and dimensions (locale + publication state).",
+      "file": "content-manager/uniqueness.spec.ts",
+      "test_id": "content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the ComponentNumberFloat repeatable component field value in the same content type and dimensions (locale + publication state).",
+      "grep_str": "Uniqueness A user should not be able to duplicate the ComponentNumberFloat repeatable component field value in the same content type and dimensions (locale + publication state).",
+      "leaf_title": "A user should not be able to duplicate the ComponentNumberFloat repeatable component field value in the same content type and dimensions (locale + publication state).",
+      "index_in_file": 3,
+      "file_clean_count": 14,
+      "grep_regex": "A\\ user\\ should\\ not\\ be\\ able\\ to\\ duplicate\\ the\\ ComponentNumberFloat\\ repeatable\\ component\\ field\\ value\\ in\\ the\\ same\\ content\\ type\\ and\\ dimensions\\ \\(locale\\ \\+\\ publication\\ state\\)\\.$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] content-manager/uniqueness.spec.ts :: content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the ComponentNumberFloat single component field value in the same content type and dimensions (locale + publication state).",
+      "file": "content-manager/uniqueness.spec.ts",
+      "test_id": "content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the ComponentNumberFloat single component field value in the same content type and dimensions (locale + publication state).",
+      "grep_str": "Uniqueness A user should not be able to duplicate the ComponentNumberFloat single component field value in the same content type and dimensions (locale + publication state).",
+      "leaf_title": "A user should not be able to duplicate the ComponentNumberFloat single component field value in the same content type and dimensions (locale + publication state).",
+      "index_in_file": 4,
+      "file_clean_count": 14,
+      "grep_regex": "A\\ user\\ should\\ not\\ be\\ able\\ to\\ duplicate\\ the\\ ComponentNumberFloat\\ single\\ component\\ field\\ value\\ in\\ the\\ same\\ content\\ type\\ and\\ dimensions\\ \\(locale\\ \\+\\ publication\\ state\\)\\.$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] content-manager/uniqueness.spec.ts :: content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the ComponentNumberInteger repeatable component field value in the same content type and dimensions (locale + publication state).",
+      "file": "content-manager/uniqueness.spec.ts",
+      "test_id": "content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the ComponentNumberInteger repeatable component field value in the same content type and dimensions (locale + publication state).",
+      "grep_str": "Uniqueness A user should not be able to duplicate the ComponentNumberInteger repeatable component field value in the same content type and dimensions (locale + publication state).",
+      "leaf_title": "A user should not be able to duplicate the ComponentNumberInteger repeatable component field value in the same content type and dimensions (locale + publication state).",
+      "index_in_file": 5,
+      "file_clean_count": 14,
+      "grep_regex": "A\\ user\\ should\\ not\\ be\\ able\\ to\\ duplicate\\ the\\ ComponentNumberInteger\\ repeatable\\ component\\ field\\ value\\ in\\ the\\ same\\ content\\ type\\ and\\ dimensions\\ \\(locale\\ \\+\\ publication\\ state\\)\\.$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] content-manager/uniqueness.spec.ts :: content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the ComponentNumberInteger single component field value in the same content type and dimensions (locale + publication state).",
+      "file": "content-manager/uniqueness.spec.ts",
+      "test_id": "content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the ComponentNumberInteger single component field value in the same content type and dimensions (locale + publication state).",
+      "grep_str": "Uniqueness A user should not be able to duplicate the ComponentNumberInteger single component field value in the same content type and dimensions (locale + publication state).",
+      "leaf_title": "A user should not be able to duplicate the ComponentNumberInteger single component field value in the same content type and dimensions (locale + publication state).",
+      "index_in_file": 6,
+      "file_clean_count": 14,
+      "grep_regex": "A\\ user\\ should\\ not\\ be\\ able\\ to\\ duplicate\\ the\\ ComponentNumberInteger\\ single\\ component\\ field\\ value\\ in\\ the\\ same\\ content\\ type\\ and\\ dimensions\\ \\(locale\\ \\+\\ publication\\ state\\)\\.$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] content-manager/uniqueness.spec.ts :: content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the ComponentTextLong repeatable component field value in the same content type and dimensions (locale + publication state).",
+      "file": "content-manager/uniqueness.spec.ts",
+      "test_id": "content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the ComponentTextLong repeatable component field value in the same content type and dimensions (locale + publication state).",
+      "grep_str": "Uniqueness A user should not be able to duplicate the ComponentTextLong repeatable component field value in the same content type and dimensions (locale + publication state).",
+      "leaf_title": "A user should not be able to duplicate the ComponentTextLong repeatable component field value in the same content type and dimensions (locale + publication state).",
+      "index_in_file": 7,
+      "file_clean_count": 14,
+      "grep_regex": "A\\ user\\ should\\ not\\ be\\ able\\ to\\ duplicate\\ the\\ ComponentTextLong\\ repeatable\\ component\\ field\\ value\\ in\\ the\\ same\\ content\\ type\\ and\\ dimensions\\ \\(locale\\ \\+\\ publication\\ state\\)\\.$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] content-manager/uniqueness.spec.ts :: content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the ComponentTextLong single component field value in the same content type and dimensions (locale + publication state).",
+      "file": "content-manager/uniqueness.spec.ts",
+      "test_id": "content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the ComponentTextLong single component field value in the same content type and dimensions (locale + publication state).",
+      "grep_str": "Uniqueness A user should not be able to duplicate the ComponentTextLong single component field value in the same content type and dimensions (locale + publication state).",
+      "leaf_title": "A user should not be able to duplicate the ComponentTextLong single component field value in the same content type and dimensions (locale + publication state).",
+      "index_in_file": 8,
+      "file_clean_count": 14,
+      "grep_regex": "A\\ user\\ should\\ not\\ be\\ able\\ to\\ duplicate\\ the\\ ComponentTextLong\\ single\\ component\\ field\\ value\\ in\\ the\\ same\\ content\\ type\\ and\\ dimensions\\ \\(locale\\ \\+\\ publication\\ state\\)\\.$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] content-manager/uniqueness.spec.ts :: content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the ComponentTextShort repeatable component field value in the same content type and dimensions (locale + publication state).",
+      "file": "content-manager/uniqueness.spec.ts",
+      "test_id": "content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the ComponentTextShort repeatable component field value in the same content type and dimensions (locale + publication state).",
+      "grep_str": "Uniqueness A user should not be able to duplicate the ComponentTextShort repeatable component field value in the same content type and dimensions (locale + publication state).",
+      "leaf_title": "A user should not be able to duplicate the ComponentTextShort repeatable component field value in the same content type and dimensions (locale + publication state).",
+      "index_in_file": 9,
+      "file_clean_count": 14,
+      "grep_regex": "A\\ user\\ should\\ not\\ be\\ able\\ to\\ duplicate\\ the\\ ComponentTextShort\\ repeatable\\ component\\ field\\ value\\ in\\ the\\ same\\ content\\ type\\ and\\ dimensions\\ \\(locale\\ \\+\\ publication\\ state\\)\\.$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] content-manager/uniqueness.spec.ts :: content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the ComponentTextShort single component field value in the same content type and dimensions (locale + publication state).",
+      "file": "content-manager/uniqueness.spec.ts",
+      "test_id": "content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the ComponentTextShort single component field value in the same content type and dimensions (locale + publication state).",
+      "grep_str": "Uniqueness A user should not be able to duplicate the ComponentTextShort single component field value in the same content type and dimensions (locale + publication state).",
+      "leaf_title": "A user should not be able to duplicate the ComponentTextShort single component field value in the same content type and dimensions (locale + publication state).",
+      "index_in_file": 10,
+      "file_clean_count": 14,
+      "grep_regex": "A\\ user\\ should\\ not\\ be\\ able\\ to\\ duplicate\\ the\\ ComponentTextShort\\ single\\ component\\ field\\ value\\ in\\ the\\ same\\ content\\ type\\ and\\ dimensions\\ \\(locale\\ \\+\\ publication\\ state\\)\\.$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] content-manager/uniqueness.spec.ts :: content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the UID scalar field value in the same content type and dimensions (locale + publication state).",
+      "file": "content-manager/uniqueness.spec.ts",
+      "test_id": "content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the UID scalar field value in the same content type and dimensions (locale + publication state).",
+      "grep_str": "Uniqueness A user should not be able to duplicate the UID scalar field value in the same content type and dimensions (locale + publication state).",
+      "leaf_title": "A user should not be able to duplicate the UID scalar field value in the same content type and dimensions (locale + publication state).",
+      "index_in_file": 11,
+      "file_clean_count": 14,
+      "grep_regex": "A\\ user\\ should\\ not\\ be\\ able\\ to\\ duplicate\\ the\\ UID\\ scalar\\ field\\ value\\ in\\ the\\ same\\ content\\ type\\ and\\ dimensions\\ \\(locale\\ \\+\\ publication\\ state\\)\\.$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] content-manager/uniqueness.spec.ts :: content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the uniqueDate scalar field value in the same content type and dimensions (locale + publication state).",
+      "file": "content-manager/uniqueness.spec.ts",
+      "test_id": "content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the uniqueDate scalar field value in the same content type and dimensions (locale + publication state).",
+      "grep_str": "Uniqueness A user should not be able to duplicate the uniqueDate scalar field value in the same content type and dimensions (locale + publication state).",
+      "leaf_title": "A user should not be able to duplicate the uniqueDate scalar field value in the same content type and dimensions (locale + publication state).",
+      "index_in_file": 12,
+      "file_clean_count": 14,
+      "grep_regex": "A\\ user\\ should\\ not\\ be\\ able\\ to\\ duplicate\\ the\\ uniqueDate\\ scalar\\ field\\ value\\ in\\ the\\ same\\ content\\ type\\ and\\ dimensions\\ \\(locale\\ \\+\\ publication\\ state\\)\\.$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] content-manager/uniqueness.spec.ts :: content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the uniqueEmail scalar field value in the same content type and dimensions (locale + publication state).",
+      "file": "content-manager/uniqueness.spec.ts",
+      "test_id": "content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the uniqueEmail scalar field value in the same content type and dimensions (locale + publication state).",
+      "grep_str": "Uniqueness A user should not be able to duplicate the uniqueEmail scalar field value in the same content type and dimensions (locale + publication state).",
+      "leaf_title": "A user should not be able to duplicate the uniqueEmail scalar field value in the same content type and dimensions (locale + publication state).",
+      "index_in_file": 13,
+      "file_clean_count": 14,
+      "grep_regex": "A\\ user\\ should\\ not\\ be\\ able\\ to\\ duplicate\\ the\\ uniqueEmail\\ scalar\\ field\\ value\\ in\\ the\\ same\\ content\\ type\\ and\\ dimensions\\ \\(locale\\ \\+\\ publication\\ state\\)\\.$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] content-manager/uniqueness.spec.ts :: content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the uniqueString scalar field value in the same content type and dimensions (locale + publication state).",
+      "file": "content-manager/uniqueness.spec.ts",
+      "test_id": "content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the uniqueString scalar field value in the same content type and dimensions (locale + publication state).",
+      "grep_str": "Uniqueness A user should not be able to duplicate the uniqueString scalar field value in the same content type and dimensions (locale + publication state).",
+      "leaf_title": "A user should not be able to duplicate the uniqueString scalar field value in the same content type and dimensions (locale + publication state).",
+      "index_in_file": 14,
+      "file_clean_count": 14,
+      "grep_regex": "A\\ user\\ should\\ not\\ be\\ able\\ to\\ duplicate\\ the\\ uniqueString\\ scalar\\ field\\ value\\ in\\ the\\ same\\ content\\ type\\ and\\ dimensions\\ \\(locale\\ \\+\\ publication\\ state\\)\\.$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] admin/transfer-tokens.spec.ts :: admin/transfer-tokens.spec.ts > Transfer Tokens > A user should be able to create a 30-day full-access token",
+      "file": "admin/transfer-tokens.spec.ts",
+      "test_id": "admin/transfer-tokens.spec.ts > Transfer Tokens > A user should be able to create a 30-day full-access token",
+      "grep_str": "Transfer Tokens A user should be able to create a 30-day full-access token",
+      "leaf_title": "A user should be able to create a 30-day full-access token",
+      "index_in_file": 1,
+      "file_clean_count": 7,
+      "grep_regex": "A\\ user\\ should\\ be\\ able\\ to\\ create\\ a\\ 30\\-day\\ full\\-access\\ token$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] admin/transfer-tokens.spec.ts :: admin/transfer-tokens.spec.ts > Transfer Tokens > A user should be able to create a 30-day pull token",
+      "file": "admin/transfer-tokens.spec.ts",
+      "test_id": "admin/transfer-tokens.spec.ts > Transfer Tokens > A user should be able to create a 30-day pull token",
+      "grep_str": "Transfer Tokens A user should be able to create a 30-day pull token",
+      "leaf_title": "A user should be able to create a 30-day pull token",
+      "index_in_file": 2,
+      "file_clean_count": 7,
+      "grep_regex": "A\\ user\\ should\\ be\\ able\\ to\\ create\\ a\\ 30\\-day\\ pull\\ token$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] admin/transfer-tokens.spec.ts :: admin/transfer-tokens.spec.ts > Transfer Tokens > A user should be able to create a 30-day push token",
+      "file": "admin/transfer-tokens.spec.ts",
+      "test_id": "admin/transfer-tokens.spec.ts > Transfer Tokens > A user should be able to create a 30-day push token",
+      "grep_str": "Transfer Tokens A user should be able to create a 30-day push token",
+      "leaf_title": "A user should be able to create a 30-day push token",
+      "index_in_file": 3,
+      "file_clean_count": 7,
+      "grep_regex": "A\\ user\\ should\\ be\\ able\\ to\\ create\\ a\\ 30\\-day\\ push\\ token$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] admin/transfer-tokens.spec.ts :: admin/transfer-tokens.spec.ts > Transfer Tokens > A user should be able to create a 7-day token",
+      "file": "admin/transfer-tokens.spec.ts",
+      "test_id": "admin/transfer-tokens.spec.ts > Transfer Tokens > A user should be able to create a 7-day token",
+      "grep_str": "Transfer Tokens A user should be able to create a 7-day token",
+      "leaf_title": "A user should be able to create a 7-day token",
+      "index_in_file": 4,
+      "file_clean_count": 7,
+      "grep_regex": "A\\ user\\ should\\ be\\ able\\ to\\ create\\ a\\ 7\\-day\\ token$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] admin/transfer-tokens.spec.ts :: admin/transfer-tokens.spec.ts > Transfer Tokens > A user should be able to create a 90-day token",
+      "file": "admin/transfer-tokens.spec.ts",
+      "test_id": "admin/transfer-tokens.spec.ts > Transfer Tokens > A user should be able to create a 90-day token",
+      "grep_str": "Transfer Tokens A user should be able to create a 90-day token",
+      "leaf_title": "A user should be able to create a 90-day token",
+      "index_in_file": 5,
+      "file_clean_count": 7,
+      "grep_regex": "A\\ user\\ should\\ be\\ able\\ to\\ create\\ a\\ 90\\-day\\ token$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] admin/transfer-tokens.spec.ts :: admin/transfer-tokens.spec.ts > Transfer Tokens > A user should be able to create a unlimited token",
+      "file": "admin/transfer-tokens.spec.ts",
+      "test_id": "admin/transfer-tokens.spec.ts > Transfer Tokens > A user should be able to create a unlimited token",
+      "grep_str": "Transfer Tokens A user should be able to create a unlimited token",
+      "leaf_title": "A user should be able to create a unlimited token",
+      "index_in_file": 6,
+      "file_clean_count": 7,
+      "grep_regex": "A\\ user\\ should\\ be\\ able\\ to\\ create\\ a\\ unlimited\\ token$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] admin/transfer-tokens.spec.ts :: admin/transfer-tokens.spec.ts > Transfer Tokens > Created tokens list page should be correct",
+      "file": "admin/transfer-tokens.spec.ts",
+      "test_id": "admin/transfer-tokens.spec.ts > Transfer Tokens > Created tokens list page should be correct",
+      "grep_str": "Transfer Tokens Created tokens list page should be correct",
+      "leaf_title": "Created tokens list page should be correct",
+      "index_in_file": 7,
+      "file_clean_count": 7,
+      "grep_regex": "Created\\ tokens\\ list\\ page\\ should\\ be\\ correct$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] content-manager/editview.spec.ts :: content-manager/editview.spec.ts > Edit View > Collection Type > as a user I want to be able to discard my changes",
+      "file": "content-manager/editview.spec.ts",
+      "test_id": "content-manager/editview.spec.ts > Edit View > Collection Type > as a user I want to be able to discard my changes",
+      "grep_str": "Edit View Collection Type as a user I want to be able to discard my changes",
+      "leaf_title": "as a user I want to be able to discard my changes",
+      "index_in_file": 1,
+      "file_clean_count": 7,
+      "grep_regex": "as\\ a\\ user\\ I\\ want\\ to\\ be\\ able\\ to\\ discard\\ my\\ changes$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] content-manager/editview.spec.ts :: content-manager/editview.spec.ts > Edit View > Collection Type > as a user I want to create a document, then modify that document",
+      "file": "content-manager/editview.spec.ts",
+      "test_id": "content-manager/editview.spec.ts > Edit View > Collection Type > as a user I want to create a document, then modify that document",
+      "grep_str": "Edit View Collection Type as a user I want to create a document, then modify that document",
+      "leaf_title": "as a user I want to create a document, then modify that document",
+      "index_in_file": 2,
+      "file_clean_count": 7,
+      "grep_regex": "as\\ a\\ user\\ I\\ want\\ to\\ create\\ a\\ document,\\ then\\ modify\\ that\\ document$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] content-manager/editview.spec.ts :: content-manager/editview.spec.ts > Edit View > Collection Type > as a user I want to create and publish a document at the same time, then modify and save that document.",
+      "file": "content-manager/editview.spec.ts",
+      "test_id": "content-manager/editview.spec.ts > Edit View > Collection Type > as a user I want to create and publish a document at the same time, then modify and save that document.",
+      "grep_str": "Edit View Collection Type as a user I want to create and publish a document at the same time, then modify and save that document.",
+      "leaf_title": "as a user I want to create and publish a document at the same time, then modify and save that document.",
+      "index_in_file": 3,
+      "file_clean_count": 7,
+      "grep_regex": "as\\ a\\ user\\ I\\ want\\ to\\ create\\ and\\ publish\\ a\\ document\\ at\\ the\\ same\\ time,\\ then\\ modify\\ and\\ save\\ that\\ document\\.$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] content-manager/editview.spec.ts :: content-manager/editview.spec.ts > Edit View > Collection Type > as a user I want to delete a document",
+      "file": "content-manager/editview.spec.ts",
+      "test_id": "content-manager/editview.spec.ts > Edit View > Collection Type > as a user I want to delete a document",
+      "grep_str": "Edit View Collection Type as a user I want to delete a document",
+      "leaf_title": "as a user I want to delete a document",
+      "index_in_file": 4,
+      "file_clean_count": 7,
+      "grep_regex": "as\\ a\\ user\\ I\\ want\\ to\\ delete\\ a\\ document$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    }
+  ]
+}

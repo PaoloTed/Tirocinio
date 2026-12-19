@@ -1,0 +1,72 @@
+{
+  "image": "e2e-graphweaver",
+  "commit_sha": "bba86f63ac271e97516d9acd6f2caab6a550ea0c",
+  "timestamp": "2026-12-19T17:00:13",
+  "total_tested": 4,
+  "intra_od_brittle": 0,
+  "intra_clean": 4,
+  "intra_nod_flaky": 0,
+  "unresolved": 0,
+  "results": [
+    {
+      "test_key": "[chromium] components/selectbox.test.ts :: components/selectbox.test.ts > Check Select field displays correct number of selected items based on initial values",
+      "file": "components/selectbox.test.ts",
+      "test_id": "components/selectbox.test.ts > Check Select field displays correct number of selected items based on initial values",
+      "grep_str": "Check Select field displays correct number of selected items based on initial values",
+      "leaf_title": "Check Select field displays correct number of selected items based on initial values",
+      "index_in_file": 1,
+      "file_clean_count": 4,
+      "grep_regex": "Check\\ Select\\ field\\ displays\\ correct\\ number\\ of\\ selected\\ items\\ based\\ on\\ initial\\ values$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] components/selectbox.test.ts :: components/selectbox.test.ts > Check Select field shows correct number of selected items after adding additional item to selection",
+      "file": "components/selectbox.test.ts",
+      "test_id": "components/selectbox.test.ts > Check Select field shows correct number of selected items after adding additional item to selection",
+      "grep_str": "Check Select field shows correct number of selected items after adding additional item to selection",
+      "leaf_title": "Check Select field shows correct number of selected items after adding additional item to selection",
+      "index_in_file": 2,
+      "file_clean_count": 4,
+      "grep_regex": "Check\\ Select\\ field\\ shows\\ correct\\ number\\ of\\ selected\\ items\\ after\\ adding\\ additional\\ item\\ to\\ selection$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] components/selectbox.test.ts :: components/selectbox.test.ts > Check adding additional item to OneToMany field and saving functions as expected",
+      "file": "components/selectbox.test.ts",
+      "test_id": "components/selectbox.test.ts > Check adding additional item to OneToMany field and saving functions as expected",
+      "grep_str": "Check adding additional item to OneToMany field and saving functions as expected",
+      "leaf_title": "Check adding additional item to OneToMany field and saving functions as expected",
+      "index_in_file": 3,
+      "file_clean_count": 4,
+      "grep_regex": "Check\\ adding\\ additional\\ item\\ to\\ OneToMany\\ field\\ and\\ saving\\ functions\\ as\\ expected$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    },
+    {
+      "test_key": "[chromium] components/selectbox.test.ts :: components/selectbox.test.ts > Should allow navigation around using a keyboard",
+      "file": "components/selectbox.test.ts",
+      "test_id": "components/selectbox.test.ts > Should allow navigation around using a keyboard",
+      "grep_str": "Should allow navigation around using a keyboard",
+      "leaf_title": "Should allow navigation around using a keyboard",
+      "index_in_file": 4,
+      "file_clean_count": 4,
+      "grep_regex": "Should\\ allow\\ navigation\\ around\\ using\\ a\\ keyboard$",
+      "outcomes": [
+        "PASS"
+      ],
+      "verdict": "INTRA_CLEAN",
+      "error_summary": ""
+    }
+  ]
+}

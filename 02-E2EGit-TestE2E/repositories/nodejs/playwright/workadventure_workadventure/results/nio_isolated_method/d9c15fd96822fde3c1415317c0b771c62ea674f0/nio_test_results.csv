@@ -1,0 +1,13 @@
+run_id,test_rank,repeat_idx,test_id,file,project,start_time,status,duration_ms,error_summary
+20261219_184247_ISOLATED_METHOD_r1,1,1,map_storage_upload.spec.ts > Map-storage Upload API > move a folder,map_storage_upload.spec.ts,chromium,2026-12-19T17:42:49.222Z,failed,87,expect(received).toBeTruthy()
+20261219_184247_ISOLATED_METHOD_r1,1,2,map_storage_upload.spec.ts > Map-storage Upload API > move a folder,map_storage_upload.spec.ts,chromium,2026-12-19T17:42:49.583Z,failed,59,expect(received).toBeTruthy()
+20261219_184247_ISOLATED_METHOD_r1,2,1,map_storage_upload.spec.ts > Map-storage Upload API > copy a folder,map_storage_upload.spec.ts,chromium,2026-12-19T17:42:51.322Z,failed,57,expect(received).toBeTruthy()
+20261219_184247_ISOLATED_METHOD_r1,2,2,map_storage_upload.spec.ts > Map-storage Upload API > copy a folder,map_storage_upload.spec.ts,chromium,2026-12-19T17:42:51.636Z,failed,53,expect(received).toBeTruthy()
+20261219_184247_ISOLATED_METHOD_r2,1,1,map_storage_upload.spec.ts > Map-storage Upload API > move a folder,map_storage_upload.spec.ts,chromium,2026-12-19T17:42:53.291Z,failed,52,expect(received).toBeTruthy()
+20261219_184247_ISOLATED_METHOD_r2,1,2,map_storage_upload.spec.ts > Map-storage Upload API > move a folder,map_storage_upload.spec.ts,chromium,2026-12-19T17:42:53.589Z,failed,55,expect(received).toBeTruthy()
+20261219_184247_ISOLATED_METHOD_r2,2,1,map_storage_upload.spec.ts > Map-storage Upload API > copy a folder,map_storage_upload.spec.ts,chromium,2026-12-19T17:42:55.238Z,failed,53,expect(received).toBeTruthy()
+20261219_184247_ISOLATED_METHOD_r2,2,2,map_storage_upload.spec.ts > Map-storage Upload API > copy a folder,map_storage_upload.spec.ts,chromium,2026-12-19T17:42:55.536Z,failed,53,expect(received).toBeTruthy()
+20261219_184247_ISOLATED_METHOD_r3,1,1,map_storage_upload.spec.ts > Map-storage Upload API > move a folder,map_storage_upload.spec.ts,chromium,2026-12-19T17:42:57.183Z,failed,55,expect(received).toBeTruthy()
+20261219_184247_ISOLATED_METHOD_r3,1,2,map_storage_upload.spec.ts > Map-storage Upload API > move a folder,map_storage_upload.spec.ts,chromium,2026-12-19T17:42:57.482Z,failed,53,expect(received).toBeTruthy()
+20261219_184247_ISOLATED_METHOD_r3,2,1,map_storage_upload.spec.ts > Map-storage Upload API > copy a folder,map_storage_upload.spec.ts,chromium,2026-12-19T17:42:59.134Z,failed,53,expect(received).toBeTruthy()
+20261219_184247_ISOLATED_METHOD_r3,2,2,map_storage_upload.spec.ts > Map-storage Upload API > copy a folder,map_storage_upload.spec.ts,chromium,2026-12-19T17:42:59.431Z,failed,54,expect(received).toBeTruthy()

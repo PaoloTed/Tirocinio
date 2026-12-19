@@ -1,0 +1,121 @@
+=== Confronto 3 Modalita' NIO (<t, t>, Wei et al. ICSE '22): d9c15fd96822fde3c1415317c0b771c62ea674f0 ===
+Scope: tutti i test | Test confrontati: 103 (presenti in tutte e 3 le visioni: 0)
+
+Riepilogo per modalita' (sul set confrontato):
+  Modalita'        | Test | File | Wall(s) | ExecSet(s) | IDEMP | NIO | FAIL2 | F->P | OTHER
+  -----------------+------+------+---------+------------+-------+-----+-------+------+------
+  entire-suite     |  103 |   24 |   589.0 |      460.1 |    70 |   2 |    29 |    0 |     2
+  isolated-file    |   -  |   -  |    -    |     -      |   -   |  -  |   -   |  -   |   -
+  isolated-method  |    2 |    1 |   12.0* |        0.7 |     0 |   0 |     2 |    0 |     0
+  (* Wall(s) riferito all'intera run della modalita'; ExecSet(s) e' la somma dei soli test nel set confrontato)
+
+Diagnosi combinate (ES / IF / IM):
+  - NIO_ON_BRITTLE  : 2
+  - OTHER_DIFF      : 101
+
+Dettaglio test per test:
+  ES     | IF     | IM     | Diagnosi        | Test
+  -------+--------+--------+-----------------+------------------------------------------------
+  IDEMP  | -      | -      | OTHER_DIFF      | api_players.spec.ts > API WA.players > enter leave events are received
+  NIO    | -      | FAIL2  | NIO_ON_BRITTLE  | map_storage_upload.spec.ts > Map-storage Upload API > move a folder
+  IDEMP  | -      | -      | OTHER_DIFF      | api_players.spec.ts > API WA.players > exception if we forget to call WA.players.configureTracking
+  NIO    | -      | FAIL2  | NIO_ON_BRITTLE  | map_storage_upload.spec.ts > Map-storage Upload API > copy a folder
+  IDEMP  | -      | -      | OTHER_DIFF      | api_players.spec.ts > API WA.players > Test that player B arriving after player A set his variables can read the variable.
+  IDEMP  | -      | -      | OTHER_DIFF      | api_players.spec.ts > API WA.players > Test variable persistence for anonymous users.
+  IDEMP  | -      | -      | OTHER_DIFF      | api_players.spec.ts > API WA.players > Test variable persistence for logged users. @oidc
+  IDEMP  | -      | -      | OTHER_DIFF      | api_players.spec.ts > API WA.players > Test variables are sent across frames.
+  IDEMP  | -      | -      | OTHER_DIFF      | api_players.spec.ts > API WA.players > Test that 2 players sharing the same UUID are notified of persisted private variable changes.
+  IDEMP  | -      | -      | OTHER_DIFF      | api_players.spec.ts > API WA.players > Test that a variable changed can be listened to locally.
+  IDEMP  | -      | -      | OTHER_DIFF      | areas.spec.ts > Areas > can edit Tiled area from scripting API
+  IDEMP  | -      | -      | OTHER_DIFF      | AvailabilityStatus.spec.ts > Availability Status > Busy Status > should return to online status when you move
+  IDEMP  | -      | -      | OTHER_DIFF      | AvailabilityStatus.spec.ts > Availability Status > Busy Status > should disable microphone and camera
+  IDEMP  | -      | -      | OTHER_DIFF      | AvailabilityStatus.spec.ts > Availability Status > Busy Status > should keep same webcam and microphone config when you go back to online status
+  IDEMP  | -      | -      | OTHER_DIFF      | AvailabilityStatus.spec.ts > Availability Status > Busy Status > should ask to change notification permission when you pass in Busy status and your browser notification permission is denied
+  IDEMP  | -      | -      | OTHER_DIFF      | AvailabilityStatus.spec.ts > Availability Status > Busy Status > busy interaction > should open a popup when a bubble is create...
+  IDEMP  | -      | -      | OTHER_DIFF      | AvailabilityStatus.spec.ts > Availability Status > Busy Status > busy interaction > should return to online status after accept conversation
+  IDEMP  | -      | -      | OTHER_DIFF      | AvailabilityStatus.spec.ts > Availability Status > Busy Status > busy interaction > should keep busy status  after refuse conversation
+  IDEMP  | -      | -      | OTHER_DIFF      | AvailabilityStatus.spec.ts > Availability Status > Back in a moment Status > should return to online status when you move
+  IDEMP  | -      | -      | OTHER_DIFF      | AvailabilityStatus.spec.ts > Availability Status > Back in a moment Status > should disable microphone and camera
+  IDEMP  | -      | -      | OTHER_DIFF      | AvailabilityStatus.spec.ts > Availability Status > Back in a moment Status > should keep same webcam and microphone config when you go back to online status
+  IDEMP  | -      | -      | OTHER_DIFF      | AvailabilityStatus.spec.ts > Availability Status > Back in a moment Status > Back in a moment interaction > should not create a bubble
+  IDEMP  | -      | -      | OTHER_DIFF      | AvailabilityStatus.spec.ts > Availability Status > Do not disturb Status > should return to online status when you move
+  IDEMP  | -      | -      | OTHER_DIFF      | AvailabilityStatus.spec.ts > Availability Status > Do not disturb Status > should disable microphone and camera
+  IDEMP  | -      | -      | OTHER_DIFF      | AvailabilityStatus.spec.ts > Availability Status > Do not disturb Status > should keep same webcam and microphone config when you go back to online status
+  IDEMP  | -      | -      | OTHER_DIFF      | AvailabilityStatus.spec.ts > Availability Status > Do not disturb Status > Do not disturb interaction > should not create a bubble 
+  IDEMP  | -      | -      | OTHER_DIFF      | banner_script.spec.ts > Modal > test
+  IDEMP  | -      | -      | OTHER_DIFF      | buttonactionbar_script.spec.ts > Button in action bar > test
+  IDEMP  | -      | -      | OTHER_DIFF      | buttonactionbar_script.spec.ts > Action button in action bar > test
+  FAIL2  | -      | -      | OTHER_DIFF      | chat.spec.ts > Chat @chat > main
+  IDEMP  | -      | -      | OTHER_DIFF      | chat.spec.ts > Use application into TimeLine @chat > main
+  IDEMP  | -      | -      | OTHER_DIFF      | error_pages.spec.ts > Error pages > successfully displayed for unsupported URLs
+  IDEMP  | -      | -      | OTHER_DIFF      | error_pages.spec.ts > Error pages > successfully displayed for not found pages
+  IDEMP  | -      | -      | OTHER_DIFF      | iframe_script.spec.ts > Iframe API > can be called from an iframe loading a script
+  IDEMP  | -      | -      | OTHER_DIFF      | iframe_script.spec.ts > Iframe API > can add a custom menu by scripting API
+  IDEMP  | -      | -      | OTHER_DIFF      | iframe_script.spec.ts > Iframe API > base room properties
+  IDEMP  | -      | -      | OTHER_DIFF      | iframe_script.spec.ts > Iframe API > disable and enable map editor
+  IDEMP  | -      | -      | OTHER_DIFF      | iframe_script.spec.ts > Iframe API > test disable invite user button
+  IDEMP  | -      | -      | OTHER_DIFF      | iframe_script.spec.ts > Iframe API > test disable screen sharing
+  IDEMP  | -      | -      | OTHER_DIFF      | iframe_script.spec.ts > Iframe API > test disable right click user button
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor_thematics.spec.ts > Map editor thematics @oidc > Successfully set Area with right access
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor_thematics.spec.ts > Map editor thematics @oidc > MapEditor is disabled for basic user because there are no thematics
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor_thematics.spec.ts > Map editor thematics @oidc > Area with restricted write access : Trying to read an object
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor_thematics.spec.ts > Map editor thematics @oidc > Area with restricted write access : Trying to read an object with read/write access
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor_thematics.spec.ts > Map editor thematics @oidc > Area with restricted write access : Trying to add an object
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor_thematics.spec.ts > Map editor thematics @oidc > Area with restricted write access : Trying to add an object with write access
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor_thematics.spec.ts > Map editor thematics @oidc > Area with restricted write access : Trying to remove an object
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor_thematics.spec.ts > Map editor thematics @oidc > Area with restricted write access : Trying to remove an object with write access
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor_thematics.spec.ts > Map editor thematics @oidc > Area with restricted write access : Trying to remove an object outside the area
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor_thematics.spec.ts > Map editor thematics @oidc > Set area as personal area
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor.spec.ts > Map editor @oidc > Successfully set the megaphone feature
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor.spec.ts > Map editor @oidc > Successfully set "SpeakerZone" in the map editor
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor.spec.ts > Map editor @oidc > Successfully set start area in the map editor
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor.spec.ts > Map editor @oidc > Successfully set and working exit area in the map editor
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor.spec.ts > Map editor @oidc > Successfully set Klaxoon's application in the area in the map editor
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor.spec.ts > Map editor @oidc > Successfully set GoogleWorkspace's applications in the area in the map editor
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor.spec.ts > Map editor @oidc > Successfully set GoogleWorkspace's application entity in the map editor
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor.spec.ts > Map editor @oidc > Successfully set Klaxoon's application entity in the map editor @local
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor.spec.ts > Map editor @oidc > Successfully upload a custom entity
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor.spec.ts > Map editor @oidc > Successfully upload and use custom entity in the map
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor.spec.ts > Map editor @oidc > Successfully upload and edit asset name
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor.spec.ts > Map editor @oidc > Successfully upload and remove custom entity
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor.spec.ts > Map editor @oidc > Successfully set searchable processus for entity and zone
+  FAIL2  | -      | -      | OTHER_DIFF      | map_editor.spec.ts > Map editor @oidc > Successfully test global message text and sound feature
+  IDEMP  | -      | -      | OTHER_DIFF      | map_storage_upload.spec.ts > Map-storage Upload API > users are asked to reconnect when a map is updated
+  IDEMP  | -      | -      | OTHER_DIFF      | map_storage_upload.spec.ts > Map-storage Upload API > can upload ZIP file
+  IDEMP  | -      | -      | OTHER_DIFF      | map_storage_upload.spec.ts > Map-storage Upload API > not authenticated requests are rejected
+  IDEMP  | -      | -      | OTHER_DIFF      | map_storage_upload.spec.ts > Map-storage Upload API > download
+  IDEMP  | -      | -      | OTHER_DIFF      | map_storage_upload.spec.ts > Map-storage Upload API > create new .wam file for every .tmj file
+  IDEMP  | -      | -      | OTHER_DIFF      | map_storage_upload.spec.ts > Map-storage Upload API > old .wam file is replaced by new .wam file @local
+  IDEMP  | -      | -      | OTHER_DIFF      | map_storage_upload.spec.ts > Map-storage Upload API > old .wam file is removed along with its .tmj file
+  IDEMP  | -      | -      | OTHER_DIFF      | map_storage_upload.spec.ts > Map-storage Upload API > new .tmj file with the same name is uploaded, old .wam file persists
+  IDEMP  | -      | -      | OTHER_DIFF      | map_storage_upload.spec.ts > Map-storage Upload API > cache-control header
+  IDEMP  | -      | -      | OTHER_DIFF      | map_storage_upload.spec.ts > Map-storage Upload API > get list of maps
+  IDEMP  | -      | -      | OTHER_DIFF      | map_storage_upload.spec.ts > Map-storage Upload API > delete the root folder
+  IDEMP  | -      | -      | OTHER_DIFF      | map_storage_upload.spec.ts > Map-storage Upload API > delete a folder
+  IDEMP  | -      | -      | OTHER_DIFF      | map_storage_upload.spec.ts > Map-storage Upload API > fails on invalid maps
+  IDEMP  | -      | -      | OTHER_DIFF      | map_storage_upload.spec.ts > Map-storage Upload API > fails on JSON extension
+  IDEMP  | -      | -      | OTHER_DIFF      | map_storage_upload.spec.ts > Map-storage Upload API > upload / patch / delete single file @local
+  IDEMP  | -      | -      | OTHER_DIFF      | map_storage_upload.spec.ts > Map-storage Upload API > special characters support
+  IDEMP  | -      | -      | OTHER_DIFF      | meeting.spec.ts > Meeting actions test > Meeting action to mute microphone & video
+  FAIL2  | -      | -      | OTHER_DIFF      | meeting.spec.ts > Meeting actions test > Jitsi meeting action to mute microphone & video @oidc
+  IDEMP  | -      | -      | OTHER_DIFF      | metadata.spec.ts > Meta tags > check they are populated when the user-agent is a bot. @selfsigned
+  IDEMP  | -      | -      | OTHER_DIFF      | metadata.spec.ts > Meta tags > there is no error an funky URLs with bots. @selfsigned
+  OTHER  | -      | -      | OTHER_DIFF      | mobile.spec.ts > Mobile > Successfully bubble discussion with mobile device
+  OTHER  | -      | -      | OTHER_DIFF      | mobile.spec.ts > Mobile > Successfully jitsi cowebsite with mobile device
+  IDEMP  | -      | -      | OTHER_DIFF      | modal_script.spec.ts > Modal > test
+  IDEMP  | -      | -      | OTHER_DIFF      | modules.spec.ts > Module > loading should work out of the box
+  IDEMP  | -      | -      | OTHER_DIFF      | oidc.spec.ts > OpenID connect @oidc > can login and logout
+  FAIL2  | -      | -      | OTHER_DIFF      | reconnect.spec.ts > Connection > can succeed even if WorkAdventure starts while pusher is down @docker
+  IDEMP  | -      | -      | OTHER_DIFF      | room-api.spec.ts > Room API > With a bad API key
+  IDEMP  | -      | -      | OTHER_DIFF      | room-api.spec.ts > Room API > Save & read a variable
+  IDEMP  | -      | -      | OTHER_DIFF      | room-api.spec.ts > Room API > Listen to a variable
+  IDEMP  | -      | -      | OTHER_DIFF      | room-api.spec.ts > Room API > Listen to an event emitted from the game
+  IDEMP  | -      | -      | OTHER_DIFF      | room-api.spec.ts > Room API > Send an event from the Room API
+  IDEMP  | -      | -      | OTHER_DIFF      | scripting_chat.spec.ts > Scripting chat functions > can open / close chat + start / stop typing @chat
+  IDEMP  | -      | -      | OTHER_DIFF      | scripting_chat.spec.ts > Scripting chat functions > can send message to bubble users @chat
+  IDEMP  | -      | -      | OTHER_DIFF      | scripting_events.spec.ts > Scripting API Events > test events
+  IDEMP  | -      | -      | OTHER_DIFF      | swagger_doc.spec.ts > Swagger documentation > Admin -> External Admin
+  IDEMP  | -      | -      | OTHER_DIFF      | swagger_doc.spec.ts > Swagger documentation > Pusher -> Admin
+  IDEMP  | -      | -      | OTHER_DIFF      | translate.spec.ts > Translation > can be switched to French
+  FAIL2  | -      | -      | OTHER_DIFF      | variables.spec.ts > Variables > storage works @docker
+  FAIL2  | -      | -      | OTHER_DIFF      | variables.spec.ts > Variables > cache doesnt prevent setting a variable in case the map changes @local

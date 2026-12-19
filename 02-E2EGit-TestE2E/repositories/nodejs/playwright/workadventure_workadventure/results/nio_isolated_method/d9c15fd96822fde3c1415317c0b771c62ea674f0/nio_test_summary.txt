@@ -1,0 +1,13 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): d9c15fd96822fde3c1415317c0b771c62ea674f0 ===
+Run registrate: 3 | Test unici: 2 | NIO Candidate Rate: 0.00% | Durata totale: 12.0s
+
+  - IDEMPOTENT_PASS : 0
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 2
+  - MIXED_FLAKY     : 0
+  - OTHER           : 0
+
+[ALWAYS_FAIL] (2):
+  * [chromium] map_storage_upload.spec.ts :: map_storage_upload.spec.ts > Map-storage Upload API > copy a folder | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=expect(received).toBeTruthy()
+  * [chromium] map_storage_upload.spec.ts :: map_storage_upload.spec.ts > Map-storage Upload API > move a folder | pairs=[('FAIL', 'FAIL'), ('FAIL', 'FAIL'), ('FAIL', 'FAIL')] | err=expect(received).toBeTruthy()

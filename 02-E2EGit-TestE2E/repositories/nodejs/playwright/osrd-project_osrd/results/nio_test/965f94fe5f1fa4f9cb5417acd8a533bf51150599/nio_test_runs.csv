@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261219_173232_ENTIRE_SUITE,osrd-project_osrd,965f94fe5f1fa4f9cb5417acd8a533bf51150599,ENTIRE_SUITE,14,28,13,0,0,1,0,144785

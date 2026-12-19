@@ -1,0 +1,12 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 965f94fe5f1fa4f9cb5417acd8a533bf51150599 ===
+Run registrate: 1 | Test unici: 14 | NIO Candidate Rate: 0.00% | Durata totale: 144.8s
+
+  - IDEMPOTENT_PASS : 13
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 1
+  - MIXED_FLAKY     : 0
+  - OTHER           : 0
+
+[ALWAYS_FAIL] (1):
+  * [chromium] 004-scenario-management.spec.ts :: 004-scenario-management.spec.ts > Test if operationnal study : scenario creation workflow is working properly > Create a new scenario | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 50000ms exceeded.
