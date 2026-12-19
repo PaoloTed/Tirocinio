@@ -1,0 +1,19 @@
+{
+  "repo_name": "freecodecamp_freecodecamp",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-freecodecamp",
+  "container": "e2e-freecodecamp",
+  "docker_args": [
+    "--network=fcc-nio",
+    "--cpus=2"
+  ],
+  "app_cwd": "/app",
+  "app_start_cmd": "pnpm run seed:certified-user && pnpm run start-ci",
+  "app_url": "http://127.0.0.1:8000",
+  "test_workdir": "/app",
+  "test_cmd": "pnpm exec playwright test --project=chromium --workers=1 --retries=0",
+  "single_test_timeout_s": 240,
+  "test_timeout_ms": 90000,
+  "server_timeout_s": 180
+}

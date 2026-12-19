@@ -1,0 +1,127 @@
+{
+  "image": "e2e-strapi",
+  "commit_sha": "f6dca5adf05ef6bed9605a1535999ab0bbbf063e",
+  "timestamp": "2026-12-18T17:01:59",
+  "reps": 3,
+  "results": [
+    {
+      "test_key": "[chromium] content-manager/uniqueness.spec.ts :: content-manager/uniqueness.spec.ts > Uniqueness > A user should not be able to duplicate the uniqueNumber scalar field value in the same content type and dimensions (locale + publication state).",
+      "file": "content-manager/uniqueness.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261211_112231_RANDOM_3_s103",
+      "prefix": [
+        "admin/transfer-tokens.spec.ts",
+        "content-manager/history.spec.ts",
+        "content-manager/listview.spec.ts",
+        "content-manager/blocks.spec.ts",
+        "i18n/listview.spec.ts",
+        "content-type-builder/ctb-edit-view.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261211_112231_RANDOM_3_s103",
+          "prefix_len": 6,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 4
+    },
+    {
+      "test_key": "[chromium] content-type-builder/collection-type/edit-collection-type.spec.ts :: content-type-builder/collection-type/edit-collection-type.spec.ts > Edit collection type > Can update relation of type manyToOne to oneToOne",
+      "file": "content-type-builder/collection-type/edit-collection-type.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261211_111007_RANDOM_1_s101",
+      "prefix": [
+        "content-manager/history.spec.ts",
+        "settings/smoke-test.spec.ts",
+        "i18n/listview.spec.ts",
+        "admin/logout.spec.ts",
+        "content-manager/preview.spec.ts",
+        "admin/api-tokens.spec.ts",
+        "content-type-builder/tutorial.spec.ts",
+        "content-releases/releases-page.spec.ts",
+        "admin/transfer-tokens.spec.ts",
+        "i18n/editview.spec.ts",
+        "review-workflows/content-manager.spec.ts",
+        "content-manager/blocks.spec.ts",
+        "admin/signup.spec.ts",
+        "content-releases/release-details-page.spec.ts",
+        "i18n/settings.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261211_111007_RANDOM_1_s101",
+          "prefix_len": 15,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 4
+    },
+    {
+      "test_key": "[chromium] i18n/settings.spec.ts :: i18n/settings.spec.ts > Settings > As a user I want to delete an existing locale and have the content deleted as well",
+      "file": "i18n/settings.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261211_112231_RANDOM_3_s103",
+      "prefix": [
+        "admin/transfer-tokens.spec.ts",
+        "content-manager/history.spec.ts",
+        "content-manager/listview.spec.ts",
+        "content-manager/blocks.spec.ts",
+        "i18n/listview.spec.ts",
+        "content-type-builder/ctb-edit-view.spec.ts",
+        "content-manager/uniqueness.spec.ts",
+        "admin/api-tokens.spec.ts",
+        "content-type-builder/single-type/edit-single-type.spec.ts",
+        "i18n/editview.spec.ts",
+        "content-type-builder/single-type/create-single-type.spec.ts",
+        "content-manager/editview.spec.ts",
+        "admin/login.spec.ts",
+        "content-type-builder/collection-type/edit-collection-type.spec.ts",
+        "content-releases/releases-page.spec.ts",
+        "content-manager/preview.spec.ts",
+        "review-workflows/settings.spec.ts",
+        "content-releases/release-details-page.spec.ts",
+        "admin/signup.spec.ts",
+        "content-type-builder/tutorial.spec.ts",
+        "admin/logout.spec.ts",
+        "content-manager/cloning.spec.ts",
+        "settings/smoke-test.spec.ts",
+        "review-workflows/content-manager.spec.ts",
+        "content-type-builder/collection-type/create-collection-type.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "unstable_in_isolated",
+      "isolated_outcomes": [
+        "FAIL",
+        "PASS"
+      ],
+      "ddmin_evals": 2
+    }
+  ]
+}

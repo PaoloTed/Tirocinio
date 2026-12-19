@@ -30,13 +30,13 @@ sys.path.insert(0, str(SCRIPTS_DIR))
 from ordine.nio_test_runner import analyze_nio_test_dir
 
 AZURE_QUEUE = [
-    ("documenso_documenso", "e2e-documenso", "369357aadd290ab705f141a79ccd40c9ddb70dca", "https://github.com/documenso/documenso.git"),
     ("baptistearno_typebot.io", "e2e-typebot", "a0ba8c5c2a51668350f8a91ee077f61692090356", "https://github.com/baptistearno/typebot.io.git"),
     ("eclipse-theia_theia", "e2e-theia", "52ac2a4855874fbf4661f591c3c72f8b28e24e99", "https://github.com/eclipse-theia/theia.git"),
     ("ianstormtaylor_slate", "e2e-slate", "e71e6ce2473a62b807104b1f2ea7bb2b1b5c6135", "https://github.com/ianstormtaylor/slate.git"),
     ("quilljs_quill", "e2e-quill", "d5ac3350dfb1f69f0c3591ba5c7e252a07b264fd", "https://github.com/quilljs/quill.git"),
     ("jupyterlite_jupyterlite", "e2e-jupyterlite", "55b565b5e88fb5d9715114686687517c465e8a8b", "https://github.com/jupyterlite/jupyterlite.git"),
     ("fabricjs_fabric.js", "e2e-fabricjs", "2953be4cb35dca41bedce9115673be1ced561d32", "https://github.com/fabricjs/fabric.js.git"),
+    ("dxos_dxos", "e2e-dxos", "1ada56e1267f33f81433fbc19d807fcd33870e0d", "https://github.com/dxos/dxos.git"),
     ("xyflow_xyflow", "e2e-xyflow", "2c590b90787aabce42de2b4108174bdf31ad6155", "https://github.com/xyflow/xyflow.git"),
     ("klembot_twinejs", "e2e-twinejs", "55ca65dbb9991ed588c3f01049e4a0e7ce16d43a", "https://github.com/klembot/twinejs.git"),
     ("master-co_css", "e2e-master-css", "4157fb2f49e4bbbebb2e8aef4a61f2669f649af7", "https://github.com/master-co/css.git"),
@@ -154,15 +154,22 @@ def main() -> int:
                 src_dir = repo_dir / "repo"
                 if not (src_dir / ".git").is_dir():
                     _run(["git", "clone", url, str(src_dir)], cwd=E2E_ROOT, timeout=900)
+                dockerfile_path = repo_dir / "docker" / "Dockerfile"
+                dockerfile_text = dockerfile_path.read_text(encoding="utf-8", errors="ignore")
+                build_cwd = (
+                    E2E_ROOT
+                    if ("COPY repositories/" in dockerfile_text or "ADD repositories/" in dockerfile_text)
+                    else repo_dir
+                )
                 _run(
                     [
                         "docker", "build",
                         "--build-arg", f"T0_COMMIT={sha}",
-                        "-f", str(repo_dir / "docker" / "Dockerfile"),
+                        "-f", str(dockerfile_path),
                         "-t", tag,
                         ".",
                     ],
-                    cwd=E2E_ROOT,
+                    cwd=build_cwd,
                     timeout=2700,
                 )
             else:

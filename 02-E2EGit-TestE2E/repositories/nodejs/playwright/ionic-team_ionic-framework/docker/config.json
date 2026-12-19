@@ -1,0 +1,12 @@
+{
+  "repo_name": "ionic-team_ionic-framework",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-ionic-framework",
+  "container": "e2e-ionic-framework",
+  "test_workdir": "/app/core",
+  "test_cmd": "npx playwright test --project=\"Mobile Chrome\" --workers=1 --retries=0",
+  "single_test_timeout_s": 180,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 60
+}

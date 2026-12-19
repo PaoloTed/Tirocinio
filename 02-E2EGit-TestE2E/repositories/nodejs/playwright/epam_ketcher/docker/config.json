@@ -1,0 +1,15 @@
+{
+  "repo_name": "epam_ketcher",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-ketcher",
+  "container": "e2e-ketcher",
+  "app_cwd": "/app",
+  "app_start_cmd": "cd /app/example && npm run serve:standalone",
+  "app_url": "http://localhost:4002/KetcherDemoSA/index.html",
+  "test_workdir": "/app/ketcher-autotests",
+  "test_cmd": "MODE=standalone KETCHER_URL=http://localhost:4002 CI_ENVIRONMENT=false npx playwright test --workers=1 --retries=0",
+  "single_test_timeout_s": 180,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 60
+}

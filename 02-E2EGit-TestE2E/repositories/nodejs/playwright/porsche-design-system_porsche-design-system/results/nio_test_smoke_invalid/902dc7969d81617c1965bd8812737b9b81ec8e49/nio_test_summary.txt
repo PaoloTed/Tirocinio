@@ -1,0 +1,26 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 902dc7969d81617c1965bd8812737b9b81ec8e49 ===
+Run registrate: 1 | Test unici: 15 | NIO Candidate Rate: 0.00% | Durata totale: 6.5s
+
+  - IDEMPOTENT_PASS : 0
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 0
+  - MIXED_FLAKY     : 0
+  - OTHER           : 15
+
+[OTHER] (15):
+  * [chrome] accordion.e2e.ts :: accordion.e2e.ts > events > should emit accordionChange event on button mouse click | pairs=[] | note=missing_repeat_execution
+  * [chrome] accordion.e2e.ts :: accordion.e2e.ts > events > should emit accordionChange event on enter press | pairs=[] | note=missing_repeat_execution
+  * [chrome] accordion.e2e.ts :: accordion.e2e.ts > events > should emit both accordionChange and update event | pairs=[] | note=missing_repeat_execution
+  * [chrome] accordion.e2e.ts :: accordion.e2e.ts > focus > should have focusable content when opened | pairs=[] | note=missing_repeat_execution
+  * [chrome] accordion.e2e.ts :: accordion.e2e.ts > focus > should lose focus on content when closed | pairs=[] | note=missing_repeat_execution
+  * [chrome] accordion.e2e.ts :: accordion.e2e.ts > focus > should not have focusable content when closed | pairs=[] | note=missing_repeat_execution
+  * [chrome] accordion.e2e.ts :: accordion.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[] | note=missing_repeat_execution
+  * [chrome] accordion.e2e.ts :: accordion.e2e.ts > lifecycle > should work without unnecessary round trips on prop change | pairs=[] | note=missing_repeat_execution
+  * [chrome] accordion.e2e.ts :: accordion.e2e.ts > should have correct gridTemplateRows and visibility after fast close/open re-trigger | pairs=[] | note=missing_repeat_execution
+  * [chrome] accordion.e2e.ts :: accordion.e2e.ts > should have correct gridTemplateRows and visibility after fast open/close re-trigger | pairs=[] | note=missing_repeat_execution
+  * [chrome] accordion.e2e.ts :: accordion.e2e.ts > should not produce scrollbars of parent element on initial close | pairs=[] | note=missing_repeat_execution
+  * [chrome] accordion.e2e.ts :: accordion.e2e.ts > should set "gridTemplateRows: 0fr" (0px) and "visibility: hidden" on collapsible on initial close | pairs=[] | note=missing_repeat_execution
+  * [chrome] accordion.e2e.ts :: accordion.e2e.ts > should set "gridTemplateRows: 1fr" and "visibility: visible" on collapsible on initial open | pairs=[] | note=missing_repeat_execution
+  * [chrome] accordion.e2e.ts :: accordion.e2e.ts > should set correct gridTemplateRows and visibility on collapsible on open change | pairs=[] | note=missing_repeat_execution
+  * [chrome] accordion.e2e.ts :: accordion.e2e.ts > should show aria-expanded true when open and false when closed | pairs=[] | note=missing_repeat_execution

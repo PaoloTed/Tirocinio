@@ -1,0 +1,3 @@
+run_id,test_rank,repeat_idx,test_id,file,project,start_time,status,duration_ms,error_summary
+20261217_125313_ENTIRE_SUITE,1,1,app.e2e-spec.ts > altair App > should have at lease one window,app.e2e-spec.ts,,2026-12-17T12:53:52.408Z,passed,2838,
+20261217_125313_ENTIRE_SUITE,1,2,app.e2e-spec.ts > altair App > should have at lease one window,app.e2e-spec.ts,,2026-12-17T12:53:55.995Z,passed,973,

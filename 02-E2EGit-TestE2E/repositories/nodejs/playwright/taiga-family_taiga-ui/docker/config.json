@@ -1,0 +1,15 @@
+{
+  "repo_name": "taiga-family_taiga-ui",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-taiga-ui",
+  "container": "e2e-taiga-ui",
+  "app_cwd": "/app",
+  "app_start_cmd": "npm start -- --host 0.0.0.0 --port 3333",
+  "app_url": "http://localhost:3333",
+  "test_workdir": "/app",
+  "test_cmd": "npx playwright test --config=projects/demo-playwright/playwright.config.ts --project=chromium --workers=1 --retries=0",
+  "single_test_timeout_s": 180,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 180
+}

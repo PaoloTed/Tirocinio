@@ -1,0 +1,2 @@
+run_id,test_rank,repeat_idx,test_id,file,project,start_time,status,duration_ms,error_summary
+20261217_132728_ENTIRE_SUITE,1,1,"accordion.e2e.ts > should set ""gridTemplateRows: 1fr"" and ""visibility: visible"" on collapsible on initial open",accordion.e2e.ts,chrome,,error,0,no_matching_test_in_json (exit=1): error Command failed with exit code 1.

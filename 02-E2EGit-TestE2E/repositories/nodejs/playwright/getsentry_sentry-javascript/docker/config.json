@@ -1,0 +1,12 @@
+{
+  "repo_name": "getsentry_sentry-javascript",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-sentry-javascript",
+  "container": "e2e-sentry-javascript",
+  "test_workdir": "/app/dev-packages/browser-integration-tests",
+  "test_cmd": "yarn test:all --project=chromium",
+  "single_test_timeout_s": 180,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 60
+}

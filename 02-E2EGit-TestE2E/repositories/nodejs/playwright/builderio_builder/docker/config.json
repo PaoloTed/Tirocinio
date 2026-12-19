@@ -1,0 +1,12 @@
+{
+  "repo_name": "builderio_builder",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-builder",
+  "container": "e2e-builder",
+  "test_workdir": "/app/packages/sdks-tests",
+  "test_cmd": "SDK=react yarn test --project=react",
+  "single_test_timeout_s": 240,
+  "test_timeout_ms": 90000,
+  "server_timeout_s": 120
+}

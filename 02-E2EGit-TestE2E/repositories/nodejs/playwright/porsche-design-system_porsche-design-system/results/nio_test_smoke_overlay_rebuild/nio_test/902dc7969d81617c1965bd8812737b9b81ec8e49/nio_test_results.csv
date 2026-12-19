@@ -1,0 +1,3 @@
+run_id,test_rank,repeat_idx,test_id,file,project,start_time,status,duration_ms,error_summary
+20261217_133905_ENTIRE_SUITE,1,1,"accordion.e2e.ts > should set ""gridTemplateRows: 1fr"" and ""visibility: visible"" on collapsible on initial open",accordion.e2e.ts,chrome,2026-12-17T13:39:06.225Z,passed,1679,
+20261217_133905_ENTIRE_SUITE,1,2,"accordion.e2e.ts > should set ""gridTemplateRows: 1fr"" and ""visibility: visible"" on collapsible on initial open",accordion.e2e.ts,chrome,2026-12-17T13:39:08.872Z,passed,942,

@@ -1,0 +1,12 @@
+{
+  "repo_name": "azure_communication-ui-library",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-azure-communication-ui-library",
+  "container": "e2e-azure-communication-ui-library",
+  "test_workdir": "/app/packages/react-composites",
+  "test_cmd": "TEST_DIR=/app/packages/react-composites SNAPSHOT_DIR=/app/packages/react-composites/tests/browser/snapshots/beta PLAYWRIGHT_OUTPUT_DIR=/tmp/e2e-output npx playwright test -c playwright.config.hermetic.ts tests/browser/call/hermetic tests/browser/chat/hermetic tests/browser/callwithchat/hermetic --project=\"Desktop Chrome\"",
+  "single_test_timeout_s": 180,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 60
+}

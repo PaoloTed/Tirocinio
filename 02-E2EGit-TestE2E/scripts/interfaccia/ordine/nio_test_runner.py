@@ -12,6 +12,8 @@ Salva i risultati in `<results_root>/<commit_sha>/`:
   - nio_test_results.csv
   - nio_test_summary.txt
 """
+from __future__ import annotations
+
 import argparse
 from collections import defaultdict
 import csv
@@ -118,13 +120,20 @@ def discover_tests(cfg: dict, test_dir: str) -> list[dict]:
             for s in suites:
                 title = s.get("title") or ""
                 titles = (*parents, title) if title else parents
-                cur_file = s.get("file") or suite_file
+                cur_file = suite_file or s.get("file") or ""
                 for sp in s.get("specs", []):
                     sp_title = sp.get("title") or ""
                     full_parts = [p for p in (*titles, sp_title) if p]
                     test_id = " > ".join(full_parts)
-                    file_name = sp.get("file") or cur_file
-                    grep_regex = r"(?:^|\s)" + r"\s+".join(_js_regex_escape(p) for p in full_parts) + "$"
+                    file_name = cur_file or sp.get("file") or ""
+                    grep_parts = full_parts
+                    if (
+                        file_name
+                        and len(full_parts) > 1
+                        and Path(full_parts[0]).name == Path(file_name).name
+                    ):
+                        grep_parts = full_parts[1:]
+                    grep_regex = r"(?:^|\s)" + r"\s+".join(_js_regex_escape(p) for p in grep_parts) + "$"
                     for t in sp.get("tests", []):
                         proj = t.get("projectName", "")
                         dedup_key = (proj, file_name, test_id)
@@ -161,15 +170,27 @@ def _extract_repeat_rows(
         for s in suites:
             title = s.get("title") or ""
             titles = (*parents, title) if title else parents
-            cur_file = s.get("file") or suite_file
+            cur_file = suite_file or s.get("file") or ""
             for sp in s.get("specs", []):
                 sp_title = sp.get("title") or ""
                 tid = " > ".join(p for p in (*titles, sp_title) if p)
-                file_name = sp.get("file") or cur_file
-                if tid != target_test_id:
+                file_name = cur_file or sp.get("file") or ""
+                target_ids = {target_test_id}
+                if " > " in target_test_id:
+                    head, tail = target_test_id.split(" > ", 1)
+                    if target_file and Path(head).name == Path(target_file).name:
+                        target_ids.add(tail)
+                if tid not in target_ids:
                     continue
-                if target_file and file_name and file_name != target_file:
-                    continue
+                if target_file and file_name:
+                    actual_file = file_name.replace("\\", "/").lstrip("./")
+                    expected_file = target_file.replace("\\", "/").lstrip("./")
+                    if not (
+                        actual_file == expected_file
+                        or actual_file.endswith("/" + expected_file)
+                        or expected_file.endswith("/" + actual_file)
+                    ):
+                        continue
                 for t in sp.get("tests", []):
                     proj = t.get("projectName", "")
                     if target_project and proj and proj != target_project:
@@ -414,6 +435,8 @@ def run_nio_entire_suite(
                 if data:
                     rows_for_test = _extract_repeat_rows(data, run_id, fname, tid, proj, test_rank)
                     if not rows_for_test:
+                        output = (res.stderr or res.stdout or "").strip()
+                        detail = " ".join(output.splitlines()[-3:])[-240:]
                         rows_for_test = [{
                             "run_id": run_id,
                             "test_rank": test_rank,
@@ -424,7 +447,8 @@ def run_nio_entire_suite(
                             "start_time": "",
                             "status": "error",
                             "duration_ms": 0,
-                            "error_summary": f"no_matching_test_in_json (exit={res.returncode})",
+                            "error_summary": f"no_matching_test_in_json (exit={res.returncode})"
+                            + (f": {detail}" if detail else ""),
                         }]
                 else:
                     rows_for_test = [{

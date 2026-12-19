@@ -1,0 +1,15 @@
+{
+  "repo_name": "porsche-design-system_porsche-design-system",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-porsche-design-system",
+  "container": "e2e-porsche-design-system",
+  "app_cwd": "/app/packages/components-js",
+  "app_start_cmd": "yarn start-app",
+  "app_url": "http://localhost:8575",
+  "test_workdir": "/app/packages/components-js",
+  "test_cmd": "CI= yarn playwright test --config=tests/e2e/config/playwright.nio.config.ts --project=chrome --workers=1 --retries=0",
+  "single_test_timeout_s": 180,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 60
+}
