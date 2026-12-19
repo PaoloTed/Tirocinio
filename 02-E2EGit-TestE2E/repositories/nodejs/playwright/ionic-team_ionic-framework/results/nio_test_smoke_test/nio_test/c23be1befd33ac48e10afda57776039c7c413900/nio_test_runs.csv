@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261219_055022_ENTIRE_SUITE,ionic-team_ionic-framework,c23be1befd33ac48e10afda57776039c7c413900,ENTIRE_SUITE,8,16,8,0,0,0,0,21639

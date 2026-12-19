@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261218_180801_ENTIRE_SUITE,epam_ketcher,ebe4f8d697fc2639f67a79063bbb4f8de3a0cde7,ENTIRE_SUITE,2379,4758,2251,0,0,128,0,41938097
