@@ -1,7 +1,7 @@
 {
   "image": "e2e-strapi",
   "commit_sha": "f6dca5adf05ef6bed9605a1535999ab0bbbf063e",
-  "timestamp": "2026-12-18T17:01:59",
+  "timestamp": "2026-12-21T01:19:34",
   "reps": 3,
   "results": [
     {
@@ -116,12 +116,26 @@
         "content-type-builder/collection-type/create-collection-type.spec.ts"
       ],
       "status": "FALSE_POSITIVE_NOD",
-      "reason": "unstable_in_isolated",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
       "isolated_outcomes": [
-        "FAIL",
+        "PASS",
+        "PASS",
         "PASS"
       ],
-      "ddmin_evals": 2
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261211_112231_RANDOM_3_s103",
+          "prefix_len": 25,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 4
     }
   ]
 }

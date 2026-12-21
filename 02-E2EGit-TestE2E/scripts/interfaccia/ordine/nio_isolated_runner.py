@@ -214,23 +214,53 @@ def run_single_scope(
 
 
 def _select_latest_mode_data(mode_dir: Path, multi_rep_batch: bool = False) -> tuple[list[dict], list[dict]]:
-    """Carica le righe dell'ultima run (o ultimo batch di repliche IM) da una cartella nio_*."""
+    """Carica le righe del batch piu' recente per ciascun test (supporta run incrementali con --files)."""
     runs = _load_csv(mode_dir / "nio_test_runs.csv")
     rows = _load_csv(mode_dir / "nio_test_results.csv")
     if not runs or not rows:
         return [], []
-    last_id = runs[-1]["run_id"]
-    if multi_rep_batch:
-        m = re.match(r"^(.+_ISOLATED_METHOD)_r\d+$", last_id)
-        if m:
-            prefix = m.group(1) + "_r"
-            sel_runs = [r for r in runs if r["run_id"].startswith(prefix)]
-        else:
-            sel_runs = [runs[-1]]
-    else:
-        sel_runs = [runs[-1]]
-    sel_ids = {r["run_id"] for r in sel_runs}
-    sel_rows = [r for r in rows if r["run_id"] in sel_ids]
+
+    def _batch_key(run_id: str) -> str:
+        if multi_rep_batch:
+            m = re.match(r"^(.+_ISOLATED_METHOD)_r\d+$", run_id)
+            if m:
+                return m.group(1)
+        return run_id
+
+    run_to_batch: dict[str, str] = {}
+    batch_order: list[str] = []
+    batch_runs: dict[str, list[dict]] = defaultdict(list)
+    for r in runs:
+        rid = r["run_id"]
+        bkey = _batch_key(rid)
+        run_to_batch[rid] = bkey
+        if bkey not in batch_runs:
+            batch_order.append(bkey)
+        batch_runs[bkey].append(r)
+
+    batch_rank = {bkey: idx for idx, bkey in enumerate(batch_order)}
+    latest_batch_for_test: dict[str, str] = {}
+    for row in rows:
+        bkey = run_to_batch.get(row["run_id"])
+        if bkey is None:
+            continue
+        tkey = f"[{row['project']}] {row['file']} :: {row['test_id']}"
+        prev = latest_batch_for_test.get(tkey)
+        if prev is None or batch_rank[bkey] >= batch_rank[prev]:
+            latest_batch_for_test[tkey] = bkey
+
+    sel_rows: list[dict] = []
+    used_batches: set[str] = set()
+    for row in rows:
+        bkey = run_to_batch.get(row["run_id"])
+        if bkey is None:
+            continue
+        tkey = f"[{row['project']}] {row['file']} :: {row['test_id']}"
+        if latest_batch_for_test.get(tkey) == bkey:
+            sel_rows.append(row)
+            used_batches.add(bkey)
+
+    sel_runs = [r for bkey in batch_order if bkey in used_batches for r in batch_runs[bkey]]
     return sel_runs, sel_rows
 
 

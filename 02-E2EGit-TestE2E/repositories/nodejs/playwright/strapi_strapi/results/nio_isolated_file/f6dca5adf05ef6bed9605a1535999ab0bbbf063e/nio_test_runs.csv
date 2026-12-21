@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261221_015710_ISOLATED_FILE,strapi_strapi,f6dca5adf05ef6bed9605a1535999ab0bbbf063e,ISOLATED_FILE,101,202,72,1,0,0,28,3057345

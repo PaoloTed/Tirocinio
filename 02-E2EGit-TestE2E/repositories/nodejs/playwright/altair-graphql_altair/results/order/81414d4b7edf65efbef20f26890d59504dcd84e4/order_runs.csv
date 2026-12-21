@@ -1,0 +1,8 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261221_151918_NORMAL_1,altair-graphql_altair,81414d4b7edf65efbef20f26890d59504dcd84e4,NORMAL,,1,1,0,0,46890
+20261221_152008_NORMAL_2,altair-graphql_altair,81414d4b7edf65efbef20f26890d59504dcd84e4,NORMAL,,1,1,0,0,41187
+20261221_152051_NORMAL_3,altair-graphql_altair,81414d4b7edf65efbef20f26890d59504dcd84e4,NORMAL,,1,1,0,0,40073
+20261221_152133_REVERSE,altair-graphql_altair,81414d4b7edf65efbef20f26890d59504dcd84e4,REVERSE,,1,1,0,0,41626
+20261221_152217_RANDOM_1_s101,altair-graphql_altair,81414d4b7edf65efbef20f26890d59504dcd84e4,RANDOM,101,1,1,0,0,44029
+20261221_152307_RANDOM_2_s102,altair-graphql_altair,81414d4b7edf65efbef20f26890d59504dcd84e4,RANDOM,102,1,1,0,0,43258
+20261221_152355_RANDOM_3_s103,altair-graphql_altair,81414d4b7edf65efbef20f26890d59504dcd84e4,RANDOM,103,1,1,0,0,50402

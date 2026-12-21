@@ -1,55 +1,454 @@
 === Confronto 3 Modalita' NIO (<t, t>, Wei et al. ICSE '22): f42ef9daf27d95dba542b54b3bcc93843d3acbc8 ===
-Scope: test/jupyterlab/inline-completer.test.ts, test/jupyterlab/notebook-scroll-no-windowing.test.ts, test/jupyterlab/windowed-notebook.test.ts | Test confrontati: 38 (presenti in tutte e 3 le visioni: 0)
+Scope: tutti i test | Test confrontati: 435 (presenti in tutte e 3 le visioni: 38)
 
 Riepilogo per modalita' (sul set confrontato):
   Modalita'        | Test | File | Wall(s) | ExecSet(s) | IDEMP | NIO | FAIL2 | F->P | OTHER
   -----------------+------+------+---------+------------+-------+-----+-------+------+------
-  entire-suite     |   38 |    3 | 8405.5* |     1467.0 |    27 |   4 |     2 |    1 |     4
-  isolated-file    |   -  |   -  |    -    |     -      |   -   |  -  |   -   |  -   |   -
+  entire-suite     |  435 |   54 |  8405.5 |     6569.5 |   208 |   4 |   210 |    1 |    12
+  isolated-file    |   38 |    3 |  1684.2 |     1522.6 |    25 |   3 |     2 |    2 |     6
   isolated-method  |   38 |    3 | 3305.8* |     2227.6 |    28 |   0 |     3 |    5 |     0
   (* Wall(s) riferito all'intera run della modalita'; ExecSet(s) e' la somma dei soli test nel set confrontato)
 
 Diagnosi combinate (ES / IF / IM):
-  - OTHER_DIFF      : 38
+  - MASKED_IN_ES    : 2
+  - IDEMPOTENT_ALL  : 22
+  - OTHER_DIFF      : 411
 
 Dettaglio test per test:
   ES     | IF     | IM     | Diagnosi        | Test
   -------+--------+--------+-----------------+------------------------------------------------
-  FAIL2  | -      | FAIL2  | OTHER_DIFF      | test/jupyterlab/inline-completer.test.ts > Inline Completer > Widget "onHover", shortcuts on > Widget shows up on hover
-  FAIL2  | -      | FAIL2  | OTHER_DIFF      | test/jupyterlab/inline-completer.test.ts > Inline Completer > Widget "always", shortcuts off > Widget shows up on typing, hides on blur
-  NIO    | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/inline-completer.test.ts > Inline Completer > Widget "always", shortcuts off > Focusing on widget does not hide it
-  F->P   | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/inline-completer.test.ts > Inline Completer > Widget "always", shortcuts off > Shows up on invoke command
-  OTHER  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/inline-completer.test.ts > Inline Completer > Invoke on Tab > Shows up on Tab
-  OTHER  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/inline-completer.test.ts > Inline Completer > Accept on Tab > Accepts suggestion on Tab
-  OTHER  | -      | FAIL2  | OTHER_DIFF      | test/jupyterlab/inline-completer.test.ts > Inline Completer > Ghost text > Ghost text updates on typing
-  OTHER  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/inline-completer.test.ts > Inline Completer > Ghost text > Empty space is retained to avoid jitter
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on navigation (no windowing) > Scroll to penultimate cell using heading, legacy format
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on navigation (no windowing) > Scroll to penultimate cell using heading, explicit fragment
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on navigation (no windowing) > Scroll to last cell using heading, legacy format
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on navigation (no windowing) > Scroll to last cell using heading, explicit fragment
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on navigation (no windowing) > Scroll to last cell using cell identifier
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on dragging cells (no windowing) > Scroll down on dragging cell to the bottom edge
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on dragging cells (no windowing) > Scroll up on dragging cell to the top edge
-  NIO    | -      | MIXED  | OTHER_DIFF      | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on execution (no windowing) > should scroll when advancing if top is only marginally visible
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on execution (no windowing) > should not scroll when advancing if top is non-marginally visible
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on execution (no windowing) > should not scroll when running in-place
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll over long outputs (no windowing) > should scroll smoothly without snapping to headings
-  IDEMP  | -      | F->P   | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should update window height on resize
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should not update height when hiding
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should hide first inactive code cell when scrolling down
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should reattached inactive code cell when scrolling back into the viewport
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should not detach active code cell input when scrolling down
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should scroll back to the active code cell on typing
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should scroll back to the active markdown cell on typing
-  NIO    | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should detach a markdown code cell when scrolling out of the viewport
-  IDEMP  | -      | MIXED  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should reattach a markdown code cell when scrolling back into the viewport
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should remove all cells including hidden outputs artifacts
-  IDEMP  | -      | F->P   | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should center on next cell after rendering markdown cell and advancing
-  IDEMP  | -      | F->P   | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should rendered injected styles of out-of-viewport cells
-  IDEMP  | -      | F->P   | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should rendered injected HTML scripts of out-of-viewport cells
-  NIO    | -      | F->P   | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should rendered injected JavaScript snippets of out-of-viewport cells
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should navigate to a search hit in a out-of-viewport cell
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > Scrolling on keyboard interaction when active editor is above the viewport > Show second cell on pressing ArrowDown 1 times
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > Scrolling on keyboard interaction when active editor is above the viewport > Show neither cell on pressing Alt 10 times
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > Scrolling on keyboard interaction when active editor is above the viewport > Show first cell on pressing PageDown 1 times
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > Scrolling on keyboard interaction when active editor is above the viewport > Show neither cell on pressing PageDown 10 times
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/announcements.test.ts > Announcements requires user agreement
+  FAIL2  | OTHER  | FAIL2  | MASKED_IN_ES    | test/jupyterlab/inline-completer.test.ts > Inline Completer > Widget "onHover", shortcuts on > Widget shows up on hover
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/announcements.test.ts > Update available > Should check
+  FAIL2  | OTHER  | FAIL2  | MASKED_IN_ES    | test/jupyterlab/inline-completer.test.ts > Inline Completer > Widget "always", shortcuts off > Widget shows up on typing, hides on blur
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/announcements.test.ts > Update available > Should not check
+  NIO    | OTHER  | IDEMP  | OTHER_DIFF      | test/jupyterlab/inline-completer.test.ts > Inline Completer > Widget "always", shortcuts off > Focusing on widget does not hide it
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/announcements.test.ts > Update available > Should not display notice
+  F->P   | NIO    | IDEMP  | OTHER_DIFF      | test/jupyterlab/inline-completer.test.ts > Inline Completer > Widget "always", shortcuts off > Shows up on invoke command
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/announcements.test.ts > Fetch news > Should fetch
+  OTHER  | OTHER  | IDEMP  | OTHER_DIFF      | test/jupyterlab/inline-completer.test.ts > Inline Completer > Invoke on Tab > Shows up on Tab
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/announcements.test.ts > Fetch news > Should not fetch
+  OTHER  | OTHER  | IDEMP  | OTHER_DIFF      | test/jupyterlab/inline-completer.test.ts > Inline Completer > Accept on Tab > Accepts suggestion on Tab
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/announcements.test.ts > Fetch news > Should not display some news
+  OTHER  | FAIL2  | FAIL2  | OTHER_DIFF      | test/jupyterlab/inline-completer.test.ts > Inline Completer > Ghost text > Ghost text updates on typing
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/cells.test.ts > Cells > should collapse a cell
+  OTHER  | OTHER  | IDEMP  | OTHER_DIFF      | test/jupyterlab/inline-completer.test.ts > Inline Completer > Ghost text > Empty space is retained to avoid jitter
+  OTHER  | -      | -      | OTHER_DIFF      | test/jupyterlab/cells.test.ts > Run Cells With Keyboard > Run code cell with Ctrl + Enter
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on navigation (no windowing) > Scroll to penultimate cell using heading, legacy format
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/codemirror.test.ts > CodeMirror extensions > Should display rulers
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on navigation (no windowing) > Scroll to penultimate cell using heading, explicit fragment
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/collapsible-headings.test.ts > Collapsible Headings; showHCB > Show Collapser Unselected; showHCB
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on navigation (no windowing) > Scroll to last cell using heading, legacy format
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/collapsible-headings.test.ts > Collapsible Headings; showHCB > Show Collapser Selected; showHCB
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on navigation (no windowing) > Scroll to last cell using heading, explicit fragment
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/collapsible-headings.test.ts > Collapsible Headings; showHCB > Collapse Heading; showHCB
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on navigation (no windowing) > Scroll to last cell using cell identifier
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/collapsible-headings.test.ts > Collapsible Headings; showHCB > Expand Heading via Collapser Button; showHCB
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on dragging cells (no windowing) > Scroll down on dragging cell to the bottom edge
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/collapsible-headings.test.ts > Collapsible Headings; no_showHCB > Show Collapser Unselected; no_showHCB
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on dragging cells (no windowing) > Scroll up on dragging cell to the top edge
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/collapsible-headings.test.ts > Collapsible Headings; no_showHCB > Show Collapser Selected; no_showHCB
+  NIO    | F->P   | MIXED  | OTHER_DIFF      | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on execution (no windowing) > should scroll when advancing if top is only marginally visible
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/collapsible-headings.test.ts > Collapsible Headings; no_showHCB > Collapse Heading; no_showHCB
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on execution (no windowing) > should not scroll when advancing if top is non-marginally visible
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/collapsible-headings.test.ts > Collapsible Headings; no_showHCB > Expand Heading via Collapser Button; no_showHCB
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on execution (no windowing) > should not scroll when running in-place
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/collapsible-headings.test.ts > Collapsible Headings; keyboard navigation > Jump to Previous Header
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll over long outputs (no windowing) > should scroll smoothly without snapping to headings
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/collapsible-headings.test.ts > Collapsible Headings; keyboard navigation > Collapse Previous Header
+  IDEMP  | F->P   | F->P   | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should update window height on resize
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/collapsible-headings.test.ts > Collapsible Headings; keyboard navigation > Collapse Previous Headers
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | test/jupyterlab/windowed-notebook.test.ts > should not update height when hiding
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/collapsible-headings.test.ts > Collapsible Headings; keyboard navigation > ReExpand Headers 01
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | test/jupyterlab/windowed-notebook.test.ts > should hide first inactive code cell when scrolling down
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/collapsible-headings.test.ts > Collapsible Headings; keyboard navigation > ReExpand Headers 02
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | test/jupyterlab/windowed-notebook.test.ts > should reattached inactive code cell when scrolling back into the viewport
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/collapsible-headings.test.ts > Collapsible Headings; keyboard navigation > ReExpand Headers 03
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | test/jupyterlab/windowed-notebook.test.ts > should not detach active code cell input when scrolling down
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/collapsible-headings.test.ts > Collapsible Headings; keyboard navigation > Add Header Below 01
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | test/jupyterlab/windowed-notebook.test.ts > should scroll back to the active code cell on typing
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/collapsible-headings.test.ts > Collapsible Headings; keyboard navigation > Add Header Below 02
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | test/jupyterlab/windowed-notebook.test.ts > should scroll back to the active markdown cell on typing
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/collapsible-headings.test.ts > Collapsible Headings; keyboard navigation > Add Header Below 03
+  NIO    | NIO    | IDEMP  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should detach a markdown code cell when scrolling out of the viewport
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/collapsible-headings.test.ts > Collapsible Headings; keyboard navigation > Add Header Above 01
+  IDEMP  | IDEMP  | MIXED  | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should reattach a markdown code cell when scrolling back into the viewport
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/collapsible-headings.test.ts > Collapsible Headings; keyboard navigation > Add Header Above 02
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | test/jupyterlab/windowed-notebook.test.ts > should remove all cells including hidden outputs artifacts
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/collapsible-headings.test.ts > Collapsible Headings; keyboard navigation > Add Header Above 03
+  IDEMP  | IDEMP  | F->P   | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should center on next cell after rendering markdown cell and advancing
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/completer.test.ts > Completer > Notebook > Open completer on notebook and accept suggestion
+  IDEMP  | IDEMP  | F->P   | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should rendered injected styles of out-of-viewport cells
+  OTHER  | -      | -      | OTHER_DIFF      | test/jupyterlab/completer.test.ts > Completer > Notebook > Show documentation panel
+  IDEMP  | FAIL2  | F->P   | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should rendered injected HTML scripts of out-of-viewport cells
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/completer.test.ts > Completer > Notebook > Token completions show up without running the cell when in the same cell
+  NIO    | NIO    | F->P   | OTHER_DIFF      | test/jupyterlab/windowed-notebook.test.ts > should rendered injected JavaScript snippets of out-of-viewport cells
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/completer.test.ts > Completer > Notebook > Filter notebook completer suggestions by typing
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | test/jupyterlab/windowed-notebook.test.ts > should navigate to a search hit in a out-of-viewport cell
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/completer.test.ts > Completer > Console > Open completer on console
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | test/jupyterlab/windowed-notebook.test.ts > Scrolling on keyboard interaction when active editor is above the viewport > Show second cell on pressing ArrowDown 1 times
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/completer.test.ts > Completer > Console > Filter console completer suggestions by typing
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | test/jupyterlab/windowed-notebook.test.ts > Scrolling on keyboard interaction when active editor is above the viewport > Show neither cell on pressing Alt 10 times
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/console.test.ts > Console > Executed cells should become read-only
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | test/jupyterlab/windowed-notebook.test.ts > Scrolling on keyboard interaction when active editor is above the viewport > Show first cell on pressing PageDown 1 times
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/console.test.ts > Console (terminal mode) > Cells get executed with Enter 
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | test/jupyterlab/windowed-notebook.test.ts > Scrolling on keyboard interaction when active editor is above the viewport > Show neither cell on pressing PageDown 10 times
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/contextmenu.test.ts > Application Context Menu > Open file browser context menu on folder
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/contextmenu.test.ts > Application Context Menu > Open file browser context menu on file
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/contextmenu.test.ts > Application Context Menu > Open file browser context menu on notebook with kernel
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/contextmenu.test.ts > Application Context Menu > Open file browser context submenu open with
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/contextmenu.test.ts > Application Context Menu > Open tab context menu
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/contextmenu.test.ts > Application Context Menu > Open file editor context menu
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/contextmenu.test.ts > Application Context Menu > Open console context menu
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/contextmenu.test.ts > Application Context Menu > Notebook context menus > Open notebook tab context menu
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/contextmenu.test.ts > Application Context Menu > Notebook context menus > Open context on markdown cell
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/contextmenu.test.ts > Application Context Menu > Notebook context menus > Open context on code cell
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/debugger.test.ts > Move Debugger to right
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/debugger.test.ts > Open Debugger on right
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/debugger.test.ts > Debugger Tests > Start debug session
+  OTHER  | -      | -      | OTHER_DIFF      | test/jupyterlab/debugger.test.ts > Debugger Tests > Rich variables inspector
+  OTHER  | -      | -      | OTHER_DIFF      | test/jupyterlab/debugger.test.ts > Debugger Tests > Start debug session (Script)
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/debugger.test.ts > Debugger Variables > Copy to globals should work only for local variables
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/debugger.test.ts > Debugger Variables > Copy to globals not available from kernel
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/debugger.test.ts > Debugger Variables > Copy to clipboard
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/file-edit.test.ts > File Edit Operations > Should remove a line on Control + D
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/file-edit.test.ts > File Edit Operations > Should toggle line comment on Control + /
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/file-edit.test.ts > File Edit Operations > Should toggle a block comment on Alt + A
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/file-search.test.ts > Search with a text
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/file-search.test.ts > Search with a text and replacement
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/file-search.test.ts > Populate search box with selected text
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/file-search.test.ts > File search from selection > should expand the selection to the next occurrence
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/file-search.test.ts > File search from selection > should expand the selection to all occurrences
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/general.test.ts > General Tests > Launch Screen
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/general.test.ts > General Tests > Enter Simple Mode
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/general.test.ts > General Tests > Leave Simple Mode
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/general.test.ts > General Tests > Toggle Dark theme
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/general.test.ts > General Tests > Toggle Light theme
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/general.test.ts > General Tests > Toggle Dark High Contrast theme
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/general.test.ts > General Tests > Toggle adaptive theme
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/help.test.ts > Switch back and forth to reference page
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/help.test.ts > Licenses > Exporting licenses as Markdown must download a Markdown file
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/help.test.ts > Licenses > Exporting licenses as CSV must download a CSV file
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/help.test.ts > Licenses > Exporting licenses as JSON must download a JSON file
+  OTHER  | -      | -      | OTHER_DIFF      | test/jupyterlab/history.test.ts > test kernel history keybindings > Use history keybindings
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/html-viewer.test.ts > HTML Viewer > should notify links are blocked for untrusted file
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/html-viewer.test.ts > HTML Viewer > should allow links for trusted file
+  OTHER  | -      | -      | OTHER_DIFF      | test/jupyterlab/inspector-tooltip.test.ts > Inspector (contextual help) tooltip > Should show up on Shift + Tab
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/kernel.test.ts > Kernel > Notebook > Should not ask kernel when creating notebook from launcher
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/kernel.test.ts > Kernel > Notebook > Should remember kernel auto start for notebook
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/kernel.test.ts > Kernel > Notebook > Should request kernel selection when executing a cell for notebook without kernel
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/kernel.test.ts > Kernel > Console > Should not ask kernel when creating console from launcher
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/kernel.test.ts > Kernel > Console > Should ask for kernel when creating console from menu
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/launcher.test.ts > Dynamic Text Spacing > should Use Dynamic Text Spacing
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/menus.test.ts > Main menu definition must target an valid command
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/menus.test.ts > Context menu definition must target an valid command
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/menus.test.ts > General Tests > Open menu item File
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/menus.test.ts > General Tests > Open menu item File>New
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/menus.test.ts > General Tests > Open menu item File>Workspaces
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/menus.test.ts > General Tests > Open menu item Edit
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/menus.test.ts > General Tests > Open menu item View
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/menus.test.ts > General Tests > Open menu item View>Appearance
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/menus.test.ts > General Tests > Open menu item Run
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/menus.test.ts > General Tests > Open menu item Kernel
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/menus.test.ts > General Tests > Open menu item Tabs
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/menus.test.ts > General Tests > Open menu item Settings
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/menus.test.ts > General Tests > Open menu item Settings>Theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/menus.test.ts > General Tests > Open menu item Settings>Console Run Keystroke
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/menus.test.ts > General Tests > Open menu item Settings>Text Editor Theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/menus.test.ts > General Tests > Open menu item Settings>Text Editor Indentation
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/menus.test.ts > General Tests > Open menu item Settings>Terminal Theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/menus.test.ts > General Tests > Open menu item Help
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/menus.test.ts > General Tests > Open language menu
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/menus.test.ts > General Tests > Close all menus
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/metadataform.test.ts > Required metadata > should display the form
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/metadataform.test.ts > Required metadata > should fill metadata and display errors
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/metadataform.test.ts > Nested metadata > should fill nested metadata and remove the all tree if empty value
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/metadataform.test.ts > Nested metadata > should remove only the empty metadata
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/metadataform.test.ts > Default metadata without "showModified" flag > should not fill metadata with "writeDefault" flag to false
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/metadataform.test.ts > Default metadata without "showModified" flag > should not display the modified field
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/metadataform.test.ts > Default metadata with "showModified" flag > should display the modified field
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/metadataform.test.ts > Notebook level and cell type metadata > should manage cell and notebook metadata in the same form
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/metadataform.test.ts > Notebook level and cell type metadata > should not display field for non relevant cell type
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/metadataform.test.ts > Conditional metadata > display conditional field
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/metadataform.test.ts > UISchema > should respect the order of the fields
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-create.test.ts > Notebook Create > Create a Raw cell
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-create.test.ts > Notebook Create > Create a Markdown cell
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-create.test.ts > Notebook Create > Create a Code cell
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-create.test.ts > Notebook Create > Save Notebook
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-create.test.ts > Notebook Create > Open menu item File
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-create.test.ts > Notebook Create > Open menu item Edit
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-create.test.ts > Notebook Create > Open menu item View
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-create.test.ts > Notebook Create > Open menu item Run
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-create.test.ts > Notebook Create > Open menu item Kernel
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-create.test.ts > Notebook Create > Open menu item Help
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-create.test.ts > Notebook Create > Run cells
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-create.test.ts > Notebook Create > Toggle Dark theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-edit.test.ts > Notebook Edit > Execute Code cell
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-edit.test.ts > Notebook Edit > Re-edit after execution
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-edit.test.ts > Notebook Edit > Execute again
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-edit.test.ts > Notebook Edit > Copy-Paste cell
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-edit.test.ts > Notebook Edit > Cut-Paste cell
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-edit.test.ts > Notebook Edit > Paste-Replace cell
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-edit.test.ts > Notebook Edit > Delete cell
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-edit.test.ts > Notebook Edit > Select all cells
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-edit.test.ts > Notebook Edit > Deselect all cells
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-edit.test.ts > Notebook Edit > Move cells up
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-edit.test.ts > Notebook Edit > Move cells down
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-edit.test.ts > Notebook Edit > Split cell
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-edit.test.ts > Notebook Edit > Merge split cells
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-markdown.test.ts > Notebook Markdown > Highlight LaTeX syntax
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-markdown.test.ts > Notebook Markdown > Do not highlight TeX in code blocks
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-markdown.test.ts > Notebook Markdown > Do not enter math mode for standalone dollar
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-markdown.test.ts > Notebook Markdown > Render a MermaidJS flowchart
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-markdown.test.ts > Notebook Markdown > Render a MermaidJS error
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-max-outputs.test.ts > Limit cell outputs
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-max-outputs.test.ts > Don't limit cell outputs if input is requested
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-max-outputs.test.ts > Display input value
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams default > Mermaid Diagram 0 flowchart in default theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams default > Mermaid Diagram 1 sequence in default theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams default > Mermaid Diagram 2 class in default theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams default > Mermaid Diagram 3 state in default theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams default > Mermaid Diagram 4 er in default theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams default > Mermaid Diagram 5 journey in default theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams default > Mermaid Diagram 6 gantt in default theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams default > Mermaid Diagram 7 pie in default theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams default > Mermaid Diagram 8 quadrant in default theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams default > Mermaid Diagram 9 requirement in default theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams default > Mermaid Diagram 10 c4 in default theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams default > Mermaid Diagram 11 mindmap in default theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams default > Mermaid Diagram 12 timeline in default theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams default > Mermaid Diagram 13 sankey in default theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams default > Mermaid Diagram 14 xy in default theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams dark > Mermaid Diagram 0 flowchart in dark theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams dark > Mermaid Diagram 1 sequence in dark theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams dark > Mermaid Diagram 2 class in dark theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams dark > Mermaid Diagram 3 state in dark theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams dark > Mermaid Diagram 4 er in dark theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams dark > Mermaid Diagram 5 journey in dark theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams dark > Mermaid Diagram 6 gantt in dark theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams dark > Mermaid Diagram 7 pie in dark theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams dark > Mermaid Diagram 8 quadrant in dark theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams dark > Mermaid Diagram 9 requirement in dark theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams dark > Mermaid Diagram 10 c4 in dark theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams dark > Mermaid Diagram 11 mindmap in dark theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams dark > Mermaid Diagram 12 timeline in dark theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams dark > Mermaid Diagram 13 sankey in dark theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mermaid-diagrams.test.ts > Notebook Mermaid Diagrams dark > Mermaid Diagram 14 xy in dark theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-mobile.test.ts > Notebook Layout on Mobile > Execute code cell
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in cell
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Substitute groups of regular expressions
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace on markdown rendered cell
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace all
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace step-by-step across code and code cell boundaries
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a code cell and a code cell with a string containing the query string
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a code cell and a code cell with a string containing the query string twice
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a code cell and a code cell with a string containing the query string three times
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace step-by-step across code and markdown cell boundaries
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a code cell and a markdown cell with a string containing the query string
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a code cell and a markdown cell with a string containing the query string twice
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a code cell and a markdown cell with a string containing the query string three times
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace step-by-step across code and raw cell boundaries
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a code cell and a raw cell with a string containing the query string
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a code cell and a raw cell with a string containing the query string twice
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a code cell and a raw cell with a string containing the query string three times
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace step-by-step across markdown and code cell boundaries
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a markdown cell and a code cell with a string containing the query string
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a markdown cell and a code cell with a string containing the query string twice
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a markdown cell and a code cell with a string containing the query string three times
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace step-by-step across markdown and markdown cell boundaries
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a markdown cell and a markdown cell with a string containing the query string
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a markdown cell and a markdown cell with a string containing the query string twice
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a markdown cell and a markdown cell with a string containing the query string three times
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace step-by-step across markdown and raw cell boundaries
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a markdown cell and a raw cell with a string containing the query string
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a markdown cell and a raw cell with a string containing the query string twice
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a markdown cell and a raw cell with a string containing the query string three times
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace step-by-step across raw and code cell boundaries
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a raw cell and a code cell with a string containing the query string
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a raw cell and a code cell with a string containing the query string twice
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a raw cell and a code cell with a string containing the query string three times
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace step-by-step across raw and markdown cell boundaries
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a raw cell and a markdown cell with a string containing the query string
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a raw cell and a markdown cell with a string containing the query string twice
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a raw cell and a markdown cell with a string containing the query string three times
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace step-by-step across raw and raw cell boundaries
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a raw cell and a raw cell with a string containing the query string
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a raw cell and a raw cell with a string containing the query string twice
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a raw cell and a raw cell with a string containing the query string three times
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-run-mermaid.test.ts > Notebook Run Mermaid > Run notebook with Mermaid cell in default theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-run-mermaid.test.ts > Notebook Run Mermaid > Run notebook with Mermaid cell in dark theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-run-vega.test.ts > Notebook Run Vega > Run notebook with Vega cell in default theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-run-vega.test.ts > Notebook Run Vega > Run notebook with Vega cell in dark theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-run.test.ts > Notebook Run > Run Notebook and capture cell outputs
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-run.test.ts > Notebook Run > Check cell output 1
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-run.test.ts > Notebook Run > Check cell output 2
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-run.test.ts > Notebook Run > Close Notebook
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-scroll.test.ts > Notebook scroll on navigation (with windowing) > Scroll to penultimate cell using heading, legacy format
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-scroll.test.ts > Notebook scroll on navigation (with windowing) > Scroll to penultimate cell using heading, explicit fragment
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-scroll.test.ts > Notebook scroll on navigation (with windowing) > Scroll to last cell using heading, legacy format
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-scroll.test.ts > Notebook scroll on navigation (with windowing) > Scroll to last cell using heading, explicit fragment
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-scroll.test.ts > Notebook scroll on navigation (with windowing) > Scroll to last cell using cell identifier
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-scroll.test.ts > Notebook scroll on dragging cells (with windowing) > Scroll down on dragging cell to the bottom edge
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-scroll.test.ts > Notebook scroll on dragging cells (with windowing) > Scroll up on dragging cell to the top edge
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-scroll.test.ts > Notebook scroll on execution (with windowing) > should scroll when advancing if top is only marginally visible
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-scroll.test.ts > Notebook scroll on execution (with windowing) > should not scroll when advancing if top is non-marginally visible
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-scroll.test.ts > Notebook scroll on execution (with windowing) > should not scroll when running in-place
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-scroll.test.ts > Notebook scroll over long outputs (with windowing) > should scroll smoothly without snapping to headings
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search-highlight.test.ts > Open and close Search dialog, then add new code cell
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Search
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Should open search box in edit mode
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Typing in search box
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > RegExp parsing failure
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Multi-line search
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Populate search box with selected text
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Restore previous search query if there is no selection
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Clear search when box is empty
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Close with Escape
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Close with Escape from Notebook
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Search within outputs
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Search in a single selected cell
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Search in multiple selected cells
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Search in multiple selected cells from edit mode
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Search in selected text
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Highlights are visible when text is selected
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Highlight next hit same editor
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Highlight next hit in the next cell
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Highlight previous hit
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Search from cursor
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Highlight on markdown rendered state change
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Search on typing
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Search new outputs
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Search on new cell
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Search on deleted cell
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Toggle search in selection with shortcut
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Notebook Search > Show shortcuts in tooltips
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Auto search in multiple selection > Toggles search in cell selection
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Auto search in multiple selection > Toggles search in line selection
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Auto search in any selection > Toggles search in cell selection
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Auto search in any selection > Toggles search in line selection
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Search from selection > should expand the selection to the next occurrence
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-search.test.ts > Search from selection > should expand the selection to all occurrences
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-toolbar.test.ts > Toolbar items act on owner widget
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-toolbar.test.ts > Notebook Toolbar > Insert cells
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-toolbar.test.ts > Notebook Toolbar > Copy-Paste cell
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-toolbar.test.ts > Notebook Toolbar > Cut cell
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-toolbar.test.ts > Notebook Toolbar > Paste cell
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-toolbar.test.ts > Notebook Toolbar > Delete cells
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-toolbar.test.ts > Notebook Toolbar > Run cell
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-toolbar.test.ts > Notebook Toolbar > Change cell type to Markdown
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-toolbar.test.ts > Reactive toolbar > Reducing toolbar width should display opener item
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-toolbar.test.ts > Reactive toolbar > Items in popup toolbar should have the same order
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-toolbar.test.ts > Reactive toolbar > Item added from extension should be correctly placed
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-toolbar.test.ts > Reactive toolbar > Item should be correctly placed after resize
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-toolbar.test.ts > Reactive toolbar > Item added from extension should be correctly placed in popup toolbar
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-trust.test.ts > Notebook Trust > Blank Markdown cell does not break trust
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notebook-trust.test.ts > Notebook Trust > Trust is lost after manually editing notebook
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notification.test.ts > Toast > should display a default notification
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notification.test.ts > Toast > should display a info notification
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notification.test.ts > Toast > should display a success notification
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notification.test.ts > Toast > should display a error notification
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notification.test.ts > Toast > should display a warning notification
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notification.test.ts > Toast > should display a in-progress notification
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notification.test.ts > Toast > should display a notification with actions
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notification.test.ts > Toast > should display a notification with action default
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notification.test.ts > Toast > should display a notification with action accent
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notification.test.ts > Toast > should display a notification with action warn
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notification.test.ts > Toast > should display a notification with action link
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notification.test.ts > Toast > should display as truncated text content the notification
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notification.test.ts > Toast > should update a notification
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notification.test.ts > Toast > should dismiss a notification
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notification.test.ts > Notification center > should display no notification by default
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notification.test.ts > Notification center > should be highlighted for silent notification
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notification.test.ts > Notification center > should stop the highlight once the center is closed
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/notification.test.ts > Notification center > should forget dismissed notification
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/notification.test.ts > Notification center > should display all kinds of notification
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/output-scrolling.test.ts > Output Scrolling > Scrolling mode
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/output-scrolling.test.ts > Output Scrolling > Switching with prompt overlay
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/outputarea-stdin.test.ts > Stdin for ipdb > Stdin history search
+  OTHER  | -      | -      | OTHER_DIFF      | test/jupyterlab/outputarea-stdin.test.ts > Stdin for ipdb > Typing in stdin box
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/outputarea-stdin.test.ts > Stdin for ipdb > Typing in shadow DOM input
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/outputarea-stdin.test.ts > Stdin for ipdb > Subsequent execution in short succession
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/print.test.ts > Print layout > Notebook
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/readonly.test.ts > test readonly status > test readonly status
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/save.test.ts > Prompt to rename new Text file
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/save.test.ts > Prompt to rename new Notebook file
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/save.test.ts > Prompt to rename new Markdown file
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/save.test.ts > Should not prompt to rename new renamed Text file
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/save.test.ts > Should not prompt to rename new renamed Notebook file
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/save.test.ts > Should not prompt to rename new renamed Markdown file
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/settings.test.ts > Open the settings editor with a specific search query
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/settings.test.ts > Check codemirror settings can all be set at the same time.
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/settings.test.ts > Opening Keyboard Shortcuts settings does not mangle user shortcuts
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/settings.test.ts > change font-size > should Increase Code Font Size
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/settings.test.ts > change font-size > should Decrease Code Font Size
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/settings.test.ts > change font-size > should Increase Content Font Size
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/settings.test.ts > change font-size > should Decrease Content Font Size
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/settings.test.ts > change font-size > should Increase UI Font Size
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/settings.test.ts > change font-size > should Decrease UI Font Size
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/shortcuts.test.ts > Shortcut commands must exist
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/shortcuts.test.ts > Shortcuts must be unique
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebars > Open Sidebar tab filebrowser
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebars > Open Sidebar tab jp-running-sessions
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebars > Open Sidebar tab table-of-contents
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebars > Open Sidebar tab extensionmanager.main-view
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebars > Open Sidebar tab jp-property-inspector
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebars > Open Sidebar tab jp-debugger-sidebar
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebars > File Browser has no unused rules
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebars > Left light tabbar (with text)
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebars > Right dark tabbar (with text)
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebars > Move File Browser to right
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebars > Open File Browser on right
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebars > Open Sidebar on right
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebars > Close Sidebar on right
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebars > Capture File Browser on right
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebars > Move Debugger to left
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebars > Check Running Session button on sidebar has correct aria label and role
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebars > Check Extension Manager button on sidebar has correct aria label and role
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebars > Check File Browser button on sidebar has correct aria label and role
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebars > Check Debugger button on sidebar has correct aria label and role
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebars > Check Table of Contents button on sidebar has correct aria label and role
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebar keyboard navigation @a11y > Open left-sidebar via keyboard navigation
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebar keyboard navigation @a11y > Open right-sidebar via keyboard navigation
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebar keyboard navigation @a11y > Open accordion panels jp-running-sessions via keyboard navigation
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebar keyboard navigation @a11y > Open accordion panels jp-debugger-sidebar via keyboard navigation
+  OTHER  | -      | -      | OTHER_DIFF      | test/jupyterlab/sidebars.test.ts > Sidebar keyboard navigation @a11y > Open accordion panels extensionmanager.main-view via keyboard navigation
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/styles.test.ts > CSS Selectors > No non-specific selectors after pseudo-class (light theme)
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/styles.test.ts > CSS Selectors > No non-specific selectors after pseudo-class (dark theme)
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/terminal.test.ts > Terminal should open in Launcher cwd
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/terminal.test.ts > Terminal web link
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/terminal.test.ts > Terminal > Open > should appear in the sidebar
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/terminal.test.ts > Terminal > Theme > Light theme terminal inherit
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/terminal.test.ts > Terminal > Theme > Light theme terminal light
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/terminal.test.ts > Terminal > Theme > Light theme terminal dark
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/terminal.test.ts > Terminal > Theme > Dark theme terminal inherit
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/terminal.test.ts > Terminal > Theme > Dark theme terminal light
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/terminal.test.ts > Terminal > Theme > Dark theme terminal dark
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/texteditor.test.ts > Text Editor Tests > Open a text editor
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/texteditor.test.ts > Text Editor Tests > Changing a text editor settings
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/texteditor.test.ts > Text Editor Tests > Selection in highlighted line
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/texteditor.test.ts > Text Editor Tests > Go to line with argument
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/texteditor.test.ts > Text Editor Tests > Changing a text editor font-size > Should increase a text editor font-size
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/texteditor.test.ts > Text Editor Tests > Changing a text editor font-size > Should decrease a text editor font-size
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/toc-running.test.ts > ToC Running indicator > should display running indicators
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/toc-running.test.ts > ToC Running indicator > should display error indicators
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/toc-running.test.ts > ToC Running indicator > should display running indicator on first visible top level
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/toc-scrolling.test.ts > Table of Contents scrolling to heading > Notebook scrolls to heading
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/toc.test.ts > Table of Contents > Open Table of Contents panel
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/toc.test.ts > Table of Contents > Toggle list
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/toc.test.ts > Table of Contents > Notebook context menu
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/toolbars.test.ts > Toolbar commands for @jupyterlab/csvviewer-extension:csv must exists
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/toolbars.test.ts > Toolbar commands for @jupyterlab/csvviewer-extension:tsv must exists
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/toolbars.test.ts > Toolbar commands for @jupyterlab/fileeditor-extension:plugin must exists
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/toolbars.test.ts > Toolbar commands for @jupyterlab/htmlviewer-extension:plugin must exists
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/toolbars.test.ts > Toolbar commands for @jupyterlab/notebook-extension:panel must exists
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/toolbars.test.ts > Toolbar Button > Render Switch Kernel ToolbarButton in default theme
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/toolbars.test.ts > Toolbar Button > Render Switch Kernel ToolbarButton in dark theme
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/workspace.test.ts > Workspace > should reset the workspace
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/workspace.test.ts > Workspace > should open a file from `tree` url
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/workspace.test.ts > Workspace > should open a file from `tree` url if workspace is not empty
+  FAIL2  | -      | -      | OTHER_DIFF      | test/jupyterlab/workspace.test.ts > Workspace > should reset the workspace in simple mode
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/workspace.test.ts > Workspace > should open a file in simple mode from `tree` url
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/workspace.test.ts > Workspace > should open a new file in simple mode from `tree` url
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/workspace.test.ts > Workspace > should clone the default workspace
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/workspace.test.ts > Workspace > should clone the current workspace
+  IDEMP  | -      | -      | OTHER_DIFF      | test/jupyterlab/workspace.test.ts > Workspace in doc mode > should restore workspace when switching back to lab mode

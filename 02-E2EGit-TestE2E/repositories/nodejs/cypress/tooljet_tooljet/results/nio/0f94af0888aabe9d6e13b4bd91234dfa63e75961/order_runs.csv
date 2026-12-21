@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261221_145334_SELF_REPEAT_1,tooljet_tooljet,0f94af0888aabe9d6e13b4bd91234dfa63e75961,SELF_REPEAT,,62,14,48,0,877470

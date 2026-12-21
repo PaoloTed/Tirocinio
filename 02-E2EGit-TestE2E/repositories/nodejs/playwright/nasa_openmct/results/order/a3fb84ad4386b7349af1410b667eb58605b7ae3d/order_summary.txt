@@ -1,0 +1,18 @@
+=== Analisi Ordine: a3fb84ad4386b7349af1410b667eb58605b7ae3d ===
+Run: 10 | Test unici: 294 | OD Rate: 0.34%
+
+  - CLEAN        : 196
+  - ALWAYS_FAIL  : 21
+  - NOD_FLAKY    : 0
+  - OD_VICTIM    : 0
+  - OD_BRITTLE   : 1
+  - OD_CANDIDATE : 0
+  - SKIPPED      : 76
+  - OTHER        : 0
+  * Diagnostica  : filtrati_rank1=0 | od_solo_timeout=1 | universal_od=0
+
+[OD_BRITTLE] (1):
+  * [chrome] functional/plugins/plot/logPlot.e2e.spec.js :: functional/plugins/plot/logPlot.e2e.spec.js > Log plot tests > Log Plot ticks are functionally correct in regular and log mode and after refresh | normal=['FAIL', 'FAIL', 'FAIL'] | iso=['FAIL', 'FAIL', 'FAIL']
+
+File candidati OD:
+  - functional/plugins/plot/logPlot.e2e.spec.js

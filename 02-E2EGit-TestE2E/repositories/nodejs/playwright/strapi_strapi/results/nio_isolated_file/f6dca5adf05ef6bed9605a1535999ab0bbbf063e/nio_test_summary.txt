@@ -1,0 +1,42 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): f6dca5adf05ef6bed9605a1535999ab0bbbf063e ===
+Run registrate: 1 | Test unici: 101 | NIO Candidate Rate: 0.99% | Durata totale: 3057.3s
+
+  - IDEMPOTENT_PASS : 72
+  - NIO_CANDIDATE   : 1
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 0
+  - MIXED_FLAKY     : 0
+  - OTHER           : 28
+
+[NIO_CANDIDATE] (1):
+  * [chromium] admin/login.spec.ts :: admin/login.spec.ts > Login > Rate limit > Should display a rate limit error message after 5 attempts to login | pairs=[('PASS', 'FAIL')] | err=Error: locator.click: Test ended.
+
+[OTHER] (28):
+  * [chromium] content-manager/editview.spec.ts :: content-manager/editview.spec.ts > Edit View > Collection Type > as a user I want to be warned if I try to publish content that has draft relations | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] content-manager/editview.spec.ts :: content-manager/editview.spec.ts > Edit View > Single Type > as a user I want to be able to discard my changes | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] content-manager/editview.spec.ts :: content-manager/editview.spec.ts > Edit View > Single Type > as a user I want to be warned if I try to publish content that has draft relations on components within a dynamic zone | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] content-manager/editview.spec.ts :: content-manager/editview.spec.ts > Edit View > Single Type > as a user I want to create a document, then modify that document | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] content-manager/history.spec.ts :: content-manager/history.spec.ts > History > A user should be able to restore a history version | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] content-manager/history.spec.ts :: content-manager/history.spec.ts > History > Collection Type > A user should be able create, edit, or publish/unpublish an entry, navigate to the history page, and select versions to view from a list | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] content-manager/history.spec.ts :: content-manager/history.spec.ts > History > Collection Type > A user should be able to rename (delete + create) a field in the content-type builder and see the changes as "unknown fields" in concerned history versions | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] content-manager/history.spec.ts :: content-manager/history.spec.ts > History > Collection Type > A user should see the relations and whether some are missing | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] content-manager/history.spec.ts :: content-manager/history.spec.ts > History > Single Type > A user should be able create, edit, or publish/unpublish an entry, navigate to the history page, and select versions to view from a list | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] content-manager/history.spec.ts :: content-manager/history.spec.ts > History > Single Type > A user should be able to rename (delete + create) a field in the content-type builder and see the changes as "unknown fields" in concerned history versions | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] content-manager/history.spec.ts :: content-manager/history.spec.ts > History > Single Type > A user should see the relations and whether some are missing | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] content-manager/preview.spec.ts :: content-manager/preview.spec.ts > Preview > Preview button should appear for configured content types | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] content-manager/preview.spec.ts :: content-manager/preview.spec.ts > Preview > Preview button should not appear for content types without preview config | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] content-releases/release-details-page.spec.ts :: content-releases/release-details-page.spec.ts > Release page > A user should be able to add collection-type and single-type entries to a release and publish the release | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] content-releases/release-details-page.spec.ts :: content-releases/release-details-page.spec.ts > Release page > A user should be able to change the entry groupings, update an entry's action, remove an entry from a release, and navigate to the entry in the content manager | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] content-releases/release-details-page.spec.ts :: content-releases/release-details-page.spec.ts > Release page > A user should be able to edit and delete a release | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] content-releases/releases-page.spec.ts :: content-releases/releases-page.spec.ts > Releases page > A user should be able to create a release with scheduling info and view their pending and done releases | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] content-releases/releases-page.spec.ts :: content-releases/releases-page.spec.ts > Releases page > A user should be able to create a release without scheduling it and view their pending and done releases | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] content-releases/releases-page.spec.ts :: content-releases/releases-page.spec.ts > Releases page > A user should be able to perform bulk release on entries | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] i18n/editview.spec.ts :: i18n/editview.spec.ts > Edit view > As a user I want to see the relevant error message when trying to publish a draft that fails maxLength validation | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] i18n/editview.spec.ts :: i18n/editview.spec.ts > Edit view > As a user I want to see the relevant error message when trying to publish a draft that fails minLength validation | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] i18n/editview.spec.ts :: i18n/editview.spec.ts > Edit view > As a user I want to see the relevant error message when trying to publish a draft that fails required validation | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] i18n/settings.spec.ts :: i18n/settings.spec.ts > Settings > As a user I want to create a locale and then create an entry in that locale | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] i18n/settings.spec.ts :: i18n/settings.spec.ts > Settings > As a user I want to update a locale and have the changes reflected across my application | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] review-workflows/content-manager.spec.ts :: review-workflows/content-manager.spec.ts > content-manager > as a user I want to assign a document to a user and see this update in the list-view afterwards | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] review-workflows/content-manager.spec.ts :: review-workflows/content-manager.spec.ts > content-manager > as a user I want to change the stage of a document and see this update in the list-view afterwards | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] review-workflows/settings.spec.ts :: review-workflows/settings.spec.ts > settings > as a user I want to be able to create a new workflow with three stages | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] settings/smoke-test.spec.ts :: settings/smoke-test.spec.ts > Settings > every EE feature is displayed | pairs=[('SKIP', 'SKIP')] | note=

@@ -1,0 +1,8 @@
+run_id,test_id,file,project,requested_rank,start_time,status,duration_ms,error_summary
+20261221_151918_NORMAL_1,app.e2e-spec.ts > altair App > should have at lease one window,app.e2e-spec.ts,,1,2026-12-21T15:20:02.368Z,passed,1197,
+20261221_152008_NORMAL_2,app.e2e-spec.ts > altair App > should have at lease one window,app.e2e-spec.ts,,1,2026-12-21T15:20:46.041Z,passed,2995,
+20261221_152051_NORMAL_3,app.e2e-spec.ts > altair App > should have at lease one window,app.e2e-spec.ts,,1,2026-12-21T15:21:28.506Z,passed,3141,
+20261221_152133_REVERSE,app.e2e-spec.ts > altair App > should have at lease one window,app.e2e-spec.ts,,1,2026-12-21T15:22:12.068Z,passed,3131,
+20261221_152217_RANDOM_1_s101,app.e2e-spec.ts > altair App > should have at lease one window,app.e2e-spec.ts,,1,2026-12-21T15:22:57.393Z,passed,3192,
+20261221_152307_RANDOM_2_s102,app.e2e-spec.ts > altair App > should have at lease one window,app.e2e-spec.ts,,1,2026-12-21T15:23:47.022Z,passed,3194,
+20261221_152355_RANDOM_3_s103,app.e2e-spec.ts > altair App > should have at lease one window,app.e2e-spec.ts,,1,2026-12-21T15:24:40.321Z,passed,1607,

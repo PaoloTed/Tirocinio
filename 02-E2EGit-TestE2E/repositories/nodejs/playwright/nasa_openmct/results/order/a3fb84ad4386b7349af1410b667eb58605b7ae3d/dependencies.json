@@ -1,0 +1,63 @@
+{
+  "image": "e2e-openmct",
+  "commit_sha": "a3fb84ad4386b7349af1410b667eb58605b7ae3d",
+  "timestamp": "2026-12-21T15:35:50",
+  "reps": 3,
+  "results": [
+    {
+      "test_key": "[chrome] functional/plugins/plot/logPlot.e2e.spec.js :: functional/plugins/plot/logPlot.e2e.spec.js > Log plot tests > Log Plot ticks are functionally correct in regular and log mode and after refresh",
+      "file": "functional/plugins/plot/logPlot.e2e.spec.js",
+      "original_class": "OD_BRITTLE",
+      "source_run": "20261221_115534_REVERSE",
+      "prefix": [
+        "functional/userRoles.e2e.spec.js",
+        "functional/ui/inspector.e2e.spec.js",
+        "functional/tree.e2e.spec.js",
+        "functional/tooltips.e2e.spec.js",
+        "functional/smoke.e2e.spec.js",
+        "functional/search.e2e.spec.js",
+        "functional/renaming.e2e.spec.js",
+        "functional/recentObjects.e2e.spec.js",
+        "functional/plugins/timer/timer.e2e.spec.js",
+        "functional/plugins/timeConductor/timeConductor.e2e.spec.js",
+        "functional/plugins/timeConductor/datepicker.e2e.spec.js",
+        "functional/plugins/telemetryTable/telemetryTable.e2e.spec.js",
+        "functional/plugins/telemetryTable/preview.e2e.spec.js",
+        "functional/plugins/tabs/tabs.e2e.spec.js",
+        "functional/plugins/styling/styleInspectorOptions.e2e.spec.js",
+        "functional/plugins/styling/stackedPlotStyling.e2e.spec.js",
+        "functional/plugins/styling/flexLayoutStyling.e2e.spec.js",
+        "functional/plugins/styling/conditionalStyling.e2e.spec.js",
+        "functional/plugins/reloadAction/reloadAction.e2e.spec.js",
+        "functional/plugins/plot/tagging.e2e.spec.js",
+        "functional/plugins/plot/stackedPlot.e2e.spec.js",
+        "functional/plugins/plot/scatterPlot.e2e.spec.js",
+        "functional/plugins/plot/previews.e2e.spec.js",
+        "functional/plugins/plot/plotRendering.e2e.spec.js",
+        "functional/plugins/plot/overlayPlot.e2e.spec.js",
+        "functional/plugins/plot/missingPlotObj.e2e.spec.js"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_BRITTLE",
+      "isolated_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "prefix_outcomes": [
+        "FAIL"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261221_115534_REVERSE",
+          "prefix_len": 26,
+          "outcomes": [
+            "FAIL"
+          ]
+        }
+      ],
+      "ddmin_evals": 4
+    }
+  ]
+}

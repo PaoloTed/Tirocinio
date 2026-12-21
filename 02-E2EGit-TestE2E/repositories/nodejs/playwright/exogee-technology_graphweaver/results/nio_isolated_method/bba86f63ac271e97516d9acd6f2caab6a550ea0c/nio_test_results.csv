@@ -29,3 +29,11 @@ run_id,test_rank,repeat_idx,test_id,file,project,start_time,status,duration_ms,e
 20261216_202535_ISOLATED_METHOD_r3,4,2,components/selectbox.test.ts > Should allow navigation around using a keyboard,components/selectbox.test.ts,chromium,2026-12-16T19:29:03.916Z,passed,2042,
 20261216_202535_ISOLATED_METHOD_r3,5,1,issues/gh192.test.ts > ensure toast is displayed with the name of the item after creation,issues/gh192.test.ts,chromium,2026-12-16T19:29:09.796Z,passed,2785,
 20261216_202535_ISOLATED_METHOD_r3,5,2,issues/gh192.test.ts > ensure toast is displayed with the name of the item after creation,issues/gh192.test.ts,chromium,2026-12-16T19:29:12.919Z,timedOut,19999,Test timeout of 20000ms exceeded.
+20261221_024809_ISOLATED_METHOD,1,1,components/sidebar.test.ts > Expand datasource dropdown,components/sidebar.test.ts,chromium,2026-12-21T01:48:14.242Z,passed,719,
+20261221_024809_ISOLATED_METHOD,1,2,components/sidebar.test.ts > Expand datasource dropdown,components/sidebar.test.ts,chromium,2026-12-21T01:48:15.278Z,passed,401,
+20261221_024809_ISOLATED_METHOD,2,1,issues/gh218.test.ts > Ensure filtering by multiple items works,issues/gh218.test.ts,chromium,2026-12-21T01:48:19.971Z,passed,1087,
+20261221_024809_ISOLATED_METHOD,2,2,issues/gh218.test.ts > Ensure filtering by multiple items works,issues/gh218.test.ts,chromium,2026-12-21T01:48:21.440Z,passed,785,
+20261221_024809_ISOLATED_METHOD,3,1,issues/gh249.test.ts > Navigate to entity then click through to related entity from one of the records,issues/gh249.test.ts,chromium,2026-12-21T01:48:26.366Z,passed,967,
+20261221_024809_ISOLATED_METHOD,3,2,issues/gh249.test.ts > Navigate to entity then click through to related entity from one of the records,issues/gh249.test.ts,chromium,2026-12-21T01:48:27.663Z,passed,536,
+20261221_024809_ISOLATED_METHOD,4,1,issues/gh270.test.ts > should update number field from the detail panel,issues/gh270.test.ts,chromium,2026-12-21T01:48:32.260Z,passed,1342,
+20261221_024809_ISOLATED_METHOD,4,2,issues/gh270.test.ts > should update number field from the detail panel,issues/gh270.test.ts,chromium,2026-12-21T01:48:33.923Z,passed,815,

@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261221_121310_ISOLATED_FILE,jupyterlab_jupyterlab,f42ef9daf27d95dba542b54b3bcc93843d3acbc8,ISOLATED_FILE,38,70,25,3,2,2,6,1684175

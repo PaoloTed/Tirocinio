@@ -1,0 +1,30 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): f42ef9daf27d95dba542b54b3bcc93843d3acbc8 ===
+Run registrate: 1 | Test unici: 38 | NIO Candidate Rate: 7.89% | Durata totale: 1684.2s
+
+  - IDEMPOTENT_PASS : 25
+  - NIO_CANDIDATE   : 3
+  - FAIL_THEN_PASS  : 2
+  - ALWAYS_FAIL     : 2
+  - MIXED_FLAKY     : 0
+  - OTHER           : 6
+
+[NIO_CANDIDATE] (3):
+  * [jupyterlab] test/jupyterlab/inline-completer.test.ts :: test/jupyterlab/inline-completer.test.ts > Inline Completer > Widget "always", shortcuts off > Shows up on invoke command | pairs=[('PASS', 'FAIL')] | err=Test timeout of 90000ms exceeded while running "beforeEach" hook.
+  * [jupyterlab] test/jupyterlab/windowed-notebook.test.ts :: test/jupyterlab/windowed-notebook.test.ts > should detach a markdown code cell when scrolling out of the viewport | pairs=[('PASS', 'FAIL')] | err=Error: expect(received).toEqual(expected) // deep equality
+  * [jupyterlab] test/jupyterlab/windowed-notebook.test.ts :: test/jupyterlab/windowed-notebook.test.ts > should rendered injected JavaScript snippets of out-of-viewport cells | pairs=[('PASS', 'FAIL')] | err=Error: expect(received).toBeGreaterThan(expected)
+
+[FAIL_THEN_PASS - NON NIO (brittle/flaky al 1o giro)] (2):
+  * [jupyterlab] test/jupyterlab/notebook-scroll-no-windowing.test.ts :: test/jupyterlab/notebook-scroll-no-windowing.test.ts > Notebook scroll on execution (no windowing) > should scroll when advancing if top is only marginally visible | pairs=[('FAIL', 'PASS')]
+  * [jupyterlab] test/jupyterlab/windowed-notebook.test.ts :: test/jupyterlab/windowed-notebook.test.ts > should update window height on resize | pairs=[('FAIL', 'PASS')]
+
+[ALWAYS_FAIL] (2):
+  * [jupyterlab] test/jupyterlab/inline-completer.test.ts :: test/jupyterlab/inline-completer.test.ts > Inline Completer > Ghost text > Ghost text updates on typing | pairs=[('FAIL', 'FAIL')] | err=Error: Screenshot comparison failed:
+  * [jupyterlab] test/jupyterlab/windowed-notebook.test.ts :: test/jupyterlab/windowed-notebook.test.ts > should rendered injected HTML scripts of out-of-viewport cells | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBeGreaterThan(expected)
+
+[OTHER] (6):
+  * [jupyterlab] test/jupyterlab/inline-completer.test.ts :: test/jupyterlab/inline-completer.test.ts > Inline Completer > Accept on Tab > Accepts suggestion on Tab | pairs=[] | note=missing_repeat_execution
+  * [jupyterlab] test/jupyterlab/inline-completer.test.ts :: test/jupyterlab/inline-completer.test.ts > Inline Completer > Ghost text > Empty space is retained to avoid jitter | pairs=[] | note=missing_repeat_execution
+  * [jupyterlab] test/jupyterlab/inline-completer.test.ts :: test/jupyterlab/inline-completer.test.ts > Inline Completer > Invoke on Tab > Shows up on Tab | pairs=[] | note=missing_repeat_execution
+  * [jupyterlab] test/jupyterlab/inline-completer.test.ts :: test/jupyterlab/inline-completer.test.ts > Inline Completer > Widget "always", shortcuts off > Focusing on widget does not hide it | pairs=[] | note=missing_repeat_execution
+  * [jupyterlab] test/jupyterlab/inline-completer.test.ts :: test/jupyterlab/inline-completer.test.ts > Inline Completer > Widget "always", shortcuts off > Widget shows up on typing, hides on blur | pairs=[] | note=missing_repeat_execution
+  * [jupyterlab] test/jupyterlab/inline-completer.test.ts :: test/jupyterlab/inline-completer.test.ts > Inline Completer > Widget "onHover", shortcuts on > Widget shows up on hover | pairs=[] | note=missing_repeat_execution

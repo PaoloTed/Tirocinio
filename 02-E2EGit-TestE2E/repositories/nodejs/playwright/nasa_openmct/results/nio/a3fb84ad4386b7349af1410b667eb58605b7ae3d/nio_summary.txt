@@ -1,0 +1,11 @@
+=== Analisi NIO / SELF_REPEAT (<F, F>): a3fb84ad4386b7349af1410b667eb58605b7ae3d ===
+Run SELF_REPEAT: 1 | Test con coppia (1o, 2o): 294 | NIO Rate: 0.34% | Durata: 4604.6s
+
+  - IDEMPOTENT_PASS   : 195
+  - NIO_SELF_POLLUTER : 1
+  - NIO_SELF_ENABLER  : 0
+  - ALWAYS_FAIL       : 22
+  - OTHER             : 76
+
+[NIO_SELF_POLLUTER] (1):
+  * [chrome] functional/plugins/faultManagement/faultManagement.e2e.spec.js :: functional/plugins/faultManagement/faultManagement.e2e.spec.js > The Fault Management Plugin using example faults > Allows you to search faults | pairs=[('PASS', 'FAIL')] | err=Error: expect(received).toEqual(expected) // deep equality

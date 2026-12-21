@@ -1,18 +1,17 @@
 === Confronto 3 Modalita' NIO (<t, t>, Wei et al. ICSE '22): bba86f63ac271e97516d9acd6f2caab6a550ea0c ===
-Scope: tutti i test | Test confrontati: 9 (presenti in tutte e 3 le visioni: 5)
+Scope: tutti i test | Test confrontati: 9 (presenti in tutte e 3 le visioni: 9)
 
 Riepilogo per modalita' (sul set confrontato):
   Modalita'        | Test | File | Wall(s) | ExecSet(s) | IDEMP | NIO | FAIL2 | F->P | OTHER
   -----------------+------+------+---------+------------+-------+-----+-------+------+------
   entire-suite     |    9 |    6 |    75.3 |       62.9 |     7 |   2 |     0 |    0 |     0
   isolated-file    |    9 |    6 |   110.2 |       69.1 |     7 |   2 |     0 |    0 |     0
-  isolated-method  |    5 |    2 |  238.3* |      172.1 |     3 |   2 |     0 |    0 |     0
+  isolated-method  |    9 |    6 |  263.7* |      178.7 |     7 |   2 |     0 |    0 |     0
   (* Wall(s) riferito all'intera run della modalita'; ExecSet(s) e' la somma dei soli test nel set confrontato)
 
 Diagnosi combinate (ES / IF / IM):
   - PURE_NIO        : 2
-  - IDEMPOTENT_ALL  : 3
-  - OTHER_DIFF      : 4
+  - IDEMPOTENT_ALL  : 7
 
 Dettaglio test per test:
   ES     | IF     | IM     | Diagnosi        | Test
@@ -21,8 +20,8 @@ Dettaglio test per test:
   IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | components/selectbox.test.ts > Check Select field shows correct number of selected items after adding additional item to selection
   NIO    | NIO    | NIO    | PURE_NIO        | components/selectbox.test.ts > Check adding additional item to OneToMany field and saving functions as expected
   IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | components/selectbox.test.ts > Should allow navigation around using a keyboard
-  IDEMP  | IDEMP  | -      | OTHER_DIFF      | components/sidebar.test.ts > Expand datasource dropdown
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | components/sidebar.test.ts > Expand datasource dropdown
   NIO    | NIO    | NIO    | PURE_NIO        | issues/gh192.test.ts > ensure toast is displayed with the name of the item after creation
-  IDEMP  | IDEMP  | -      | OTHER_DIFF      | issues/gh218.test.ts > Ensure filtering by multiple items works
-  IDEMP  | IDEMP  | -      | OTHER_DIFF      | issues/gh249.test.ts > Navigate to entity then click through to related entity from one of the records
-  IDEMP  | IDEMP  | -      | OTHER_DIFF      | issues/gh270.test.ts > should update number field from the detail panel
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | issues/gh218.test.ts > Ensure filtering by multiple items works
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | issues/gh249.test.ts > Navigate to entity then click through to related entity from one of the records
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | issues/gh270.test.ts > should update number field from the detail panel

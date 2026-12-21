@@ -1,0 +1,140 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): de01b05c3ec3cd049f2741b2f6adff75a9072f56 ===
+Run registrate: 1 | Test unici: 129 | NIO Candidate Rate: 0.00% | Durata totale: 431.3s
+
+  - IDEMPOTENT_PASS : 0
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 0
+  - MIXED_FLAKY     : 0
+  - OTHER           : 129
+
+[OTHER] (129):
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > entire page > #1/10: Render default w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > entire page > #1/10: Render variant w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > entire page > #10/10: Render default w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > entire page > #10/10: Render variant w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > entire page > #2/10: Render default w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > entire page > #2/10: Render variant w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > entire page > #3/10: Render default w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > entire page > #3/10: Render variant w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > entire page > #4/10: Render default w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > entire page > #4/10: Render variant w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > entire page > #5/10: Render default w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > entire page > #5/10: Render variant w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > entire page > #6/10: Render default w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > entire page > #6/10: Render variant w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > entire page > #7/10: Render default w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > entire page > #7/10: Render variant w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > entire page > #8/10: Render default w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > entire page > #8/10: Render variant w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > entire page > #9/10: Render default w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > entire page > #9/10: Render variant w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > nested symbol > #1/10: Render default w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > nested symbol > #1/10: Render variant w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > nested symbol > #10/10: Render default w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > nested symbol > #10/10: Render variant w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > nested symbol > #2/10: Render default w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > nested symbol > #2/10: Render variant w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > nested symbol > #3/10: Render default w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > nested symbol > #3/10: Render variant w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > nested symbol > #4/10: Render default w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > nested symbol > #4/10: Render variant w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > nested symbol > #5/10: Render default w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > nested symbol > #5/10: Render variant w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > nested symbol > #6/10: Render default w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > nested symbol > #6/10: Render variant w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > nested symbol > #7/10: Render default w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > nested symbol > #7/10: Render variant w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > nested symbol > #8/10: Render default w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > nested symbol > #8/10: Render variant w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > nested symbol > #9/10: Render default w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] ab-test.spec.ts :: ab-test.spec.ts > A/B tests > nested symbol > #9/10: Render variant w/ SSR | pairs=[] | note=missing_repeat_execution
+  * [react] angular.spec.ts :: angular.spec.ts > Angular app loads > importing sdk-angular works | pairs=[] | note=missing_repeat_execution
+  * [react] animation.spec.ts :: animation.spec.ts > Animations > renders animations | pairs=[] | note=missing_repeat_execution
+  * [react] block-styles.spec.ts :: block-styles.spec.ts > Block Styles > check that block styles load | pairs=[] | note=missing_repeat_execution
+  * [react] blocks.spec.ts :: blocks.spec.ts > Blocks > Button | pairs=[] | note=missing_repeat_execution
+  * [react] blocks.spec.ts :: blocks.spec.ts > Blocks > Columns > desktop > neverStack | pairs=[] | note=missing_repeat_execution
+  * [react] blocks.spec.ts :: blocks.spec.ts > Blocks > Columns > desktop > stackAtMobile | pairs=[] | note=missing_repeat_execution
+  * [react] blocks.spec.ts :: blocks.spec.ts > Blocks > Columns > desktop > stackAtMobileReverse | pairs=[] | note=missing_repeat_execution
+  * [react] blocks.spec.ts :: blocks.spec.ts > Blocks > Columns > desktop > stackAtTablet | pairs=[] | note=missing_repeat_execution
+  * [react] blocks.spec.ts :: blocks.spec.ts > Blocks > Columns > desktop > stackAtTabletReverse | pairs=[] | note=missing_repeat_execution
+  * [react] blocks.spec.ts :: blocks.spec.ts > Blocks > Columns > mobile > neverStack | pairs=[] | note=missing_repeat_execution
+  * [react] blocks.spec.ts :: blocks.spec.ts > Blocks > Columns > mobile > stackAtMobile | pairs=[] | note=missing_repeat_execution
+  * [react] blocks.spec.ts :: blocks.spec.ts > Blocks > Columns > mobile > stackAtMobileReverse | pairs=[] | note=missing_repeat_execution
+  * [react] blocks.spec.ts :: blocks.spec.ts > Blocks > Columns > mobile > stackAtTablet | pairs=[] | note=missing_repeat_execution
+  * [react] blocks.spec.ts :: blocks.spec.ts > Blocks > Columns > mobile > stackAtTabletReverse | pairs=[] | note=missing_repeat_execution
+  * [react] blocks.spec.ts :: blocks.spec.ts > Blocks > Columns > tablet > neverStack | pairs=[] | note=missing_repeat_execution
+  * [react] blocks.spec.ts :: blocks.spec.ts > Blocks > Columns > tablet > stackAtMobile | pairs=[] | note=missing_repeat_execution
+  * [react] blocks.spec.ts :: blocks.spec.ts > Blocks > Columns > tablet > stackAtMobileReverse | pairs=[] | note=missing_repeat_execution
+  * [react] blocks.spec.ts :: blocks.spec.ts > Blocks > Columns > tablet > stackAtTablet | pairs=[] | note=missing_repeat_execution
+  * [react] blocks.spec.ts :: blocks.spec.ts > Blocks > Columns > tablet > stackAtTabletReverse | pairs=[] | note=missing_repeat_execution
+  * [react] blocks.spec.ts :: blocks.spec.ts > Blocks > Image | pairs=[] | note=missing_repeat_execution
+  * [react] blocks.spec.ts :: blocks.spec.ts > Blocks > Text | pairs=[] | note=missing_repeat_execution
+  * [react] blocks.spec.ts :: blocks.spec.ts > Blocks > Video > video children | pairs=[] | note=missing_repeat_execution
+  * [react] blocks.spec.ts :: blocks.spec.ts > Blocks > Video > video render and styles | pairs=[] | note=missing_repeat_execution
+  * [react] custom-breakpoints.spec.ts :: custom-breakpoints.spec.ts > Custom Breakpoints > when applied > large desktop size | pairs=[] | note=missing_repeat_execution
+  * [react] custom-breakpoints.spec.ts :: custom-breakpoints.spec.ts > Custom Breakpoints > when applied > medium tablet size | pairs=[] | note=missing_repeat_execution
+  * [react] custom-breakpoints.spec.ts :: custom-breakpoints.spec.ts > Custom Breakpoints > when applied > small mobile size | pairs=[] | note=missing_repeat_execution
+  * [react] custom-breakpoints.spec.ts :: custom-breakpoints.spec.ts > Custom Breakpoints > when reset > large desktop size | pairs=[] | note=missing_repeat_execution
+  * [react] custom-breakpoints.spec.ts :: custom-breakpoints.spec.ts > Custom Breakpoints > when reset > medium tablet size | pairs=[] | note=missing_repeat_execution
+  * [react] custom-breakpoints.spec.ts :: custom-breakpoints.spec.ts > Custom Breakpoints > when reset > small mobile size | pairs=[] | note=missing_repeat_execution
+  * [react] default-styles.spec.ts :: default-styles.spec.ts > Default styles > button should have default styles | pairs=[] | note=missing_repeat_execution
+  * [react] default-styles.spec.ts :: default-styles.spec.ts > Default styles > default styles should be present only once and not inside nested content | pairs=[] | note=missing_repeat_execution
+  * [react] duplicate-attributes.spec.ts :: duplicate-attributes.spec.ts > Duplicate Attributes > wrapped block has no duplicate attributes | pairs=[] | note=missing_repeat_execution
+  * [react] dynamic-content.spec.ts :: dynamic-content.spec.ts > Dynamic Content > Data Bindings | pairs=[] | note=missing_repeat_execution
+  * [react] dynamic-content.spec.ts :: dynamic-content.spec.ts > Dynamic Content > Link URL > dynamic value | pairs=[] | note=missing_repeat_execution
+  * [react] dynamic-content.spec.ts :: dynamic-content.spec.ts > Dynamic Content > Link URL > static value | pairs=[] | note=missing_repeat_execution
+  * [react] editing.spec.ts :: editing.spec.ts > Visual Editing > Data Models > correctly updates | pairs=[] | note=missing_repeat_execution
+  * [react] editing.spec.ts :: editing.spec.ts > Visual Editing > correctly updates Text block | pairs=[] | note=missing_repeat_execution
+  * [react] editing.spec.ts :: editing.spec.ts > Visual Editing > correctly updates Text block in a Column block | pairs=[] | note=missing_repeat_execution
+  * [react] editing.spec.ts :: editing.spec.ts > Visual Editing > correctly updates Text block styles | pairs=[] | note=missing_repeat_execution
+  * [react] editing.spec.ts :: editing.spec.ts > Visual Editing > fails for empty trusted hosts > correctly updates Text block | pairs=[] | note=missing_repeat_execution
+  * [react] editing.spec.ts :: editing.spec.ts > Visual Editing > fails for empty trusted hosts > correctly updates Text block styles | pairs=[] | note=missing_repeat_execution
+  * [react] external-data.spec.ts :: external-data.spec.ts > External Data > renders initial value | pairs=[] | note=missing_repeat_execution
+  * [react] external-data.spec.ts :: external-data.spec.ts > External Data > rerenders on external change | pairs=[] | note=missing_repeat_execution
+  * [react] form.spec.ts :: form.spec.ts > Form > Form rendering correctly | pairs=[] | note=missing_repeat_execution
+  * [react] hydration.spec.ts :: hydration.spec.ts > Hydration > No mismatch on A/B test content | pairs=[] | note=missing_repeat_execution
+  * [react] hydration.spec.ts :: hydration.spec.ts > Hydration > No mismatch on regular content | pairs=[] | note=missing_repeat_execution
+  * [react] inputs.spec.ts :: inputs.spec.ts > Inputs > starts off with default value | pairs=[] | note=missing_repeat_execution
+  * [react] js-code.spec.ts :: js-code.spec.ts > JS Code > code inside Browser.isBrowser should work | pairs=[] | note=missing_repeat_execution
+  * [react] js-code.spec.ts :: js-code.spec.ts > JS Code > initializes correct value from JS Code block | pairs=[] | note=missing_repeat_execution
+  * [react] link-component.spec.ts :: link-component.spec.ts > Link Component > Button > renders custom link component when provided | pairs=[] | note=missing_repeat_execution
+  * [react] link-component.spec.ts :: link-component.spec.ts > Link Component > Button > renders regular anchor element by default | pairs=[] | note=missing_repeat_execution
+  * [react] link-component.spec.ts :: link-component.spec.ts > Link Component > Columns > renders custom link component when provided | pairs=[] | note=missing_repeat_execution
+  * [react] link-component.spec.ts :: link-component.spec.ts > Link Component > Columns > renders regular anchor element by default | pairs=[] | note=missing_repeat_execution
+  * [react] link-component.spec.ts :: link-component.spec.ts > Link Component > Link URL > renders custom link component when provided | pairs=[] | note=missing_repeat_execution
+  * [react] link-component.spec.ts :: link-component.spec.ts > Link Component > Link URL > renders regular anchor element by default | pairs=[] | note=missing_repeat_execution
+  * [react] navigation.spec.ts :: navigation.spec.ts > Client-side navigation | pairs=[] | note=missing_repeat_execution
+  * [react] reactivity.spec.ts :: reactivity.spec.ts > Element Events > click works on box | pairs=[] | note=missing_repeat_execution
+  * [react] reactivity.spec.ts :: reactivity.spec.ts > Element Events > click works on button | pairs=[] | note=missing_repeat_execution
+  * [react] reactivity.spec.ts :: reactivity.spec.ts > Element Events > click works on text | pairs=[] | note=missing_repeat_execution
+  * [react] reactivity.spec.ts :: reactivity.spec.ts > Reactive State > increments value correctly | pairs=[] | note=missing_repeat_execution
+  * [react] reactivity.spec.ts :: reactivity.spec.ts > Reactive State > shows default value | pairs=[] | note=missing_repeat_execution
+  * [react] reactivity.spec.ts :: reactivity.spec.ts > Reactive State > updates deeply nested state value correctly | pairs=[] | note=missing_repeat_execution
+  * [react] repeat-items-bindings.spec.ts :: repeat-items-bindings.spec.ts > Repeat items bindings > Updating state should display repeat collection | pairs=[] | note=missing_repeat_execution
+  * [react] show-hide-if.spec.ts :: show-hide-if.spec.ts > Show If & Hide If > works on reactive conditions | pairs=[] | note=missing_repeat_execution
+  * [react] show-hide-if.spec.ts :: show-hide-if.spec.ts > Show If & Hide If > works on static conditions | pairs=[] | note=missing_repeat_execution
+  * [react] show-hide-if.spec.ts :: show-hide-if.spec.ts > Show If & Hide If > works with repeat elements | pairs=[] | note=missing_repeat_execution
+  * [react] slot.spec.ts :: slot.spec.ts > Slot > slot should render | pairs=[] | note=missing_repeat_execution
+  * [react] slot.spec.ts :: slot.spec.ts > Slot > slot should render in the correct place | pairs=[] | note=missing_repeat_execution
+  * [react] slot.spec.ts :: slot.spec.ts > Slot > slot should render with symbol (with content) | pairs=[] | note=missing_repeat_execution
+  * [react] slot.spec.ts :: slot.spec.ts > Slot > slot should render with symbol (without content) | pairs=[] | note=missing_repeat_execution
+  * [react] ssr.spec.ts :: ssr.spec.ts > SSR > js disabled | pairs=[] | note=missing_repeat_execution
+  * [react] ssr.spec.ts :: ssr.spec.ts > SSR > js enabled | pairs=[] | note=missing_repeat_execution
+  * [react] state-binding.spec.ts :: state-binding.spec.ts > State binding > inside repeater > writing to state should update binding | pairs=[] | note=missing_repeat_execution
+  * [react] styles.spec.ts :: styles.spec.ts > Styles > Should apply CSS nesting | pairs=[] | note=missing_repeat_execution
+  * [react] styles.spec.ts :: styles.spec.ts > Styles > Should apply responsive styles correctly on tablet/mobile | pairs=[] | note=missing_repeat_execution
+  * [react] styles.spec.ts :: styles.spec.ts > Styles > Style Bindings > Content | pairs=[] | note=missing_repeat_execution
+  * [react] styles.spec.ts :: styles.spec.ts > Styles > Style Bindings > Symbol | pairs=[] | note=missing_repeat_execution
+  * [react] styles.spec.ts :: styles.spec.ts > Styles > data-binding-styles | pairs=[] | note=missing_repeat_execution
+  * [react] symbols.spec.ts :: symbols.spec.ts > Symbols > apiVersion > apiVersion is not set | pairs=[] | note=missing_repeat_execution
+  * [react] symbols.spec.ts :: symbols.spec.ts > Symbols > apiVersion > apiVersion is set to v1 | pairs=[] | note=missing_repeat_execution
+  * [react] symbols.spec.ts :: symbols.spec.ts > Symbols > apiVersion > apiVersion is set to v3 | pairs=[] | note=missing_repeat_execution
+  * [react] symbols.spec.ts :: symbols.spec.ts > Symbols > fetch content if not provided | pairs=[] | note=missing_repeat_execution
+  * [react] symbols.spec.ts :: symbols.spec.ts > Symbols > refresh on locale change | pairs=[] | note=missing_repeat_execution
+  * [react] symbols.spec.ts :: symbols.spec.ts > Symbols > render correctly | pairs=[] | note=missing_repeat_execution
+  * [react] symbols.spec.ts :: symbols.spec.ts > Symbols > works in nested symbols with inherit | pairs=[] | note=missing_repeat_execution
+  * [react] tracking.spec.ts :: tracking.spec.ts > Tracking > POST data > POSTs correct click data | pairs=[] | note=missing_repeat_execution
+  * [react] tracking.spec.ts :: tracking.spec.ts > Tracking > POST data > POSTs correct impression data | pairs=[] | note=missing_repeat_execution
+  * [react] tracking.spec.ts :: tracking.spec.ts > Tracking > cookies > appear by default | pairs=[] | note=missing_repeat_execution
+  * [react] tracking.spec.ts :: tracking.spec.ts > Tracking > cookies > do not appear if canTrack=false | pairs=[] | note=missing_repeat_execution

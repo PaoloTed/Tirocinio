@@ -1,0 +1,39 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 369357aadd290ab705f141a79ccd40c9ddb70dca ===
+Run registrate: 1 | Test unici: 53 | NIO Candidate Rate: 1.89% | Durata totale: 1224.0s
+
+  - IDEMPOTENT_PASS : 31
+  - NIO_CANDIDATE   : 1
+  - FAIL_THEN_PASS  : 1
+  - ALWAYS_FAIL     : 14
+  - MIXED_FLAKY     : 0
+  - OTHER           : 6
+
+[NIO_CANDIDATE] (1):
+  * [chromium] pr-711-deletion-of-documents.spec.ts :: pr-711-deletion-of-documents.spec.ts > [PR-711]: deleting a draft document should remove it without additional prompting | pairs=[('PASS', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+
+[FAIL_THEN_PASS - NON NIO (brittle/flaky al 1o giro)] (1):
+  * [chromium] teams/manage-team.spec.ts :: teams/manage-team.spec.ts > [TEAMS]: create team | pairs=[('FAIL', 'PASS')]
+
+[ALWAYS_FAIL] (14):
+  * [chromium] document-auth/action-auth.spec.ts :: document-auth/action-auth.spec.ts > [DOCUMENT_AUTH]: should allow field signing when required for recipient and global auth | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] document-auth/action-auth.spec.ts :: document-auth/action-auth.spec.ts > [DOCUMENT_AUTH]: should allow field signing when required for recipient auth | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] document-auth/action-auth.spec.ts :: document-auth/action-auth.spec.ts > [DOCUMENT_AUTH]: should allow signing when no auth setup | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] document-auth/action-auth.spec.ts :: document-auth/action-auth.spec.ts > [DOCUMENT_AUTH]: should allow signing with valid global auth | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] pr-711-deletion-of-documents.spec.ts :: pr-711-deletion-of-documents.spec.ts > [PR-711]: deleting a pending document should remove it from recipients | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] pr-718-add-stepper-component.spec.ts :: pr-718-add-stepper-component.spec.ts > [PR-718]: should be able to create a document | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] pr-718-add-stepper-component.spec.ts :: pr-718-add-stepper-component.spec.ts > should be able to create a document with multiple recipients | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] pr-718-add-stepper-component.spec.ts :: pr-718-add-stepper-component.spec.ts > should be able to create, send and sign a document | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] pr-718-add-stepper-component.spec.ts :: pr-718-add-stepper-component.spec.ts > should be able to create, send with redirect url, sign a document and redirect to redirect url | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] teams/team-documents.spec.ts :: teams/team-documents.spec.ts > [TEAMS]: delete pending team document | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+  * [chromium] teams/team-documents.spec.ts :: teams/team-documents.spec.ts > [TEAMS]: resend pending team document | pairs=[('FAIL', 'FAIL')] | err=Error: Timed out 5000ms waiting for expect(locator).toContainText(expected)
+  * [chromium] teams/team-email.spec.ts :: teams/team-email.spec.ts > [TEAMS]: send team email request | pairs=[('FAIL', 'FAIL')] | err=Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+  * [chromium] teams/transfer-team.spec.ts :: teams/transfer-team.spec.ts > [TEAMS]: initiate and cancel team transfer | pairs=[('FAIL', 'FAIL')] | err=Error: Timed out 5000ms waiting for expect(locator).toBeVisible()
+  * [chromium] test-auth-flow.spec.ts :: test-auth-flow.spec.ts > user can sign up with email and password | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 30000ms exceeded.
+
+[OTHER] (6):
+  * [chromium] document-auth/action-auth.spec.ts :: document-auth/action-auth.spec.ts > [DOCUMENT_AUTH]: should deny signing document when required for global auth | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] document-flow/settings-step.spec.ts :: document-flow/settings-step.spec.ts > [EE_ONLY] > [DOCUMENT_FLOW] add action auth settings | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] document-flow/settings-step.spec.ts :: document-flow/settings-step.spec.ts > [EE_ONLY] > [DOCUMENT_FLOW] enterprise team member can add action auth settings | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] document-flow/settings-step.spec.ts :: document-flow/settings-step.spec.ts > [EE_ONLY] > [DOCUMENT_FLOW] enterprise team member should not have access to enterprise on personal account | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] document-flow/signers-step.spec.ts :: document-flow/signers-step.spec.ts > [EE_ONLY] > [DOCUMENT_FLOW] add EE settings | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] teams/transfer-team.spec.ts :: teams/transfer-team.spec.ts > [TEAMS]: accept team transfer | pairs=[('SKIP', 'SKIP')] | note=

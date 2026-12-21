@@ -1,22 +1,73 @@
 === Confronto 3 Modalita' NIO (<t, t>, Wei et al. ICSE '22): 369357aadd290ab705f141a79ccd40c9ddb70dca ===
-Scope: pr-711-deletion-of-documents.spec.ts | Test confrontati: 4 (presenti in tutte e 3 le visioni: 0)
+Scope: tutti i test | Test confrontati: 53 (presenti in tutte e 3 le visioni: 4)
 
 Riepilogo per modalita' (sul set confrontato):
   Modalita'        | Test | File | Wall(s) | ExecSet(s) | IDEMP | NIO | FAIL2 | F->P | OTHER
   -----------------+------+------+---------+------------+-------+-----+-------+------+------
-  entire-suite     |    4 |    1 | 1015.7* |      121.1 |     2 |   1 |     1 |    0 |     0
-  isolated-file    |   -  |   -  |    -    |     -      |   -   |  -  |   -   |  -   |   -
+  entire-suite     |   53 |   16 |  1015.7 |      931.6 |    32 |   1 |    14 |    0 |     6
+  isolated-file    |   53 |   16 |  1224.0 |      971.5 |    31 |   1 |    14 |    1 |     6
   isolated-method  |    4 |    1 |  514.1* |      373.9 |     2 |   1 |     1 |    0 |     0
   (* Wall(s) riferito all'intera run della modalita'; ExecSet(s) e' la somma dei soli test nel set confrontato)
 
 Diagnosi combinate (ES / IF / IM):
   - PURE_NIO        : 1
-  - OTHER_DIFF      : 3
+  - IDEMPOTENT_ALL  : 2
+  - ALWAYS_FAIL_ALL : 1
+  - OTHER_DIFF      : 49
 
 Dettaglio test per test:
   ES     | IF     | IM     | Diagnosi        | Test
   -------+--------+--------+-----------------+------------------------------------------------
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | pr-711-deletion-of-documents.spec.ts > [PR-711]: seeded documents should be visible
-  IDEMP  | -      | IDEMP  | OTHER_DIFF      | pr-711-deletion-of-documents.spec.ts > [PR-711]: deleting a completed document should not remove it from recipients
-  FAIL2  | -      | FAIL2  | OTHER_DIFF      | pr-711-deletion-of-documents.spec.ts > [PR-711]: deleting a pending document should remove it from recipients
-  NIO    | -      | NIO    | PURE_NIO        | pr-711-deletion-of-documents.spec.ts > [PR-711]: deleting a draft document should remove it without additional prompting
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | document-auth/access-auth.spec.ts > [DOCUMENT_AUTH]: should grant access when not required
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | document-auth/access-auth.spec.ts > [DOCUMENT_AUTH]: should allow or deny access when required
+  FAIL2  | FAIL2  | -      | OTHER_DIFF      | document-auth/action-auth.spec.ts > [DOCUMENT_AUTH]: should allow signing when no auth setup
+  FAIL2  | FAIL2  | -      | OTHER_DIFF      | document-auth/action-auth.spec.ts > [DOCUMENT_AUTH]: should allow signing with valid global auth
+  OTHER  | OTHER  | -      | OTHER_DIFF      | document-auth/action-auth.spec.ts > [DOCUMENT_AUTH]: should deny signing document when required for global auth
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | document-auth/action-auth.spec.ts > [DOCUMENT_AUTH]: should deny signing fields when required for global auth
+  FAIL2  | FAIL2  | -      | OTHER_DIFF      | document-auth/action-auth.spec.ts > [DOCUMENT_AUTH]: should allow field signing when required for recipient auth
+  FAIL2  | FAIL2  | -      | OTHER_DIFF      | document-auth/action-auth.spec.ts > [DOCUMENT_AUTH]: should allow field signing when required for recipient and global auth
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | document-flow/settings-step.spec.ts > [DOCUMENT_FLOW]: add settings
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | document-flow/settings-step.spec.ts > [DOCUMENT_FLOW]: title should be disabled depending on document status
+  OTHER  | OTHER  | -      | OTHER_DIFF      | document-flow/settings-step.spec.ts > [EE_ONLY] > [DOCUMENT_FLOW] add action auth settings
+  OTHER  | OTHER  | -      | OTHER_DIFF      | document-flow/settings-step.spec.ts > [EE_ONLY] > [DOCUMENT_FLOW] enterprise team member can add action auth settings
+  OTHER  | OTHER  | -      | OTHER_DIFF      | document-flow/settings-step.spec.ts > [EE_ONLY] > [DOCUMENT_FLOW] enterprise team member should not have access to enterprise on personal account
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | document-flow/signers-step.spec.ts > [DOCUMENT_FLOW]: add signers
+  OTHER  | OTHER  | -      | OTHER_DIFF      | document-flow/signers-step.spec.ts > [EE_ONLY] > [DOCUMENT_FLOW] add EE settings
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | pr-711-deletion-of-documents.spec.ts > [PR-711]: seeded documents should be visible
+  IDEMP  | IDEMP  | IDEMP  | IDEMPOTENT_ALL  | pr-711-deletion-of-documents.spec.ts > [PR-711]: deleting a completed document should not remove it from recipients
+  FAIL2  | FAIL2  | FAIL2  | ALWAYS_FAIL_ALL | pr-711-deletion-of-documents.spec.ts > [PR-711]: deleting a pending document should remove it from recipients
+  NIO    | NIO    | NIO    | PURE_NIO        | pr-711-deletion-of-documents.spec.ts > [PR-711]: deleting a draft document should remove it without additional prompting
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | pr-713-add-document-search-to-command-menu.spec.ts > [PR-713]: should see sent documents
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | pr-713-add-document-search-to-command-menu.spec.ts > [PR-713]: should see received documents
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | pr-713-add-document-search-to-command-menu.spec.ts > [PR-713]: should be able to search by recipient
+  FAIL2  | FAIL2  | -      | OTHER_DIFF      | pr-718-add-stepper-component.spec.ts > [PR-718]: should be able to create a document
+  FAIL2  | FAIL2  | -      | OTHER_DIFF      | pr-718-add-stepper-component.spec.ts > should be able to create a document with multiple recipients
+  FAIL2  | FAIL2  | -      | OTHER_DIFF      | pr-718-add-stepper-component.spec.ts > should be able to create, send and sign a document
+  FAIL2  | FAIL2  | -      | OTHER_DIFF      | pr-718-add-stepper-component.spec.ts > should be able to create, send with redirect url, sign a document and redirect to redirect url
+  IDEMP  | F->P   | -      | OTHER_DIFF      | teams/manage-team.spec.ts > [TEAMS]: create team
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | teams/manage-team.spec.ts > [TEAMS]: delete team
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | teams/manage-team.spec.ts > [TEAMS]: update team
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | teams/team-documents.spec.ts > [TEAMS]: check team documents count
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | teams/team-documents.spec.ts > [TEAMS]: check team documents count with internal team email
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | teams/team-documents.spec.ts > [TEAMS]: check team documents count with external team email
+  FAIL2  | FAIL2  | -      | OTHER_DIFF      | teams/team-documents.spec.ts > [TEAMS]: delete pending team document
+  FAIL2  | FAIL2  | -      | OTHER_DIFF      | teams/team-documents.spec.ts > [TEAMS]: resend pending team document
+  FAIL2  | FAIL2  | -      | OTHER_DIFF      | teams/team-email.spec.ts > [TEAMS]: send team email request
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | teams/team-email.spec.ts > [TEAMS]: accept team email request
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | teams/team-email.spec.ts > [TEAMS]: delete team email
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | teams/team-email.spec.ts > [TEAMS]: team email owner removes access
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | teams/team-members.spec.ts > [TEAMS]: update team member role
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | teams/team-members.spec.ts > [TEAMS]: accept team invitation without account
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | teams/team-members.spec.ts > [TEAMS]: accept team invitation with account
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | teams/team-members.spec.ts > [TEAMS]: member can leave team
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | teams/team-members.spec.ts > [TEAMS]: owner cannot leave team
+  FAIL2  | FAIL2  | -      | OTHER_DIFF      | teams/transfer-team.spec.ts > [TEAMS]: initiate and cancel team transfer
+  OTHER  | OTHER  | -      | OTHER_DIFF      | teams/transfer-team.spec.ts > [TEAMS]: accept team transfer
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | templates/manage-templates.spec.ts > [TEMPLATES]: view templates
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | templates/manage-templates.spec.ts > [TEMPLATES]: delete template
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | templates/manage-templates.spec.ts > [TEMPLATES]: duplicate template
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | templates/manage-templates.spec.ts > [TEMPLATES]: use template
+  FAIL2  | FAIL2  | -      | OTHER_DIFF      | test-auth-flow.spec.ts > user can sign up with email and password
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | test-auth-flow.spec.ts > user can login with user and password
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | test-delete-user.spec.ts > delete user
+  IDEMP  | IDEMP  | -      | OTHER_DIFF      | test-update-user-name.spec.ts > update user name

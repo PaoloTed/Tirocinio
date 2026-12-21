@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261221_172313_SELF_REPEAT_1,altair-graphql_altair,81414d4b7edf65efbef20f26890d59504dcd84e4,SELF_REPEAT,,2,2,0,0,89034

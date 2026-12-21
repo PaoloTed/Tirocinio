@@ -1,0 +1,293 @@
+{
+  "image": "e2e-jupyterlab",
+  "commit_sha": "f42ef9daf27d95dba542b54b3bcc93843d3acbc8",
+  "timestamp": "2026-12-21T07:49:08",
+  "reps": 3,
+  "results": [
+    {
+      "test_key": "[jupyterlab] test/jupyterlab/cells.test.ts :: test/jupyterlab/cells.test.ts > Run Cells With Keyboard > Run code cell with Ctrl + Enter",
+      "file": "test/jupyterlab/cells.test.ts",
+      "original_class": "OD_BRITTLE",
+      "source_run": "20261214_160606_REVERSE",
+      "prefix": [
+        "test/jupyterlab/workspace.test.ts",
+        "test/jupyterlab/windowed-notebook.test.ts",
+        "test/jupyterlab/toolbars.test.ts",
+        "test/jupyterlab/toc.test.ts",
+        "test/jupyterlab/toc-scrolling.test.ts",
+        "test/jupyterlab/toc-running.test.ts",
+        "test/jupyterlab/texteditor.test.ts",
+        "test/jupyterlab/terminal.test.ts",
+        "test/jupyterlab/styles.test.ts",
+        "test/jupyterlab/sidebars.test.ts",
+        "test/jupyterlab/shortcuts.test.ts",
+        "test/jupyterlab/settings.test.ts",
+        "test/jupyterlab/save.test.ts",
+        "test/jupyterlab/readonly.test.ts",
+        "test/jupyterlab/print.test.ts",
+        "test/jupyterlab/outputarea-stdin.test.ts",
+        "test/jupyterlab/output-scrolling.test.ts",
+        "test/jupyterlab/notification.test.ts",
+        "test/jupyterlab/notebook-trust.test.ts",
+        "test/jupyterlab/notebook-toolbar.test.ts",
+        "test/jupyterlab/notebook-search.test.ts",
+        "test/jupyterlab/notebook-search-highlight.test.ts",
+        "test/jupyterlab/notebook-scroll.test.ts",
+        "test/jupyterlab/notebook-scroll-no-windowing.test.ts",
+        "test/jupyterlab/notebook-run.test.ts",
+        "test/jupyterlab/notebook-run-vega.test.ts",
+        "test/jupyterlab/notebook-run-mermaid.test.ts",
+        "test/jupyterlab/notebook-replace.test.ts",
+        "test/jupyterlab/notebook-mobile.test.ts",
+        "test/jupyterlab/notebook-mermaid-diagrams.test.ts",
+        "test/jupyterlab/notebook-max-outputs.test.ts",
+        "test/jupyterlab/notebook-markdown.test.ts",
+        "test/jupyterlab/notebook-edit.test.ts",
+        "test/jupyterlab/notebook-create.test.ts",
+        "test/jupyterlab/metadataform.test.ts",
+        "test/jupyterlab/menus.test.ts",
+        "test/jupyterlab/launcher.test.ts",
+        "test/jupyterlab/kernel.test.ts",
+        "test/jupyterlab/inspector-tooltip.test.ts",
+        "test/jupyterlab/inline-completer.test.ts",
+        "test/jupyterlab/html-viewer.test.ts",
+        "test/jupyterlab/history.test.ts",
+        "test/jupyterlab/help.test.ts",
+        "test/jupyterlab/general.test.ts",
+        "test/jupyterlab/file-search.test.ts",
+        "test/jupyterlab/file-edit.test.ts",
+        "test/jupyterlab/debugger.test.ts",
+        "test/jupyterlab/contextmenu.test.ts",
+        "test/jupyterlab/console.test.ts",
+        "test/jupyterlab/completer.test.ts",
+        "test/jupyterlab/collapsible-headings.test.ts",
+        "test/jupyterlab/codemirror.test.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_BRITTLE",
+      "isolated_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "prefix_outcomes": [
+        "FAIL"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_160606_REVERSE",
+          "prefix_len": 52,
+          "outcomes": [
+            "FAIL"
+          ]
+        }
+      ],
+      "ddmin_evals": 4
+    },
+    {
+      "test_key": "[jupyterlab] test/jupyterlab/inline-completer.test.ts :: test/jupyterlab/inline-completer.test.ts > Inline Completer > Widget \"always\", shortcuts off > Focusing on widget does not hide it",
+      "file": "test/jupyterlab/inline-completer.test.ts",
+      "original_class": "OD_BRITTLE",
+      "source_run": "20261214_171302_RANDOM_2_s102",
+      "prefix": [
+        "test/jupyterlab/announcements.test.ts",
+        "test/jupyterlab/inspector-tooltip.test.ts",
+        "test/jupyterlab/notebook-max-outputs.test.ts",
+        "test/jupyterlab/toc-running.test.ts",
+        "test/jupyterlab/file-edit.test.ts",
+        "test/jupyterlab/readonly.test.ts",
+        "test/jupyterlab/history.test.ts",
+        "test/jupyterlab/html-viewer.test.ts",
+        "test/jupyterlab/collapsible-headings.test.ts",
+        "test/jupyterlab/notebook-replace.test.ts",
+        "test/jupyterlab/notebook-create.test.ts",
+        "test/jupyterlab/toc-scrolling.test.ts",
+        "test/jupyterlab/contextmenu.test.ts",
+        "test/jupyterlab/workspace.test.ts",
+        "test/jupyterlab/notebook-edit.test.ts",
+        "test/jupyterlab/notebook-scroll.test.ts",
+        "test/jupyterlab/launcher.test.ts",
+        "test/jupyterlab/notebook-search-highlight.test.ts",
+        "test/jupyterlab/notebook-scroll-no-windowing.test.ts",
+        "test/jupyterlab/notebook-run.test.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_BRITTLE",
+      "isolated_outcomes": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "prefix_outcomes": [
+        "FAIL"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_171302_RANDOM_2_s102",
+          "prefix_len": 20,
+          "outcomes": [
+            "FAIL"
+          ]
+        },
+        {
+          "source_run": "20261214_160606_RANDOM_1_s101",
+          "prefix_len": 43,
+          "outcomes": [
+            "FAIL"
+          ]
+        }
+      ],
+      "ddmin_evals": 5
+    },
+    {
+      "test_key": "[jupyterlab] test/jupyterlab/metadataform.test.ts :: test/jupyterlab/metadataform.test.ts > Default metadata without \"showModified\" flag > should not display the modified field",
+      "file": "test/jupyterlab/metadataform.test.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_160606_RANDOM_1_s101",
+      "prefix": [
+        "test/jupyterlab/print.test.ts",
+        "test/jupyterlab/notebook-mermaid-diagrams.test.ts",
+        "test/jupyterlab/notebook-replace.test.ts",
+        "test/jupyterlab/announcements.test.ts",
+        "test/jupyterlab/file-edit.test.ts",
+        "test/jupyterlab/notebook-search.test.ts",
+        "test/jupyterlab/texteditor.test.ts",
+        "test/jupyterlab/cells.test.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_160606_RANDOM_1_s101",
+          "prefix_len": 8,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 4
+    },
+    {
+      "test_key": "[jupyterlab] test/jupyterlab/notebook-replace.test.ts :: test/jupyterlab/notebook-replace.test.ts > Notebook Search and Replace > Replace in a markdown cell and a code cell with a string containing the query string twice",
+      "file": "test/jupyterlab/notebook-replace.test.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_160606_RANDOM_1_s101",
+      "prefix": [
+        "test/jupyterlab/print.test.ts",
+        "test/jupyterlab/notebook-mermaid-diagrams.test.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_160606_RANDOM_1_s101",
+          "prefix_len": 2,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 4
+    },
+    {
+      "test_key": "[jupyterlab] test/jupyterlab/notebook-toolbar.test.ts :: test/jupyterlab/notebook-toolbar.test.ts > Reactive toolbar > Items in popup toolbar should have the same order",
+      "file": "test/jupyterlab/notebook-toolbar.test.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_160606_RANDOM_1_s101",
+      "prefix": [
+        "test/jupyterlab/print.test.ts",
+        "test/jupyterlab/notebook-mermaid-diagrams.test.ts",
+        "test/jupyterlab/notebook-replace.test.ts",
+        "test/jupyterlab/announcements.test.ts",
+        "test/jupyterlab/file-edit.test.ts",
+        "test/jupyterlab/notebook-search.test.ts",
+        "test/jupyterlab/texteditor.test.ts",
+        "test/jupyterlab/cells.test.ts",
+        "test/jupyterlab/metadataform.test.ts",
+        "test/jupyterlab/notification.test.ts",
+        "test/jupyterlab/help.test.ts",
+        "test/jupyterlab/launcher.test.ts",
+        "test/jupyterlab/workspace.test.ts",
+        "test/jupyterlab/terminal.test.ts",
+        "test/jupyterlab/toc-scrolling.test.ts",
+        "test/jupyterlab/notebook-run-mermaid.test.ts",
+        "test/jupyterlab/toc-running.test.ts",
+        "test/jupyterlab/toc.test.ts",
+        "test/jupyterlab/file-search.test.ts",
+        "test/jupyterlab/shortcuts.test.ts",
+        "test/jupyterlab/save.test.ts",
+        "test/jupyterlab/codemirror.test.ts",
+        "test/jupyterlab/notebook-scroll-no-windowing.test.ts",
+        "test/jupyterlab/readonly.test.ts",
+        "test/jupyterlab/notebook-trust.test.ts",
+        "test/jupyterlab/notebook-create.test.ts",
+        "test/jupyterlab/debugger.test.ts",
+        "test/jupyterlab/toolbars.test.ts",
+        "test/jupyterlab/notebook-mobile.test.ts",
+        "test/jupyterlab/inspector-tooltip.test.ts",
+        "test/jupyterlab/contextmenu.test.ts",
+        "test/jupyterlab/notebook-max-outputs.test.ts",
+        "test/jupyterlab/sidebars.test.ts",
+        "test/jupyterlab/console.test.ts",
+        "test/jupyterlab/general.test.ts",
+        "test/jupyterlab/windowed-notebook.test.ts",
+        "test/jupyterlab/kernel.test.ts",
+        "test/jupyterlab/completer.test.ts",
+        "test/jupyterlab/notebook-run-vega.test.ts",
+        "test/jupyterlab/notebook-edit.test.ts",
+        "test/jupyterlab/styles.test.ts",
+        "test/jupyterlab/notebook-scroll.test.ts",
+        "test/jupyterlab/menus.test.ts",
+        "test/jupyterlab/inline-completer.test.ts",
+        "test/jupyterlab/outputarea-stdin.test.ts",
+        "test/jupyterlab/html-viewer.test.ts",
+        "test/jupyterlab/notebook-search-highlight.test.ts",
+        "test/jupyterlab/settings.test.ts",
+        "test/jupyterlab/collapsible-headings.test.ts",
+        "test/jupyterlab/notebook-run.test.ts",
+        "test/jupyterlab/notebook-markdown.test.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_160606_RANDOM_1_s101",
+          "prefix_len": 51,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 4
+    }
+  ]
+}

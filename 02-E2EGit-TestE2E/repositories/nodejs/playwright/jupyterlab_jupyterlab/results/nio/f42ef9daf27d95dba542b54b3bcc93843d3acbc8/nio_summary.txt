@@ -1,0 +1,17 @@
+=== Analisi NIO / SELF_REPEAT (<F, F>): f42ef9daf27d95dba542b54b3bcc93843d3acbc8 ===
+Run SELF_REPEAT: 1 | Test con coppia (1o, 2o): 435 | NIO Rate: 0.69% | Durata: 7092.8s
+
+  - IDEMPOTENT_PASS   : 207
+  - NIO_SELF_POLLUTER : 3
+  - NIO_SELF_ENABLER  : 2
+  - ALWAYS_FAIL       : 220
+  - OTHER             : 3
+
+[NIO_SELF_POLLUTER] (3):
+  * [jupyterlab] test/jupyterlab/inline-completer.test.ts :: test/jupyterlab/inline-completer.test.ts > Inline Completer > Widget "always", shortcuts off > Focusing on widget does not hide it | pairs=[('PASS', 'FAIL')] | err=Test timeout of 90000ms exceeded while running "beforeEach" hook.
+  * [jupyterlab] test/jupyterlab/outputarea-stdin.test.ts :: test/jupyterlab/outputarea-stdin.test.ts > Stdin for ipdb > Subsequent execution in short succession | pairs=[('PASS', 'FAIL')] | err=Test timeout of 90000ms exceeded.
+  * [jupyterlab] test/jupyterlab/outputarea-stdin.test.ts :: test/jupyterlab/outputarea-stdin.test.ts > Stdin for ipdb > Typing in stdin box | pairs=[('PASS', 'FAIL')] | err=Test timeout of 90000ms exceeded.
+
+[NIO_SELF_ENABLER] (2):
+  * [jupyterlab] test/jupyterlab/inline-completer.test.ts :: test/jupyterlab/inline-completer.test.ts > Inline Completer > Invoke on Tab > Shows up on Tab | pairs=[('FAIL', 'PASS')]
+  * [jupyterlab] test/jupyterlab/inspector-tooltip.test.ts :: test/jupyterlab/inspector-tooltip.test.ts > Inspector (contextual help) tooltip > Should show up on Shift + Tab | pairs=[('FAIL', 'PASS')]

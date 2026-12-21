@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261221_172943_SELF_REPEAT_1,builderio_builder,de01b05c3ec3cd049f2741b2f6adff75a9072f56,SELF_REPEAT,,0,0,0,0,170911

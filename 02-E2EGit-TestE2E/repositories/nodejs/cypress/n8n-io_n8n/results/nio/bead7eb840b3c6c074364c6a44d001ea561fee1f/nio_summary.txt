@@ -1,0 +1,16 @@
+=== Analisi NIO / SELF_REPEAT (<F, F>): bead7eb840b3c6c074364c6a44d001ea561fee1f ===
+Run SELF_REPEAT: 1 | Test con coppia (1o, 2o): 343 | NIO Rate: 0.29% | Durata: 3572.0s
+
+  - IDEMPOTENT_PASS   : 311
+  - NIO_SELF_POLLUTER : 1
+  - NIO_SELF_ENABLER  : 3
+  - ALWAYS_FAIL       : 18
+  - OTHER             : 10
+
+[NIO_SELF_POLLUTER] (1):
+  * [chrome] cypress/e2e/30-editor-after-route-changes.cy.ts :: Editor actions should work after saving a new workflow | pairs=[('PASS', 'FAIL')] | err=Timed out retrying after 10050ms: `cy.click()` failed because this element:
+
+[NIO_SELF_ENABLER] (3):
+  * [chrome] cypress/e2e/20-workflow-executions.cy.ts :: Current Workflow Executions should render executions tab correctly | pairs=[('FAIL', 'PASS')]
+  * [chrome] cypress/e2e/30-editor-after-route-changes.cy.ts :: Editor actions should work after switching between Editor and Workflow history | pairs=[('FAIL', 'PASS')]
+  * [chrome] cypress/e2e/30-langchain.cy.ts :: Langchain Integration should be able to open and execute Agent node | pairs=[('FAIL', 'PASS')]

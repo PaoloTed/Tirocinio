@@ -1,0 +1,1178 @@
+{
+  "image": "e2e-nocodb",
+  "commit_sha": "65797c01c6b32ddef7bec4f4aaf29ca2fd9b9b97",
+  "timestamp": "2026-12-21T00:46:13",
+  "reps": 3,
+  "results": [
+    {
+      "test_key": "[chromium] db/columns/columnBarcode.spec.ts :: db/columns/columnBarcode.spec.ts > Virtual Columns > Barcode Column > deletion of the barcode column: a) directly and b) indirectly when the reference value column is deleted",
+      "file": "db/columns/columnBarcode.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_161924_NORMAL_1",
+      "prefix": [
+        "db/columns/columnAttachments.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_161924_NORMAL_1",
+          "prefix_len": 1,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 4
+    },
+    {
+      "test_key": "[chromium] db/columns/columnLinkToAnotherRecord.spec.ts :: db/columns/columnLinkToAnotherRecord.spec.ts > Links after edit record > Existing LTAR table verification",
+      "file": "db/columns/columnLinkToAnotherRecord.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_161924_NORMAL_1",
+      "prefix": [
+        "db/columns/columnAttachments.spec.ts",
+        "db/columns/columnBarcode.spec.ts",
+        "db/columns/columnCheckbox.spec.ts",
+        "db/columns/columnDateTime.spec.ts",
+        "db/columns/columnDuration.spec.ts",
+        "db/columns/columnFormula.spec.ts",
+        "db/columns/columnGeoData.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_161924_NORMAL_1",
+          "prefix_len": 7,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 4
+    },
+    {
+      "test_key": "[chromium] db/columns/columnLookupRollup.spec.ts :: db/columns/columnLookupRollup.spec.ts > Virtual columns > Lookup",
+      "file": "db/columns/columnLookupRollup.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_161924_NORMAL_1",
+      "prefix": [
+        "db/columns/columnAttachments.spec.ts",
+        "db/columns/columnBarcode.spec.ts",
+        "db/columns/columnCheckbox.spec.ts",
+        "db/columns/columnDateTime.spec.ts",
+        "db/columns/columnDuration.spec.ts",
+        "db/columns/columnFormula.spec.ts",
+        "db/columns/columnGeoData.spec.ts",
+        "db/columns/columnLinkToAnotherRecord.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_161924_NORMAL_1",
+          "prefix_len": 8,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 4
+    },
+    {
+      "test_key": "[chromium] db/columns/columnMenuOperations.spec.ts :: db/columns/columnMenuOperations.spec.ts > Column menu operations > Hide column",
+      "file": "db/columns/columnMenuOperations.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_161924_NORMAL_1",
+      "prefix": [
+        "db/columns/columnAttachments.spec.ts",
+        "db/columns/columnBarcode.spec.ts",
+        "db/columns/columnCheckbox.spec.ts",
+        "db/columns/columnDateTime.spec.ts",
+        "db/columns/columnDuration.spec.ts",
+        "db/columns/columnFormula.spec.ts",
+        "db/columns/columnGeoData.spec.ts",
+        "db/columns/columnLinkToAnotherRecord.spec.ts",
+        "db/columns/columnLookupRollup.spec.ts",
+        "db/columns/columnLtarDragdrop.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_161924_NORMAL_1",
+          "prefix_len": 10,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 4
+    },
+    {
+      "test_key": "[chromium] db/columns/columnMenuOperations.spec.ts :: db/columns/columnMenuOperations.spec.ts > Column menu operations > Insert after",
+      "file": "db/columns/columnMenuOperations.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_161924_NORMAL_1",
+      "prefix": [
+        "db/columns/columnAttachments.spec.ts",
+        "db/columns/columnBarcode.spec.ts",
+        "db/columns/columnCheckbox.spec.ts",
+        "db/columns/columnDateTime.spec.ts",
+        "db/columns/columnDuration.spec.ts",
+        "db/columns/columnFormula.spec.ts",
+        "db/columns/columnGeoData.spec.ts",
+        "db/columns/columnLinkToAnotherRecord.spec.ts",
+        "db/columns/columnLookupRollup.spec.ts",
+        "db/columns/columnLtarDragdrop.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_161924_NORMAL_1",
+          "prefix_len": 10,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 0
+    },
+    {
+      "test_key": "[chromium] db/columns/columnMenuOperations.spec.ts :: db/columns/columnMenuOperations.spec.ts > Column menu operations > Insert before",
+      "file": "db/columns/columnMenuOperations.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_161924_NORMAL_1",
+      "prefix": [
+        "db/columns/columnAttachments.spec.ts",
+        "db/columns/columnBarcode.spec.ts",
+        "db/columns/columnCheckbox.spec.ts",
+        "db/columns/columnDateTime.spec.ts",
+        "db/columns/columnDuration.spec.ts",
+        "db/columns/columnFormula.spec.ts",
+        "db/columns/columnGeoData.spec.ts",
+        "db/columns/columnLinkToAnotherRecord.spec.ts",
+        "db/columns/columnLookupRollup.spec.ts",
+        "db/columns/columnLtarDragdrop.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_161924_NORMAL_1",
+          "prefix_len": 10,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 0
+    },
+    {
+      "test_key": "[chromium] db/columns/columnMenuOperations.spec.ts :: db/columns/columnMenuOperations.spec.ts > Column menu operations > Sort column",
+      "file": "db/columns/columnMenuOperations.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_161924_NORMAL_1",
+      "prefix": [
+        "db/columns/columnAttachments.spec.ts",
+        "db/columns/columnBarcode.spec.ts",
+        "db/columns/columnCheckbox.spec.ts",
+        "db/columns/columnDateTime.spec.ts",
+        "db/columns/columnDuration.spec.ts",
+        "db/columns/columnFormula.spec.ts",
+        "db/columns/columnGeoData.spec.ts",
+        "db/columns/columnLinkToAnotherRecord.spec.ts",
+        "db/columns/columnLookupRollup.spec.ts",
+        "db/columns/columnLtarDragdrop.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_161924_NORMAL_1",
+          "prefix_len": 10,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 0
+    },
+    {
+      "test_key": "[chromium] db/columns/columnMultiSelect.spec.ts :: db/columns/columnMultiSelect.spec.ts > Multi select - filters > Select and clear options and rename options",
+      "file": "db/columns/columnMultiSelect.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_161924_NORMAL_1",
+      "prefix": [
+        "db/columns/columnAttachments.spec.ts",
+        "db/columns/columnBarcode.spec.ts",
+        "db/columns/columnCheckbox.spec.ts",
+        "db/columns/columnDateTime.spec.ts",
+        "db/columns/columnDuration.spec.ts",
+        "db/columns/columnFormula.spec.ts",
+        "db/columns/columnGeoData.spec.ts",
+        "db/columns/columnLinkToAnotherRecord.spec.ts",
+        "db/columns/columnLookupRollup.spec.ts",
+        "db/columns/columnLtarDragdrop.spec.ts",
+        "db/columns/columnMenuOperations.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_161924_NORMAL_1",
+          "prefix_len": 11,
+          "outcomes": [
+            "PASS"
+          ]
+        },
+        {
+          "source_run": "20261214_172828_REVERSE",
+          "prefix_len": 43,
+          "outcomes": [
+            "PASS"
+          ]
+        },
+        {
+          "source_run": "20261214_173114_RANDOM_2_s102",
+          "prefix_len": 45,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 6
+    },
+    {
+      "test_key": "[chromium] db/columns/columnMultiSelect.spec.ts :: db/columns/columnMultiSelect.spec.ts > Multi select > Select and clear options and rename options",
+      "file": "db/columns/columnMultiSelect.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_161924_NORMAL_1",
+      "prefix": [
+        "db/columns/columnAttachments.spec.ts",
+        "db/columns/columnBarcode.spec.ts",
+        "db/columns/columnCheckbox.spec.ts",
+        "db/columns/columnDateTime.spec.ts",
+        "db/columns/columnDuration.spec.ts",
+        "db/columns/columnFormula.spec.ts",
+        "db/columns/columnGeoData.spec.ts",
+        "db/columns/columnLinkToAnotherRecord.spec.ts",
+        "db/columns/columnLookupRollup.spec.ts",
+        "db/columns/columnLtarDragdrop.spec.ts",
+        "db/columns/columnMenuOperations.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_161924_NORMAL_1",
+          "prefix_len": 11,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 0
+    },
+    {
+      "test_key": "[chromium] db/columns/columnQrCode.spec.ts :: db/columns/columnQrCode.spec.ts > Virtual Columns > QrCode Column > creation, showing, updating value and change qr column title and reference column",
+      "file": "db/columns/columnQrCode.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_161924_NORMAL_1",
+      "prefix": [
+        "db/columns/columnAttachments.spec.ts",
+        "db/columns/columnBarcode.spec.ts",
+        "db/columns/columnCheckbox.spec.ts",
+        "db/columns/columnDateTime.spec.ts",
+        "db/columns/columnDuration.spec.ts",
+        "db/columns/columnFormula.spec.ts",
+        "db/columns/columnGeoData.spec.ts",
+        "db/columns/columnLinkToAnotherRecord.spec.ts",
+        "db/columns/columnLookupRollup.spec.ts",
+        "db/columns/columnLtarDragdrop.spec.ts",
+        "db/columns/columnMenuOperations.spec.ts",
+        "db/columns/columnMultiSelect.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_161924_NORMAL_1",
+          "prefix_len": 12,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 4
+    },
+    {
+      "test_key": "[chromium] db/columns/columnQrCode.spec.ts :: db/columns/columnQrCode.spec.ts > Virtual Columns > QrCode Column > deletion of the QR column: directly and indirectly when the reference value column is deleted",
+      "file": "db/columns/columnQrCode.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_161924_NORMAL_1",
+      "prefix": [
+        "db/columns/columnAttachments.spec.ts",
+        "db/columns/columnBarcode.spec.ts",
+        "db/columns/columnCheckbox.spec.ts",
+        "db/columns/columnDateTime.spec.ts",
+        "db/columns/columnDuration.spec.ts",
+        "db/columns/columnFormula.spec.ts",
+        "db/columns/columnGeoData.spec.ts",
+        "db/columns/columnLinkToAnotherRecord.spec.ts",
+        "db/columns/columnLookupRollup.spec.ts",
+        "db/columns/columnLtarDragdrop.spec.ts",
+        "db/columns/columnMenuOperations.spec.ts",
+        "db/columns/columnMultiSelect.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_161924_NORMAL_1",
+          "prefix_len": 12,
+          "outcomes": [
+            "PASS"
+          ]
+        },
+        {
+          "source_run": "20261214_173113_RANDOM_1_s101",
+          "prefix_len": 53,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 1
+    },
+    {
+      "test_key": "[chromium] db/columns/columnRating.spec.ts :: db/columns/columnRating.spec.ts > Rating - cell, filter, sort > Rating",
+      "file": "db/columns/columnRating.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_161924_NORMAL_1",
+      "prefix": [
+        "db/columns/columnAttachments.spec.ts",
+        "db/columns/columnBarcode.spec.ts",
+        "db/columns/columnCheckbox.spec.ts",
+        "db/columns/columnDateTime.spec.ts",
+        "db/columns/columnDuration.spec.ts",
+        "db/columns/columnFormula.spec.ts",
+        "db/columns/columnGeoData.spec.ts",
+        "db/columns/columnLinkToAnotherRecord.spec.ts",
+        "db/columns/columnLookupRollup.spec.ts",
+        "db/columns/columnLtarDragdrop.spec.ts",
+        "db/columns/columnMenuOperations.spec.ts",
+        "db/columns/columnMultiSelect.spec.ts",
+        "db/columns/columnQrCode.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_161924_NORMAL_1",
+          "prefix_len": 13,
+          "outcomes": [
+            "PASS"
+          ]
+        },
+        {
+          "source_run": "20261214_172828_REVERSE",
+          "prefix_len": 41,
+          "outcomes": [
+            "PASS"
+          ]
+        },
+        {
+          "source_run": "20261214_173113_RANDOM_1_s101",
+          "prefix_len": 46,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 6
+    },
+    {
+      "test_key": "[chromium] db/columns/columnRelationalExtendedTests.spec.ts :: db/columns/columnRelationalExtendedTests.spec.ts > Relational Columns > Relational columns: HM, BT, MM",
+      "file": "db/columns/columnRelationalExtendedTests.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_161924_NORMAL_1",
+      "prefix": [
+        "db/columns/columnAttachments.spec.ts",
+        "db/columns/columnBarcode.spec.ts",
+        "db/columns/columnCheckbox.spec.ts",
+        "db/columns/columnDateTime.spec.ts",
+        "db/columns/columnDuration.spec.ts",
+        "db/columns/columnFormula.spec.ts",
+        "db/columns/columnGeoData.spec.ts",
+        "db/columns/columnLinkToAnotherRecord.spec.ts",
+        "db/columns/columnLookupRollup.spec.ts",
+        "db/columns/columnLtarDragdrop.spec.ts",
+        "db/columns/columnMenuOperations.spec.ts",
+        "db/columns/columnMultiSelect.spec.ts",
+        "db/columns/columnQrCode.spec.ts",
+        "db/columns/columnRating.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_161924_NORMAL_1",
+          "prefix_len": 14,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 4
+    },
+    {
+      "test_key": "[chromium] db/columns/columnSingleSelect.spec.ts :: db/columns/columnSingleSelect.spec.ts > Single select - filter & sort > Select and clear options and rename options",
+      "file": "db/columns/columnSingleSelect.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_161924_NORMAL_1",
+      "prefix": [
+        "db/columns/columnAttachments.spec.ts",
+        "db/columns/columnBarcode.spec.ts",
+        "db/columns/columnCheckbox.spec.ts",
+        "db/columns/columnDateTime.spec.ts",
+        "db/columns/columnDuration.spec.ts",
+        "db/columns/columnFormula.spec.ts",
+        "db/columns/columnGeoData.spec.ts",
+        "db/columns/columnLinkToAnotherRecord.spec.ts",
+        "db/columns/columnLookupRollup.spec.ts",
+        "db/columns/columnLtarDragdrop.spec.ts",
+        "db/columns/columnMenuOperations.spec.ts",
+        "db/columns/columnMultiSelect.spec.ts",
+        "db/columns/columnQrCode.spec.ts",
+        "db/columns/columnRating.spec.ts",
+        "db/columns/columnRelationalExtendedTests.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_161924_NORMAL_1",
+          "prefix_len": 15,
+          "outcomes": [
+            "PASS"
+          ]
+        },
+        {
+          "source_run": "20261214_173114_RANDOM_2_s102",
+          "prefix_len": 15,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 5
+    },
+    {
+      "test_key": "[chromium] db/columns/columnSingleSelect.spec.ts :: db/columns/columnSingleSelect.spec.ts > Single select > Remove a option, reorder option and delete the column",
+      "file": "db/columns/columnSingleSelect.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_161924_NORMAL_1",
+      "prefix": [
+        "db/columns/columnAttachments.spec.ts",
+        "db/columns/columnBarcode.spec.ts",
+        "db/columns/columnCheckbox.spec.ts",
+        "db/columns/columnDateTime.spec.ts",
+        "db/columns/columnDuration.spec.ts",
+        "db/columns/columnFormula.spec.ts",
+        "db/columns/columnGeoData.spec.ts",
+        "db/columns/columnLinkToAnotherRecord.spec.ts",
+        "db/columns/columnLookupRollup.spec.ts",
+        "db/columns/columnLtarDragdrop.spec.ts",
+        "db/columns/columnMenuOperations.spec.ts",
+        "db/columns/columnMultiSelect.spec.ts",
+        "db/columns/columnQrCode.spec.ts",
+        "db/columns/columnRating.spec.ts",
+        "db/columns/columnRelationalExtendedTests.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_161924_NORMAL_1",
+          "prefix_len": 15,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 0
+    },
+    {
+      "test_key": "[chromium] db/columns/columnSingleSelect.spec.ts :: db/columns/columnSingleSelect.spec.ts > Single select > Select and clear options and rename options",
+      "file": "db/columns/columnSingleSelect.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_161924_NORMAL_1",
+      "prefix": [
+        "db/columns/columnAttachments.spec.ts",
+        "db/columns/columnBarcode.spec.ts",
+        "db/columns/columnCheckbox.spec.ts",
+        "db/columns/columnDateTime.spec.ts",
+        "db/columns/columnDuration.spec.ts",
+        "db/columns/columnFormula.spec.ts",
+        "db/columns/columnGeoData.spec.ts",
+        "db/columns/columnLinkToAnotherRecord.spec.ts",
+        "db/columns/columnLookupRollup.spec.ts",
+        "db/columns/columnLtarDragdrop.spec.ts",
+        "db/columns/columnMenuOperations.spec.ts",
+        "db/columns/columnMultiSelect.spec.ts",
+        "db/columns/columnQrCode.spec.ts",
+        "db/columns/columnRating.spec.ts",
+        "db/columns/columnRelationalExtendedTests.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_161924_NORMAL_1",
+          "prefix_len": 15,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 0
+    },
+    {
+      "test_key": "[chromium] db/features/baseShare.spec.ts :: db/features/baseShare.spec.ts > Shared base > #1",
+      "file": "db/features/baseShare.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_161924_NORMAL_1",
+      "prefix": [
+        "db/columns/columnAttachments.spec.ts",
+        "db/columns/columnBarcode.spec.ts",
+        "db/columns/columnCheckbox.spec.ts",
+        "db/columns/columnDateTime.spec.ts",
+        "db/columns/columnDuration.spec.ts",
+        "db/columns/columnFormula.spec.ts",
+        "db/columns/columnGeoData.spec.ts",
+        "db/columns/columnLinkToAnotherRecord.spec.ts",
+        "db/columns/columnLookupRollup.spec.ts",
+        "db/columns/columnLtarDragdrop.spec.ts",
+        "db/columns/columnMenuOperations.spec.ts",
+        "db/columns/columnMultiSelect.spec.ts",
+        "db/columns/columnQrCode.spec.ts",
+        "db/columns/columnRating.spec.ts",
+        "db/columns/columnRelationalExtendedTests.spec.ts",
+        "db/columns/columnSingleSelect.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_161924_NORMAL_1",
+          "prefix_len": 16,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 4
+    },
+    {
+      "test_key": "[chromium] db/features/erd.spec.ts :: db/features/erd.spec.ts > Erd > Verify ERD Table view, and verify column operations are reflected to the ERD view",
+      "file": "db/features/erd.spec.ts",
+      "original_class": "OD_BRITTLE",
+      "source_run": "20261214_161924_NORMAL_1",
+      "prefix": [
+        "db/columns/columnAttachments.spec.ts",
+        "db/columns/columnBarcode.spec.ts",
+        "db/columns/columnCheckbox.spec.ts",
+        "db/columns/columnDateTime.spec.ts",
+        "db/columns/columnDuration.spec.ts",
+        "db/columns/columnFormula.spec.ts",
+        "db/columns/columnGeoData.spec.ts",
+        "db/columns/columnLinkToAnotherRecord.spec.ts",
+        "db/columns/columnLookupRollup.spec.ts",
+        "db/columns/columnLtarDragdrop.spec.ts",
+        "db/columns/columnMenuOperations.spec.ts",
+        "db/columns/columnMultiSelect.spec.ts",
+        "db/columns/columnQrCode.spec.ts",
+        "db/columns/columnRating.spec.ts",
+        "db/columns/columnRelationalExtendedTests.spec.ts",
+        "db/columns/columnSingleSelect.spec.ts",
+        "db/features/baseShare.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_161924_NORMAL_1",
+          "prefix_len": 17,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 4
+    },
+    {
+      "test_key": "[chromium] db/features/erd.spec.ts :: db/features/erd.spec.ts > Erd > Verify default config, all columns disabled, only PK and FK disabled, Sql views and MM table option, junction table names",
+      "file": "db/features/erd.spec.ts",
+      "original_class": "OD_BRITTLE",
+      "source_run": "20261214_173114_RANDOM_2_s102",
+      "prefix": [
+        "db/columns/columnAttachments.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "no_matching_prefix_for_effective_class",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "ddmin_evals": 0
+    },
+    {
+      "test_key": "[chromium] db/features/expandedFormUrl.spec.ts :: db/features/expandedFormUrl.spec.ts > Expanded form URL > Gallery",
+      "file": "db/features/expandedFormUrl.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_173114_RANDOM_2_s102",
+      "prefix": [
+        "db/columns/columnAttachments.spec.ts",
+        "db/features/erd.spec.ts",
+        "db/usersAccounts/rolesSuperUser.spec.ts",
+        "db/general/toolbarOperations.spec.ts",
+        "db/columns/columnLookupRollup.spec.ts",
+        "db/features/webhook.spec.ts",
+        "db/columns/columnRating.spec.ts",
+        "db/features/import.spec.ts",
+        "db/columns/columnDateTime.spec.ts",
+        "db/features/mobileMode.spec.ts",
+        "db/columns/columnQrCode.spec.ts",
+        "db/features/language.spec.ts",
+        "db/views/viewForm.spec.ts",
+        "db/columns/columnGeoData.spec.ts",
+        "db/views/viewMap.spec.ts",
+        "db/columns/columnSingleSelect.spec.ts",
+        "db/features/timezone.spec.ts",
+        "db/general/viewMenu.spec.ts",
+        "db/features/findRowByScanner.spec.ts",
+        "db/columns/columnLinkToAnotherRecord.spec.ts",
+        "db/features/undo-redo.spec.ts",
+        "db/features/verticalFillHandle.spec.ts",
+        "db/views/viewKanban.spec.ts",
+        "db/features/filters.spec.ts",
+        "db/columns/columnFormula.spec.ts",
+        "db/views/viewFormShareSurvey.spec.ts",
+        "db/columns/columnBarcode.spec.ts",
+        "db/features/metaSync.spec.ts",
+        "db/usersAccounts/authChangePassword.spec.ts",
+        "db/columns/columnDuration.spec.ts",
+        "db/features/baseShare.spec.ts",
+        "db/columns/columnRelationalExtendedTests.spec.ts",
+        "db/features/swagger.spec.ts",
+        "db/usersAccounts/accountUserManagement.spec.ts",
+        "db/usersAccounts/rolesPreview.spec.ts",
+        "db/usersAccounts/rolesCreate.spec.ts",
+        "db/general/groupCRUD.spec.ts",
+        "db/general/cellSelection.spec.ts",
+        "db/columns/columnCheckbox.spec.ts",
+        "db/general/projectOperations.spec.ts",
+        "db/general/multiFieldEditor.spec.ts",
+        "db/features/pagination.spec.ts",
+        "db/views/viewGridShare.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_173114_RANDOM_2_s102",
+          "prefix_len": 43,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 4
+    },
+    {
+      "test_key": "[chromium] db/features/expandedFormUrl.spec.ts :: db/features/expandedFormUrl.spec.ts > Expanded form URL > Grid",
+      "file": "db/features/expandedFormUrl.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_173114_RANDOM_2_s102",
+      "prefix": [
+        "db/columns/columnAttachments.spec.ts",
+        "db/features/erd.spec.ts",
+        "db/usersAccounts/rolesSuperUser.spec.ts",
+        "db/general/toolbarOperations.spec.ts",
+        "db/columns/columnLookupRollup.spec.ts",
+        "db/features/webhook.spec.ts",
+        "db/columns/columnRating.spec.ts",
+        "db/features/import.spec.ts",
+        "db/columns/columnDateTime.spec.ts",
+        "db/features/mobileMode.spec.ts",
+        "db/columns/columnQrCode.spec.ts",
+        "db/features/language.spec.ts",
+        "db/views/viewForm.spec.ts",
+        "db/columns/columnGeoData.spec.ts",
+        "db/views/viewMap.spec.ts",
+        "db/columns/columnSingleSelect.spec.ts",
+        "db/features/timezone.spec.ts",
+        "db/general/viewMenu.spec.ts",
+        "db/features/findRowByScanner.spec.ts",
+        "db/columns/columnLinkToAnotherRecord.spec.ts",
+        "db/features/undo-redo.spec.ts",
+        "db/features/verticalFillHandle.spec.ts",
+        "db/views/viewKanban.spec.ts",
+        "db/features/filters.spec.ts",
+        "db/columns/columnFormula.spec.ts",
+        "db/views/viewFormShareSurvey.spec.ts",
+        "db/columns/columnBarcode.spec.ts",
+        "db/features/metaSync.spec.ts",
+        "db/usersAccounts/authChangePassword.spec.ts",
+        "db/columns/columnDuration.spec.ts",
+        "db/features/baseShare.spec.ts",
+        "db/columns/columnRelationalExtendedTests.spec.ts",
+        "db/features/swagger.spec.ts",
+        "db/usersAccounts/accountUserManagement.spec.ts",
+        "db/usersAccounts/rolesPreview.spec.ts",
+        "db/usersAccounts/rolesCreate.spec.ts",
+        "db/general/groupCRUD.spec.ts",
+        "db/general/cellSelection.spec.ts",
+        "db/columns/columnCheckbox.spec.ts",
+        "db/general/projectOperations.spec.ts",
+        "db/general/multiFieldEditor.spec.ts",
+        "db/features/pagination.spec.ts",
+        "db/views/viewGridShare.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_173114_RANDOM_2_s102",
+          "prefix_len": 43,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 0
+    },
+    {
+      "test_key": "[chromium] db/features/metaLTAR.spec.ts :: db/features/metaLTAR.spec.ts > Test table > Delete record - single, over UI",
+      "file": "db/features/metaLTAR.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_161924_NORMAL_1",
+      "prefix": [
+        "db/columns/columnAttachments.spec.ts",
+        "db/columns/columnBarcode.spec.ts",
+        "db/columns/columnCheckbox.spec.ts",
+        "db/columns/columnDateTime.spec.ts",
+        "db/columns/columnDuration.spec.ts",
+        "db/columns/columnFormula.spec.ts",
+        "db/columns/columnGeoData.spec.ts",
+        "db/columns/columnLinkToAnotherRecord.spec.ts",
+        "db/columns/columnLookupRollup.spec.ts",
+        "db/columns/columnLtarDragdrop.spec.ts",
+        "db/columns/columnMenuOperations.spec.ts",
+        "db/columns/columnMultiSelect.spec.ts",
+        "db/columns/columnQrCode.spec.ts",
+        "db/columns/columnRating.spec.ts",
+        "db/columns/columnRelationalExtendedTests.spec.ts",
+        "db/columns/columnSingleSelect.spec.ts",
+        "db/features/baseShare.spec.ts",
+        "db/features/erd.spec.ts",
+        "db/features/expandedFormUrl.spec.ts",
+        "db/features/filters.spec.ts",
+        "db/features/findRowByScanner.spec.ts",
+        "db/features/import.spec.ts",
+        "db/features/keyboardShortcuts.spec.ts",
+        "db/features/language.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_161924_NORMAL_1",
+          "prefix_len": 24,
+          "outcomes": [
+            "PASS"
+          ]
+        },
+        {
+          "source_run": "20261214_172828_REVERSE",
+          "prefix_len": 30,
+          "outcomes": [
+            "PASS"
+          ]
+        },
+        {
+          "source_run": "20261214_181921_RANDOM_3_s103",
+          "prefix_len": 43,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 6
+    },
+    {
+      "test_key": "[chromium] db/features/verticalFillHandle.spec.ts :: db/features/verticalFillHandle.spec.ts > Fill Handle > Miscellaneous (Checkbox, attachment)",
+      "file": "db/features/verticalFillHandle.spec.ts",
+      "original_class": "OD_BRITTLE",
+      "source_run": "20261214_173114_RANDOM_2_s102",
+      "prefix": [
+        "db/columns/columnAttachments.spec.ts",
+        "db/features/erd.spec.ts",
+        "db/usersAccounts/rolesSuperUser.spec.ts",
+        "db/general/toolbarOperations.spec.ts",
+        "db/columns/columnLookupRollup.spec.ts",
+        "db/features/webhook.spec.ts",
+        "db/columns/columnRating.spec.ts",
+        "db/features/import.spec.ts",
+        "db/columns/columnDateTime.spec.ts",
+        "db/features/mobileMode.spec.ts",
+        "db/columns/columnQrCode.spec.ts",
+        "db/features/language.spec.ts",
+        "db/views/viewForm.spec.ts",
+        "db/columns/columnGeoData.spec.ts",
+        "db/views/viewMap.spec.ts",
+        "db/columns/columnSingleSelect.spec.ts",
+        "db/features/timezone.spec.ts",
+        "db/general/viewMenu.spec.ts",
+        "db/features/findRowByScanner.spec.ts",
+        "db/columns/columnLinkToAnotherRecord.spec.ts",
+        "db/features/undo-redo.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_173114_RANDOM_2_s102",
+          "prefix_len": 21,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 4
+    },
+    {
+      "test_key": "[chromium] db/general/cellSelection.spec.ts :: db/general/cellSelection.spec.ts > Verify cell selection > Suite-2",
+      "file": "db/general/cellSelection.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_173113_RANDOM_1_s101",
+      "prefix": [
+        "db/general/toolbarOperations.spec.ts",
+        "db/features/metaLTAR.spec.ts",
+        "db/features/pagination.spec.ts",
+        "db/columns/columnAttachments.spec.ts",
+        "db/columns/columnLookupRollup.spec.ts",
+        "db/views/viewGridShare.spec.ts",
+        "db/usersAccounts/accountTokenManagement.spec.ts",
+        "db/columns/columnBarcode.spec.ts",
+        "db/features/filters.spec.ts",
+        "db/views/viewMap.spec.ts",
+        "db/columns/columnMultiSelect.spec.ts",
+        "db/features/erd.spec.ts",
+        "db/usersAccounts/accountUserSettings.spec.ts",
+        "db/features/mobileMode.spec.ts",
+        "db/features/undo-redo.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_173113_RANDOM_1_s101",
+          "prefix_len": 15,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 4
+    },
+    {
+      "test_key": "[chromium] db/general/viewMenu.spec.ts :: db/general/viewMenu.spec.ts > Grid view locked > Download CSV",
+      "file": "db/general/viewMenu.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_172828_REVERSE",
+      "prefix": [
+        "db/views/viewMap.spec.ts",
+        "db/views/viewKanban.spec.ts",
+        "db/views/viewGridShare.spec.ts",
+        "db/views/viewFormShareSurvey.spec.ts",
+        "db/views/viewForm.spec.ts",
+        "db/usersAccounts/rolesSuperUser.spec.ts",
+        "db/usersAccounts/rolesPreview.spec.ts",
+        "db/usersAccounts/rolesCreate.spec.ts",
+        "db/usersAccounts/authChangePassword.spec.ts",
+        "db/usersAccounts/accountUserSettings.spec.ts",
+        "db/usersAccounts/accountUserManagement.spec.ts",
+        "db/usersAccounts/accountTokenManagement.spec.ts",
+        "db/general/views.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_172828_REVERSE",
+          "prefix_len": 13,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 4
+    },
+    {
+      "test_key": "[chromium] db/views/viewGridShare.spec.ts :: db/views/viewGridShare.spec.ts > Shared view > Grid Share with GroupBy",
+      "file": "db/views/viewGridShare.spec.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261214_173113_RANDOM_1_s101",
+      "prefix": [
+        "db/general/toolbarOperations.spec.ts",
+        "db/features/metaLTAR.spec.ts",
+        "db/features/pagination.spec.ts",
+        "db/columns/columnAttachments.spec.ts",
+        "db/columns/columnLookupRollup.spec.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261214_173113_RANDOM_1_s101",
+          "prefix_len": 5,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 4
+    }
+  ]
+}
