@@ -1,0 +1,14 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261221_145606_NORMAL_1,ionic-team_ionic-framework,c23be1befd33ac48e10afda57776039c7c413900,NORMAL,,2687,2657,0,30,2447905
+20261221_145606_NORMAL_2,ionic-team_ionic-framework,c23be1befd33ac48e10afda57776039c7c413900,NORMAL,,2687,2656,1,30,2537147
+20261221_153701_NORMAL_3,ionic-team_ionic-framework,c23be1befd33ac48e10afda57776039c7c413900,NORMAL,,2687,2657,0,30,2441256
+20261221_153830_REVERSE,ionic-team_ionic-framework,c23be1befd33ac48e10afda57776039c7c413900,REVERSE,,2687,2656,1,30,2538569
+20261221_161750_RANDOM_1_s101,ionic-team_ionic-framework,c23be1befd33ac48e10afda57776039c7c413900,RANDOM,101,2687,2656,1,30,2483626
+20261221_162056_RANDOM_2_s102,ionic-team_ionic-framework,c23be1befd33ac48e10afda57776039c7c413900,RANDOM,102,2687,2657,0,30,2481927
+20261221_165920_RANDOM_3_s103,ionic-team_ionic-framework,c23be1befd33ac48e10afda57776039c7c413900,RANDOM,103,2687,2656,1,30,1686859
+20261221_172728_ISOLATED_2_src_components_alert_test_a11y_alert.e2e.ts,ionic-team_ionic-framework,c23be1befd33ac48e10afda57776039c7c413900,ISOLATED,,24,24,0,0,18745
+20261221_172728_ISOLATED_1_src_components_alert_test_a11y_alert.e2e.ts,ionic-team_ionic-framework,c23be1befd33ac48e10afda57776039c7c413900,ISOLATED,,24,23,1,0,20158
+20261221_172749_ISOLATED_3_src_components_alert_test_a11y_alert.e2e.ts,ionic-team_ionic-framework,c23be1befd33ac48e10afda57776039c7c413900,ISOLATED,,24,23,1,0,14748
+20261221_172804_ISOLATED_2_src_components_toast_test_swipe-gesture_toast.e2e.ts,ionic-team_ionic-framework,c23be1befd33ac48e10afda57776039c7c413900,ISOLATED,,6,6,0,0,6168
+20261221_172812_ISOLATED_3_src_components_toast_test_swipe-gesture_toast.e2e.ts,ionic-team_ionic-framework,c23be1befd33ac48e10afda57776039c7c413900,ISOLATED,,6,6,0,0,6188
+20261221_172749_ISOLATED_1_src_components_toast_test_swipe-gesture_toast.e2e.ts,ionic-team_ionic-framework,c23be1befd33ac48e10afda57776039c7c413900,ISOLATED,,6,5,1,0,67037

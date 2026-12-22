@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261222_021454_SELF_REPEAT_1,taiga-family_taiga-ui,66aeb227230106474a32d08d74486d620d39fe34,SELF_REPEAT,,1476,867,609,0,5012057

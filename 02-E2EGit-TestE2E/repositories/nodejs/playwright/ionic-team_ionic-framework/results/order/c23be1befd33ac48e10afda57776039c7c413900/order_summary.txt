@@ -1,0 +1,20 @@
+=== Analisi Ordine: c23be1befd33ac48e10afda57776039c7c413900 ===
+Run: 13 | Test unici: 2687 | OD Rate: 0.00%
+
+  - CLEAN        : 2654
+  - ALWAYS_FAIL  : 0
+  - NOD_FLAKY    : 3
+  - OD_VICTIM    : 0
+  - OD_BRITTLE   : 0
+  - OD_CANDIDATE : 0
+  - SKIPPED      : 30
+  - OTHER        : 0
+
+[NOD_FLAKY] (3):
+  * [Mobile Chrome] src/components/alert/test/a11y/alert.e2e.ts :: src/components/alert/test/a11y/alert.e2e.ts > alert: font scaling - ios/ltr > should scale text on larger font sizes | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS', 'FAIL', 'FAIL']
+  * [Mobile Chrome] src/components/toast/test/swipe-gesture/toast.e2e.ts :: src/components/toast/test/swipe-gesture/toast.e2e.ts > toast: swipe gesture with bottom position - ios/ltr > should swipe down to dismiss with anchor | normal=['PASS', 'FAIL', 'PASS'] | iso=['PASS', 'PASS', 'PASS']
+  * [Mobile Chrome] src/components/toast/test/swipe-gesture/toast.e2e.ts :: src/components/toast/test/swipe-gesture/toast.e2e.ts > toast: swipe gesture with top position - ios/ltr > should swipe up to dismiss with anchor | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS', 'PASS', 'FAIL']
+
+File candidati OD:
+  - src/components/alert/test/a11y/alert.e2e.ts
+  - src/components/toast/test/swipe-gesture/toast.e2e.ts

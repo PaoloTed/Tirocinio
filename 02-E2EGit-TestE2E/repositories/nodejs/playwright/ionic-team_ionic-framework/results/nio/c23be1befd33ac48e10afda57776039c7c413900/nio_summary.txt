@@ -1,0 +1,11 @@
+=== Analisi NIO / SELF_REPEAT (<F, F>): c23be1befd33ac48e10afda57776039c7c413900 ===
+Run SELF_REPEAT: 1 | Test con coppia (1o, 2o): 2687 | NIO Rate: 0.00% | Durata: 3252.1s
+
+  - IDEMPOTENT_PASS   : 2656
+  - NIO_SELF_POLLUTER : 0
+  - NIO_SELF_ENABLER  : 1
+  - ALWAYS_FAIL       : 0
+  - OTHER             : 30
+
+[NIO_SELF_ENABLER] (1):
+  * [Mobile Chrome] src/components/alert/test/a11y/alert.e2e.ts :: src/components/alert/test/a11y/alert.e2e.ts > alert: font scaling - ios/ltr > should scale text on larger font sizes | pairs=[('FAIL', 'PASS')]

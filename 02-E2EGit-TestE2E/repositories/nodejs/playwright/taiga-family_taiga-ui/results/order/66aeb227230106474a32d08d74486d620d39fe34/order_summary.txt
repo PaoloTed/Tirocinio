@@ -1,0 +1,11 @@
+=== Analisi Ordine: 66aeb227230106474a32d08d74486d620d39fe34 ===
+Run: 7 | Test unici: 738 | OD Rate: 0.00%
+
+  - CLEAN        : 130
+  - ALWAYS_FAIL  : 608
+  - NOD_FLAKY    : 0
+  - OD_VICTIM    : 0
+  - OD_BRITTLE   : 0
+  - OD_CANDIDATE : 0
+  - SKIPPED      : 0
+  - OTHER        : 0

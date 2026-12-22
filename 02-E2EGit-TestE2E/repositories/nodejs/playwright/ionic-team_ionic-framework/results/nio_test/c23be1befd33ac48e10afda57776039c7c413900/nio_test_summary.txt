@@ -1,0 +1,41 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): c23be1befd33ac48e10afda57776039c7c413900 ===
+Run registrate: 1 | Test unici: 2687 | NIO Candidate Rate: 0.00% | Durata totale: 6931.5s
+
+  - IDEMPOTENT_PASS : 2657
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 0
+  - MIXED_FLAKY     : 0
+  - OTHER           : 30
+
+[OTHER] (30):
+  * [Mobile Chrome] src/components/datetime/test/minmax/datetime.e2e.ts :: src/components/datetime/test/minmax/datetime.e2e.ts > datetime: minmax - ios/ltr > should not loop infinitely in webkit | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/components/img/test/basic/img.e2e.ts :: src/components/img/test/basic/img.e2e.ts > img: basic - md/ltr > image successfully loads > should emit ionImgDidLoad | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/components/img/test/basic/img.e2e.ts :: src/components/img/test/basic/img.e2e.ts > img: basic - md/ltr > image successfully loads > should emit ionImgWillLoad | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/components/picker-column-internal/test/basic/picker-column-internal.e2e.ts :: src/components/picker-column-internal/test/basic/picker-column-internal.e2e.ts > picker-column-internal - ios/ltr > scrolling should change the active item | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/components/picker-column-internal/test/basic/picker-column-internal.e2e.ts :: src/components/picker-column-internal/test/basic/picker-column-internal.e2e.ts > picker-column-internal - ios/ltr > should emit ionChange when the picker is scrolled | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/components/range/test/legacy/basic/range.e2e.ts :: src/components/range/test/legacy/basic/range.e2e.ts > range: behavior - ios/ltr > should emit start/end events | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/components/range/test/legacy/basic/range.e2e.ts :: src/components/range/test/legacy/basic/range.e2e.ts > range: behavior - ios/ltr > should not scroll when the knob is swiped | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/components/range/test/legacy/range-events.e2e.ts :: src/components/range/test/legacy/range-events.e2e.ts > range: events: - ios/ltr >  ionChange > should emit when the knob is released | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/components/range/test/legacy/range-events.e2e.ts :: src/components/range/test/legacy/range-events.e2e.ts > range: events: - ios/ltr > ionInput > should emit when the knob is dragged | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/components/range/test/legacy/scroll-target/range.e2e.ts :: src/components/range/test/legacy/scroll-target/range.e2e.ts > range: scroll-target - ios/ltr > should not scroll when the knob is swiped in custom scroll target | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/components/range/test/range-events.e2e.ts :: src/components/range/test/range-events.e2e.ts > range: events: - ios/ltr > ionChange > should emit when the knob is released | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/components/range/test/range-events.e2e.ts :: src/components/range/test/range-events.e2e.ts > range: events: - ios/ltr > ionInput > should emit when the knob is dragged | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/components/range/test/range-events.e2e.ts :: src/components/range/test/range-events.e2e.ts > range: events: - ios/ltr > range: knob events > should emit start/end events | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/components/range/test/range-events.e2e.ts :: src/components/range/test/range-events.e2e.ts > range: events: - ios/ltr > range: knob events > should not scroll when the knob is swiped | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/components/range/test/scroll-target/range.e2e.ts :: src/components/range/test/scroll-target/range.e2e.ts > range: scroll-target - md/ltr > should not scroll when the knob is swiped in custom scroll target | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/components/segment/test/segment-events.e2e.ts :: src/components/segment/test/segment-events.e2e.ts > segment: events: ionChange - ios/ltr > when the pointer is released > should emit if the value has changed | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/components/segment/test/segment-events.e2e.ts :: src/components/segment/test/segment-events.e2e.ts > segment: events: ionChange - ios/ltr > when the pointer is released > should not emit if the value has not changed | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/components/select/test/legacy/async/select.e2e.ts :: src/components/select/test/legacy/async/select.e2e.ts > select: async - ios/ltr > should correctly set the value after a delay | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/components/select/test/legacy/async/select.e2e.ts :: src/components/select/test/legacy/async/select.e2e.ts > select: async - md/ltr > should correctly set the value after a delay | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/utils/animation/test/multiple/animation.e2e.ts :: src/utils/animation/test/multiple/animation.e2e.ts > animation: multiple - md/ltr > should resolve grouped animations using css animations | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/utils/input-shims/hacks/test/scroll-assist.e2e.ts :: src/utils/input-shims/hacks/test/scroll-assist.e2e.ts > scroll-assist - ios/ltr > scroll-assist: basic functionality > should activate even when not explicitly tapping input | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/utils/input-shims/hacks/test/scroll-assist.e2e.ts :: src/utils/input-shims/hacks/test/scroll-assist.e2e.ts > scroll-assist - ios/ltr > scroll-assist: basic functionality > should activate when input is below the keyboard | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/utils/input-shims/hacks/test/scroll-assist.e2e.ts :: src/utils/input-shims/hacks/test/scroll-assist.e2e.ts > scroll-assist - ios/ltr > scroll-assist: basic functionality > should not activate when input is above the keyboard | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/utils/input-shims/hacks/test/scroll-assist.e2e.ts :: src/utils/input-shims/hacks/test/scroll-assist.e2e.ts > scroll-assist - ios/ltr > scroll-assist: scroll-padding > scroll-padding: browser/cordova > should add scroll padding for an input at the bottom of the scroll container | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/utils/input-shims/hacks/test/scroll-assist.e2e.ts :: src/utils/input-shims/hacks/test/scroll-assist.e2e.ts > scroll-assist - ios/ltr > scroll-assist: scroll-padding > scroll-padding: browser/cordova > should keep scroll padding even when switching between inputs | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/utils/input-shims/hacks/test/scroll-assist.e2e.ts :: src/utils/input-shims/hacks/test/scroll-assist.e2e.ts > scroll-assist - ios/ltr > scroll-assist: scroll-padding > scroll-padding: webview resizing > should add scroll padding when webview resizing is "none" | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/utils/input-shims/hacks/test/scroll-assist.e2e.ts :: src/utils/input-shims/hacks/test/scroll-assist.e2e.ts > scroll-assist - ios/ltr > scroll-assist: scroll-padding > scroll-padding: webview resizing > should not add scroll padding when webview resizing is "body" | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/utils/input-shims/hacks/test/scroll-assist.e2e.ts :: src/utils/input-shims/hacks/test/scroll-assist.e2e.ts > scroll-assist - ios/ltr > scroll-assist: scroll-padding > scroll-padding: webview resizing > should not add scroll padding when webview resizing is "ionic" | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/utils/input-shims/hacks/test/scroll-assist.e2e.ts :: src/utils/input-shims/hacks/test/scroll-assist.e2e.ts > scroll-assist - ios/ltr > scroll-assist: scroll-padding > scroll-padding: webview resizing > should not add scroll padding when webview resizing is "native" | pairs=[('SKIP', 'SKIP')] | note=
+  * [Mobile Chrome] src/utils/tap-click/test/tap-click.e2e.ts :: src/utils/tap-click/test/tap-click.e2e.ts > tap click utility - md/ltr > it should apply activated class when clicking element | pairs=[('SKIP', 'SKIP')] | note=

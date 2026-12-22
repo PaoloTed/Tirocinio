@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261222_001137_ENTIRE_SUITE,taiga-family_taiga-ui,66aeb227230106474a32d08d74486d620d39fe34,ENTIRE_SUITE,863,1726,179,0,676,8,0,7393698
