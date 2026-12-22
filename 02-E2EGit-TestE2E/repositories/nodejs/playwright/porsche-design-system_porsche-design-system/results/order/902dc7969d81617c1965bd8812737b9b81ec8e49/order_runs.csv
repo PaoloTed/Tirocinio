@@ -1,3 +1,11 @@
 run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
 20261221_155150_NORMAL_1,porsche-design-system_porsche-design-system,902dc7969d81617c1965bd8812737b9b81ec8e49,NORMAL,,851,699,127,25,3949973
 20261221_155150_NORMAL_2,porsche-design-system_porsche-design-system,902dc7969d81617c1965bd8812737b9b81ec8e49,NORMAL,,851,698,128,25,3949991
+20261222_092457_NORMAL_3,porsche-design-system_porsche-design-system,902dc7969d81617c1965bd8812737b9b81ec8e49,NORMAL,,851,699,127,25,3942724
+20261222_092457_REVERSE,porsche-design-system_porsche-design-system,902dc7969d81617c1965bd8812737b9b81ec8e49,REVERSE,,851,698,128,25,3953121
+20261222_103043_RANDOM_1_s101,porsche-design-system_porsche-design-system,902dc7969d81617c1965bd8812737b9b81ec8e49,RANDOM,101,851,699,127,25,3929440
+20261222_103053_RANDOM_2_s102,porsche-design-system_porsche-design-system,902dc7969d81617c1965bd8812737b9b81ec8e49,RANDOM,102,851,699,127,25,3925668
+20261222_113615_RANDOM_3_s103,porsche-design-system_porsche-design-system,902dc7969d81617c1965bd8812737b9b81ec8e49,RANDOM,103,851,698,128,25,3932868
+20261222_124149_ISOLATED_1_toast.e2e.ts,porsche-design-system_porsche-design-system,902dc7969d81617c1965bd8812737b9b81ec8e49,ISOLATED,,11,6,5,0,17070
+20261222_124149_ISOLATED_2_toast.e2e.ts,porsche-design-system_porsche-design-system,902dc7969d81617c1965bd8812737b9b81ec8e49,ISOLATED,,11,6,5,0,17507
+20261222_124207_ISOLATED_3_toast.e2e.ts,porsche-design-system_porsche-design-system,902dc7969d81617c1965bd8812737b9b81ec8e49,ISOLATED,,11,6,5,0,16738

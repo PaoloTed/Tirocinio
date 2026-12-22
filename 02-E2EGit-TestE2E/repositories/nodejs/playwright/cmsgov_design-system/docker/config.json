@@ -1,0 +1,15 @@
+{
+  "repo_name": "cmsgov_design-system",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-cmsgov-ds",
+  "container": "e2e-cmsgov-ds",
+  "app_cwd": "/app",
+  "app_start_cmd": "npx http-server storybook-static -p 6006",
+  "app_url": "http://localhost:6006",
+  "test_workdir": "/app",
+  "test_cmd": "yarn playwright test --config tests/browser/playwright.config.ts --project=chromium --workers=1 --retries=0",
+  "single_test_timeout_s": 120,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 60
+}

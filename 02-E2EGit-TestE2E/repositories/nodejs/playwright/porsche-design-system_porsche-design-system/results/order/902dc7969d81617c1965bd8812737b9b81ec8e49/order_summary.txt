@@ -1,0 +1,20 @@
+=== Analisi Ordine: 902dc7969d81617c1965bd8812737b9b81ec8e49 ===
+Run: 10 | Test unici: 851 | OD Rate: 0.12%
+
+  - CLEAN        : 697
+  - ALWAYS_FAIL  : 127
+  - NOD_FLAKY    : 1
+  - OD_VICTIM    : 1
+  - OD_BRITTLE   : 0
+  - OD_CANDIDATE : 0
+  - SKIPPED      : 25
+  - OTHER        : 0
+
+[OD_VICTIM] (1):
+  * [chrome] toast.e2e.ts :: toast.e2e.ts > toast-item > should render close button with type of "button" | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS', 'PASS', 'PASS']
+
+[NOD_FLAKY] (1):
+  * [chrome] select.e2e.ts :: select.e2e.ts > selection > should reset selection when value is set to undefined and no empty option provided | normal=['PASS', 'FAIL', 'PASS'] | iso=[]
+
+File candidati OD:
+  - toast.e2e.ts

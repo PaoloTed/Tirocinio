@@ -1,0 +1,15 @@
+{
+  "repo_name": "codyogden_killedbygoogle",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-killedbygoogle",
+  "container": "e2e-killedbygoogle",
+  "app_cwd": "/app",
+  "app_start_cmd": "npx next start -p 3000",
+  "app_url": "http://localhost:3000",
+  "test_workdir": "/app",
+  "test_cmd": "npx playwright test --project=chromium --workers=1 --retries=0",
+  "single_test_timeout_s": 120,
+  "test_timeout_ms": 30000,
+  "server_timeout_s": 60
+}

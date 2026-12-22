@@ -1,0 +1,39 @@
+{
+  "image": "e2e-porsche-design-system",
+  "commit_sha": "902dc7969d81617c1965bd8812737b9b81ec8e49",
+  "timestamp": "2026-12-22T13:42:25",
+  "reps": 3,
+  "results": [
+    {
+      "test_key": "[chrome] toast.e2e.ts :: toast.e2e.ts > toast-item > should render close button with type of \"button\"",
+      "file": "toast.e2e.ts",
+      "original_class": "OD_VICTIM",
+      "source_run": "20261222_092457_REVERSE",
+      "prefix": [
+        "wordmark.e2e.ts",
+        "validate-versions.e2e.ts"
+      ],
+      "status": "FALSE_POSITIVE_NOD",
+      "reason": "prefix_not_reproducible",
+      "effective_class": "OD_VICTIM",
+      "isolated_outcomes": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "prefix_outcomes": [
+        "PASS"
+      ],
+      "tested_prefixes": [
+        {
+          "source_run": "20261222_092457_REVERSE",
+          "prefix_len": 2,
+          "outcomes": [
+            "PASS"
+          ]
+        }
+      ],
+      "ddmin_evals": 4
+    }
+  ]
+}
