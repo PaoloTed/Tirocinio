@@ -1,0 +1,25 @@
+{
+  "machine": "pc-fisso",
+  "num_container": 2,
+  "min_free_gb": 12,
+  "repos": [
+    {
+      "name": "builderio_builder",
+      "url": "https://github.com/builderio/builder.git",
+      "sha": "de01b05c3ec3cd049f2741b2f6adff75a9072f56",
+      "image": "e2e-builder",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff"],
+      "num_container": 2
+    },
+    {
+      "name": "headlamp-k8s_headlamp",
+      "url": "https://github.com/headlamp-k8s/headlamp.git",
+      "sha": "6e2809c231e5da188e5da73844c4cbe52f16a266",
+      "image": "e2e-headlamp",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    }
+  ]
+}

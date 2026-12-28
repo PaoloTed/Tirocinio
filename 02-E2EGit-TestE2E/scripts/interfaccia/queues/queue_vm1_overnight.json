@@ -1,0 +1,34 @@
+{
+  "machine": "azure-vm1",
+  "num_container": 2,
+  "min_free_gb": 12,
+  "repos": [
+    {
+      "name": "elementor_elementor",
+      "url": "https://github.com/elementor/elementor.git",
+      "sha": "261ff831531419b04ec55cf2a8d7aa63228031c8",
+      "image": "e2e-elementor",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff"],
+      "num_container": 2
+    },
+    {
+      "name": "pwa-builder_pwabuilder",
+      "url": "https://github.com/pwa-builder/pwabuilder.git",
+      "sha": "f624c42f688f1c38c2b8b95ca08ad29ad2467d1f",
+      "image": "e2e-pwabuilder",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff"],
+      "num_container": 2
+    },
+    {
+      "name": "guardian_dotcom-rendering",
+      "url": "https://github.com/guardian/dotcom-rendering.git",
+      "sha": "700604360b6e6e8a3d4a18be5747c2d58ff3c10c",
+      "image": "e2e-dotcom-rendering",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    }
+  ]
+}

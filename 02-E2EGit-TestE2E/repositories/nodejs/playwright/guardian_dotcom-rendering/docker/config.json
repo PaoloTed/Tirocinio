@@ -1,0 +1,15 @@
+{
+  "repo_name": "guardian_dotcom-rendering",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-dotcom-rendering",
+  "container": "e2e-dotcom-rendering",
+  "app_cwd": "/app/dotcom-rendering",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app/dotcom-rendering",
+  "test_cmd": "npx playwright test --workers=1 --retries=0",
+  "single_test_timeout_s": 180,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 120
+}

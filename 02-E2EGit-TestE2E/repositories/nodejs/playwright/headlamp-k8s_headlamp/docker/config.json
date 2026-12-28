@@ -1,0 +1,15 @@
+{
+  "repo_name": "headlamp-k8s_headlamp",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-headlamp",
+  "container": "e2e-headlamp",
+  "app_cwd": "/app/frontend",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app/e2e-tests",
+  "test_cmd": "npx playwright test --project=chromium --workers=1 --retries=0",
+  "single_test_timeout_s": 120,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 90
+}

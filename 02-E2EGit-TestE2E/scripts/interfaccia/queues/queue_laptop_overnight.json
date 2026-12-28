@@ -1,0 +1,25 @@
+{
+  "machine": "portatile",
+  "num_container": 1,
+  "min_free_gb": 4,
+  "repos": [
+    {
+      "name": "podkrepi-bg_frontend",
+      "url": "https://github.com/podkrepi-bg/frontend.git",
+      "sha": "cd17003402e7f893e29c48719980fcdfe4525016",
+      "image": "e2e-podkrepi-frontend",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 1
+    },
+    {
+      "name": "codyogden_killedbygoogle",
+      "url": "https://github.com/codyogden/killedbygoogle.git",
+      "sha": "44bfc8873e4c37817641d8f56148d2b2de1a0bc2",
+      "image": "e2e-killedbygoogle",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 1
+    }
+  ]
+}
