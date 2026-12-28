@@ -1,0 +1,8 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261223_214519_NORMAL_2,kubeshop_monokle,a931041b23,NORMAL,,0,0,0,0,0
+20261223_214519_NORMAL_1,kubeshop_monokle,a931041b23,NORMAL,,0,0,0,0,0
+20261223_214521_REVERSE,kubeshop_monokle,a931041b23,REVERSE,,0,0,0,0,0
+20261223_214521_NORMAL_3,kubeshop_monokle,a931041b23,NORMAL,,0,0,0,0,0
+20261223_214522_RANDOM_1_s101,kubeshop_monokle,a931041b23,RANDOM,101,0,0,0,0,0
+20261223_214522_RANDOM_2_s102,kubeshop_monokle,a931041b23,RANDOM,102,0,0,0,0,0
+20261223_214524_RANDOM_3_s103,kubeshop_monokle,a931041b23,RANDOM,103,0,0,0,0,0

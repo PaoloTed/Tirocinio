@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261224_001206_SELF_REPEAT_1,staltz_manyverse,1e3e33db78,SELF_REPEAT,,70,0,14,56,15015

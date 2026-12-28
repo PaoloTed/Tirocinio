@@ -1,0 +1,43 @@
+run_id,test_rank,repeat_idx,test_id,file,project,start_time,status,duration_ms,error_summary
+20261223_222713_ENTIRE_SUITE,1,1,tests/reader.spec.ts > Navigate to bereshit,tests/reader.spec.ts,chromium,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,2,1,tests/reader.spec.ts > Verify translations,tests/reader.spec.ts,chromium,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,3,1,tests/reader.spec.ts > Get word description,tests/reader.spec.ts,chromium,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,4,1,tests/reader.spec.ts > Open panel window,tests/reader.spec.ts,chromium,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,5,1,tests/reader.spec.ts > Share link,tests/reader.spec.ts,chromium,2026-12-23T22:35:14.523Z,passed,39,
+20261223_222713_ENTIRE_SUITE,5,2,tests/reader.spec.ts > Share link,tests/reader.spec.ts,chromium,2026-12-23T22:35:14.884Z,passed,48,
+20261223_222713_ENTIRE_SUITE,6,1,tests/reader.spec.ts > Navigate to bereshit,tests/reader.spec.ts,firefox,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,7,1,tests/reader.spec.ts > Verify translations,tests/reader.spec.ts,firefox,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,8,1,tests/reader.spec.ts > Get word description,tests/reader.spec.ts,firefox,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,9,1,tests/reader.spec.ts > Open panel window,tests/reader.spec.ts,firefox,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,10,1,tests/reader.spec.ts > Share link,tests/reader.spec.ts,firefox,2026-12-23T22:43:15.981Z,passed,121,
+20261223_222713_ENTIRE_SUITE,10,2,tests/reader.spec.ts > Share link,tests/reader.spec.ts,firefox,2026-12-23T22:43:19.346Z,passed,147,
+20261223_222713_ENTIRE_SUITE,11,1,tests/reader.spec.ts > Navigate to bereshit,tests/reader.spec.ts,webkit,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,12,1,tests/reader.spec.ts > Verify translations,tests/reader.spec.ts,webkit,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,13,1,tests/reader.spec.ts > Get word description,tests/reader.spec.ts,webkit,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,14,1,tests/reader.spec.ts > Open panel window,tests/reader.spec.ts,webkit,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,15,1,tests/reader.spec.ts > Share link,tests/reader.spec.ts,webkit,2026-12-23T22:51:23.407Z,passed,26,
+20261223_222713_ENTIRE_SUITE,15,2,tests/reader.spec.ts > Share link,tests/reader.spec.ts,webkit,2026-12-23T22:51:23.693Z,passed,40,
+20261223_222713_ENTIRE_SUITE,16,1,tests/search.spec.ts > Search auto complete,tests/search.spec.ts,chromium,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,17,1,tests/search.spec.ts > Search for Deuteronomy book,tests/search.spec.ts,chromium,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,18,1,tests/search.spec.ts > Search in this text,tests/search.spec.ts,chromium,2026-12-23T22:55:24.553Z,passed,40,
+20261223_222713_ENTIRE_SUITE,18,2,tests/search.spec.ts > Search in this text,tests/search.spec.ts,chromium,2026-12-23T22:55:24.959Z,passed,39,
+20261223_222713_ENTIRE_SUITE,19,1,tests/search.spec.ts > Search auto complete,tests/search.spec.ts,firefox,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,20,1,tests/search.spec.ts > Search for Deuteronomy book,tests/search.spec.ts,firefox,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,21,1,tests/search.spec.ts > Search in this text,tests/search.spec.ts,firefox,2026-12-23T22:59:25.926Z,passed,51,
+20261223_222713_ENTIRE_SUITE,21,2,tests/search.spec.ts > Search in this text,tests/search.spec.ts,firefox,2026-12-23T22:59:29.288Z,passed,166,
+20261223_222713_ENTIRE_SUITE,22,1,tests/search.spec.ts > Search auto complete,tests/search.spec.ts,webkit,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,23,1,tests/search.spec.ts > Search for Deuteronomy book,tests/search.spec.ts,webkit,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,24,1,tests/search.spec.ts > Search in this text,tests/search.spec.ts,webkit,2026-12-23T23:03:33.196Z,passed,30,
+20261223_222713_ENTIRE_SUITE,24,2,tests/search.spec.ts > Search in this text,tests/search.spec.ts,webkit,2026-12-23T23:03:33.478Z,passed,25,
+20261223_222713_ENTIRE_SUITE,25,1,tests/topics.spec.ts > Go to topic page,tests/topics.spec.ts,chromium,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,26,1,tests/topics.spec.ts > Filter topics,tests/topics.spec.ts,chromium,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,27,1,tests/topics.spec.ts > Toggle sources and sheets,tests/topics.spec.ts,chromium,2026-12-23T23:07:34.359Z,passed,42,
+20261223_222713_ENTIRE_SUITE,27,2,tests/topics.spec.ts > Toggle sources and sheets,tests/topics.spec.ts,chromium,2026-12-23T23:07:34.746Z,passed,31,
+20261223_222713_ENTIRE_SUITE,28,1,tests/topics.spec.ts > Go to topic page,tests/topics.spec.ts,firefox,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,29,1,tests/topics.spec.ts > Filter topics,tests/topics.spec.ts,firefox,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,30,1,tests/topics.spec.ts > Toggle sources and sheets,tests/topics.spec.ts,firefox,2026-12-23T23:11:35.717Z,passed,135,
+20261223_222713_ENTIRE_SUITE,30,2,tests/topics.spec.ts > Toggle sources and sheets,tests/topics.spec.ts,firefox,2026-12-23T23:11:39.080Z,passed,160,
+20261223_222713_ENTIRE_SUITE,31,1,tests/topics.spec.ts > Go to topic page,tests/topics.spec.ts,webkit,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,32,1,tests/topics.spec.ts > Filter topics,tests/topics.spec.ts,webkit,,timedOut,120000,Single test timeout exceeded (120s)
+20261223_222713_ENTIRE_SUITE,33,1,tests/topics.spec.ts > Toggle sources and sheets,tests/topics.spec.ts,webkit,2026-12-23T23:15:43.027Z,passed,22,
+20261223_222713_ENTIRE_SUITE,33,2,tests/topics.spec.ts > Toggle sources and sheets,tests/topics.spec.ts,webkit,2026-12-23T23:15:43.313Z,passed,41,

@@ -1,0 +1,11 @@
+=== Analisi Ordine: 22a016b56e ===
+Run: 7 | Test unici: 13 | OD Rate: 0.00%
+
+  - CLEAN        : 3
+  - ALWAYS_FAIL  : 2
+  - NOD_FLAKY    : 0
+  - OD_VICTIM    : 0
+  - OD_BRITTLE   : 0
+  - OD_CANDIDATE : 0
+  - SKIPPED      : 8
+  - OTHER        : 0

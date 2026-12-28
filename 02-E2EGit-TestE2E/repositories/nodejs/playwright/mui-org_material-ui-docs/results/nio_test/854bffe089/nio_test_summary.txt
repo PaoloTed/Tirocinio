@@ -1,0 +1,55 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 854bffe089 ===
+Run registrate: 1 | Test unici: 48 | NIO Candidate Rate: 0.00% | Durata totale: 103.9s
+
+  - IDEMPOTENT_PASS : 6
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 4
+  - MIXED_FLAKY     : 0
+  - OTHER           : 38
+
+[ALWAYS_FAIL] (4):
+  * [] material-current.spec.ts :: material-current.spec.ts > Material docs > API page > should have correct link for sidebar anchor | pairs=[('FAIL', 'FAIL')] | err=expect(received).toHaveAttribute(expected)
+  * [] material-current.spec.ts :: material-current.spec.ts > Material docs > Search > should have correct link when searching API | pairs=[('FAIL', 'FAIL')] | err=expect(received).toHaveAttribute(expected)
+  * [] material-current.spec.ts :: material-current.spec.ts > Material docs > Search > should have correct link when searching component | pairs=[('FAIL', 'FAIL')] | err=expect(received).toHaveAttribute(expected)
+  * [] material-current.spec.ts :: material-current.spec.ts > Material docs > Search > should have correct link when searching lab API | pairs=[('FAIL', 'FAIL')] | err=expect(received).toHaveAttribute(expected)
+
+[OTHER] (38):
+  * [] material-new.spec.ts :: material-new.spec.ts > Material docs > API page > all the links in the main content should have correct prefix | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-new.spec.ts :: material-new.spec.ts > Material docs > API page > should have correct link for sidebar anchor | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-new.spec.ts :: material-new.spec.ts > Material docs > Demo page > should have correct API link to mui-base | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-new.spec.ts :: material-new.spec.ts > Material docs > Demo page > should have correct link for API section | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-new.spec.ts :: material-new.spec.ts > Material docs > Demo page > should have correct link for sidebar anchor | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-new.spec.ts :: material-new.spec.ts > Material docs > Demo page > should have plural url for Breadcrumbs | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-new.spec.ts :: material-new.spec.ts > Material docs > Demo page > should have plural url for Tabs | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-new.spec.ts :: material-new.spec.ts > Material docs > Demo page > should not have react- prefix for icons | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-new.spec.ts :: material-new.spec.ts > Material docs > Demo page > should not have react- prefix for material-icons | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-new.spec.ts :: material-new.spec.ts > Material docs > Search > should have correct link when searching API | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-new.spec.ts :: material-new.spec.ts > Material docs > Search > should have correct link when searching component | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-new.spec.ts :: material-new.spec.ts > Material docs > [zh] should have correct link with hash in the TOC | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-new.spec.ts :: material-new.spec.ts > Material docs > should have correct link with hash in the TOC | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [avatar] should redirect correctly | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [badge] should redirect correctly | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [button] should redirect correctly | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [card] should redirect correctly | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [checkbox] should redirect correctly | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [chip] should redirect correctly | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [dialog] should redirect correctly | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [divider] should redirect correctly | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [drawer] should redirect correctly | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [link] should redirect correctly | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [list] should redirect correctly | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [menu] should redirect correctly | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [radio-button] should redirect correctly | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [select] should redirect correctly | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [snackbar] should redirect correctly | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [stepper] should redirect correctly | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [switch] should redirect correctly | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [table] should redirect correctly | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [text-field] should redirect correctly | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [tooltip] should redirect correctly | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > autocomplete should redirect correctly | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > button api should redirect correctly | pairs=[('SKIP', 'SKIP')] | note=
+  * [] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > styles should redirect correctly | pairs=[('SKIP', 'SKIP')] | note=
+  * [] products-drawer.spec.ts :: products-drawer.spec.ts > able to navigate between products | pairs=[('SKIP', 'SKIP')] | note=
+  * [] styles-legacy.spec.ts :: styles-legacy.spec.ts > should see legacy styles inside system | pairs=[('SKIP', 'SKIP')] | note=

@@ -1,0 +1,44 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): db623aa4837dff16466b0cda1617fcda5d2f071d ===
+Run registrate: 1 | Test unici: 33 | NIO Candidate Rate: 0.00% | Durata totale: 58.0s
+
+  - IDEMPOTENT_PASS : 0
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 33
+  - MIXED_FLAKY     : 0
+  - OTHER           : 0
+
+[ALWAYS_FAIL] (33):
+  * [chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > cosmos.fixture.json > contains fixture data | pairs=[('FAIL', 'FAIL')] | err=Error: apiRequestContext.get: connect ECONNREFUSED ::1:5000
+  * [chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > cosmos.fixture.json > contains fixture renderer URL | pairs=[('FAIL', 'FAIL')] | err=Error: apiRequestContext.get: connect ECONNREFUSED ::1:5000
+  * [chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > cosmos.fixture.json > contains renderer URL | pairs=[('FAIL', 'FAIL')] | err=Error: apiRequestContext.get: connect ECONNREFUSED ::1:5000
+  * [chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > homepage > displays welcome message | pairs=[('FAIL', 'FAIL')] | err=Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5000/
+  * [chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > homepage > has document title | pairs=[('FAIL', 'FAIL')] | err=Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5000/
+  * [chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > homepage > shows renderer connected notification | pairs=[('FAIL', 'FAIL')] | err=Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5000/
+  * [chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > nav > expands tree view items | pairs=[('FAIL', 'FAIL')] | err=Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5000/
+  * [chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > nav > renders tree view root items | pairs=[('FAIL', 'FAIL')] | err=Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5000/
+  * [chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > select fixture > renders searched fixture | pairs=[('FAIL', 'FAIL')] | err=Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5000/
+  * [chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > select fixture > renders selected fixtures | pairs=[('FAIL', 'FAIL')] | err=Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5000/
+  * [chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > select fixture > renders updated fixture | pairs=[('FAIL', 'FAIL')] | err=Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5000/
+  * [chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > select fixture > uses search key shortcut in renderer iframe | pairs=[('FAIL', 'FAIL')] | err=Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5000/
+  * [chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > static path > serves static asset | pairs=[('FAIL', 'FAIL')] | err=Error: apiRequestContext.get: connect ECONNREFUSED ::1:5000
+  * [chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > cosmos.fixture.json > contains fixture data | pairs=[('FAIL', 'FAIL')] | err=Error: apiRequestContext.get: connect ECONNREFUSED ::1:5001
+  * [chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > cosmos.fixture.json > contains fixture renderer URL | pairs=[('FAIL', 'FAIL')] | err=Error: apiRequestContext.get: connect ECONNREFUSED ::1:5001
+  * [chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > cosmos.fixture.json > contains renderer URL | pairs=[('FAIL', 'FAIL')] | err=Error: apiRequestContext.get: connect ECONNREFUSED ::1:5001
+  * [chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > homepage > displays welcome message | pairs=[('FAIL', 'FAIL')] | err=Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5001/
+  * [chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > homepage > has document title | pairs=[('FAIL', 'FAIL')] | err=Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5001/
+  * [chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > homepage > shows renderer connected notification | pairs=[('FAIL', 'FAIL')] | err=Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5001/
+  * [chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > nav > expands tree view items | pairs=[('FAIL', 'FAIL')] | err=Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5001/
+  * [chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > nav > renders tree view root items | pairs=[('FAIL', 'FAIL')] | err=Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5001/
+  * [chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > select fixture > renders searched fixture | pairs=[('FAIL', 'FAIL')] | err=Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5001/
+  * [chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > select fixture > renders selected fixtures | pairs=[('FAIL', 'FAIL')] | err=Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5001/
+  * [chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > select fixture > renders updated fixture | pairs=[('FAIL', 'FAIL')] | err=Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5001/
+  * [chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > select fixture > uses search key shortcut in renderer iframe | pairs=[('FAIL', 'FAIL')] | err=Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5001/
+  * [chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > static path > serves static asset | pairs=[('FAIL', 'FAIL')] | err=Error: apiRequestContext.get: connect ECONNREFUSED ::1:5001
+  * [chromium] native.spec.ts :: native.spec.ts > Native > homepage > displays welcome message | pairs=[('FAIL', 'FAIL')] | err=Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5002/
+  * [chromium] native.spec.ts :: native.spec.ts > Native > homepage > has document title | pairs=[('FAIL', 'FAIL')] | err=Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5002/
+  * [chromium] native.spec.ts :: native.spec.ts > Native > imports file > has decorator paths | pairs=[('FAIL', 'FAIL')] | err=Error: ENOENT: no such file or directory, open 'examples/vite/cosmos.imports.ts'
+  * [chromium] native.spec.ts :: native.spec.ts > Native > imports file > has fixture paths | pairs=[('FAIL', 'FAIL')] | err=Error: ENOENT: no such file or directory, open 'examples/vite/cosmos.imports.ts'
+  * [chromium] native.spec.ts :: native.spec.ts > Native > imports file > has port option | pairs=[('FAIL', 'FAIL')] | err=Error: ENOENT: no such file or directory, open 'examples/vite/cosmos.imports.ts'
+  * [chromium] native.spec.ts :: native.spec.ts > Native > nav > renders tree view root items | pairs=[('FAIL', 'FAIL')] | err=Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5002/
+  * [chromium] native.spec.ts :: native.spec.ts > Native > select fixture > renders selected fixtures | pairs=[('FAIL', 'FAIL')] | err=Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:5002/

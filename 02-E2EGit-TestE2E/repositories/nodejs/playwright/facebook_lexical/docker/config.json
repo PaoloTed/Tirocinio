@@ -1,0 +1,15 @@
+{
+  "repo_name": "facebook_lexical",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-lexical",
+  "container": "e2e-lexical",
+  "app_cwd": "/app",
+  "app_start_cmd": "npm run start-test-server",
+  "app_url": "http://localhost:4000",
+  "test_workdir": "/app",
+  "test_cmd": "npx playwright test --project=chromium --workers=1 --retries=0",
+  "single_test_timeout_s": 180,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 120
+}

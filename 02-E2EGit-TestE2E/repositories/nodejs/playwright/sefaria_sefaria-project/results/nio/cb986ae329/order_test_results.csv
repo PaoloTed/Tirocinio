@@ -1,0 +1,67 @@
+run_id,test_id,file,project,requested_rank,start_time,status,duration_ms,error_summary
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Navigate to bereshit,tests/reader.spec.ts,chromium,1,2026-12-23T21:38:21.162Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Verify translations,tests/reader.spec.ts,chromium,1,2026-12-23T21:39:21.530Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Get word description,tests/reader.spec.ts,chromium,1,2026-12-23T21:40:21.822Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Open panel window,tests/reader.spec.ts,chromium,1,2026-12-23T21:41:22.115Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Share link,tests/reader.spec.ts,chromium,1,2026-12-23T21:42:22.404Z,passed,35,
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Navigate to bereshit,tests/reader.spec.ts,firefox,1,2026-12-23T21:42:22.785Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Verify translations,tests/reader.spec.ts,firefox,1,2026-12-23T21:43:23.724Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Get word description,tests/reader.spec.ts,firefox,1,2026-12-23T21:44:24.528Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Open panel window,tests/reader.spec.ts,firefox,1,2026-12-23T21:45:25.332Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Share link,tests/reader.spec.ts,firefox,1,2026-12-23T21:46:26.138Z,passed,161,
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Navigate to bereshit,tests/reader.spec.ts,webkit,1,2026-12-23T21:46:29.499Z,timedOut,59998,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Verify translations,tests/reader.spec.ts,webkit,1,2026-12-23T21:47:30.368Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Get word description,tests/reader.spec.ts,webkit,1,2026-12-23T21:48:30.706Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Open panel window,tests/reader.spec.ts,webkit,1,2026-12-23T21:49:31.041Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Share link,tests/reader.spec.ts,webkit,1,2026-12-23T21:50:31.390Z,passed,21,
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Navigate to bereshit,tests/reader.spec.ts,chromium,2,2026-12-23T21:50:32.145Z,timedOut,59998,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Verify translations,tests/reader.spec.ts,chromium,2,2026-12-23T21:51:32.451Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Get word description,tests/reader.spec.ts,chromium,2,2026-12-23T21:52:32.746Z,timedOut,59998,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Open panel window,tests/reader.spec.ts,chromium,2,2026-12-23T21:53:33.036Z,timedOut,59998,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Share link,tests/reader.spec.ts,chromium,2,2026-12-23T21:54:33.324Z,passed,31,
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Navigate to bereshit,tests/reader.spec.ts,firefox,2,2026-12-23T21:54:33.686Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Verify translations,tests/reader.spec.ts,firefox,2,2026-12-23T21:55:34.493Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Get word description,tests/reader.spec.ts,firefox,2,2026-12-23T21:56:35.315Z,timedOut,59998,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Open panel window,tests/reader.spec.ts,firefox,2,2026-12-23T21:57:36.123Z,timedOut,59998,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Share link,tests/reader.spec.ts,firefox,2,2026-12-23T21:58:36.929Z,passed,51,
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Navigate to bereshit,tests/reader.spec.ts,webkit,2,2026-12-23T21:58:40.290Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Verify translations,tests/reader.spec.ts,webkit,2,2026-12-23T21:59:40.624Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Get word description,tests/reader.spec.ts,webkit,2,2026-12-23T22:00:40.969Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Open panel window,tests/reader.spec.ts,webkit,2,2026-12-23T22:01:41.304Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/reader.spec.ts > Share link,tests/reader.spec.ts,webkit,2,2026-12-23T22:02:41.647Z,passed,25,
+20261223_213820_SELF_REPEAT_1,tests/search.spec.ts > Search auto complete,tests/search.spec.ts,chromium,3,2026-12-23T22:02:42.394Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/search.spec.ts > Search for Deuteronomy book,tests/search.spec.ts,chromium,3,2026-12-23T22:03:42.683Z,timedOut,59998,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/search.spec.ts > Search in this text,tests/search.spec.ts,chromium,3,2026-12-23T22:04:42.966Z,passed,33,
+20261223_213820_SELF_REPEAT_1,tests/search.spec.ts > Search auto complete,tests/search.spec.ts,firefox,3,2026-12-23T22:04:43.342Z,timedOut,59998,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/search.spec.ts > Search for Deuteronomy book,tests/search.spec.ts,firefox,3,2026-12-23T22:05:44.139Z,timedOut,59998,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/search.spec.ts > Search in this text,tests/search.spec.ts,firefox,3,2026-12-23T22:06:44.945Z,passed,152,
+20261223_213820_SELF_REPEAT_1,tests/search.spec.ts > Search auto complete,tests/search.spec.ts,webkit,3,2026-12-23T22:06:48.307Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/search.spec.ts > Search for Deuteronomy book,tests/search.spec.ts,webkit,3,2026-12-23T22:07:48.643Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/search.spec.ts > Search in this text,tests/search.spec.ts,webkit,3,2026-12-23T22:08:48.972Z,passed,22,
+20261223_213820_SELF_REPEAT_1,tests/search.spec.ts > Search auto complete,tests/search.spec.ts,chromium,4,2026-12-23T22:08:49.725Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/search.spec.ts > Search for Deuteronomy book,tests/search.spec.ts,chromium,4,2026-12-23T22:09:50.024Z,timedOut,59998,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/search.spec.ts > Search in this text,tests/search.spec.ts,chromium,4,2026-12-23T22:10:50.320Z,passed,35,
+20261223_213820_SELF_REPEAT_1,tests/search.spec.ts > Search auto complete,tests/search.spec.ts,firefox,4,2026-12-23T22:10:50.682Z,timedOut,59998,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/search.spec.ts > Search for Deuteronomy book,tests/search.spec.ts,firefox,4,2026-12-23T22:11:51.482Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/search.spec.ts > Search in this text,tests/search.spec.ts,firefox,4,2026-12-23T22:12:52.291Z,passed,153,
+20261223_213820_SELF_REPEAT_1,tests/search.spec.ts > Search auto complete,tests/search.spec.ts,webkit,4,2026-12-23T22:12:55.648Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/search.spec.ts > Search for Deuteronomy book,tests/search.spec.ts,webkit,4,2026-12-23T22:13:55.977Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/search.spec.ts > Search in this text,tests/search.spec.ts,webkit,4,2026-12-23T22:14:56.314Z,passed,25,
+20261223_213820_SELF_REPEAT_1,tests/topics.spec.ts > Go to topic page,tests/topics.spec.ts,chromium,5,2026-12-23T22:14:57.062Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/topics.spec.ts > Filter topics,tests/topics.spec.ts,chromium,5,2026-12-23T22:15:57.365Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/topics.spec.ts > Toggle sources and sheets,tests/topics.spec.ts,chromium,5,2026-12-23T22:16:57.664Z,passed,39,
+20261223_213820_SELF_REPEAT_1,tests/topics.spec.ts > Go to topic page,tests/topics.spec.ts,firefox,5,2026-12-23T22:16:58.031Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/topics.spec.ts > Filter topics,tests/topics.spec.ts,firefox,5,2026-12-23T22:17:58.824Z,timedOut,59998,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/topics.spec.ts > Toggle sources and sheets,tests/topics.spec.ts,firefox,5,2026-12-23T22:18:59.622Z,passed,141,
+20261223_213820_SELF_REPEAT_1,tests/topics.spec.ts > Go to topic page,tests/topics.spec.ts,webkit,5,2026-12-23T22:19:02.983Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/topics.spec.ts > Filter topics,tests/topics.spec.ts,webkit,5,2026-12-23T22:20:03.320Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/topics.spec.ts > Toggle sources and sheets,tests/topics.spec.ts,webkit,5,2026-12-23T22:21:03.656Z,passed,22,
+20261223_213820_SELF_REPEAT_1,tests/topics.spec.ts > Go to topic page,tests/topics.spec.ts,chromium,6,2026-12-23T22:21:04.406Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/topics.spec.ts > Filter topics,tests/topics.spec.ts,chromium,6,2026-12-23T22:22:04.699Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/topics.spec.ts > Toggle sources and sheets,tests/topics.spec.ts,chromium,6,2026-12-23T22:23:04.990Z,passed,33,
+20261223_213820_SELF_REPEAT_1,tests/topics.spec.ts > Go to topic page,tests/topics.spec.ts,firefox,6,2026-12-23T22:23:05.352Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/topics.spec.ts > Filter topics,tests/topics.spec.ts,firefox,6,2026-12-23T22:24:06.157Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/topics.spec.ts > Toggle sources and sheets,tests/topics.spec.ts,firefox,6,2026-12-23T22:25:06.986Z,passed,138,
+20261223_213820_SELF_REPEAT_1,tests/topics.spec.ts > Go to topic page,tests/topics.spec.ts,webkit,6,2026-12-23T22:25:10.354Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/topics.spec.ts > Filter topics,tests/topics.spec.ts,webkit,6,2026-12-23T22:26:10.690Z,timedOut,59999,Test timeout of 60000ms exceeded.
+20261223_213820_SELF_REPEAT_1,tests/topics.spec.ts > Toggle sources and sheets,tests/topics.spec.ts,webkit,6,2026-12-23T22:27:11.028Z,passed,28,

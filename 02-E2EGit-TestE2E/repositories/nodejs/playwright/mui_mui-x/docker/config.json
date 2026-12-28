@@ -1,0 +1,15 @@
+{
+  "repo_name": "mui_mui-x",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-mui-x",
+  "container": "e2e-mui-x",
+  "app_cwd": "/app",
+  "app_start_cmd": "yarn docs:start -p 3001",
+  "app_url": "http://localhost:3001",
+  "test_workdir": "/app",
+  "test_cmd": "npx playwright test test/e2e-website --config test/e2e-website/playwright.config.ts --workers=1 --retries=0",
+  "single_test_timeout_s": 120,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 120
+}

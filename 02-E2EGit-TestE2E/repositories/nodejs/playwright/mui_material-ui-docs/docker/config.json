@@ -1,0 +1,15 @@
+{
+  "repo_name": "mui_material-ui-docs",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-material-ui-docs",
+  "container": "e2e-material-ui-docs",
+  "app_cwd": "/app",
+  "app_start_cmd": "pnpm --filter docs start -p 3000",
+  "app_url": "http://localhost:3000",
+  "test_workdir": "/app",
+  "test_cmd": "npx playwright test test/e2e-website --config test/e2e-website/playwright.config.ts --workers=1 --retries=0",
+  "single_test_timeout_s": 120,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 120
+}

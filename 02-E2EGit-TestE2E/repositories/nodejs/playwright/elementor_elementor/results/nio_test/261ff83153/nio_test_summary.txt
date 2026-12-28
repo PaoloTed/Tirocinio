@@ -1,0 +1,322 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 261ff83153 ===
+Run registrate: 1 | Test unici: 311 | NIO Candidate Rate: 0.00% | Durata totale: 221.2s
+
+  - IDEMPOTENT_PASS : 0
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 0
+  - MIXED_FLAKY     : 0
+  - OTHER           : 311
+
+[OTHER] (311):
+  * [] accordion.test.ts :: accordion.test.ts > Accordion | pairs=[] | note=missing_repeat_execution
+  * [] assets/dev/js/editor/components/documents/commands/internal/attach-preview.test.ts :: assets/dev/js/editor/components/documents/commands/internal/attach-preview.test.ts > $e.run( 'editor/documents/attach-preview' ) - Ensure loaded in custom selector | pairs=[] | note=missing_repeat_execution
+  * [] assets/dev/js/editor/controls-conditions.test.ts :: assets/dev/js/editor/controls-conditions.test.ts > Editor Responsive Control Conditions | pairs=[] | note=missing_repeat_execution
+  * [] assets/dev/js/editor/document/elements/copy-paste-style.test.ts :: assets/dev/js/editor/document/elements/copy-paste-style.test.ts > A page can be saved successfully after copy-paste style | pairs=[] | note=missing_repeat_execution
+  * [] assets/dev/js/editor/elements/views/widget.test.ts :: assets/dev/js/editor/elements/views/widget.test.ts > $e.run( 'editor/elements/views/widget' ) > Check if the empty placeholder is displayed inside the Basic Gallery widget | pairs=[] | note=missing_repeat_execution
+  * [] assets/dev/js/editor/elements/views/widget.test.ts :: assets/dev/js/editor/elements/views/widget.test.ts > $e.run( 'editor/elements/views/widget' ) > Check if the empty placeholder is displayed inside the Google Maps widget | pairs=[] | note=missing_repeat_execution
+  * [] assets/dev/js/editor/elements/views/widget.test.ts :: assets/dev/js/editor/elements/views/widget.test.ts > $e.run( 'editor/elements/views/widget' ) > Check if the empty placeholder is displayed inside the Image Box widget | pairs=[] | note=missing_repeat_execution
+  * [] assets/dev/js/editor/elements/views/widget.test.ts :: assets/dev/js/editor/elements/views/widget.test.ts > $e.run( 'editor/elements/views/widget' ) > Check if the empty placeholder is displayed inside the Image Carousel | pairs=[] | note=missing_repeat_execution
+  * [] assets/dev/js/editor/elements/views/widget.test.ts :: assets/dev/js/editor/elements/views/widget.test.ts > $e.run( 'editor/elements/views/widget' ) > Check if the empty placeholder is displayed inside the Sidebar widget | pairs=[] | note=missing_repeat_execution
+  * [] assets/dev/js/editor/elements/views/widget.test.ts :: assets/dev/js/editor/elements/views/widget.test.ts > $e.run( 'editor/elements/views/widget' ) > Check if the empty placeholder is displayed inside the Video widget | pairs=[] | note=missing_repeat_execution
+  * [] assets/dev/js/editor/introduction-tooltips/global-color-introduction.test.ts :: assets/dev/js/editor/introduction-tooltips/global-color-introduction.test.ts > Global color introduction tests > Check if globals introduction tooltip is being triggered by clicking on the color picker | pairs=[] | note=missing_repeat_execution
+  * [] assets/dev/js/editor/introduction-tooltips/global-color-introduction.test.ts :: assets/dev/js/editor/introduction-tooltips/global-color-introduction.test.ts > Global color introduction tests > Check if globals introduction tooltip is not being triggered twice | pairs=[] | note=missing_repeat_execution
+  * [] assets/dev/js/editor/introduction-tooltips/global-font-introduction.test.ts :: assets/dev/js/editor/introduction-tooltips/global-font-introduction.test.ts > Global font introduction tests > Check if globals introduction tooltip is being triggered by clicking on the font popover | pairs=[] | note=missing_repeat_execution
+  * [] assets/dev/js/editor/introduction-tooltips/global-font-introduction.test.ts :: assets/dev/js/editor/introduction-tooltips/global-font-introduction.test.ts > Global font introduction tests > Check if globals introduction tooltip is not being triggered twice | pairs=[] | note=missing_repeat_execution
+  * [] assets/dev/js/editor/regions/panel/pages/menu/exit-to.test.ts :: assets/dev/js/editor/regions/panel/pages/menu/exit-to.test.ts > Exit to user preference sanity test | pairs=[] | note=missing_repeat_execution
+  * [] assets/dev/js/frontend/handlers/image-carousel/lazyload.test.ts :: assets/dev/js/frontend/handlers/image-carousel/lazyload.test.ts > Image Carousel widget sanity test lazyload | pairs=[] | note=missing_repeat_execution
+  * [] assets/js/editor/controls/wysiwyg.test.ts :: assets/js/editor/controls/wysiwyg.test.ts > WYSIWYG Control allows mixing HTML & entities | pairs=[] | note=missing_repeat_execution
+  * [] assets/js/editor/elements/views/base.test.ts :: assets/js/editor/elements/views/base.test.ts > renderDataBindings() sanity test | pairs=[] | note=missing_repeat_execution
+  * [] assets/js/frontend/utils/url-actions.test.ts :: assets/js/frontend/utils/url-actions.test.ts > URL Actions > Test Lightbox and URL Actions | pairs=[] | note=missing_repeat_execution
+  * [] basic-gallery.test.ts :: basic-gallery.test.ts > Basic Gallery | pairs=[] | note=missing_repeat_execution
+  * [] basic-gallery.test.ts :: basic-gallery.test.ts > Basic Gallery Lightbox test with latest Swiper | pairs=[] | note=missing_repeat_execution
+  * [] basic-gallery.test.ts :: basic-gallery.test.ts > Basic Gallery Lightbox test with older Swiper | pairs=[] | note=missing_repeat_execution
+  * [] button.test.ts :: button.test.ts > Button controls should return to default | pairs=[] | note=missing_repeat_execution
+  * [] button.test.ts :: button.test.ts > Button widget sanity test | pairs=[] | note=missing_repeat_execution
+  * [] button.test.ts :: button.test.ts > Verify Button Promotions | pairs=[] | note=missing_repeat_execution
+  * [] button.test.ts :: button.test.ts > Verify button Id control | pairs=[] | note=missing_repeat_execution
+  * [] container-grid.test.ts :: container-grid.test.ts > Container Grid tests @container > Check empty view min height | pairs=[] | note=missing_repeat_execution
+  * [] container-grid.test.ts :: container-grid.test.ts > Container Grid tests @container > Grid container presets | pairs=[] | note=missing_repeat_execution
+  * [] container-grid.test.ts :: container-grid.test.ts > Container Grid tests @container > Need Help url for grid and flex containers | pairs=[] | note=missing_repeat_execution
+  * [] container-grid.test.ts :: container-grid.test.ts > Container Grid tests @container > Test Empty View should not distorse preview | pairs=[] | note=missing_repeat_execution
+  * [] container-grid.test.ts :: container-grid.test.ts > Container Grid tests @container > Test Empty View should not distorse preview on tablet | pairs=[] | note=missing_repeat_execution
+  * [] container-grid.test.ts :: container-grid.test.ts > Container Grid tests @container > Test Empty View should show | pairs=[] | note=missing_repeat_execution
+  * [] container-grid.test.ts :: container-grid.test.ts > Container Grid tests @container > Test grid auto flow on different breakpoints | pairs=[] | note=missing_repeat_execution
+  * [] container-grid.test.ts :: container-grid.test.ts > Container Grid tests @container > Test grid back arrow | pairs=[] | note=missing_repeat_execution
+  * [] container-grid.test.ts :: container-grid.test.ts > Container Grid tests @container > Test grid container | pairs=[] | note=missing_repeat_execution
+  * [] container-grid.test.ts :: container-grid.test.ts > Container Grid tests @container > Test grid outline | pairs=[] | note=missing_repeat_execution
+  * [] container-grid.test.ts :: container-grid.test.ts > Container Grid tests @container > Test grid outline multiple controls | pairs=[] | note=missing_repeat_execution
+  * [] container.test.ts :: container.test.ts > Container tests @container > Container Transform controls | pairs=[] | note=missing_repeat_execution
+  * [] container.test.ts :: container.test.ts > Container tests @container > Container full width and position fixed | pairs=[] | note=missing_repeat_execution
+  * [] container.test.ts :: container.test.ts > Container tests @container > Container handle should be centered | pairs=[] | note=missing_repeat_execution
+  * [] container.test.ts :: container.test.ts > Container tests @container > Container no horizontal scroll | pairs=[] | note=missing_repeat_execution
+  * [] container.test.ts :: container.test.ts > Container tests @container > Convert to container does not show when only containers are on the page | pairs=[] | note=missing_repeat_execution
+  * [] container.test.ts :: container.test.ts > Container tests @container > Fallback image is not on top of background video AND border radius with background image | pairs=[] | note=missing_repeat_execution
+  * [] container.test.ts :: container.test.ts > Container tests @container > Gaps Control test - Check that control placeholder | pairs=[] | note=missing_repeat_execution
+  * [] container.test.ts :: container.test.ts > Container tests @container > Justify icons are displayed correctly | pairs=[] | note=missing_repeat_execution
+  * [] container.test.ts :: container.test.ts > Container tests @container > Justify icons are displayed correctly for RTL | pairs=[] | note=missing_repeat_execution
+  * [] container.test.ts :: container.test.ts > Container tests @container > Right click should add Full Width container | pairs=[] | note=missing_repeat_execution
+  * [] container.test.ts :: container.test.ts > Container tests @container > Right container padding for preset c100-c50-50 | pairs=[] | note=missing_repeat_execution
+  * [] container.test.ts :: container.test.ts > Container tests @container > Sort items in a Container using DnD | pairs=[] | note=missing_repeat_execution
+  * [] container.test.ts :: container.test.ts > Container tests @container > Spacer alignment with container column setting | pairs=[] | note=missing_repeat_execution
+  * [] container.test.ts :: container.test.ts > Container tests @container > Test container wizard | pairs=[] | note=missing_repeat_execution
+  * [] container.test.ts :: container.test.ts > Container tests @container > Test dimensions with logical properties using ltr & rtl | pairs=[] | note=missing_repeat_execution
+  * [] container.test.ts :: container.test.ts > Container tests @container > Test grid container controls | pairs=[] | note=missing_repeat_execution
+  * [] container.test.ts :: container.test.ts > Container tests @container > Test spacer inside of the container | pairs=[] | note=missing_repeat_execution
+  * [] container.test.ts :: container.test.ts > Container tests @container > Test widgets display inside the container using various directions and content width | pairs=[] | note=missing_repeat_execution
+  * [] container.test.ts :: container.test.ts > Container tests @container > Test widgets inside the container using position absolute | pairs=[] | note=missing_repeat_execution
+  * [] container.test.ts :: container.test.ts > Container tests @container > Test widgets inside the container using position fixed | pairs=[] | note=missing_repeat_execution
+  * [] container.test.ts :: container.test.ts > Container tests @container > Verify pasting of elements into the Container Element Add section | pairs=[] | note=missing_repeat_execution
+  * [] container.test.ts :: container.test.ts > Container tests @container > Widget display inside container flex wrap | pairs=[] | note=missing_repeat_execution
+  * [] container.test.ts :: container.test.ts > Container tests @container > Widgets are not editable in preview mode | pairs=[] | note=missing_repeat_execution
+  * [] context-menu.test.ts :: context-menu.test.ts > Context menu > Copy Paste widget test | pairs=[] | note=missing_repeat_execution
+  * [] context-menu.test.ts :: context-menu.test.ts > Context menu > Delete widget test | pairs=[] | note=missing_repeat_execution
+  * [] context-menu.test.ts :: context-menu.test.ts > Context menu > Duplicate widget test | pairs=[] | note=missing_repeat_execution
+  * [] context-menu.test.ts :: context-menu.test.ts > Context menu > Edit widget test | pairs=[] | note=missing_repeat_execution
+  * [] context-menu.test.ts :: context-menu.test.ts > Context menu > Open Navigator test | pairs=[] | note=missing_repeat_execution
+  * [] context-menu.test.ts :: context-menu.test.ts > Context menu > Reset widget style test | pairs=[] | note=missing_repeat_execution
+  * [] context-menu.test.ts :: context-menu.test.ts > Context menu > Style test | pairs=[] | note=missing_repeat_execution
+  * [] core/app/modules/onboarding/onboarding.test.ts :: core/app/modules/onboarding/onboarding.test.ts > On boarding @onBoarding > Onboarding Create Account Popup Open | pairs=[] | note=missing_repeat_execution
+  * [] core/app/modules/onboarding/onboarding.test.ts :: core/app/modules/onboarding/onboarding.test.ts > On boarding @onBoarding > Onboarding Good to Go Page - Open Kit Library | pairs=[] | note=missing_repeat_execution
+  * [] core/app/modules/onboarding/onboarding.test.ts :: core/app/modules/onboarding/onboarding.test.ts > On boarding @onBoarding > Onboarding Site Logo Page | pairs=[] | note=missing_repeat_execution
+  * [] core/app/modules/onboarding/onboarding.test.ts :: core/app/modules/onboarding/onboarding.test.ts > On boarding @onBoarding > Onboarding Site Name Page | pairs=[] | note=missing_repeat_execution
+  * [] core/app/modules/onboarding/onboarding.test.ts :: core/app/modules/onboarding/onboarding.test.ts > On boarding @onBoarding > Onboarding Skip to Hello Theme Page | pairs=[] | note=missing_repeat_execution
+  * [] core/app/modules/onboarding/onboarding.test.ts :: core/app/modules/onboarding/onboarding.test.ts > On boarding @onBoarding > Onboarding Upgrade Popover | pairs=[] | note=missing_repeat_execution
+  * [] core/base/document.test.ts :: core/base/document.test.ts > Document tests > Converting Gutenberg page to sections columns | pairs=[] | note=missing_repeat_execution
+  * [] core/base/document.test.ts :: core/base/document.test.ts > Document tests > converting gutenberg page to container | pairs=[] | note=missing_repeat_execution
+  * [] dark-mode.test.ts :: dark-mode.test.ts > navigator empty placeholder should be in dark mode | pairs=[] | note=missing_repeat_execution
+  * [] device-mode.test.ts :: device-mode.test.ts > Device mode > Correct device mode is returned on Desktop | pairs=[] | note=missing_repeat_execution
+  * [] editor-v2.test.ts :: editor-v2.test.ts > Editor v2 > check panel styles | pairs=[] | note=missing_repeat_execution
+  * [] editor-v2.test.ts :: editor-v2.test.ts > Editor v2 > check that app-bar exists | pairs=[] | note=missing_repeat_execution
+  * [] elements-panel.test.ts :: elements-panel.test.ts > add widgets from the panel by click | pairs=[] | note=missing_repeat_execution
+  * [] elements-panel.test.ts :: elements-panel.test.ts > block adding from panel an inner section inside an inner section | pairs=[] | note=missing_repeat_execution
+  * [] hidden-widgets-on-search.test.ts :: hidden-widgets-on-search.test.ts > Spacer widget should be shown in search result | pairs=[] | note=missing_repeat_execution
+  * [] hidden-widgets-on-search.test.ts :: hidden-widgets-on-search.test.ts > Wordpress widget should not be shown in search result | pairs=[] | note=missing_repeat_execution
+  * [] includes/elements/section/reverse-columns/reverse-columns.test.ts :: includes/elements/section/reverse-columns/reverse-columns.test.ts > Reverse Columns tests @reverse-columns > Reverse columns:All - Experiment breakpoints:Off  | pairs=[] | note=missing_repeat_execution
+  * [] includes/elements/section/reverse-columns/reverse-columns.test.ts :: includes/elements/section/reverse-columns/reverse-columns.test.ts > Reverse Columns tests @reverse-columns > Reverse columns:All - Experiment breakpoints:On | pairs=[] | note=missing_repeat_execution
+  * [] includes/elements/section/reverse-columns/reverse-columns.test.ts :: includes/elements/section/reverse-columns/reverse-columns.test.ts > Reverse Columns tests @reverse-columns > Reverse columns:laptop - Experiment breakpoints:On | pairs=[] | note=missing_repeat_execution
+  * [] includes/elements/section/reverse-columns/reverse-columns.test.ts :: includes/elements/section/reverse-columns/reverse-columns.test.ts > Reverse Columns tests @reverse-columns > Reverse columns:mobile - Experiment breakpoints:Off | pairs=[] | note=missing_repeat_execution
+  * [] includes/elements/section/reverse-columns/reverse-columns.test.ts :: includes/elements/section/reverse-columns/reverse-columns.test.ts > Reverse Columns tests @reverse-columns > Reverse columns:mobile - Experiment breakpoints:On | pairs=[] | note=missing_repeat_execution
+  * [] includes/elements/section/reverse-columns/reverse-columns.test.ts :: includes/elements/section/reverse-columns/reverse-columns.test.ts > Reverse Columns tests @reverse-columns > Reverse columns:mobile_extra - Experiment breakpoints:On | pairs=[] | note=missing_repeat_execution
+  * [] includes/elements/section/reverse-columns/reverse-columns.test.ts :: includes/elements/section/reverse-columns/reverse-columns.test.ts > Reverse Columns tests @reverse-columns > Reverse columns:tablet - Experiment breakpoints:Off | pairs=[] | note=missing_repeat_execution
+  * [] includes/elements/section/reverse-columns/reverse-columns.test.ts :: includes/elements/section/reverse-columns/reverse-columns.test.ts > Reverse Columns tests @reverse-columns > Reverse columns:tablet - Experiment breakpoints:On | pairs=[] | note=missing_repeat_execution
+  * [] includes/elements/section/reverse-columns/reverse-columns.test.ts :: includes/elements/section/reverse-columns/reverse-columns.test.ts > Reverse Columns tests @reverse-columns > Reverse columns:tablet_extra - Experiment breakpoints:On | pairs=[] | note=missing_repeat_execution
+  * [] includes/elements/section/reverse-columns/reverse-columns.test.ts :: includes/elements/section/reverse-columns/reverse-columns.test.ts > Reverse Columns tests @reverse-columns > Reverse columns:widescreen - Experiment breakpoints:On | pairs=[] | note=missing_repeat_execution
+  * [] includes/elements/section/stretch-section.test.ts :: includes/elements/section/stretch-section.test.ts > Stretch section | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/google-maps.test.ts :: includes/widgets/google-maps.test.ts > Verify Google maps controls | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/icon-list.test.ts :: includes/widgets/icon-list.test.ts > Icon List > Test vertical alignment of the icons | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/icon.test.ts :: includes/widgets/icon.test.ts > Icon and social icon widget tests > Enable SVG fit-to-size | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/icon.test.ts :: includes/widgets/icon.test.ts > Icon and social icon widget tests > Social icons: upload svg | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/icons/icons-brands.test.ts :: includes/widgets/icons/icons-brands.test.ts > Icons (FA Brands) > Inline Icons experiment status - active | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/icons/icons-brands.test.ts :: includes/widgets/icons/icons-brands.test.ts > Icons (FA Brands) > Inline Icons experiment status - inactive | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/image-carousel.test.ts :: includes/widgets/image-carousel.test.ts > Image carousel tests > Accessibility test | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/image-carousel.test.ts :: includes/widgets/image-carousel.test.ts > Image carousel tests > Image Carousel | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/image-carousel.test.ts :: includes/widgets/image-carousel.test.ts > Image carousel tests > Image Carousel Responsive Spacing | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/image-carousel.test.ts :: includes/widgets/image-carousel.test.ts > Image carousel tests > Image caption test | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/image.test.ts :: includes/widgets/image.test.ts > Image widget tests @styleguide_image_link > Lightbox image captions aligned center | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/image.test.ts :: includes/widgets/image.test.ts > Image widget tests @styleguide_image_link > image-box: Custom image size test | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/image.test.ts :: includes/widgets/image.test.ts > Image widget tests @styleguide_image_link > image-box: Image size test | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/image.test.ts :: includes/widgets/image.test.ts > Image widget tests @styleguide_image_link > image: Custom image size test | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/image.test.ts :: includes/widgets/image.test.ts > Image widget tests @styleguide_image_link > image: Image size test | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/rating/accessibility-structured-data.test.ts :: includes/widgets/rating/accessibility-structured-data.test.ts > Accessibility & Structured data @rating > Accessibility & Structured data | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/rating/content-panel.test.ts :: includes/widgets/rating/content-panel.test.ts > Rating content panel - Icon Experiment active @rating > Functionality test - Icon Experiment: active | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/rating/content-panel.test.ts :: includes/widgets/rating/content-panel.test.ts > Rating content panel - Icon Experiment inactive @rating > Functionality test - Icon Experiment: inactive | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/rating/style-panel.test.ts :: includes/widgets/rating/style-panel.test.ts > Rating style panel - Icon Experiment: active @rating > Rating flex-wrap styling: active | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/rating/style-panel.test.ts :: includes/widgets/rating/style-panel.test.ts > Rating style panel - Icon Experiment: active @rating > Styling test - Icon Experiment: active | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/rating/style-panel.test.ts :: includes/widgets/rating/style-panel.test.ts > Rating style panel - Icon Experiment: inactive @rating > Rating flex-wrap styling: inactive | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/rating/style-panel.test.ts :: includes/widgets/rating/style-panel.test.ts > Rating style panel - Icon Experiment: inactive @rating > Styling test - Icon Experiment: inactive | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/tabs.test.ts :: includes/widgets/tabs.test.ts > Tabs widget tests > Ensure the old tabs widget is telling deprecation warning message | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/tabs.test.ts :: includes/widgets/tabs.test.ts > Tabs widget tests > Tabs widget sanity test | pairs=[] | note=missing_repeat_execution
+  * [] includes/widgets/text-path.test.ts :: includes/widgets/text-path.test.ts > Custom path type | pairs=[] | note=missing_repeat_execution
+  * [] lighthouse.test.ts :: lighthouse.test.ts > Lighthouse tests > Accordion widget test | pairs=[] | note=missing_repeat_execution
+  * [] link.test.ts :: link.test.ts > Testing link control for widgets: @styleguide_image_link > Verify button link control | pairs=[] | note=missing_repeat_execution
+  * [] link.test.ts :: link.test.ts > Testing link control for widgets: @styleguide_image_link > Verify heading link control | pairs=[] | note=missing_repeat_execution
+  * [] link.test.ts :: link.test.ts > Testing link control for widgets: @styleguide_image_link > Verify icon link control | pairs=[] | note=missing_repeat_execution
+  * [] link.test.ts :: link.test.ts > Testing link control for widgets: @styleguide_image_link > Verify image link control | pairs=[] | note=missing_repeat_execution
+  * [] link.test.ts :: link.test.ts > Testing link control for widgets: @styleguide_image_link > Verify image-box link control | pairs=[] | note=missing_repeat_execution
+  * [] link.test.ts :: link.test.ts > Testing link control for widgets: @styleguide_image_link > Verify image-carousel link control | pairs=[] | note=missing_repeat_execution
+  * [] link.test.ts :: link.test.ts > Testing link control for widgets: @styleguide_image_link > Verify social-icons link control | pairs=[] | note=missing_repeat_execution
+  * [] link.test.ts :: link.test.ts > Testing link control for widgets: @styleguide_image_link > Verify text-path link control | pairs=[] | note=missing_repeat_execution
+  * [] modules/ai/ai-button.test.ts :: modules/ai/ai-button.test.ts > AI @ai > AI Button | pairs=[] | note=missing_repeat_execution
+  * [] modules/ai/assets/js/editor/components/prompt-history/history-button.test.ts :: modules/ai/assets/js/editor/components/prompt-history/history-button.test.ts > AI @ai > Prompt History Button | pairs=[] | note=missing_repeat_execution
+  * [] modules/ai/assets/js/editor/components/prompt-history/index.test.ts :: modules/ai/assets/js/editor/components/prompt-history/index.test.ts > AI @ai > Prompt History - Code | pairs=[] | note=missing_repeat_execution
+  * [] modules/ai/assets/js/editor/components/prompt-history/index.test.ts :: modules/ai/assets/js/editor/components/prompt-history/index.test.ts > AI @ai > Prompt History - Common | pairs=[] | note=missing_repeat_execution
+  * [] modules/ai/assets/js/editor/components/prompt-history/index.test.ts :: modules/ai/assets/js/editor/components/prompt-history/index.test.ts > AI @ai > Prompt History - Image | pairs=[] | note=missing_repeat_execution
+  * [] modules/ai/assets/js/editor/components/prompt-history/index.test.ts :: modules/ai/assets/js/editor/components/prompt-history/index.test.ts > AI @ai > Prompt History - Text | pairs=[] | note=missing_repeat_execution
+  * [] modules/ai/assets/js/editor/components/prompt-history/index.test.ts :: modules/ai/assets/js/editor/components/prompt-history/index.test.ts > AI @ai > Prompt History - a11y | pairs=[] | note=missing_repeat_execution
+  * [] modules/ai/text.test.ts :: modules/ai/text.test.ts > AI @ai > Text | pairs=[] | note=missing_repeat_execution
+  * [] modules/ai/user-information.test.ts :: modules/ai/user-information.test.ts > AI @ai > User Information | pairs=[] | note=missing_repeat_execution
+  * [] modules/favorites/assets/js/editor/types/widgets/widgets.test.ts :: modules/favorites/assets/js/editor/types/widgets/widgets.test.ts > Favorite widgets > Add favorite | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-accordion/nested-accordion-atomic-repeaters.test.ts :: modules/nested-accordion/nested-accordion-atomic-repeaters.test.ts > Nested Accordion experiment is active @nested-atomic-repeaters > Atomic repeaters functionality | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-accordion/nested-accordion-atomic-repeaters.test.ts :: modules/nested-accordion/nested-accordion-atomic-repeaters.test.ts > Nested Accordion experiment is active @nested-atomic-repeaters > Nested Accordion with inner Nested Accordion | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-accordion/nested-accordion-atomic-repeaters.test.ts :: modules/nested-accordion/nested-accordion-atomic-repeaters.test.ts > Nested Accordion experiment is active @nested-atomic-repeaters > Test with existing template | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-accordion/nested-accordion-content.test.ts :: modules/nested-accordion/nested-accordion-content.test.ts > Nested Accordion Content Tests @nested-accordion > Nested Accordion FAQ Schema | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-accordion/nested-accordion-content.test.ts :: modules/nested-accordion/nested-accordion-content.test.ts > Nested Accordion Content Tests @nested-accordion > Nested Accordion Title Icon and Text Vertical Alignment | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-accordion/nested-accordion-content.test.ts :: modules/nested-accordion/nested-accordion-content.test.ts > Nested Accordion Content Tests @nested-accordion > Nested Accordion Title, Text and Icon Position | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-accordion/nested-accordion-content.test.ts :: modules/nested-accordion/nested-accordion-content.test.ts > Nested Accordion Content Tests @nested-accordion > Nested Accordion animation | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-accordion/nested-accordion-content.test.ts :: modules/nested-accordion/nested-accordion-content.test.ts > Nested Accordion Content Tests @nested-accordion > Nested Accordion test SVG Icon and No Icon | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-accordion/nested-accordion-content.test.ts :: modules/nested-accordion/nested-accordion-content.test.ts > Nested Accordion Content Tests @nested-accordion > Nested Accordion test SVG Icon and No Icon when Title Icons is disabled | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-accordion/nested-accordion-icon.test.ts :: modules/nested-accordion/nested-accordion-icon.test.ts > Nested Accordion Title Icon and Text No Overlap @nested-accordion > Nested Accordion Title Icon and Text No Overlap | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-accordion/nested-accordion-style.test.ts :: modules/nested-accordion/nested-accordion-style.test.ts > Nested Accordion Style Tests @nested-accordion > Accordion style tests | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-accordion/nested-accordion-style.test.ts :: modules/nested-accordion/nested-accordion-style.test.ts > Nested Accordion Style Tests @nested-accordion > Content style tests | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-accordion/nested-accordion-style.test.ts :: modules/nested-accordion/nested-accordion-style.test.ts > Nested Accordion Style Tests @nested-accordion > Header style tests | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-accordion/nested-accordion-style.test.ts :: modules/nested-accordion/nested-accordion-style.test.ts > Nested Accordion Style Tests @nested-accordion > Header style tests - Text Stroke and Shadow | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-accordion/nested-accordion.test.ts :: modules/nested-accordion/nested-accordion.test.ts > Nested Accordion experiment inactive @nested-accordion > Nested-accordion should not appear in widgets panel | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-accordion/nested-accordion.test.ts :: modules/nested-accordion/nested-accordion.test.ts > Nested Accordion experiment is active @nested-accordion > Accessibility inside the Editor | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-accordion/nested-accordion.test.ts :: modules/nested-accordion/nested-accordion.test.ts > Nested Accordion experiment is active @nested-accordion > Accessibility on the Front End | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-accordion/nested-accordion.test.ts :: modules/nested-accordion/nested-accordion.test.ts > Nested Accordion experiment is active @nested-accordion > General Test | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-accordion/nested-accordion.test.ts :: modules/nested-accordion/nested-accordion.test.ts > Nested Accordion experiment is active @nested-accordion > Nested Accordion Visual Regression Test | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-accordion/nested-accordion.test.ts :: modules/nested-accordion/nested-accordion.test.ts > Nested Accordion experiment is active @nested-accordion > Nested Accordion stays full width in container Direction Row | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-accordion/nested-accordion.test.ts :: modules/nested-accordion/nested-accordion.test.ts > Nested Accordion experiment is active @nested-accordion > Nested Accordion with inner Nested Accordion | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs-atomic-repeaters.test.ts :: modules/nested-tabs/nested-tabs-atomic-repeaters.test.ts > Nested Tabs experiment is active @nested-atomic-repeaters > Repeaters functionality Test | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Accessibility inside the Editor | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Accessibility on the Front End | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Check Gap between tabs and Space between tabs controls in mobile view | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Check if the hover style changes the normal tab styling | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Check if the icons are visible on mobile display on the front end | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Check if the svg icons are visible on mobile display on the front end | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Check none breakpoint | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Check that background video is loaded in multiple content containers | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Check that icon color does not affect the tab text color | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Check that the hover affects non-active tab only | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Check the icon size on frontend | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Check title long title alignment | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Check title width inside the accordion mode | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Check visibility of icon svg file when font icons experiment is active | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Check widget content styling doesn't override the content container styling when they are used together | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > General test | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Nested tabs check flex wrap | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Nested tabs horizontal scroll | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Nested tabs horizontal scroll - rtl | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Nested tabs stretch for right direction | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Nested tabs stretch for top direction | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Responsive breakpoints for Nested Tabs | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Tabs and containers are duplicated correctly | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Test swiper based carousel works as expected when switching to a new tab | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Test the container width type | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Test the hover animation | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Test the nested tabs behaviour when using container flex row | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Title alignment setting | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Verify that the custom hover color doesn't affect the active tab color | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Verify that the icons don't disappear when the tab title is updated | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Verify that the tab activation works correctly | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Verify that the tab sizes don't shrink when adding a widget in the content section. | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Verify that the tab width doesn't change when changing between normal and active state | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Verify the correct hover effect with screenshots | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Verify the correct relationships between normal, hover and active styling | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Verify the correct working of the title alignment | pairs=[] | note=missing_repeat_execution
+  * [] modules/nested-tabs/nested-tabs.test.ts :: modules/nested-tabs/nested-tabs.test.ts > Nested Tabs tests @nested-tabs > Verify the separation of the parent and child nested tabs styling | pairs=[] | note=missing_repeat_execution
+  * [] modules/promotions/promotions.test.ts :: modules/promotions/promotions.test.ts > Promotion tests @promotions > Context Menu Promotions - Free to Pro | pairs=[] | note=missing_repeat_execution
+  * [] modules/promotions/promotions.test.ts :: modules/promotions/promotions.test.ts > Promotion tests @promotions > Menu Items Promotions - screenshots | pairs=[] | note=missing_repeat_execution
+  * [] modules/promotions/promotions.test.ts :: modules/promotions/promotions.test.ts > Promotion tests @promotions > Modal Promotions screenshots | pairs=[] | note=missing_repeat_execution
+  * [] modules/promotions/promotions.test.ts :: modules/promotions/promotions.test.ts > Promotion tests @promotions > Promotions - Free to Pro - Admin top bar | pairs=[] | note=missing_repeat_execution
+  * [] modules/promotions/promotions.test.ts :: modules/promotions/promotions.test.ts > Promotion tests @promotions > Promotions - Free to Pro - Navigator | pairs=[] | note=missing_repeat_execution
+  * [] modules/promotions/promotions.test.ts :: modules/promotions/promotions.test.ts > Promotion tests @promotions > Promotions - Free to Pro - Navigator - Dark Mode | pairs=[] | note=missing_repeat_execution
+  * [] modules/promotions/promotions.test.ts :: modules/promotions/promotions.test.ts > Promotion tests @promotions > Promotions - Sticky Free to Pro - Editor- Top Bar Off | pairs=[] | note=missing_repeat_execution
+  * [] modules/promotions/promotions.test.ts :: modules/promotions/promotions.test.ts > Promotion tests @promotions > Promotions - Sticky Free to Pro - Top Bar On | pairs=[] | note=missing_repeat_execution
+  * [] modules/styleguide/styleguide.test.ts :: modules/styleguide/styleguide.test.ts > Styleguide Preview tests @styleguide_image_link > Adding and removing new colors | pairs=[] | note=missing_repeat_execution
+  * [] modules/styleguide/styleguide.test.ts :: modules/styleguide/styleguide.test.ts > Styleguide Preview tests @styleguide_image_link > Adding and removing new fonts | pairs=[] | note=missing_repeat_execution
+  * [] modules/styleguide/styleguide.test.ts :: modules/styleguide/styleguide.test.ts > Styleguide Preview tests @styleguide_image_link > Change color title | pairs=[] | note=missing_repeat_execution
+  * [] modules/styleguide/styleguide.test.ts :: modules/styleguide/styleguide.test.ts > Styleguide Preview tests @styleguide_image_link > Change font title | pairs=[] | note=missing_repeat_execution
+  * [] modules/styleguide/styleguide.test.ts :: modules/styleguide/styleguide.test.ts > Styleguide Preview tests @styleguide_image_link > Changed color in picker to reflect in styleguide | pairs=[] | note=missing_repeat_execution
+  * [] modules/styleguide/styleguide.test.ts :: modules/styleguide/styleguide.test.ts > Styleguide Preview tests @styleguide_image_link > Changed font values in picker to reflect in styleguide | pairs=[] | note=missing_repeat_execution
+  * [] modules/styleguide/styleguide.test.ts :: modules/styleguide/styleguide.test.ts > Styleguide Preview tests @styleguide_image_link > Clicking header buttons makes relevant area visible | pairs=[] | note=missing_repeat_execution
+  * [] modules/styleguide/styleguide.test.ts :: modules/styleguide/styleguide.test.ts > Styleguide Preview tests @styleguide_image_link > Clicks on color trigger picker state and active state | pairs=[] | note=missing_repeat_execution
+  * [] modules/styleguide/styleguide.test.ts :: modules/styleguide/styleguide.test.ts > Styleguide Preview tests @styleguide_image_link > Clicks on font trigger picker state and active state | pairs=[] | note=missing_repeat_execution
+  * [] modules/styleguide/styleguide.test.ts :: modules/styleguide/styleguide.test.ts > Styleguide Preview tests @styleguide_image_link > Disabling Styleguide Preview at Global Colors hides the Styleguide Modal and updates user preferences | pairs=[] | note=missing_repeat_execution
+  * [] modules/styleguide/styleguide.test.ts :: modules/styleguide/styleguide.test.ts > Styleguide Preview tests @styleguide_image_link > Disabling Styleguide Preview at Global Typography hides the Styleguide Modal and updates user preferences | pairs=[] | note=missing_repeat_execution
+  * [] modules/styleguide/styleguide.test.ts :: modules/styleguide/styleguide.test.ts > Styleguide Preview tests @styleguide_image_link > Disabling Styleguide Preview user preference disables Styleguide Preview at Global Colors and Global Typography | pairs=[] | note=missing_repeat_execution
+  * [] modules/styleguide/styleguide.test.ts :: modules/styleguide/styleguide.test.ts > Styleguide Preview tests @styleguide_image_link > Enabling Styleguide Preview at Global Colors shows the Styleguide Modal and updates user preferences | pairs=[] | note=missing_repeat_execution
+  * [] modules/styleguide/styleguide.test.ts :: modules/styleguide/styleguide.test.ts > Styleguide Preview tests @styleguide_image_link > Enabling Styleguide Preview at Global Typography shows the Styleguide Modal and updates user preferences | pairs=[] | note=missing_repeat_execution
+  * [] modules/styleguide/styleguide.test.ts :: modules/styleguide/styleguide.test.ts > Styleguide Preview tests @styleguide_image_link > Enabling Styleguide Preview user preference enabled Styleguide Preview at Global Colors and Global Typography | pairs=[] | note=missing_repeat_execution
+  * [] modules/styleguide/styleguide.test.ts :: modules/styleguide/styleguide.test.ts > Styleguide Preview tests @styleguide_image_link > Switching between tabs makes relevant area visible | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "addon-elements-for-elementor-page-builder" plugin: @pluginTester1_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "addons-for-elementor" plugin: @pluginTester1_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "anywhere-elementor" plugin: @pluginTester1_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "astra-sites" plugin: @pluginTester1_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "bdthemes-prime-slider-lite" plugin: @pluginTester1_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "code-block-for-elementor" plugin: @pluginTester2_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "connect-polylang-elementor" plugin: @pluginTester1_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "dynamic-visibility-for-elementor" plugin: @pluginTester1_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "ele-custom-skin" plugin: @pluginTester1_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "elementskit-lite" plugin: @pluginTester1_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "envato-elements" plugin: @pluginTester1_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "envato-elements" plugin: @pluginTester2_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "essential-addons-for-elementor-lite" plugin: @pluginTester1_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "exclusive-addons-for-elementor" plugin: @pluginTester1_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "happy-elementor-addons" plugin: @pluginTester2_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "header-footer-elementor" plugin: @pluginTester1_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "ht-mega-for-elementor" plugin: @pluginTester2_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "jeg-elementor-kit" plugin: @pluginTester1_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "jetgridbuilder" plugin: @pluginTester1_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "jetgridbuilder" plugin: @pluginTester2_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "jetsticky-for-elementor" plugin: @pluginTester1_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "jetsticky-for-elementor" plugin: @pluginTester2_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "jetwidgets-for-elementor" plugin: @pluginTester2_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "make-column-clickable-elementor" plugin: @pluginTester1_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "metform" plugin: @pluginTester1_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "music-player-for-elementor" plugin: @pluginTester1_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "ooohboi-steroids-for-elementor" plugin: @pluginTester1_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "post-grid-elementor-addon" plugin: @pluginTester2_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "powerpack-lite-for-elementor" plugin: @pluginTester2_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "premium-addons-for-elementor" plugin: @pluginTester2_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "rife-elementor-extensions" plugin: @pluginTester2_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "royal-elementor-addons" plugin: @pluginTester2_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "sb-elementor-contact-form-db" plugin: @pluginTester2_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "skyboot-custom-icons-for-elementor" plugin: @pluginTester2_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "sticky-header-effects-for-elementor" plugin: @pluginTester2_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "stratum" plugin: @pluginTester1_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "the-plus-addons-for-elementor-page-builder" plugin: @pluginTester1_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "timeline-widget-addon-for-elementor" plugin: @pluginTester2_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "tutor-lms-elementor-addons" plugin: @pluginTester2_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: containers > "wunderwp" plugin: @pluginTester1_containers | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "addon-elements-for-elementor-page-builder" plugin: @pluginTester1_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "addons-for-elementor" plugin: @pluginTester1_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "anywhere-elementor" plugin: @pluginTester1_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "astra-sites" plugin: @pluginTester1_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "bdthemes-prime-slider-lite" plugin: @pluginTester1_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "code-block-for-elementor" plugin: @pluginTester2_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "connect-polylang-elementor" plugin: @pluginTester1_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "dynamic-visibility-for-elementor" plugin: @pluginTester1_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "ele-custom-skin" plugin: @pluginTester1_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "elementskit-lite" plugin: @pluginTester1_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "envato-elements" plugin: @pluginTester1_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "envato-elements" plugin: @pluginTester2_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "essential-addons-for-elementor-lite" plugin: @pluginTester1_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "exclusive-addons-for-elementor" plugin: @pluginTester1_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "happy-elementor-addons" plugin: @pluginTester2_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "header-footer-elementor" plugin: @pluginTester1_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "ht-mega-for-elementor" plugin: @pluginTester2_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "jeg-elementor-kit" plugin: @pluginTester1_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "jetgridbuilder" plugin: @pluginTester1_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "jetgridbuilder" plugin: @pluginTester2_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "jetsticky-for-elementor" plugin: @pluginTester1_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "jetsticky-for-elementor" plugin: @pluginTester2_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "jetwidgets-for-elementor" plugin: @pluginTester2_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "make-column-clickable-elementor" plugin: @pluginTester1_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "metform" plugin: @pluginTester1_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "music-player-for-elementor" plugin: @pluginTester1_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "ooohboi-steroids-for-elementor" plugin: @pluginTester1_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "post-grid-elementor-addon" plugin: @pluginTester2_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "powerpack-lite-for-elementor" plugin: @pluginTester2_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "premium-addons-for-elementor" plugin: @pluginTester2_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "rife-elementor-extensions" plugin: @pluginTester2_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "royal-elementor-addons" plugin: @pluginTester2_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "sb-elementor-contact-form-db" plugin: @pluginTester2_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "skyboot-custom-icons-for-elementor" plugin: @pluginTester2_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "sticky-header-effects-for-elementor" plugin: @pluginTester2_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "stratum" plugin: @pluginTester1_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "the-plus-addons-for-elementor-page-builder" plugin: @pluginTester1_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "timeline-widget-addon-for-elementor" plugin: @pluginTester2_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "tutor-lms-elementor-addons" plugin: @pluginTester2_sections | pairs=[] | note=missing_repeat_execution
+  * [] plugin-tester-pro.test.ts :: plugin-tester-pro.test.ts > Plugin tester tests: sections > "wunderwp" plugin: @pluginTester1_sections | pairs=[] | note=missing_repeat_execution
+  * [] section.test.ts :: section.test.ts > Section tests > Verify that elements are in the correct order after passing into a new section | pairs=[] | note=missing_repeat_execution
+  * [] video.test.ts :: video.test.ts > Video tests inside a container @video > Choose image test | pairs=[] | note=missing_repeat_execution
+  * [] video.test.ts :: video.test.ts > Video tests inside a container @video > Lightbox video test | pairs=[] | note=missing_repeat_execution
+  * [] video.test.ts :: video.test.ts > Video tests inside a container @video > Verify Video Promotions | pairs=[] | note=missing_repeat_execution
+  * [] video.test.ts :: video.test.ts > Video tests inside a container @video > Verify that there is no gap between the video widget and the container | pairs=[] | note=missing_repeat_execution
+  * [] video.test.ts :: video.test.ts > Video tests inside a container @video > dailymotion controls and link test | pairs=[] | note=missing_repeat_execution
+  * [] video.test.ts :: video.test.ts > Video tests inside a container @video > vimeo controls and link test | pairs=[] | note=missing_repeat_execution
+  * [] video.test.ts :: video.test.ts > Video tests inside a container @video > youtube controls and link test | pairs=[] | note=missing_repeat_execution
+  * [] video.test.ts :: video.test.ts > Video tests inside a section > Verify that there is no gap between the video widget and the section | pairs=[] | note=missing_repeat_execution
+  * [] widgets.test.ts :: widgets.test.ts > Widget tests > Widget Transform controls | pairs=[] | note=missing_repeat_execution

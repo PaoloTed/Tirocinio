@@ -1,0 +1,34 @@
+test,file,class,20261223_091022_NORMAL_1,20261223_091022_NORMAL_2,20261223_091105_REVERSE,20261223_091105_NORMAL_3,20261223_091139_RANDOM_1_s101,20261223_091139_RANDOM_2_s102,20261223_091212_RANDOM_3_s103
+[chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > cosmos.fixture.json > contains fixture data,domDev.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > cosmos.fixture.json > contains fixture renderer URL,domDev.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > cosmos.fixture.json > contains renderer URL,domDev.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > homepage > displays welcome message,domDev.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > homepage > has document title,domDev.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > homepage > shows renderer connected notification,domDev.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > nav > expands tree view items,domDev.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > nav > renders tree view root items,domDev.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > select fixture > renders searched fixture,domDev.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > select fixture > renders selected fixtures,domDev.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > select fixture > renders updated fixture,domDev.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > select fixture > uses search key shortcut in renderer iframe,domDev.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domDev.spec.ts :: domDev.spec.ts > DOM dev > static path > serves static asset,domDev.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > cosmos.fixture.json > contains fixture data,domExport.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > cosmos.fixture.json > contains fixture renderer URL,domExport.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > cosmos.fixture.json > contains renderer URL,domExport.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > homepage > displays welcome message,domExport.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > homepage > has document title,domExport.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > homepage > shows renderer connected notification,domExport.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > nav > expands tree view items,domExport.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > nav > renders tree view root items,domExport.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > select fixture > renders searched fixture,domExport.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > select fixture > renders selected fixtures,domExport.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > select fixture > renders updated fixture,domExport.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > select fixture > uses search key shortcut in renderer iframe,domExport.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] domExport.spec.ts :: domExport.spec.ts > DOM export > static path > serves static asset,domExport.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] native.spec.ts :: native.spec.ts > Native > homepage > displays welcome message,native.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] native.spec.ts :: native.spec.ts > Native > homepage > has document title,native.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] native.spec.ts :: native.spec.ts > Native > imports file > has decorator paths,native.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] native.spec.ts :: native.spec.ts > Native > imports file > has fixture paths,native.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] native.spec.ts :: native.spec.ts > Native > imports file > has port option,native.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] native.spec.ts :: native.spec.ts > Native > nav > renders tree view root items,native.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] native.spec.ts :: native.spec.ts > Native > select fixture > renders selected fixtures,native.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL

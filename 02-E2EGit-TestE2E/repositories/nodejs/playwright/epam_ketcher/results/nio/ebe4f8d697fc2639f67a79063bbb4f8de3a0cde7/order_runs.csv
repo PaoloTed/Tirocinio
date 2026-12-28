@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261223_133601_SELF_REPEAT_1,epam_ketcher,ebe4f8d697fc2639f67a79063bbb4f8de3a0cde7,SELF_REPEAT,,3178,2959,219,0,41062854

@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261223_095142_ENTIRE_SUITE,facebook_lexical,4c37c107fd,ENTIRE_SUITE,417,834,394,0,0,1,22,1247617

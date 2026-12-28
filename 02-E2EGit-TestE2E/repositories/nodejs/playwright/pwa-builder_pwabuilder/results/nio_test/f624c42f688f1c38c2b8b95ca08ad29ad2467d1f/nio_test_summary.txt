@@ -1,0 +1,16 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): f624c42f688f1c38c2b8b95ca08ad29ad2467d1f ===
+Run registrate: 1 | Test unici: 5 | NIO Candidate Rate: 0.00% | Durata totale: 3.8s
+
+  - IDEMPOTENT_PASS : 0
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 0
+  - MIXED_FLAKY     : 0
+  - OTHER           : 5
+
+[OTHER] (5):
+  * [chromium] basic.spec.ts :: basic.spec.ts > ensure application loads home page | pairs=[] | note=missing_repeat_execution
+  * [chromium] packaging.spec.ts :: packaging.spec.ts > Ensure demo app can be packaged for Android | pairs=[] | note=missing_repeat_execution
+  * [chromium] packaging.spec.ts :: packaging.spec.ts > Ensure demo app can be packaged for Windows | pairs=[] | note=missing_repeat_execution
+  * [chromium] report-card.spec.ts :: report-card.spec.ts > ensure Package For Stores button is not disabled for demo app | pairs=[] | note=missing_repeat_execution
+  * [chromium] report-card.spec.ts :: report-card.spec.ts > ensure demo app is testable | pairs=[] | note=missing_repeat_execution

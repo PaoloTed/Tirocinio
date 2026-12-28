@@ -1,0 +1,24 @@
+=== Analisi Ordine: ebe4f8d697fc2639f67a79063bbb4f8de3a0cde7 ===
+Run: 16 | Test unici: 1589 | OD Rate: 0.19%
+
+  - CLEAN        : 1477
+  - ALWAYS_FAIL  : 108
+  - NOD_FLAKY    : 1
+  - OD_VICTIM    : 3
+  - OD_BRITTLE   : 0
+  - OD_CANDIDATE : 0
+  - SKIPPED      : 0
+  - OTHER        : 0
+
+[OD_VICTIM] (3):
+  * [chromium] Settings/Stereochemistry/ignore-chiral-flag.spec.ts :: Settings/Stereochemistry/ignore-chiral-flag.spec.ts > Ignore Chiral Flag > Verify absence "Enhanced Stereochemistry" group Label Behavior with Undo | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS', 'PASS', 'PASS']
+  * [chromium] Structure-Creating-&-Editing/Actions-With-Structures/Selection-Tool/bond-properties.spec.ts :: Structure-Creating-&-Editing/Actions-With-Structures/Selection-Tool/bond-properties.spec.ts > Bond Properties > `Type` field: verification - 1/3 navigate with down and up | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS', 'PASS', 'PASS']
+  * [chromium] Templates/Template-Manipulations/Template-manipulations.spec.ts :: Templates/Template-Manipulations/Template-manipulations.spec.ts > Template Manupulations > Templates - Manipulations with Selection Tool | normal=['PASS', 'PASS', 'PASS'] | iso=['PASS', 'PASS', 'PASS']
+
+[NOD_FLAKY] (1):
+  * [chromium] Structure-Creating-&-Editing/Simple-Objects/action-on-simple-objects.spec.ts :: Structure-Creating-&-Editing/Simple-Objects/action-on-simple-objects.spec.ts > Action on simples objects > Simple Objects - Adding structure to simple objects | normal=['FAIL', 'PASS', 'PASS'] | iso=[]
+
+File candidati OD:
+  - Settings/Stereochemistry/ignore-chiral-flag.spec.ts
+  - Structure-Creating-&-Editing/Actions-With-Structures/Selection-Tool/bond-properties.spec.ts
+  - Templates/Template-Manipulations/Template-manipulations.spec.ts

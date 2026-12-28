@@ -1,0 +1,8 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261223_200028_NORMAL_2,sefaria_sefaria-project,cb986ae329,NORMAL,,33,9,24,0,1467180
+20261223_200028_NORMAL_1,sefaria_sefaria-project,cb986ae329,NORMAL,,33,9,24,0,1472467
+20261223_202457_NORMAL_3,sefaria_sefaria-project,cb986ae329,NORMAL,,33,9,24,0,1465842
+20261223_202503_REVERSE,sefaria_sefaria-project,cb986ae329,REVERSE,,33,9,24,0,1467910
+20261223_204924_RANDOM_1_s101,sefaria_sefaria-project,cb986ae329,RANDOM,101,33,9,24,0,1465860
+20261223_204932_RANDOM_2_s102,sefaria_sefaria-project,cb986ae329,RANDOM,102,33,9,24,0,1466732
+20261223_211351_RANDOM_3_s103,sefaria_sefaria-project,cb986ae329,RANDOM,103,33,9,24,0,1465635

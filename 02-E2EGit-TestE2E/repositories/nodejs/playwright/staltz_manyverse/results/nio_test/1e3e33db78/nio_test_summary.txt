@@ -1,0 +1,46 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 1e3e33db78 ===
+Run registrate: 1 | Test unici: 35 | NIO Candidate Rate: 0.00% | Durata totale: 51.4s
+
+  - IDEMPOTENT_PASS : 0
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 35
+  - MIXED_FLAKY     : 0
+  - OTHER           : 0
+
+[ALWAYS_FAIL] (35):
+  * [] central.test.ts :: central.test.ts > central > activity tab | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] central.test.ts :: central.test.ts > central > back to public tab | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] central.test.ts :: central.test.ts > central > connections tab | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] central.test.ts :: central.test.ts > central > private tab | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] central.test.ts :: central.test.ts > central > public tab | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] compose-attach.test.ts :: compose-attach.test.ts > compose attachments > insert at the beginning with no selection | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] compose-attach.test.ts :: compose-attach.test.ts > compose attachments > insert at the beginning with partial selection | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] compose-attach.test.ts :: compose-attach.test.ts > compose attachments > insert at the end with no selection | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] compose-attach.test.ts :: compose-attach.test.ts > compose attachments > insert at the end with partial selection | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] compose-attach.test.ts :: compose-attach.test.ts > compose attachments > insert at the middle with partial selection | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] compose-attach.test.ts :: compose-attach.test.ts > compose attachments > insert in the middle with no selection | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] compose-attach.test.ts :: compose-attach.test.ts > compose attachments > insert when empty | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] compose-attach.test.ts :: compose-attach.test.ts > compose attachments > insert with full selection | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] compose-attach.test.ts :: compose-attach.test.ts > compose attachments > opens | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] compose-content-warning.test.ts :: compose-content-warning.test.ts > compose with content warning > can add content warning | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] compose-content-warning.test.ts :: compose-content-warning.test.ts > compose with content warning > can publish | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] compose-content-warning.test.ts :: compose-content-warning.test.ts > compose with content warning > can see my post on the feed and read it | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] compose-content-warning.test.ts :: compose-content-warning.test.ts > compose with content warning > can write on the text field | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] compose-content-warning.test.ts :: compose-content-warning.test.ts > compose with content warning > compose screen indicates existence of content warning | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] compose-content-warning.test.ts :: compose-content-warning.test.ts > compose with content warning > opens | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] compose-draft-save.test.ts :: compose-draft-save.test.ts > save compose draft > can see saved draft content | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] compose-draft-save.test.ts :: compose-draft-save.test.ts > save compose draft > compose button visually indicates draft existence | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] compose-draft-save.test.ts :: compose-draft-save.test.ts > save compose draft > input post content | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] compose-draft-save.test.ts :: compose-draft-save.test.ts > save compose draft > opens | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] compose.test.ts :: compose.test.ts > compose > can see my post on the feed | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] compose.test.ts :: compose.test.ts > compose > can write on the text field | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] compose.test.ts :: compose.test.ts > compose > opens | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] rogue-post.test.ts :: rogue-post.test.ts > resilient to rogue post msg with .text missing > renders post author | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] welcome.test.ts :: welcome.test.ts > welcome > account | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] welcome.test.ts :: welcome.test.ts > welcome > connections | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] welcome.test.ts :: welcome.test.ts > welcome > in construction | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] welcome.test.ts :: welcome.test.ts > welcome > moderation | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] welcome.test.ts :: welcome.test.ts > welcome > off the grid | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] welcome.test.ts :: welcome.test.ts > welcome > overview | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'
+  * [] welcome.test.ts :: welcome.test.ts > welcome > permanence | pairs=[('FAIL', 'FAIL')] | err=ENOENT: no such file or directory, scandir '/app/desktop/outputs'

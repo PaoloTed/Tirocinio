@@ -1,0 +1,36 @@
+test,file,class,20261224_001125_NORMAL_1,20261224_001125_NORMAL_2,20261224_001135_NORMAL_3,20261224_001135_REVERSE,20261224_001145_RANDOM_2_s102,20261224_001145_RANDOM_1_s101,20261224_001155_RANDOM_3_s103
+[] central.test.ts :: central.test.ts > central > activity tab,central.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] central.test.ts :: central.test.ts > central > back to public tab,central.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] central.test.ts :: central.test.ts > central > connections tab,central.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] central.test.ts :: central.test.ts > central > private tab,central.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] central.test.ts :: central.test.ts > central > public tab,central.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[] compose-attach.test.ts :: compose-attach.test.ts > compose attachments > insert at the beginning with no selection,compose-attach.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] compose-attach.test.ts :: compose-attach.test.ts > compose attachments > insert at the beginning with partial selection,compose-attach.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] compose-attach.test.ts :: compose-attach.test.ts > compose attachments > insert at the end with no selection,compose-attach.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] compose-attach.test.ts :: compose-attach.test.ts > compose attachments > insert at the end with partial selection,compose-attach.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] compose-attach.test.ts :: compose-attach.test.ts > compose attachments > insert at the middle with partial selection,compose-attach.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] compose-attach.test.ts :: compose-attach.test.ts > compose attachments > insert in the middle with no selection,compose-attach.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] compose-attach.test.ts :: compose-attach.test.ts > compose attachments > insert when empty,compose-attach.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] compose-attach.test.ts :: compose-attach.test.ts > compose attachments > insert with full selection,compose-attach.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] compose-attach.test.ts :: compose-attach.test.ts > compose attachments > opens,compose-attach.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[] compose-content-warning.test.ts :: compose-content-warning.test.ts > compose with content warning > can add content warning,compose-content-warning.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] compose-content-warning.test.ts :: compose-content-warning.test.ts > compose with content warning > can publish,compose-content-warning.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] compose-content-warning.test.ts :: compose-content-warning.test.ts > compose with content warning > can see my post on the feed and read it,compose-content-warning.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] compose-content-warning.test.ts :: compose-content-warning.test.ts > compose with content warning > can write on the text field,compose-content-warning.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] compose-content-warning.test.ts :: compose-content-warning.test.ts > compose with content warning > compose screen indicates existence of content warning,compose-content-warning.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] compose-content-warning.test.ts :: compose-content-warning.test.ts > compose with content warning > opens,compose-content-warning.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[] compose-draft-save.test.ts :: compose-draft-save.test.ts > save compose draft > can see saved draft content,compose-draft-save.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] compose-draft-save.test.ts :: compose-draft-save.test.ts > save compose draft > compose button visually indicates draft existence,compose-draft-save.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] compose-draft-save.test.ts :: compose-draft-save.test.ts > save compose draft > input post content,compose-draft-save.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] compose-draft-save.test.ts :: compose-draft-save.test.ts > save compose draft > opens,compose-draft-save.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[] compose.test.ts :: compose.test.ts > compose > can see my post on the feed,compose.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] compose.test.ts :: compose.test.ts > compose > can write on the text field,compose.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] compose.test.ts :: compose.test.ts > compose > opens,compose.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[] rogue-post.test.ts :: rogue-post.test.ts > resilient to rogue post msg with .text missing > renders post author,rogue-post.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[] welcome.test.ts :: welcome.test.ts > welcome > account,welcome.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] welcome.test.ts :: welcome.test.ts > welcome > connections,welcome.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] welcome.test.ts :: welcome.test.ts > welcome > in construction,welcome.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] welcome.test.ts :: welcome.test.ts > welcome > moderation,welcome.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] welcome.test.ts :: welcome.test.ts > welcome > off the grid,welcome.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] welcome.test.ts :: welcome.test.ts > welcome > overview,welcome.test.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[] welcome.test.ts :: welcome.test.ts > welcome > permanence,welcome.test.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP

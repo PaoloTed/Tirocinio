@@ -1,0 +1,41 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 8e52f627cb ===
+Run registrate: 1 | Test unici: 30 | NIO Candidate Rate: 0.00% | Durata totale: 68.0s
+
+  - IDEMPOTENT_PASS : 0
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 30
+  - MIXED_FLAKY     : 0
+  - OTHER           : 0
+
+[ALWAYS_FAIL] (30):
+  * [] elements/pf-accordion/test/pf-accordion.e2e.ts :: elements/pf-accordion/test/pf-accordion.e2e.ts > pf-accordion > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-avatar/test/pf-avatar.e2e.ts :: elements/pf-avatar/test/pf-avatar.e2e.ts > pf-avatar > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-back-to-top/test/pf-back-to-top.e2e.ts :: elements/pf-back-to-top/test/pf-back-to-top.e2e.ts > pf-back-to-top > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-background-image/test/pf-background-image.e2e.ts :: elements/pf-background-image/test/pf-background-image.e2e.ts > pf-background-image > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-badge/test/pf-badge.e2e.ts :: elements/pf-badge/test/pf-badge.e2e.ts > pf-badge > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-banner/test/pf-banner.e2e.ts :: elements/pf-banner/test/pf-banner.e2e.ts > pf-banner > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-button/test/pf-button.e2e.ts :: elements/pf-button/test/pf-button.e2e.ts > pf-button > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-card/test/pf-card.e2e.ts :: elements/pf-card/test/pf-card.e2e.ts > pf-card > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-chip/test/pf-chip.e2e.ts :: elements/pf-chip/test/pf-chip.e2e.ts > pf-chip > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-clipboard-copy/test/pf-clipboard-copy.e2e.ts :: elements/pf-clipboard-copy/test/pf-clipboard-copy.e2e.ts > pf-clipboard-copy > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-code-block/test/pf-code-block.e2e.ts :: elements/pf-code-block/test/pf-code-block.e2e.ts > pf-code-block > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-dropdown/test/pf-dropdown.e2e.ts :: elements/pf-dropdown/test/pf-dropdown.e2e.ts > pf-dropdown > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-icon/test/pf-icon.e2e.ts :: elements/pf-icon/test/pf-icon.e2e.ts > pf-icon > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-jump-links/test/pf-jump-links.e2e.ts :: elements/pf-jump-links/test/pf-jump-links.e2e.ts > pf-jump-links > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-label/test/pf-label.e2e.ts :: elements/pf-label/test/pf-label.e2e.ts > pf-label > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-modal/test/pf-modal.e2e.ts :: elements/pf-modal/test/pf-modal.e2e.ts > pf-modal > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-panel/test/pf-panel.e2e.ts :: elements/pf-panel/test/pf-panel.e2e.ts > pf-panel > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-popover/test/pf-popover.e2e.ts :: elements/pf-popover/test/pf-popover.e2e.ts > pf-popover > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-progress-stepper/test/pf-progress-stepper.e2e.ts :: elements/pf-progress-stepper/test/pf-progress-stepper.e2e.ts > pf-progress-stepper > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-progress/test/pf-progress.e2e.ts :: elements/pf-progress/test/pf-progress.e2e.ts > pf-progress > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-select/test/pf-select.e2e.ts :: elements/pf-select/test/pf-select.e2e.ts > pf-select > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-spinner/test/pf-spinner.e2e.ts :: elements/pf-spinner/test/pf-spinner.e2e.ts > pf-spinner > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-switch/test/pf-switch.e2e.ts :: elements/pf-switch/test/pf-switch.e2e.ts > pf-switch > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-table/test/pf-table.e2e.ts :: elements/pf-table/test/pf-table.e2e.ts > pf-table > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-tabs/test/pf-tabs.e2e.ts :: elements/pf-tabs/test/pf-tabs.e2e.ts > pf-tabs > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-text-area/test/pf-text-area.e2e.ts :: elements/pf-text-area/test/pf-text-area.e2e.ts > pf-text-area > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-text-input/test/pf-text-input.e2e.ts :: elements/pf-text-input/test/pf-text-input.e2e.ts > pf-text-input > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-tile/test/pf-tile.e2e.ts :: elements/pf-tile/test/pf-tile.e2e.ts > pf-tile > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-timestamp/test/pf-timestamp.e2e.ts :: elements/pf-timestamp/test/pf-timestamp.e2e.ts > pf-timestamp > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome
+  * [] elements/pf-tooltip/test/pf-tooltip.e2e.ts :: elements/pf-tooltip/test/pf-tooltip.e2e.ts > pf-tooltip > snapshot | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1105/chrome-linux/chrome

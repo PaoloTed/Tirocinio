@@ -1,0 +1,36 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 4c37c107fd ===
+Run registrate: 1 | Test unici: 417 | NIO Candidate Rate: 0.00% | Durata totale: 1247.6s
+
+  - IDEMPOTENT_PASS : 394
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 1
+  - MIXED_FLAKY     : 0
+  - OTHER           : 22
+
+[ALWAYS_FAIL] (1):
+  * [chromium] packages/lexical-playground/__tests__/e2e/CopyAndPaste/lexical/CopyAndPaste.spec.mjs :: packages/lexical-playground/__tests__/e2e/CopyAndPaste/lexical/CopyAndPaste.spec.mjs > CopyAndPaste > Copy and paste between sections | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toEqual(expected) // deep equality
+
+[OTHER] (22):
+  * [chromium] packages/lexical-playground/__tests__/e2e/AutoScroll.spec.mjs :: packages/lexical-playground/__tests__/e2e/AutoScroll.spec.mjs > Auto scroll while typing > Can auto scroll if content editable element is scrollable (soft line break) | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] packages/lexical-playground/__tests__/e2e/AutoScroll.spec.mjs :: packages/lexical-playground/__tests__/e2e/AutoScroll.spec.mjs > Auto scroll while typing > Can auto scroll if parent element is scrollable (soft line break) | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] packages/lexical-playground/__tests__/e2e/CodeActionMenu.spec.mjs :: packages/lexical-playground/__tests__/e2e/CodeActionMenu.spec.mjs > CodeActionMenu > Can copy code, when click `Copy` button | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] packages/lexical-playground/__tests__/e2e/CopyAndPaste/lexical/CopyAndPaste.spec.mjs :: packages/lexical-playground/__tests__/e2e/CopyAndPaste/lexical/CopyAndPaste.spec.mjs > CopyAndPaste > Pasting a decorator node on a blank line inserts before the line | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] packages/lexical-playground/__tests__/e2e/Focus.spec.mjs :: packages/lexical-playground/__tests__/e2e/Focus.spec.mjs > Focus > can tab out of the editor | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] packages/lexical-playground/__tests__/e2e/Keyboard.spec.mjs :: packages/lexical-playground/__tests__/e2e/Keyboard.spec.mjs > Keyboard shortcuts > handles "insertTranspose" event from Control+T on MAC | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] packages/lexical-playground/__tests__/e2e/Links.spec.mjs :: packages/lexical-playground/__tests__/e2e/Links.spec.mjs > Links > Can handle pressing Enter at the end of a Link | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] packages/lexical-playground/__tests__/e2e/Links.spec.mjs :: packages/lexical-playground/__tests__/e2e/Links.spec.mjs > Links > Inserting text either side of links > Inserting text after links > End-of-paragraph links > Can insert text after an end-of-paragraph link, via pasting HTML | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] packages/lexical-playground/__tests__/e2e/Links.spec.mjs :: packages/lexical-playground/__tests__/e2e/Links.spec.mjs > Links > Inserting text either side of links > Inserting text after links > End-of-paragraph links > Can insert text after an end-of-paragraph link, via pasting Lexical text | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] packages/lexical-playground/__tests__/e2e/Links.spec.mjs :: packages/lexical-playground/__tests__/e2e/Links.spec.mjs > Links > Inserting text either side of links > Inserting text after links > Mid-paragraph links > Can insert text after a mid-paragraph link, via pasting HTML | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] packages/lexical-playground/__tests__/e2e/Links.spec.mjs :: packages/lexical-playground/__tests__/e2e/Links.spec.mjs > Links > Inserting text either side of links > Inserting text after links > Mid-paragraph links > Can insert text after a mid-paragraph link, via pasting Lexical text | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] packages/lexical-playground/__tests__/e2e/Links.spec.mjs :: packages/lexical-playground/__tests__/e2e/Links.spec.mjs > Links > Inserting text either side of links > Inserting text after links > Start-of-paragraph links > Can insert text after a start-of-paragraph link, via pasting HTML | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] packages/lexical-playground/__tests__/e2e/Links.spec.mjs :: packages/lexical-playground/__tests__/e2e/Links.spec.mjs > Links > Inserting text either side of links > Inserting text after links > Start-of-paragraph links > Can insert text after a start-of-paragraph link, via pasting Lexical text | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] packages/lexical-playground/__tests__/e2e/Links.spec.mjs :: packages/lexical-playground/__tests__/e2e/Links.spec.mjs > Links > Inserting text either side of links > Inserting text before links > End-of-paragraph links > Can insert text before an end-of-paragraph link, via pasting HTML | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] packages/lexical-playground/__tests__/e2e/Links.spec.mjs :: packages/lexical-playground/__tests__/e2e/Links.spec.mjs > Links > Inserting text either side of links > Inserting text before links > End-of-paragraph links > Can insert text before an end-of-paragraph link, via pasting Lexical text | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] packages/lexical-playground/__tests__/e2e/Links.spec.mjs :: packages/lexical-playground/__tests__/e2e/Links.spec.mjs > Links > Inserting text either side of links > Inserting text before links > Start-of-paragraph links > Can insert text before a start-of-paragraph link, via pasting HTML | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] packages/lexical-playground/__tests__/e2e/Links.spec.mjs :: packages/lexical-playground/__tests__/e2e/Links.spec.mjs > Links > Inserting text either side of links > Inserting text before links > Start-of-paragraph links > Can insert text before a start-of-paragraph link, via pasting Lexical text | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] packages/lexical-playground/__tests__/e2e/Selection.spec.mjs :: packages/lexical-playground/__tests__/e2e/Selection.spec.mjs > Selection > Can delete at boundary #4221 | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] packages/lexical-playground/__tests__/e2e/Selection.spec.mjs :: packages/lexical-playground/__tests__/e2e/Selection.spec.mjs > Selection > Select all (DecoratorNode at start) #4670 | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] packages/lexical-playground/__tests__/e2e/Selection.spec.mjs :: packages/lexical-playground/__tests__/e2e/Selection.spec.mjs > Selection > Select all from Node selection #4658 | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] packages/lexical-playground/__tests__/e2e/Selection.spec.mjs :: packages/lexical-playground/__tests__/e2e/Selection.spec.mjs > Selection > can delete text by line with CMD+delete | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] packages/lexical-playground/__tests__/regression/1113-link-newline-at-end.spec.mjs :: packages/lexical-playground/__tests__/regression/1113-link-newline-at-end.spec.mjs > Regression test #1113 > Selects new line when inserting a new line at the end of a link | pairs=[('SKIP', 'SKIP')] | note=

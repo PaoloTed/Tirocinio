@@ -1,0 +1,15 @@
+{
+  "repo_name": "clerkinc_javascript",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-clerkinc-js",
+  "container": "e2e-clerkinc-js",
+  "app_cwd": "/app",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app",
+  "test_cmd": "npx playwright test --config integration/playwright.config.ts --workers=1 --retries=0",
+  "single_test_timeout_s": 120,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 60
+}

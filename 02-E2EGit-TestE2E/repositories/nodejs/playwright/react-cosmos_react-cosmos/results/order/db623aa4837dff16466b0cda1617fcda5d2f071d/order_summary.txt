@@ -1,0 +1,11 @@
+=== Analisi Ordine: db623aa4837dff16466b0cda1617fcda5d2f071d ===
+Run: 7 | Test unici: 33 | OD Rate: 0.00%
+
+  - CLEAN        : 0
+  - ALWAYS_FAIL  : 33
+  - NOD_FLAKY    : 0
+  - OD_VICTIM    : 0
+  - OD_BRITTLE   : 0
+  - OD_CANDIDATE : 0
+  - SKIPPED      : 0
+  - OTHER        : 0

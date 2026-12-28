@@ -1,0 +1,16 @@
+{
+  "machine": "azure-vm1",
+  "num_container": 2,
+  "min_free_gb": 15,
+  "repos": [
+    {
+      "name": "signoz_signoz",
+      "url": "https://github.com/signoz/signoz.git",
+      "sha": "43ceb052d8",
+      "image": "e2e-signoz",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    }
+  ]
+}

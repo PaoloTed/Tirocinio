@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261223_214527_SELF_REPEAT_1,kubeshop_monokle,a931041b23,SELF_REPEAT,,0,0,0,0,0

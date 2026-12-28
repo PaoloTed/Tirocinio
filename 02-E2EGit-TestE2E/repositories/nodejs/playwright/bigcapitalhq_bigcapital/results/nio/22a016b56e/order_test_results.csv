@@ -1,0 +1,27 @@
+run_id,test_id,file,project,requested_rank,start_time,status,duration_ms,error_summary
+20261223_160137_SELF_REPEAT_1,authentication.spec.ts > authentication > login > should show the login page.,authentication.spec.ts,Desktop Chrome,1,2026-12-23T16:01:39.356Z,failed,2,browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1071/chrome-linux/chrome
+20261223_160137_SELF_REPEAT_1,authentication.spec.ts > authentication > login > should email and password be required.,authentication.spec.ts,Desktop Chrome,1,2026-12-23T16:01:39.389Z,skipped,0,
+20261223_160137_SELF_REPEAT_1,authentication.spec.ts > authentication > login > should go to the register page when click on sign up link,authentication.spec.ts,Desktop Chrome,1,2026-12-23T16:01:39.389Z,skipped,0,
+20261223_160137_SELF_REPEAT_1,authentication.spec.ts > authentication > login > should the email or password is not correct.,authentication.spec.ts,Desktop Chrome,1,2026-12-23T16:01:39.389Z,skipped,0,
+20261223_160137_SELF_REPEAT_1,"authentication.spec.ts > authentication > register > should first name, last name, email and password be required.",authentication.spec.ts,Desktop Chrome,1,2026-12-23T16:01:39.389Z,skipped,0,
+20261223_160137_SELF_REPEAT_1,authentication.spec.ts > authentication > register > should signup successfully.,authentication.spec.ts,Desktop Chrome,1,2026-12-23T16:01:39.389Z,skipped,0,
+20261223_160137_SELF_REPEAT_1,authentication.spec.ts > authentication > reset password > should email be required.,authentication.spec.ts,Desktop Chrome,1,2026-12-23T16:01:39.389Z,skipped,0,
+20261223_160137_SELF_REPEAT_1,authentication.spec.ts > authentication > login > should show the login page.,authentication.spec.ts,Desktop Chrome,2,2026-12-23T16:01:41.190Z,failed,2,browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1071/chrome-linux/chrome
+20261223_160137_SELF_REPEAT_1,authentication.spec.ts > authentication > login > should email and password be required.,authentication.spec.ts,Desktop Chrome,2,2026-12-23T16:01:41.222Z,skipped,0,
+20261223_160137_SELF_REPEAT_1,authentication.spec.ts > authentication > login > should go to the register page when click on sign up link,authentication.spec.ts,Desktop Chrome,2,2026-12-23T16:01:41.222Z,skipped,0,
+20261223_160137_SELF_REPEAT_1,authentication.spec.ts > authentication > login > should the email or password is not correct.,authentication.spec.ts,Desktop Chrome,2,2026-12-23T16:01:41.222Z,skipped,0,
+20261223_160137_SELF_REPEAT_1,"authentication.spec.ts > authentication > register > should first name, last name, email and password be required.",authentication.spec.ts,Desktop Chrome,2,2026-12-23T16:01:41.222Z,skipped,0,
+20261223_160137_SELF_REPEAT_1,authentication.spec.ts > authentication > register > should signup successfully.,authentication.spec.ts,Desktop Chrome,2,2026-12-23T16:01:41.222Z,skipped,0,
+20261223_160137_SELF_REPEAT_1,authentication.spec.ts > authentication > reset password > should email be required.,authentication.spec.ts,Desktop Chrome,2,2026-12-23T16:01:41.222Z,skipped,0,
+20261223_160137_SELF_REPEAT_1,items.spec.ts > item > should validate all required fields.,items.spec.ts,Desktop Chrome,3,2026-12-23T16:01:41.915Z,passed,12,
+20261223_160137_SELF_REPEAT_1,items.spec.ts > item > should save the item successfully.,items.spec.ts,Desktop Chrome,3,2026-12-23T16:01:41.929Z,passed,11,
+20261223_160137_SELF_REPEAT_1,items.spec.ts > item > should item code be unqiue.,items.spec.ts,Desktop Chrome,3,2026-12-23T16:01:41.941Z,passed,7,
+20261223_160137_SELF_REPEAT_1,items.spec.ts > item > should validate all required fields.,items.spec.ts,Desktop Chrome,4,2026-12-23T16:01:42.635Z,passed,12,
+20261223_160137_SELF_REPEAT_1,items.spec.ts > item > should save the item successfully.,items.spec.ts,Desktop Chrome,4,2026-12-23T16:01:42.649Z,passed,10,
+20261223_160137_SELF_REPEAT_1,items.spec.ts > item > should item code be unqiue.,items.spec.ts,Desktop Chrome,4,2026-12-23T16:01:42.660Z,passed,7,
+20261223_160137_SELF_REPEAT_1,onboarding.spec.ts > onboarding > should validation catch all required fields,onboarding.spec.ts,Desktop Chrome,5,2026-12-23T16:01:44.445Z,failed,2,browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1071/chrome-linux/chrome
+20261223_160137_SELF_REPEAT_1,onboarding.spec.ts > onboarding > after onboarding > should onboarding process success,onboarding.spec.ts,Desktop Chrome,5,2026-12-23T16:01:44.462Z,skipped,0,
+20261223_160137_SELF_REPEAT_1,"onboarding.spec.ts > onboarding > after onboarding > should go to the dashboard after clicking on ""Go to dashboard"" button.",onboarding.spec.ts,Desktop Chrome,5,2026-12-23T16:01:44.462Z,skipped,0,
+20261223_160137_SELF_REPEAT_1,onboarding.spec.ts > onboarding > should validation catch all required fields,onboarding.spec.ts,Desktop Chrome,6,2026-12-23T16:01:46.263Z,failed,2,browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1071/chrome-linux/chrome
+20261223_160137_SELF_REPEAT_1,onboarding.spec.ts > onboarding > after onboarding > should onboarding process success,onboarding.spec.ts,Desktop Chrome,6,2026-12-23T16:01:46.286Z,skipped,0,
+20261223_160137_SELF_REPEAT_1,"onboarding.spec.ts > onboarding > after onboarding > should go to the dashboard after clicking on ""Go to dashboard"" button.",onboarding.spec.ts,Desktop Chrome,6,2026-12-23T16:01:46.286Z,skipped,0,

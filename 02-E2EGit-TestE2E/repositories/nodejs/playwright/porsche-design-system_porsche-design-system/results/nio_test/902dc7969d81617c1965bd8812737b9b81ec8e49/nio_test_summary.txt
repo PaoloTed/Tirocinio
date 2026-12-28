@@ -1,0 +1,336 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 902dc7969d81617c1965bd8812737b9b81ec8e49 ===
+Run registrate: 1 | Test unici: 1022 | NIO Candidate Rate: 0.00% | Durata totale: 24270.0s
+
+  - IDEMPOTENT_PASS : 699
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 298
+  - MIXED_FLAKY     : 0
+  - OTHER           : 25
+
+[ALWAYS_FAIL] (298):
+  * [chrome] accordion.e2e.ts :: accordion.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-accordion
+  * [chrome] accordion.e2e.ts :: accordion.e2e.ts > lifecycle > should work without unnecessary round trips on prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-accordion
+  * [chrome] banner.e2e.ts :: banner.e2e.ts > lifecycle > should work without unnecessary round trips after state change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-banner
+  * [chrome] banner.e2e.ts :: banner.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-banner
+  * [chrome] button-pure.e2e.ts :: button-pure.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-button-pure
+  * [chrome] button-pure.e2e.ts :: button-pure.e2e.ts > lifecycle > should work without unnecessary round trips on prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-button-pure
+  * [chrome] button-pure.e2e.ts :: button-pure.e2e.ts > lifecycle > should work without unnecessary round trips with spinner | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-button-pure
+  * [chrome] button-tile.e2e.ts :: button-tile.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-button-tile
+  * [chrome] button-tile.e2e.ts :: button-tile.e2e.ts > lifecycle > should work without unnecessary round trips on init for compact responsive | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-button-tile
+  * [chrome] button-tile.e2e.ts :: button-tile.e2e.ts > lifecycle > should work without unnecessary round trips on init for compact="true" | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-button-tile
+  * [chrome] button-tile.e2e.ts :: button-tile.e2e.ts > lifecycle > should work without unnecessary round trips on prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-button-pure
+  * [chrome] button.e2e.ts :: button.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-button
+  * [chrome] button.e2e.ts :: button.e2e.ts > lifecycle > should work without unnecessary round trips on prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-button
+  * [chrome] button.e2e.ts :: button.e2e.ts > lifecycle > should work without unnecessary round trips with spinner | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-button
+  * [chrome] carousel.e2e.ts :: carousel.e2e.ts > activeSlideIndex > should not cause new lifecycle | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-button-pure
+  * [chrome] carousel.e2e.ts :: carousel.e2e.ts > focus behavior > should have correct focus cycle if skip link has focus and is clicked | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] carousel.e2e.ts :: carousel.e2e.ts > lifecycle > should work without unnecessary round trips on btn next click | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-button-pure
+  * [chrome] carousel.e2e.ts :: carousel.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-carousel
+  * [chrome] checkbox-wrapper.e2e.ts :: checkbox-wrapper.e2e.ts > lifecycle > should work without unnecessary round trips after state change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-checkbox-wrapper
+  * [chrome] checkbox-wrapper.e2e.ts :: checkbox-wrapper.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-checkbox-wrapper
+  * [chrome] core-initializer.e2e.ts :: core-initializer.e2e.ts > core-initializer > should initialize component deterministically | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] crest.e2e.ts :: crest.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-crest
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-accordion | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-banner | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-button | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-button-group | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-button-pure | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-button-tile | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-carousel | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-checkbox-wrapper | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-content-wrapper | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-crest | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-display | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-divider | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-fieldset | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-fieldset-wrapper | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-flex | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-flex-item | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-flyout | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-flyout-navigation | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-flyout-navigation-item | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-grid | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-grid-item | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-heading | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-headline | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-icon | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-inline-notification | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-link | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-link-pure | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-link-social | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-link-tile | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-link-tile-model-signature | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-link-tile-product | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-marque | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-modal | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-model-signature | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-multi-select | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-multi-select-option | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-pagination | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-pin-code | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-popover | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-radio-button-wrapper | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-scroller | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-segmented-control | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-segmented-control-item | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-select | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-select-option | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-select-wrapper | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-spinner | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-stepper-horizontal | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-stepper-horizontal-item | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-switch | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-table | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-table-body | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-table-cell | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-table-head | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-table-head-cell | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-table-head-row | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-table-row | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-tabs | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-tabs-bar | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-tabs-item | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-tag | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-tag-dismissible | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-text | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-text-field-wrapper | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-text-list | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-text-list-item | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-textarea-wrapper | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-toast | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] default-dom.e2e.ts :: default-dom.e2e.ts > should have no basic DOM regression for p-wordmark | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] display.e2e.ts :: display.e2e.ts > lifecycle > should have a theme prop defined at any time without any unnecessary round trips | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-display
+  * [chrome] display.e2e.ts :: display.e2e.ts > lifecycle > should work without unnecessary round trips after prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-display
+  * [chrome] display.e2e.ts :: display.e2e.ts > lifecycle > should work without unnecessary round trips after state change with custom breakpoints | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-display
+  * [chrome] display.e2e.ts :: display.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-display
+  * [chrome] display.e2e.ts :: display.e2e.ts > lifecycle > should work without unnecessary round trips with custom breakpoints | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-display
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at accordion-example works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at banner-example works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at button-example-form works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at carousel-example-dynamic-slides works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at carousel-example-events works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at carousel-example-jump-to-slide works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at flyout-example works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at flyout-example-slotted works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at flyout-navigation-example works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at flyout-navigation-example-active-identifier works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at flyout-navigation-example-custom-content works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at inline-notification-example-action-button works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at inline-notification-example-events works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at link-tile-product-example works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at link-tile-product-example-grid works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at modal-example-accessibility works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at multi-select-example works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at multi-select-example-controlled works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at multi-select-example-dynamic works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at pin-code-example works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at pin-code-example-controlled works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at scroller-example works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at segmented-control-example works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at select-example works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at select-example-controlled works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at select-example-dynamic works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at select-example-required works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at stepper-horizontal-example works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at table-example-advanced works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at table-example-basic works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at table-example-sorting works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at tabs-bar-example-accessibility works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at tabs-bar-example-basic works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at text-field-wrapper-example-imask works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at text-field-wrapper-example-search works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] examples.e2e.ts :: examples.e2e.ts > if example at toast-example works without error or warning | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] flyout-navigation.e2e.ts :: flyout-navigation.e2e.ts > lifecycle > should work without unnecessary round trips after closing flyout | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: all
+  * [chrome] flyout-navigation.e2e.ts :: flyout-navigation.e2e.ts > lifecycle > should work without unnecessary round trips after setting an activeIdentifier | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: all
+  * [chrome] flyout-navigation.e2e.ts :: flyout-navigation.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-flyout-navigation
+  * [chrome] flyout.e2e.ts :: flyout.e2e.ts > lifecycle > should work without unnecessary round trips after state change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-flyout
+  * [chrome] flyout.e2e.ts :: flyout.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-flyout
+  * [chrome] heading.e2e.ts :: heading.e2e.ts > lifecycle > should have a theme prop defined at any time without any unnecessary round trips | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-heading
+  * [chrome] heading.e2e.ts :: heading.e2e.ts > lifecycle > should work without unnecessary round trips after prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-heading
+  * [chrome] heading.e2e.ts :: heading.e2e.ts > lifecycle > should work without unnecessary round trips after state change with custom breakpoints | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-heading
+  * [chrome] heading.e2e.ts :: heading.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-heading
+  * [chrome] heading.e2e.ts :: heading.e2e.ts > lifecycle > should work without unnecessary round trips with custom breakpoints | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-heading
+  * [chrome] headline.e2e.ts :: headline.e2e.ts > lifecycle > should have a theme prop defined at any time without any unnecessary round trips | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-headline
+  * [chrome] headline.e2e.ts :: headline.e2e.ts > lifecycle > should work without unnecessary round trips after state change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-headline
+  * [chrome] headline.e2e.ts :: headline.e2e.ts > lifecycle > should work without unnecessary round trips after state change with custom breakpoints | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-headline
+  * [chrome] headline.e2e.ts :: headline.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-headline
+  * [chrome] headline.e2e.ts :: headline.e2e.ts > lifecycle > should work without unnecessary round trips with custom breakpoints | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-headline
+  * [chrome] icon.e2e.ts :: icon.e2e.ts > lifecycle > should work without unnecessary round trips after state change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-icon
+  * [chrome] icon.e2e.ts :: icon.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-icon
+  * [chrome] inline-notification.e2e.ts :: inline-notification.e2e.ts > lifecycle > should work without unnecessary round trips after state change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-inline-notification
+  * [chrome] inline-notification.e2e.ts :: inline-notification.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-inline-notification
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-accordion | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-banner | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-button | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-button-group | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-button-pure | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-button-tile | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-carousel | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-checkbox-wrapper | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-content-wrapper | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-crest | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-display | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-divider | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-fieldset | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-fieldset-wrapper | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-flex | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-flex-item | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-flyout | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-flyout-navigation | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-flyout-navigation-item | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-grid | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-grid-item | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-heading | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-headline | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-icon | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-inline-notification | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-link | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-link-pure | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-link-social | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-link-tile | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-link-tile-model-signature | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-link-tile-product | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-marque | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-modal | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-model-signature | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-multi-select | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-multi-select-option | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-pagination | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-pin-code | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-popover | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-radio-button-wrapper | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-scroller | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-segmented-control | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-segmented-control-item | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-select | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-select-option | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-select-wrapper | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-spinner | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-stepper-horizontal | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-stepper-horizontal-item | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-switch | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-table | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-table-body | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-table-cell | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-table-head | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-table-head-cell | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-table-head-row | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-table-row | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-tabs | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-tabs-bar | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-tabs-item | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-tag | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-tag-dismissible | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-text | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-text-field-wrapper | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-text-list | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-text-list-item | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-textarea-wrapper | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-toast | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] lifecycle-after-disconnect.e2e.ts :: lifecycle-after-disconnect.e2e.ts > should not throw error after disconnectedCallback for p-wordmark | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] link-pure.e2e.ts :: link-pure.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-link-pure
+  * [chrome] link-pure.e2e.ts :: link-pure.e2e.ts > lifecycle > should work without unnecessary round trips on prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-link-pure
+  * [chrome] link-social.e2e.ts :: link-social.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-link-social
+  * [chrome] link-social.e2e.ts :: link-social.e2e.ts > lifecycle > should work without unnecessary round trips on prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-link-social
+  * [chrome] link-tile-model-signature.e2e.ts :: link-tile-model-signature.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-link-tile-model-signature
+  * [chrome] link-tile-model-signature.e2e.ts :: link-tile-model-signature.e2e.ts > lifecycle > should work without unnecessary round trips on prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-link-tile-model-signature
+  * [chrome] link-tile-product.e2e.ts :: link-tile-product.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-link-product
+  * [chrome] link-tile-product.e2e.ts :: link-tile-product.e2e.ts > lifecycle > should work without unnecessary round trips on prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-link-tile-product
+  * [chrome] link-tile.e2e.ts :: link-tile.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-link-tile
+  * [chrome] link-tile.e2e.ts :: link-tile.e2e.ts > lifecycle > should work without unnecessary round trips on init for compact responsive | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-link-tile
+  * [chrome] link-tile.e2e.ts :: link-tile.e2e.ts > lifecycle > should work without unnecessary round trips on init for compact="true" | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-link-tile
+  * [chrome] link-tile.e2e.ts :: link-tile.e2e.ts > lifecycle > should work without unnecessary round trips on prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-link-pure
+  * [chrome] link.e2e.ts :: link.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-link
+  * [chrome] link.e2e.ts :: link.e2e.ts > lifecycle > should work without unnecessary round trips on prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-link
+  * [chrome] marque.e2e.ts :: marque.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-marque
+  * [chrome] modal.e2e.ts :: modal.e2e.ts > lifecycle > should work without unnecessary round trips after state change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-modal
+  * [chrome] modal.e2e.ts :: modal.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-modal
+  * [chrome] model-signature.e2e.ts :: model-signature.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-model-signature
+  * [chrome] model-signature.e2e.ts :: model-signature.e2e.ts > lifecycle > should work without unnecessary round trips on prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-model-signature
+  * [chrome] multi-select.e2e.ts :: multi-select.e2e.ts > lifecycle > should work without unnecessary round trips on filter input change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-multi-select
+  * [chrome] multi-select.e2e.ts :: multi-select.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-multi-select
+  * [chrome] multi-select.e2e.ts :: multi-select.e2e.ts > lifecycle > should work without unnecessary round trips when selecting option | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-multi-select
+  * [chrome] pagination.e2e.ts :: pagination.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-pagination
+  * [chrome] pin-code.e2e.ts :: pin-code.e2e.ts > lifecycle > should work without unnecessary round trips after prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-pin-code
+  * [chrome] pin-code.e2e.ts :: pin-code.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-pin-code
+  * [chrome] popover.e2e.ts :: popover.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-popover
+  * [chrome] popover.e2e.ts :: popover.e2e.ts > lifecycle > should work without unnecessary round trips on prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-popover
+  * [chrome] radio-button-wrapper.e2e.ts :: radio-button-wrapper.e2e.ts > lifecycle > should work without unnecessary round trips after state change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: all
+  * [chrome] radio-button-wrapper.e2e.ts :: radio-button-wrapper.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-radio-button-wrapper
+  * [chrome] scroller.e2e.ts :: scroller.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-scroller
+  * [chrome] scroller.e2e.ts :: scroller.e2e.ts > lifecycle > should work without unnecessary round trips on init when scrollToPosition is set | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-scroller
+  * [chrome] scroller.e2e.ts :: scroller.e2e.ts > lifecycle > should work without unnecessary round trips on prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-scroller
+  * [chrome] segmented-control.e2e.ts :: segmented-control.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-segmented-control
+  * [chrome] segmented-control.e2e.ts :: segmented-control.e2e.ts > lifecycle > should work without unnecessary round trips on prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-segmented-control
+  * [chrome] select-wrapper-dropdown-ios.e2e.ts :: select-wrapper-dropdown-ios.e2e.ts > should not render dropdown if touch support is detected | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] select-wrapper-dropdown-ios.e2e.ts :: select-wrapper-dropdown-ios.e2e.ts > should not render dropdown if touch support is detected and native is set to false | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] select-wrapper-dropdown.e2e.ts :: select-wrapper-dropdown.e2e.ts > lifecycle > should work without unnecessary round trips if second option is clicked | pairs=[('FAIL', 'FAIL')] | err=Error: 1st componentDidLoad: p-icon
+  * [chrome] select-wrapper-dropdown.e2e.ts :: select-wrapper-dropdown.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-select-wrapper
+  * [chrome] select-wrapper-filter-ios.e2e.ts :: select-wrapper-filter-ios.e2e.ts > should render dropdown if touch support is detected | pairs=[('FAIL', 'FAIL')] | err=Test timeout of 60000ms exceeded.
+  * [chrome] select-wrapper-filter.e2e.ts :: select-wrapper-filter.e2e.ts > lifecycle > should work without unnecessary round trips on filter input change | pairs=[('FAIL', 'FAIL')] | err=Error: 1st componentDidUpdate: p-select-wrapper
+  * [chrome] select-wrapper-filter.e2e.ts :: select-wrapper-filter.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-select-wrapper
+  * [chrome] select-wrapper-native.e2e.ts :: select-wrapper-native.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-select-wrapper
+  * [chrome] select-wrapper-native.e2e.ts :: select-wrapper-native.e2e.ts > lifecycle > should work without unnecessary round trips when opened | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: all
+  * [chrome] select.e2e.ts :: select.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-select
+  * [chrome] select.e2e.ts :: select.e2e.ts > lifecycle > should work without unnecessary round trips on selection change by click | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-select
+  * [chrome] select.e2e.ts :: select.e2e.ts > lifecycle > should work without unnecessary round trips when selecting option | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-select
+  * [chrome] select.e2e.ts :: select.e2e.ts > lifecycle > skip in webkit > should work without unnecessary round trips on selection change by keyboard | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-select
+  * [chrome] stepper-horizontal.e2e.ts :: stepper-horizontal.e2e.ts > lifecycle > should work without unnecessary round trips on init when first step is current | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-stepper-horizontal
+  * [chrome] stepper-horizontal.e2e.ts :: stepper-horizontal.e2e.ts > lifecycle > should work without unnecessary round trips on init when third step is current | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-stepper-horizontal
+  * [chrome] stepper-horizontal.e2e.ts :: stepper-horizontal.e2e.ts > lifecycle > should work without unnecessary round trips on prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-stepper-horizontal
+  * [chrome] switch.e2e.ts :: switch.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-switch
+  * [chrome] switch.e2e.ts :: switch.e2e.ts > lifecycle > should work without unnecessary round trips on prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-switch
+  * [chrome] switch.e2e.ts :: switch.e2e.ts > lifecycle > should work without unnecessary round trips with spinner | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-switch
+  * [chrome] table.e2e.ts :: table.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-table
+  * [chrome] table.e2e.ts :: table.e2e.ts > lifecycle > should work without unnecessary round trips on p-table-head-cell prop change | pairs=[('FAIL', 'FAIL')] | err=Error: initial componentDidLoad: all
+  * [chrome] tabs-bar.e2e.ts :: tabs-bar.e2e.ts > lifecycle > should work without unnecessary round trips on init with activeTabIndex | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-tabs-bar
+  * [chrome] tabs-bar.e2e.ts :: tabs-bar.e2e.ts > lifecycle > should work without unnecessary round trips on init without activeTabIndex | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-tabs-bar
+  * [chrome] tabs-bar.e2e.ts :: tabs-bar.e2e.ts > lifecycle > should work without unnecessary round trips on prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-tabs-bar
+  * [chrome] tabs.e2e.ts :: tabs.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-tabs
+  * [chrome] tabs.e2e.ts :: tabs.e2e.ts > lifecycle > should work without unnecessary round trips on prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-tabs
+  * [chrome] tag-dismissible.e2e.ts :: tag-dismissible.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-icon
+  * [chrome] tag-dismissible.e2e.ts :: tag-dismissible.e2e.ts > lifecycle > should work without unnecessary round trips on prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-tag-dismissible
+  * [chrome] tag.e2e.ts :: tag.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-tag
+  * [chrome] tag.e2e.ts :: tag.e2e.ts > lifecycle > should work without unnecessary round trips on prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-tag
+  * [chrome] text-field-wrapper.e2e.ts :: text-field-wrapper.e2e.ts > lifecycle > should work without unnecessary round trips after prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-text-field-wrapper
+  * [chrome] text-field-wrapper.e2e.ts :: text-field-wrapper.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-text-field-wrapper
+  * [chrome] text-list.e2e.ts :: text-list.e2e.ts > lifecycle > should have a theme prop defined at any time without any unnecessary round trips | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-text-list
+  * [chrome] text.e2e.ts :: text.e2e.ts > lifecycle > should have a theme prop defined at any time without any unnecessary round trips | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-text
+  * [chrome] text.e2e.ts :: text.e2e.ts > lifecycle > should work without unnecessary round trips after state change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-text
+  * [chrome] text.e2e.ts :: text.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-text
+  * [chrome] textarea-wrapper.e2e.ts :: textarea-wrapper.e2e.ts > lifecycle > should work without unnecessary round trips after state change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-textarea-wrapper
+  * [chrome] textarea-wrapper.e2e.ts :: textarea-wrapper.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-textarea-wrapper
+  * [chrome] toast.e2e.ts :: toast.e2e.ts > lifecycle > should not update on theme prop change | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidUpdate: p-toast
+  * [chrome] toast.e2e.ts :: toast.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-toast
+  * [chrome] toast.e2e.ts :: toast.e2e.ts > lifecycle > should work without unnecessary round trips with message | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-toast
+  * [chrome] toast.e2e.ts :: toast.e2e.ts > should automatically close toast-item after 1000 seconds | pairs=[('FAIL', 'FAIL')] | err=Error: expect(received).toBeNull()
+  * [chrome] toast.e2e.ts :: toast.e2e.ts > toast-item > skip in webkit > should have animation | pairs=[('FAIL', 'FAIL')] | err=Error: for animationIn
+  * [chrome] wordmark.e2e.ts :: wordmark.e2e.ts > lifecycle > should work without unnecessary round trips on init | pairs=[('FAIL', 'FAIL')] | err=Error: componentDidLoad: p-wordmark
+
+[OTHER] (25):
+  * [chrome] carousel.e2e.ts :: carousel.e2e.ts > events > should emit native events on slotted interactive elements | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] flyout.e2e.ts :: flyout.e2e.ts > can be dismissed > should not be dismissed if mousedown inside flyout and mouseup inside backdrop | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] scroller.e2e.ts :: scroller.e2e.ts > next/prev buttons > gradient next rounding edge case > should not show actionNext for element with a width of 150 | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] scroller.e2e.ts :: scroller.e2e.ts > next/prev buttons > gradient next rounding edge case > should not show actionNext for element with a width of 150.1 | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] scroller.e2e.ts :: scroller.e2e.ts > next/prev buttons > gradient next rounding edge case > should not show actionNext for element with a width of 150.2 | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] scroller.e2e.ts :: scroller.e2e.ts > next/prev buttons > gradient next rounding edge case > should not show actionNext for element with a width of 150.3 | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] scroller.e2e.ts :: scroller.e2e.ts > next/prev buttons > gradient next rounding edge case > should not show actionNext for element with a width of 150.4 | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] scroller.e2e.ts :: scroller.e2e.ts > next/prev buttons > gradient next rounding edge case > should not show actionNext for element with a width of 150.5 | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] scroller.e2e.ts :: scroller.e2e.ts > next/prev buttons > gradient next rounding edge case > should not show actionNext for element with a width of 150.6 | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] scroller.e2e.ts :: scroller.e2e.ts > next/prev buttons > gradient next rounding edge case > should not show actionNext for element with a width of 150.7 | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] scroller.e2e.ts :: scroller.e2e.ts > next/prev buttons > gradient next rounding edge case > should not show actionNext for element with a width of 150.8 | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] scroller.e2e.ts :: scroller.e2e.ts > next/prev buttons > gradient next rounding edge case > should not show actionNext for element with a width of 150.9 | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] scroller.e2e.ts :: scroller.e2e.ts > next/prev buttons > gradient next rounding edge case > should show actionNext when more than 0.9px of the trigger are hidden | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] scroller.e2e.ts :: scroller.e2e.ts > next/prev buttons > should have aria-label in prev/next buttons in dom | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] scroller.e2e.ts :: scroller.e2e.ts > next/prev buttons > should have type="button" attribute | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] scroller.e2e.ts :: scroller.e2e.ts > next/prev buttons > should not show prev/next buttons on vertical scroll | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] scroller.e2e.ts :: scroller.e2e.ts > next/prev buttons > should not show prev/next buttons without children | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] scroller.e2e.ts :: scroller.e2e.ts > next/prev buttons > should only show next button | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] scroller.e2e.ts :: scroller.e2e.ts > next/prev buttons > should only show prev button | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] scroller.e2e.ts :: scroller.e2e.ts > next/prev buttons > should scroll by 20% on button prev/next click | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] scroller.e2e.ts :: scroller.e2e.ts > next/prev buttons > should scroll to max scroll-position on multiple next clicks | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] scroller.e2e.ts :: scroller.e2e.ts > next/prev buttons > should show prev and next button | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] select-wrapper-dropdown.e2e.ts :: select-wrapper-dropdown.e2e.ts > hover state > should change border-color when dropdown combobox is hovered | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] select-wrapper-filter.e2e.ts :: select-wrapper-filter.e2e.ts > hover state > should change border-color when filter input is hovered | pairs=[('SKIP', 'SKIP')] | note=
+  * [chrome] text-field-wrapper.e2e.ts :: text-field-wrapper.e2e.ts > input type="password" > Skip > should disable input when input is disabled programmatically | pairs=[('SKIP', 'SKIP')] | note=

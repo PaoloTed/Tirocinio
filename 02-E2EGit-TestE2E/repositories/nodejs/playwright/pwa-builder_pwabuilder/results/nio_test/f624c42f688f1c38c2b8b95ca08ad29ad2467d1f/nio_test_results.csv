@@ -1,0 +1,6 @@
+run_id,test_rank,repeat_idx,test_id,file,project,start_time,status,duration_ms,error_summary
+20261223_002906_ENTIRE_SUITE,1,1,basic.spec.ts > ensure application loads home page,basic.spec.ts,chromium,,error,0,no_matching_test_in_json (exit=1):   [1A[2K
+20261223_002906_ENTIRE_SUITE,2,1,packaging.spec.ts > Ensure demo app can be packaged for Windows,packaging.spec.ts,chromium,,error,0,no_matching_test_in_json (exit=1):   [1A[2K
+20261223_002906_ENTIRE_SUITE,3,1,packaging.spec.ts > Ensure demo app can be packaged for Android,packaging.spec.ts,chromium,,error,0,no_matching_test_in_json (exit=1): npm notice Changelog: <https://github.com/npm/cli/releases/tag/v12.2.3> npm notice Run `npm install -g npm@12.2.3` to update! npm notice
+20261223_002906_ENTIRE_SUITE,4,1,report-card.spec.ts > ensure demo app is testable,report-card.spec.ts,chromium,,error,0,no_matching_test_in_json (exit=1):   [1A[2K
+20261223_002906_ENTIRE_SUITE,5,1,report-card.spec.ts > ensure Package For Stores button is not disabled for demo app,report-card.spec.ts,chromium,,error,0,no_matching_test_in_json (exit=1):   [1A[2K

@@ -1,0 +1,14 @@
+test,file,class,20261223_160101_NORMAL_1,20261223_160101_NORMAL_2,20261223_160110_REVERSE,20261223_160110_NORMAL_3,20261223_160120_RANDOM_1_s101,20261223_160120_RANDOM_2_s102,20261223_160129_RANDOM_3_s103
+[Desktop Chrome] authentication.spec.ts :: authentication.spec.ts > authentication > login > should email and password be required.,authentication.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[Desktop Chrome] authentication.spec.ts :: authentication.spec.ts > authentication > login > should go to the register page when click on sign up link,authentication.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[Desktop Chrome] authentication.spec.ts :: authentication.spec.ts > authentication > login > should show the login page.,authentication.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[Desktop Chrome] authentication.spec.ts :: authentication.spec.ts > authentication > login > should the email or password is not correct.,authentication.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+"[Desktop Chrome] authentication.spec.ts :: authentication.spec.ts > authentication > register > should first name, last name, email and password be required.",authentication.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[Desktop Chrome] authentication.spec.ts :: authentication.spec.ts > authentication > register > should signup successfully.,authentication.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[Desktop Chrome] authentication.spec.ts :: authentication.spec.ts > authentication > reset password > should email be required.,authentication.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[Desktop Chrome] items.spec.ts :: items.spec.ts > item > should item code be unqiue.,items.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Desktop Chrome] items.spec.ts :: items.spec.ts > item > should save the item successfully.,items.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[Desktop Chrome] items.spec.ts :: items.spec.ts > item > should validate all required fields.,items.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+"[Desktop Chrome] onboarding.spec.ts :: onboarding.spec.ts > onboarding > after onboarding > should go to the dashboard after clicking on ""Go to dashboard"" button.",onboarding.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[Desktop Chrome] onboarding.spec.ts :: onboarding.spec.ts > onboarding > after onboarding > should onboarding process success,onboarding.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[Desktop Chrome] onboarding.spec.ts :: onboarding.spec.ts > onboarding > should validation catch all required fields,onboarding.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL

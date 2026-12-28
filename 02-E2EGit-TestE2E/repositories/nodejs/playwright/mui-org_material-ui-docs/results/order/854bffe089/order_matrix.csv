@@ -1,0 +1,49 @@
+test,file,class,20261223_141730_NORMAL_2,20261223_141730_NORMAL_1,20261223_141818_NORMAL_3,20261223_141818_REVERSE,20261223_141857_RANDOM_1_s101,20261223_141858_RANDOM_2_s102,20261223_141936_RANDOM_3_s103
+[] material-color-playground.spec.ts :: material-color-playground.spec.ts > should be able to change color without crash,material-color-playground.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[] material-current.spec.ts :: material-current.spec.ts > Material docs > API page > all the links in the main content should have correct prefix,material-current.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[] material-current.spec.ts :: material-current.spec.ts > Material docs > API page > should have correct link for sidebar anchor,material-current.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[] material-current.spec.ts :: material-current.spec.ts > Material docs > Demo page > should have correct link for API section,material-current.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[] material-current.spec.ts :: material-current.spec.ts > Material docs > Demo page > should have correct link for sidebar anchor,material-current.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[] material-current.spec.ts :: material-current.spec.ts > Material docs > Search > should have correct link when searching API,material-current.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[] material-current.spec.ts :: material-current.spec.ts > Material docs > Search > should have correct link when searching component,material-current.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[] material-current.spec.ts :: material-current.spec.ts > Material docs > Search > should have correct link when searching lab API,material-current.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[] material-current.spec.ts :: material-current.spec.ts > Material docs > should have correct link with hash in the TOC,material-current.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[] material-new.spec.ts :: material-new.spec.ts > Material docs > API page > all the links in the main content should have correct prefix,material-new.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-new.spec.ts :: material-new.spec.ts > Material docs > API page > should have correct link for sidebar anchor,material-new.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-new.spec.ts :: material-new.spec.ts > Material docs > Demo page > should have correct API link to mui-base,material-new.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-new.spec.ts :: material-new.spec.ts > Material docs > Demo page > should have correct link for API section,material-new.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-new.spec.ts :: material-new.spec.ts > Material docs > Demo page > should have correct link for sidebar anchor,material-new.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-new.spec.ts :: material-new.spec.ts > Material docs > Demo page > should have plural url for Breadcrumbs,material-new.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-new.spec.ts :: material-new.spec.ts > Material docs > Demo page > should have plural url for Tabs,material-new.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-new.spec.ts :: material-new.spec.ts > Material docs > Demo page > should not have react- prefix for icons,material-new.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-new.spec.ts :: material-new.spec.ts > Material docs > Demo page > should not have react- prefix for material-icons,material-new.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-new.spec.ts :: material-new.spec.ts > Material docs > Search > should have correct link when searching API,material-new.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-new.spec.ts :: material-new.spec.ts > Material docs > Search > should have correct link when searching component,material-new.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-new.spec.ts :: material-new.spec.ts > Material docs > [zh] should have correct link with hash in the TOC,material-new.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-new.spec.ts :: material-new.spec.ts > Material docs > should have correct link with hash in the TOC,material-new.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [avatar] should redirect correctly,material-redirects.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [badge] should redirect correctly,material-redirects.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [button] should redirect correctly,material-redirects.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [card] should redirect correctly,material-redirects.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [checkbox] should redirect correctly,material-redirects.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [chip] should redirect correctly,material-redirects.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [dialog] should redirect correctly,material-redirects.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [divider] should redirect correctly,material-redirects.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [drawer] should redirect correctly,material-redirects.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [link] should redirect correctly,material-redirects.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [list] should redirect correctly,material-redirects.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [menu] should redirect correctly,material-redirects.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [radio-button] should redirect correctly,material-redirects.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [select] should redirect correctly,material-redirects.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [snackbar] should redirect correctly,material-redirects.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [stepper] should redirect correctly,material-redirects.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [switch] should redirect correctly,material-redirects.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [table] should redirect correctly,material-redirects.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [text-field] should redirect correctly,material-redirects.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > [tooltip] should redirect correctly,material-redirects.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > autocomplete should redirect correctly,material-redirects.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > button api should redirect correctly,material-redirects.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] material-redirects.spec.ts :: material-redirects.spec.ts > Redirects > styles should redirect correctly,material-redirects.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] products-drawer.spec.ts :: products-drawer.spec.ts > able to navigate between products,products-drawer.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[] styles-legacy.spec.ts :: styles-legacy.spec.ts > should see legacy styles,styles-legacy.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[] styles-legacy.spec.ts :: styles-legacy.spec.ts > should see legacy styles inside system,styles-legacy.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP

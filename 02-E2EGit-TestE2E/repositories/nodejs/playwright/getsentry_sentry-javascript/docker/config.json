@@ -5,7 +5,7 @@
   "image": "e2e-sentry-javascript",
   "container": "e2e-sentry-javascript",
   "test_workdir": "/app/dev-packages/browser-integration-tests",
-  "test_cmd": "yarn test:all --project=chromium",
+  "test_cmd": "npx playwright test --config playwright.browser.config.ts --project=chromium --workers=1 --retries=0",
   "single_test_timeout_s": 180,
   "test_timeout_ms": 60000,
   "server_timeout_s": 60

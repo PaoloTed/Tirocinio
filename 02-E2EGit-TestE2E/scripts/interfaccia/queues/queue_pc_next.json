@@ -1,0 +1,16 @@
+{
+  "machine": "pc-fisso",
+  "num_container": 2,
+  "min_free_gb": 15,
+  "repos": [
+    {
+      "name": "payloadcms_payload",
+      "url": "https://github.com/payloadcms/payload.git",
+      "sha": "916923071a",
+      "image": "e2e-payload",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    }
+  ]
+}

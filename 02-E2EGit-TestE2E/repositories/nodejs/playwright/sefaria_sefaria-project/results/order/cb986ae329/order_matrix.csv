@@ -1,0 +1,34 @@
+test,file,class,20261223_200028_NORMAL_2,20261223_200028_NORMAL_1,20261223_202457_NORMAL_3,20261223_202503_REVERSE,20261223_204924_RANDOM_1_s101,20261223_204932_RANDOM_2_s102,20261223_211351_RANDOM_3_s103
+[chromium] tests/reader.spec.ts :: tests/reader.spec.ts > Get word description,tests/reader.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] tests/reader.spec.ts :: tests/reader.spec.ts > Navigate to bereshit,tests/reader.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] tests/reader.spec.ts :: tests/reader.spec.ts > Open panel window,tests/reader.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] tests/reader.spec.ts :: tests/reader.spec.ts > Share link,tests/reader.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] tests/reader.spec.ts :: tests/reader.spec.ts > Verify translations,tests/reader.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] tests/search.spec.ts :: tests/search.spec.ts > Search auto complete,tests/search.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] tests/search.spec.ts :: tests/search.spec.ts > Search for Deuteronomy book,tests/search.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] tests/search.spec.ts :: tests/search.spec.ts > Search in this text,tests/search.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[chromium] tests/topics.spec.ts :: tests/topics.spec.ts > Filter topics,tests/topics.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] tests/topics.spec.ts :: tests/topics.spec.ts > Go to topic page,tests/topics.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] tests/topics.spec.ts :: tests/topics.spec.ts > Toggle sources and sheets,tests/topics.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[firefox] tests/reader.spec.ts :: tests/reader.spec.ts > Get word description,tests/reader.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[firefox] tests/reader.spec.ts :: tests/reader.spec.ts > Navigate to bereshit,tests/reader.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[firefox] tests/reader.spec.ts :: tests/reader.spec.ts > Open panel window,tests/reader.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[firefox] tests/reader.spec.ts :: tests/reader.spec.ts > Share link,tests/reader.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[firefox] tests/reader.spec.ts :: tests/reader.spec.ts > Verify translations,tests/reader.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[firefox] tests/search.spec.ts :: tests/search.spec.ts > Search auto complete,tests/search.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[firefox] tests/search.spec.ts :: tests/search.spec.ts > Search for Deuteronomy book,tests/search.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[firefox] tests/search.spec.ts :: tests/search.spec.ts > Search in this text,tests/search.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[firefox] tests/topics.spec.ts :: tests/topics.spec.ts > Filter topics,tests/topics.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[firefox] tests/topics.spec.ts :: tests/topics.spec.ts > Go to topic page,tests/topics.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[firefox] tests/topics.spec.ts :: tests/topics.spec.ts > Toggle sources and sheets,tests/topics.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[webkit] tests/reader.spec.ts :: tests/reader.spec.ts > Get word description,tests/reader.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[webkit] tests/reader.spec.ts :: tests/reader.spec.ts > Navigate to bereshit,tests/reader.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[webkit] tests/reader.spec.ts :: tests/reader.spec.ts > Open panel window,tests/reader.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[webkit] tests/reader.spec.ts :: tests/reader.spec.ts > Share link,tests/reader.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[webkit] tests/reader.spec.ts :: tests/reader.spec.ts > Verify translations,tests/reader.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[webkit] tests/search.spec.ts :: tests/search.spec.ts > Search auto complete,tests/search.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[webkit] tests/search.spec.ts :: tests/search.spec.ts > Search for Deuteronomy book,tests/search.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[webkit] tests/search.spec.ts :: tests/search.spec.ts > Search in this text,tests/search.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS
+[webkit] tests/topics.spec.ts :: tests/topics.spec.ts > Filter topics,tests/topics.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[webkit] tests/topics.spec.ts :: tests/topics.spec.ts > Go to topic page,tests/topics.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[webkit] tests/topics.spec.ts :: tests/topics.spec.ts > Toggle sources and sheets,tests/topics.spec.ts,CLEAN,PASS,PASS,PASS,PASS,PASS,PASS,PASS

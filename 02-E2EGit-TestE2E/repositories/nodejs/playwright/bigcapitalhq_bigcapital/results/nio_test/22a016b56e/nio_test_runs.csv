@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261223_160149_ENTIRE_SUITE,bigcapitalhq_bigcapital,22a016b56e,ENTIRE_SUITE,13,26,3,0,0,10,0,29032

@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261224_001223_ENTIRE_SUITE,staltz_manyverse,1e3e33db78,ENTIRE_SUITE,35,70,0,0,0,35,0,51419

@@ -1,0 +1,15 @@
+{
+  "repo_name": "payloadcms_payload",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-payload",
+  "container": "e2e-payload",
+  "app_cwd": "/app",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app",
+  "test_cmd": "npx playwright test --workers=1 --retries=0",
+  "single_test_timeout_s": 120,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 60
+}

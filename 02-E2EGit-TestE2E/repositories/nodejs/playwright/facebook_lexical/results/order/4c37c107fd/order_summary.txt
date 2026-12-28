@@ -1,0 +1,11 @@
+=== Analisi Ordine: 4c37c107fd ===
+Run: 7 | Test unici: 417 | OD Rate: 0.00%
+
+  - CLEAN        : 394
+  - ALWAYS_FAIL  : 1
+  - NOD_FLAKY    : 0
+  - OD_VICTIM    : 0
+  - OD_BRITTLE   : 0
+  - OD_CANDIDATE : 0
+  - SKIPPED      : 22
+  - OTHER        : 0

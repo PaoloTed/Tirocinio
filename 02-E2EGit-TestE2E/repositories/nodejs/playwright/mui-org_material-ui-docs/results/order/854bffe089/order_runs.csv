@@ -1,0 +1,8 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261223_141730_NORMAL_2,mui-org_material-ui-docs,854bffe089,NORMAL,,48,6,4,38,39319
+20261223_141730_NORMAL_1,mui-org_material-ui-docs,854bffe089,NORMAL,,48,6,4,38,40002
+20261223_141818_NORMAL_3,mui-org_material-ui-docs,854bffe089,NORMAL,,48,6,4,38,37212
+20261223_141818_REVERSE,mui-org_material-ui-docs,854bffe089,REVERSE,,48,6,4,38,37870
+20261223_141857_RANDOM_1_s101,mui-org_material-ui-docs,854bffe089,RANDOM,101,48,6,4,38,37294
+20261223_141858_RANDOM_2_s102,mui-org_material-ui-docs,854bffe089,RANDOM,102,48,6,4,38,37344
+20261223_141936_RANDOM_3_s103,mui-org_material-ui-docs,854bffe089,RANDOM,103,48,6,4,38,36931

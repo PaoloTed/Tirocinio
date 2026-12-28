@@ -1,0 +1,16 @@
+{
+  "machine": "azure-vm2",
+  "num_container": 2,
+  "min_free_gb": 15,
+  "repos": [
+    {
+      "name": "patternfly_patternfly-elements",
+      "url": "https://github.com/patternfly/patternfly-elements.git",
+      "sha": "8e52f627cb",
+      "image": "e2e-patternfly-elements",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    }
+  ]
+}

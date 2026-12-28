@@ -1,0 +1,8 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261223_091022_NORMAL_1,react-cosmos_react-cosmos,db623aa4837dff16466b0cda1617fcda5d2f071d,NORMAL,,33,0,33,0,40398
+20261223_091022_NORMAL_2,react-cosmos_react-cosmos,db623aa4837dff16466b0cda1617fcda5d2f071d,NORMAL,,33,0,33,0,40698
+20261223_091105_REVERSE,react-cosmos_react-cosmos,db623aa4837dff16466b0cda1617fcda5d2f071d,REVERSE,,33,0,33,0,31778
+20261223_091105_NORMAL_3,react-cosmos_react-cosmos,db623aa4837dff16466b0cda1617fcda5d2f071d,NORMAL,,33,0,33,0,32266
+20261223_091139_RANDOM_1_s101,react-cosmos_react-cosmos,db623aa4837dff16466b0cda1617fcda5d2f071d,RANDOM,101,33,0,33,0,31295
+20261223_091139_RANDOM_2_s102,react-cosmos_react-cosmos,db623aa4837dff16466b0cda1617fcda5d2f071d,RANDOM,102,33,0,33,0,31506
+20261223_091212_RANDOM_3_s103,react-cosmos_react-cosmos,db623aa4837dff16466b0cda1617fcda5d2f071d,RANDOM,103,33,0,33,0,22107

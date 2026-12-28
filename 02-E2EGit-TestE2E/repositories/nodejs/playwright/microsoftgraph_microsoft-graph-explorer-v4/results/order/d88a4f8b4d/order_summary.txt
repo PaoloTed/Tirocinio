@@ -1,0 +1,11 @@
+=== Analisi Ordine: d88a4f8b4d ===
+Run: 7 | Test unici: 53 | OD Rate: 0.00%
+
+  - CLEAN        : 0
+  - ALWAYS_FAIL  : 6
+  - NOD_FLAKY    : 0
+  - OD_VICTIM    : 0
+  - OD_BRITTLE   : 0
+  - OD_CANDIDATE : 0
+  - SKIPPED      : 47
+  - OTHER        : 0

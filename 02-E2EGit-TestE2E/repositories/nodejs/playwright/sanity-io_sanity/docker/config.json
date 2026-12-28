@@ -1,0 +1,15 @@
+{
+  "repo_name": "sanity-io_sanity",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-sanity",
+  "container": "e2e-sanity",
+  "app_cwd": "/app",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app",
+  "test_cmd": "npx playwright test --project=chromium --workers=1 --retries=0",
+  "single_test_timeout_s": 120,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 120
+}

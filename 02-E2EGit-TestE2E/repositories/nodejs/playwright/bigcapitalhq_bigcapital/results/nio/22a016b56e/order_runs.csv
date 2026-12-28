@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261223_160137_SELF_REPEAT_1,bigcapitalhq_bigcapital,22a016b56e,SELF_REPEAT,,26,6,4,16,8730

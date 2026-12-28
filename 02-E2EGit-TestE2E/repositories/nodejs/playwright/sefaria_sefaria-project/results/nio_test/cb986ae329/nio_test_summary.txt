@@ -1,0 +1,35 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): cb986ae329 ===
+Run registrate: 1 | Test unici: 33 | NIO Candidate Rate: 0.00% | Durata totale: 2909.8s
+
+  - IDEMPOTENT_PASS : 9
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 0
+  - MIXED_FLAKY     : 0
+  - OTHER           : 24
+
+[OTHER] (24):
+  * [chromium] tests/reader.spec.ts :: tests/reader.spec.ts > Get word description | pairs=[] | note=missing_repeat_execution
+  * [chromium] tests/reader.spec.ts :: tests/reader.spec.ts > Navigate to bereshit | pairs=[] | note=missing_repeat_execution
+  * [chromium] tests/reader.spec.ts :: tests/reader.spec.ts > Open panel window | pairs=[] | note=missing_repeat_execution
+  * [chromium] tests/reader.spec.ts :: tests/reader.spec.ts > Verify translations | pairs=[] | note=missing_repeat_execution
+  * [chromium] tests/search.spec.ts :: tests/search.spec.ts > Search auto complete | pairs=[] | note=missing_repeat_execution
+  * [chromium] tests/search.spec.ts :: tests/search.spec.ts > Search for Deuteronomy book | pairs=[] | note=missing_repeat_execution
+  * [chromium] tests/topics.spec.ts :: tests/topics.spec.ts > Filter topics | pairs=[] | note=missing_repeat_execution
+  * [chromium] tests/topics.spec.ts :: tests/topics.spec.ts > Go to topic page | pairs=[] | note=missing_repeat_execution
+  * [firefox] tests/reader.spec.ts :: tests/reader.spec.ts > Get word description | pairs=[] | note=missing_repeat_execution
+  * [firefox] tests/reader.spec.ts :: tests/reader.spec.ts > Navigate to bereshit | pairs=[] | note=missing_repeat_execution
+  * [firefox] tests/reader.spec.ts :: tests/reader.spec.ts > Open panel window | pairs=[] | note=missing_repeat_execution
+  * [firefox] tests/reader.spec.ts :: tests/reader.spec.ts > Verify translations | pairs=[] | note=missing_repeat_execution
+  * [firefox] tests/search.spec.ts :: tests/search.spec.ts > Search auto complete | pairs=[] | note=missing_repeat_execution
+  * [firefox] tests/search.spec.ts :: tests/search.spec.ts > Search for Deuteronomy book | pairs=[] | note=missing_repeat_execution
+  * [firefox] tests/topics.spec.ts :: tests/topics.spec.ts > Filter topics | pairs=[] | note=missing_repeat_execution
+  * [firefox] tests/topics.spec.ts :: tests/topics.spec.ts > Go to topic page | pairs=[] | note=missing_repeat_execution
+  * [webkit] tests/reader.spec.ts :: tests/reader.spec.ts > Get word description | pairs=[] | note=missing_repeat_execution
+  * [webkit] tests/reader.spec.ts :: tests/reader.spec.ts > Navigate to bereshit | pairs=[] | note=missing_repeat_execution
+  * [webkit] tests/reader.spec.ts :: tests/reader.spec.ts > Open panel window | pairs=[] | note=missing_repeat_execution
+  * [webkit] tests/reader.spec.ts :: tests/reader.spec.ts > Verify translations | pairs=[] | note=missing_repeat_execution
+  * [webkit] tests/search.spec.ts :: tests/search.spec.ts > Search auto complete | pairs=[] | note=missing_repeat_execution
+  * [webkit] tests/search.spec.ts :: tests/search.spec.ts > Search for Deuteronomy book | pairs=[] | note=missing_repeat_execution
+  * [webkit] tests/topics.spec.ts :: tests/topics.spec.ts > Filter topics | pairs=[] | note=missing_repeat_execution
+  * [webkit] tests/topics.spec.ts :: tests/topics.spec.ts > Go to topic page | pairs=[] | note=missing_repeat_execution

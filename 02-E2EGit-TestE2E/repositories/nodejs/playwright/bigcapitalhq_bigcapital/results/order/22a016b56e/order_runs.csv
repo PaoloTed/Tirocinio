@@ -1,0 +1,8 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261223_160101_NORMAL_1,bigcapitalhq_bigcapital,22a016b56e,NORMAL,,13,3,2,8,6568
+20261223_160101_NORMAL_2,bigcapitalhq_bigcapital,22a016b56e,NORMAL,,13,3,2,8,6583
+20261223_160110_REVERSE,bigcapitalhq_bigcapital,22a016b56e,REVERSE,,13,3,2,8,6741
+20261223_160110_NORMAL_3,bigcapitalhq_bigcapital,22a016b56e,NORMAL,,13,3,2,8,6759
+20261223_160120_RANDOM_1_s101,bigcapitalhq_bigcapital,22a016b56e,RANDOM,101,13,3,2,8,6874
+20261223_160120_RANDOM_2_s102,bigcapitalhq_bigcapital,22a016b56e,RANDOM,102,13,3,2,8,6827
+20261223_160129_RANDOM_3_s103,bigcapitalhq_bigcapital,22a016b56e,RANDOM,103,13,3,2,8,4356

@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261223_002906_ENTIRE_SUITE,pwa-builder_pwabuilder,f624c42f688f1c38c2b8b95ca08ad29ad2467d1f,ENTIRE_SUITE,5,5,0,0,0,0,5,3758

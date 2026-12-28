@@ -1,0 +1,246 @@
+run_id,test_id,file,project,requested_rank,start_time,status,duration_ms,error_summary
+20261224_001125_NORMAL_1,central.test.ts > central > public tab,central.test.ts,,1,2026-12-24T00:11:26.918Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001125_NORMAL_1,central.test.ts > central > private tab,central.test.ts,,1,2026-12-24T00:11:26.953Z,skipped,0,
+20261224_001125_NORMAL_1,central.test.ts > central > activity tab,central.test.ts,,1,2026-12-24T00:11:26.953Z,skipped,0,
+20261224_001125_NORMAL_1,central.test.ts > central > connections tab,central.test.ts,,1,2026-12-24T00:11:26.953Z,skipped,0,
+20261224_001125_NORMAL_1,central.test.ts > central > back to public tab,central.test.ts,,1,2026-12-24T00:11:26.954Z,skipped,0,
+20261224_001125_NORMAL_1,compose-attach.test.ts > compose attachments > opens,compose-attach.test.ts,,2,2026-12-24T00:11:28.038Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001125_NORMAL_1,compose-attach.test.ts > compose attachments > insert when empty,compose-attach.test.ts,,2,2026-12-24T00:11:28.070Z,skipped,0,
+20261224_001125_NORMAL_1,compose-attach.test.ts > compose attachments > insert at the beginning with no selection,compose-attach.test.ts,,2,2026-12-24T00:11:28.070Z,skipped,0,
+20261224_001125_NORMAL_1,compose-attach.test.ts > compose attachments > insert at the end with no selection,compose-attach.test.ts,,2,2026-12-24T00:11:28.070Z,skipped,0,
+20261224_001125_NORMAL_1,compose-attach.test.ts > compose attachments > insert with full selection,compose-attach.test.ts,,2,2026-12-24T00:11:28.070Z,skipped,0,
+20261224_001125_NORMAL_1,compose-attach.test.ts > compose attachments > insert at the beginning with partial selection,compose-attach.test.ts,,2,2026-12-24T00:11:28.070Z,skipped,0,
+20261224_001125_NORMAL_1,compose-attach.test.ts > compose attachments > insert at the end with partial selection,compose-attach.test.ts,,2,2026-12-24T00:11:28.070Z,skipped,0,
+20261224_001125_NORMAL_1,compose-attach.test.ts > compose attachments > insert at the middle with partial selection,compose-attach.test.ts,,2,2026-12-24T00:11:28.071Z,skipped,0,
+20261224_001125_NORMAL_1,compose-attach.test.ts > compose attachments > insert in the middle with no selection,compose-attach.test.ts,,2,2026-12-24T00:11:28.071Z,skipped,0,
+20261224_001125_NORMAL_1,compose-content-warning.test.ts > compose with content warning > opens,compose-content-warning.test.ts,,3,2026-12-24T00:11:29.139Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001125_NORMAL_1,compose-content-warning.test.ts > compose with content warning > can write on the text field,compose-content-warning.test.ts,,3,2026-12-24T00:11:29.173Z,skipped,0,
+20261224_001125_NORMAL_1,compose-content-warning.test.ts > compose with content warning > can add content warning,compose-content-warning.test.ts,,3,2026-12-24T00:11:29.173Z,skipped,0,
+20261224_001125_NORMAL_1,compose-content-warning.test.ts > compose with content warning > compose screen indicates existence of content warning,compose-content-warning.test.ts,,3,2026-12-24T00:11:29.173Z,skipped,0,
+20261224_001125_NORMAL_1,compose-content-warning.test.ts > compose with content warning > can publish,compose-content-warning.test.ts,,3,2026-12-24T00:11:29.173Z,skipped,0,
+20261224_001125_NORMAL_1,compose-content-warning.test.ts > compose with content warning > can see my post on the feed and read it,compose-content-warning.test.ts,,3,2026-12-24T00:11:29.173Z,skipped,0,
+20261224_001125_NORMAL_1,compose-draft-save.test.ts > save compose draft > opens,compose-draft-save.test.ts,,4,2026-12-24T00:11:30.231Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001125_NORMAL_1,compose-draft-save.test.ts > save compose draft > input post content,compose-draft-save.test.ts,,4,2026-12-24T00:11:30.266Z,skipped,0,
+20261224_001125_NORMAL_1,compose-draft-save.test.ts > save compose draft > compose button visually indicates draft existence,compose-draft-save.test.ts,,4,2026-12-24T00:11:30.266Z,skipped,0,
+20261224_001125_NORMAL_1,compose-draft-save.test.ts > save compose draft > can see saved draft content,compose-draft-save.test.ts,,4,2026-12-24T00:11:30.266Z,skipped,0,
+20261224_001125_NORMAL_1,compose.test.ts > compose > opens,compose.test.ts,,5,2026-12-24T00:11:31.327Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001125_NORMAL_1,compose.test.ts > compose > can write on the text field,compose.test.ts,,5,2026-12-24T00:11:31.361Z,skipped,0,
+20261224_001125_NORMAL_1,compose.test.ts > compose > can see my post on the feed,compose.test.ts,,5,2026-12-24T00:11:31.361Z,skipped,0,
+20261224_001125_NORMAL_1,rogue-post.test.ts > resilient to rogue post msg with .text missing > renders post author,rogue-post.test.ts,,6,2026-12-24T00:11:32.425Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001125_NORMAL_1,welcome.test.ts > welcome > overview,welcome.test.ts,,7,2026-12-24T00:11:33.525Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001125_NORMAL_1,welcome.test.ts > welcome > off the grid,welcome.test.ts,,7,2026-12-24T00:11:33.561Z,skipped,0,
+20261224_001125_NORMAL_1,welcome.test.ts > welcome > connections,welcome.test.ts,,7,2026-12-24T00:11:33.561Z,skipped,0,
+20261224_001125_NORMAL_1,welcome.test.ts > welcome > moderation,welcome.test.ts,,7,2026-12-24T00:11:33.561Z,skipped,0,
+20261224_001125_NORMAL_1,welcome.test.ts > welcome > permanence,welcome.test.ts,,7,2026-12-24T00:11:33.561Z,skipped,0,
+20261224_001125_NORMAL_1,welcome.test.ts > welcome > in construction,welcome.test.ts,,7,2026-12-24T00:11:33.561Z,skipped,0,
+20261224_001125_NORMAL_1,welcome.test.ts > welcome > account,welcome.test.ts,,7,2026-12-24T00:11:33.561Z,skipped,0,
+20261224_001125_NORMAL_2,central.test.ts > central > public tab,central.test.ts,,1,2026-12-24T00:11:26.917Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001125_NORMAL_2,central.test.ts > central > private tab,central.test.ts,,1,2026-12-24T00:11:26.954Z,skipped,0,
+20261224_001125_NORMAL_2,central.test.ts > central > activity tab,central.test.ts,,1,2026-12-24T00:11:26.954Z,skipped,0,
+20261224_001125_NORMAL_2,central.test.ts > central > connections tab,central.test.ts,,1,2026-12-24T00:11:26.954Z,skipped,0,
+20261224_001125_NORMAL_2,central.test.ts > central > back to public tab,central.test.ts,,1,2026-12-24T00:11:26.954Z,skipped,0,
+20261224_001125_NORMAL_2,compose-attach.test.ts > compose attachments > opens,compose-attach.test.ts,,2,2026-12-24T00:11:28.036Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001125_NORMAL_2,compose-attach.test.ts > compose attachments > insert when empty,compose-attach.test.ts,,2,2026-12-24T00:11:28.069Z,skipped,0,
+20261224_001125_NORMAL_2,compose-attach.test.ts > compose attachments > insert at the beginning with no selection,compose-attach.test.ts,,2,2026-12-24T00:11:28.069Z,skipped,0,
+20261224_001125_NORMAL_2,compose-attach.test.ts > compose attachments > insert at the end with no selection,compose-attach.test.ts,,2,2026-12-24T00:11:28.069Z,skipped,0,
+20261224_001125_NORMAL_2,compose-attach.test.ts > compose attachments > insert with full selection,compose-attach.test.ts,,2,2026-12-24T00:11:28.069Z,skipped,0,
+20261224_001125_NORMAL_2,compose-attach.test.ts > compose attachments > insert at the beginning with partial selection,compose-attach.test.ts,,2,2026-12-24T00:11:28.069Z,skipped,0,
+20261224_001125_NORMAL_2,compose-attach.test.ts > compose attachments > insert at the end with partial selection,compose-attach.test.ts,,2,2026-12-24T00:11:28.069Z,skipped,0,
+20261224_001125_NORMAL_2,compose-attach.test.ts > compose attachments > insert at the middle with partial selection,compose-attach.test.ts,,2,2026-12-24T00:11:28.069Z,skipped,0,
+20261224_001125_NORMAL_2,compose-attach.test.ts > compose attachments > insert in the middle with no selection,compose-attach.test.ts,,2,2026-12-24T00:11:28.069Z,skipped,0,
+20261224_001125_NORMAL_2,compose-content-warning.test.ts > compose with content warning > opens,compose-content-warning.test.ts,,3,2026-12-24T00:11:29.135Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001125_NORMAL_2,compose-content-warning.test.ts > compose with content warning > can write on the text field,compose-content-warning.test.ts,,3,2026-12-24T00:11:29.169Z,skipped,0,
+20261224_001125_NORMAL_2,compose-content-warning.test.ts > compose with content warning > can add content warning,compose-content-warning.test.ts,,3,2026-12-24T00:11:29.169Z,skipped,0,
+20261224_001125_NORMAL_2,compose-content-warning.test.ts > compose with content warning > compose screen indicates existence of content warning,compose-content-warning.test.ts,,3,2026-12-24T00:11:29.169Z,skipped,0,
+20261224_001125_NORMAL_2,compose-content-warning.test.ts > compose with content warning > can publish,compose-content-warning.test.ts,,3,2026-12-24T00:11:29.169Z,skipped,0,
+20261224_001125_NORMAL_2,compose-content-warning.test.ts > compose with content warning > can see my post on the feed and read it,compose-content-warning.test.ts,,3,2026-12-24T00:11:29.169Z,skipped,0,
+20261224_001125_NORMAL_2,compose-draft-save.test.ts > save compose draft > opens,compose-draft-save.test.ts,,4,2026-12-24T00:11:30.230Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001125_NORMAL_2,compose-draft-save.test.ts > save compose draft > input post content,compose-draft-save.test.ts,,4,2026-12-24T00:11:30.263Z,skipped,0,
+20261224_001125_NORMAL_2,compose-draft-save.test.ts > save compose draft > compose button visually indicates draft existence,compose-draft-save.test.ts,,4,2026-12-24T00:11:30.263Z,skipped,0,
+20261224_001125_NORMAL_2,compose-draft-save.test.ts > save compose draft > can see saved draft content,compose-draft-save.test.ts,,4,2026-12-24T00:11:30.264Z,skipped,0,
+20261224_001125_NORMAL_2,compose.test.ts > compose > opens,compose.test.ts,,5,2026-12-24T00:11:31.330Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001125_NORMAL_2,compose.test.ts > compose > can write on the text field,compose.test.ts,,5,2026-12-24T00:11:31.364Z,skipped,0,
+20261224_001125_NORMAL_2,compose.test.ts > compose > can see my post on the feed,compose.test.ts,,5,2026-12-24T00:11:31.364Z,skipped,0,
+20261224_001125_NORMAL_2,rogue-post.test.ts > resilient to rogue post msg with .text missing > renders post author,rogue-post.test.ts,,6,2026-12-24T00:11:32.426Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001125_NORMAL_2,welcome.test.ts > welcome > overview,welcome.test.ts,,7,2026-12-24T00:11:33.525Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001125_NORMAL_2,welcome.test.ts > welcome > off the grid,welcome.test.ts,,7,2026-12-24T00:11:33.560Z,skipped,0,
+20261224_001125_NORMAL_2,welcome.test.ts > welcome > connections,welcome.test.ts,,7,2026-12-24T00:11:33.560Z,skipped,0,
+20261224_001125_NORMAL_2,welcome.test.ts > welcome > moderation,welcome.test.ts,,7,2026-12-24T00:11:33.561Z,skipped,0,
+20261224_001125_NORMAL_2,welcome.test.ts > welcome > permanence,welcome.test.ts,,7,2026-12-24T00:11:33.561Z,skipped,0,
+20261224_001125_NORMAL_2,welcome.test.ts > welcome > in construction,welcome.test.ts,,7,2026-12-24T00:11:33.561Z,skipped,0,
+20261224_001125_NORMAL_2,welcome.test.ts > welcome > account,welcome.test.ts,,7,2026-12-24T00:11:33.561Z,skipped,0,
+20261224_001135_NORMAL_3,central.test.ts > central > public tab,central.test.ts,,1,2026-12-24T00:11:36.656Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001135_NORMAL_3,central.test.ts > central > private tab,central.test.ts,,1,2026-12-24T00:11:36.691Z,skipped,0,
+20261224_001135_NORMAL_3,central.test.ts > central > activity tab,central.test.ts,,1,2026-12-24T00:11:36.691Z,skipped,0,
+20261224_001135_NORMAL_3,central.test.ts > central > connections tab,central.test.ts,,1,2026-12-24T00:11:36.691Z,skipped,0,
+20261224_001135_NORMAL_3,central.test.ts > central > back to public tab,central.test.ts,,1,2026-12-24T00:11:36.691Z,skipped,0,
+20261224_001135_NORMAL_3,compose-attach.test.ts > compose attachments > opens,compose-attach.test.ts,,2,2026-12-24T00:11:37.760Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001135_NORMAL_3,compose-attach.test.ts > compose attachments > insert when empty,compose-attach.test.ts,,2,2026-12-24T00:11:37.793Z,skipped,0,
+20261224_001135_NORMAL_3,compose-attach.test.ts > compose attachments > insert at the beginning with no selection,compose-attach.test.ts,,2,2026-12-24T00:11:37.793Z,skipped,0,
+20261224_001135_NORMAL_3,compose-attach.test.ts > compose attachments > insert at the end with no selection,compose-attach.test.ts,,2,2026-12-24T00:11:37.793Z,skipped,0,
+20261224_001135_NORMAL_3,compose-attach.test.ts > compose attachments > insert with full selection,compose-attach.test.ts,,2,2026-12-24T00:11:37.793Z,skipped,0,
+20261224_001135_NORMAL_3,compose-attach.test.ts > compose attachments > insert at the beginning with partial selection,compose-attach.test.ts,,2,2026-12-24T00:11:37.793Z,skipped,0,
+20261224_001135_NORMAL_3,compose-attach.test.ts > compose attachments > insert at the end with partial selection,compose-attach.test.ts,,2,2026-12-24T00:11:37.793Z,skipped,0,
+20261224_001135_NORMAL_3,compose-attach.test.ts > compose attachments > insert at the middle with partial selection,compose-attach.test.ts,,2,2026-12-24T00:11:37.793Z,skipped,0,
+20261224_001135_NORMAL_3,compose-attach.test.ts > compose attachments > insert in the middle with no selection,compose-attach.test.ts,,2,2026-12-24T00:11:37.793Z,skipped,0,
+20261224_001135_NORMAL_3,compose-content-warning.test.ts > compose with content warning > opens,compose-content-warning.test.ts,,3,2026-12-24T00:11:38.859Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001135_NORMAL_3,compose-content-warning.test.ts > compose with content warning > can write on the text field,compose-content-warning.test.ts,,3,2026-12-24T00:11:38.892Z,skipped,0,
+20261224_001135_NORMAL_3,compose-content-warning.test.ts > compose with content warning > can add content warning,compose-content-warning.test.ts,,3,2026-12-24T00:11:38.892Z,skipped,0,
+20261224_001135_NORMAL_3,compose-content-warning.test.ts > compose with content warning > compose screen indicates existence of content warning,compose-content-warning.test.ts,,3,2026-12-24T00:11:38.892Z,skipped,0,
+20261224_001135_NORMAL_3,compose-content-warning.test.ts > compose with content warning > can publish,compose-content-warning.test.ts,,3,2026-12-24T00:11:38.892Z,skipped,0,
+20261224_001135_NORMAL_3,compose-content-warning.test.ts > compose with content warning > can see my post on the feed and read it,compose-content-warning.test.ts,,3,2026-12-24T00:11:38.892Z,skipped,0,
+20261224_001135_NORMAL_3,compose-draft-save.test.ts > save compose draft > opens,compose-draft-save.test.ts,,4,2026-12-24T00:11:39.950Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001135_NORMAL_3,compose-draft-save.test.ts > save compose draft > input post content,compose-draft-save.test.ts,,4,2026-12-24T00:11:39.983Z,skipped,0,
+20261224_001135_NORMAL_3,compose-draft-save.test.ts > save compose draft > compose button visually indicates draft existence,compose-draft-save.test.ts,,4,2026-12-24T00:11:39.983Z,skipped,0,
+20261224_001135_NORMAL_3,compose-draft-save.test.ts > save compose draft > can see saved draft content,compose-draft-save.test.ts,,4,2026-12-24T00:11:39.983Z,skipped,0,
+20261224_001135_NORMAL_3,compose.test.ts > compose > opens,compose.test.ts,,5,2026-12-24T00:11:41.053Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001135_NORMAL_3,compose.test.ts > compose > can write on the text field,compose.test.ts,,5,2026-12-24T00:11:41.087Z,skipped,0,
+20261224_001135_NORMAL_3,compose.test.ts > compose > can see my post on the feed,compose.test.ts,,5,2026-12-24T00:11:41.087Z,skipped,0,
+20261224_001135_NORMAL_3,rogue-post.test.ts > resilient to rogue post msg with .text missing > renders post author,rogue-post.test.ts,,6,2026-12-24T00:11:42.151Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001135_NORMAL_3,welcome.test.ts > welcome > overview,welcome.test.ts,,7,2026-12-24T00:11:43.261Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001135_NORMAL_3,welcome.test.ts > welcome > off the grid,welcome.test.ts,,7,2026-12-24T00:11:43.295Z,skipped,0,
+20261224_001135_NORMAL_3,welcome.test.ts > welcome > connections,welcome.test.ts,,7,2026-12-24T00:11:43.295Z,skipped,0,
+20261224_001135_NORMAL_3,welcome.test.ts > welcome > moderation,welcome.test.ts,,7,2026-12-24T00:11:43.295Z,skipped,0,
+20261224_001135_NORMAL_3,welcome.test.ts > welcome > permanence,welcome.test.ts,,7,2026-12-24T00:11:43.295Z,skipped,0,
+20261224_001135_NORMAL_3,welcome.test.ts > welcome > in construction,welcome.test.ts,,7,2026-12-24T00:11:43.295Z,skipped,0,
+20261224_001135_NORMAL_3,welcome.test.ts > welcome > account,welcome.test.ts,,7,2026-12-24T00:11:43.295Z,skipped,0,
+20261224_001135_REVERSE,welcome.test.ts > welcome > overview,welcome.test.ts,,1,2026-12-24T00:11:36.690Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001135_REVERSE,welcome.test.ts > welcome > off the grid,welcome.test.ts,,1,2026-12-24T00:11:36.726Z,skipped,0,
+20261224_001135_REVERSE,welcome.test.ts > welcome > connections,welcome.test.ts,,1,2026-12-24T00:11:36.726Z,skipped,0,
+20261224_001135_REVERSE,welcome.test.ts > welcome > moderation,welcome.test.ts,,1,2026-12-24T00:11:36.726Z,skipped,0,
+20261224_001135_REVERSE,welcome.test.ts > welcome > permanence,welcome.test.ts,,1,2026-12-24T00:11:36.726Z,skipped,0,
+20261224_001135_REVERSE,welcome.test.ts > welcome > in construction,welcome.test.ts,,1,2026-12-24T00:11:36.726Z,skipped,0,
+20261224_001135_REVERSE,welcome.test.ts > welcome > account,welcome.test.ts,,1,2026-12-24T00:11:36.726Z,skipped,0,
+20261224_001135_REVERSE,rogue-post.test.ts > resilient to rogue post msg with .text missing > renders post author,rogue-post.test.ts,,2,2026-12-24T00:11:37.799Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001135_REVERSE,compose.test.ts > compose > opens,compose.test.ts,,3,2026-12-24T00:11:38.897Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001135_REVERSE,compose.test.ts > compose > can write on the text field,compose.test.ts,,3,2026-12-24T00:11:38.932Z,skipped,0,
+20261224_001135_REVERSE,compose.test.ts > compose > can see my post on the feed,compose.test.ts,,3,2026-12-24T00:11:38.932Z,skipped,0,
+20261224_001135_REVERSE,compose-draft-save.test.ts > save compose draft > opens,compose-draft-save.test.ts,,4,2026-12-24T00:11:39.991Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001135_REVERSE,compose-draft-save.test.ts > save compose draft > input post content,compose-draft-save.test.ts,,4,2026-12-24T00:11:40.026Z,skipped,0,
+20261224_001135_REVERSE,compose-draft-save.test.ts > save compose draft > compose button visually indicates draft existence,compose-draft-save.test.ts,,4,2026-12-24T00:11:40.026Z,skipped,0,
+20261224_001135_REVERSE,compose-draft-save.test.ts > save compose draft > can see saved draft content,compose-draft-save.test.ts,,4,2026-12-24T00:11:40.026Z,skipped,0,
+20261224_001135_REVERSE,compose-content-warning.test.ts > compose with content warning > opens,compose-content-warning.test.ts,,5,2026-12-24T00:11:41.112Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001135_REVERSE,compose-content-warning.test.ts > compose with content warning > can write on the text field,compose-content-warning.test.ts,,5,2026-12-24T00:11:41.144Z,skipped,0,
+20261224_001135_REVERSE,compose-content-warning.test.ts > compose with content warning > can add content warning,compose-content-warning.test.ts,,5,2026-12-24T00:11:41.144Z,skipped,0,
+20261224_001135_REVERSE,compose-content-warning.test.ts > compose with content warning > compose screen indicates existence of content warning,compose-content-warning.test.ts,,5,2026-12-24T00:11:41.144Z,skipped,0,
+20261224_001135_REVERSE,compose-content-warning.test.ts > compose with content warning > can publish,compose-content-warning.test.ts,,5,2026-12-24T00:11:41.144Z,skipped,0,
+20261224_001135_REVERSE,compose-content-warning.test.ts > compose with content warning > can see my post on the feed and read it,compose-content-warning.test.ts,,5,2026-12-24T00:11:41.144Z,skipped,0,
+20261224_001135_REVERSE,compose-attach.test.ts > compose attachments > opens,compose-attach.test.ts,,6,2026-12-24T00:11:42.221Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001135_REVERSE,compose-attach.test.ts > compose attachments > insert when empty,compose-attach.test.ts,,6,2026-12-24T00:11:42.253Z,skipped,0,
+20261224_001135_REVERSE,compose-attach.test.ts > compose attachments > insert at the beginning with no selection,compose-attach.test.ts,,6,2026-12-24T00:11:42.253Z,skipped,0,
+20261224_001135_REVERSE,compose-attach.test.ts > compose attachments > insert at the end with no selection,compose-attach.test.ts,,6,2026-12-24T00:11:42.254Z,skipped,0,
+20261224_001135_REVERSE,compose-attach.test.ts > compose attachments > insert with full selection,compose-attach.test.ts,,6,2026-12-24T00:11:42.254Z,skipped,0,
+20261224_001135_REVERSE,compose-attach.test.ts > compose attachments > insert at the beginning with partial selection,compose-attach.test.ts,,6,2026-12-24T00:11:42.254Z,skipped,0,
+20261224_001135_REVERSE,compose-attach.test.ts > compose attachments > insert at the end with partial selection,compose-attach.test.ts,,6,2026-12-24T00:11:42.254Z,skipped,0,
+20261224_001135_REVERSE,compose-attach.test.ts > compose attachments > insert at the middle with partial selection,compose-attach.test.ts,,6,2026-12-24T00:11:42.254Z,skipped,0,
+20261224_001135_REVERSE,compose-attach.test.ts > compose attachments > insert in the middle with no selection,compose-attach.test.ts,,6,2026-12-24T00:11:42.254Z,skipped,0,
+20261224_001135_REVERSE,central.test.ts > central > public tab,central.test.ts,,7,2026-12-24T00:11:43.337Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001135_REVERSE,central.test.ts > central > private tab,central.test.ts,,7,2026-12-24T00:11:43.371Z,skipped,0,
+20261224_001135_REVERSE,central.test.ts > central > activity tab,central.test.ts,,7,2026-12-24T00:11:43.371Z,skipped,0,
+20261224_001135_REVERSE,central.test.ts > central > connections tab,central.test.ts,,7,2026-12-24T00:11:43.371Z,skipped,0,
+20261224_001135_REVERSE,central.test.ts > central > back to public tab,central.test.ts,,7,2026-12-24T00:11:43.371Z,skipped,0,
+20261224_001145_RANDOM_2_s102,welcome.test.ts > welcome > overview,welcome.test.ts,,1,2026-12-24T00:11:46.702Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001145_RANDOM_2_s102,welcome.test.ts > welcome > off the grid,welcome.test.ts,,1,2026-12-24T00:11:46.735Z,skipped,0,
+20261224_001145_RANDOM_2_s102,welcome.test.ts > welcome > connections,welcome.test.ts,,1,2026-12-24T00:11:46.736Z,skipped,0,
+20261224_001145_RANDOM_2_s102,welcome.test.ts > welcome > moderation,welcome.test.ts,,1,2026-12-24T00:11:46.736Z,skipped,0,
+20261224_001145_RANDOM_2_s102,welcome.test.ts > welcome > permanence,welcome.test.ts,,1,2026-12-24T00:11:46.736Z,skipped,0,
+20261224_001145_RANDOM_2_s102,welcome.test.ts > welcome > in construction,welcome.test.ts,,1,2026-12-24T00:11:46.736Z,skipped,0,
+20261224_001145_RANDOM_2_s102,welcome.test.ts > welcome > account,welcome.test.ts,,1,2026-12-24T00:11:46.736Z,skipped,0,
+20261224_001145_RANDOM_2_s102,compose-draft-save.test.ts > save compose draft > opens,compose-draft-save.test.ts,,2,2026-12-24T00:11:47.806Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001145_RANDOM_2_s102,compose-draft-save.test.ts > save compose draft > input post content,compose-draft-save.test.ts,,2,2026-12-24T00:11:47.839Z,skipped,0,
+20261224_001145_RANDOM_2_s102,compose-draft-save.test.ts > save compose draft > compose button visually indicates draft existence,compose-draft-save.test.ts,,2,2026-12-24T00:11:47.839Z,skipped,0,
+20261224_001145_RANDOM_2_s102,compose-draft-save.test.ts > save compose draft > can see saved draft content,compose-draft-save.test.ts,,2,2026-12-24T00:11:47.839Z,skipped,0,
+20261224_001145_RANDOM_2_s102,central.test.ts > central > public tab,central.test.ts,,3,2026-12-24T00:11:48.913Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001145_RANDOM_2_s102,central.test.ts > central > private tab,central.test.ts,,3,2026-12-24T00:11:48.946Z,skipped,0,
+20261224_001145_RANDOM_2_s102,central.test.ts > central > activity tab,central.test.ts,,3,2026-12-24T00:11:48.946Z,skipped,0,
+20261224_001145_RANDOM_2_s102,central.test.ts > central > connections tab,central.test.ts,,3,2026-12-24T00:11:48.947Z,skipped,0,
+20261224_001145_RANDOM_2_s102,central.test.ts > central > back to public tab,central.test.ts,,3,2026-12-24T00:11:48.947Z,skipped,0,
+20261224_001145_RANDOM_2_s102,compose-content-warning.test.ts > compose with content warning > opens,compose-content-warning.test.ts,,4,2026-12-24T00:11:50.007Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001145_RANDOM_2_s102,compose-content-warning.test.ts > compose with content warning > can write on the text field,compose-content-warning.test.ts,,4,2026-12-24T00:11:50.039Z,skipped,0,
+20261224_001145_RANDOM_2_s102,compose-content-warning.test.ts > compose with content warning > can add content warning,compose-content-warning.test.ts,,4,2026-12-24T00:11:50.040Z,skipped,0,
+20261224_001145_RANDOM_2_s102,compose-content-warning.test.ts > compose with content warning > compose screen indicates existence of content warning,compose-content-warning.test.ts,,4,2026-12-24T00:11:50.040Z,skipped,0,
+20261224_001145_RANDOM_2_s102,compose-content-warning.test.ts > compose with content warning > can publish,compose-content-warning.test.ts,,4,2026-12-24T00:11:50.040Z,skipped,0,
+20261224_001145_RANDOM_2_s102,compose-content-warning.test.ts > compose with content warning > can see my post on the feed and read it,compose-content-warning.test.ts,,4,2026-12-24T00:11:50.040Z,skipped,0,
+20261224_001145_RANDOM_2_s102,compose.test.ts > compose > opens,compose.test.ts,,5,2026-12-24T00:11:51.112Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001145_RANDOM_2_s102,compose.test.ts > compose > can write on the text field,compose.test.ts,,5,2026-12-24T00:11:51.145Z,skipped,0,
+20261224_001145_RANDOM_2_s102,compose.test.ts > compose > can see my post on the feed,compose.test.ts,,5,2026-12-24T00:11:51.145Z,skipped,0,
+20261224_001145_RANDOM_2_s102,rogue-post.test.ts > resilient to rogue post msg with .text missing > renders post author,rogue-post.test.ts,,6,2026-12-24T00:11:52.215Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001145_RANDOM_2_s102,compose-attach.test.ts > compose attachments > opens,compose-attach.test.ts,,7,2026-12-24T00:11:53.317Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001145_RANDOM_2_s102,compose-attach.test.ts > compose attachments > insert when empty,compose-attach.test.ts,,7,2026-12-24T00:11:53.349Z,skipped,0,
+20261224_001145_RANDOM_2_s102,compose-attach.test.ts > compose attachments > insert at the beginning with no selection,compose-attach.test.ts,,7,2026-12-24T00:11:53.350Z,skipped,0,
+20261224_001145_RANDOM_2_s102,compose-attach.test.ts > compose attachments > insert at the end with no selection,compose-attach.test.ts,,7,2026-12-24T00:11:53.350Z,skipped,0,
+20261224_001145_RANDOM_2_s102,compose-attach.test.ts > compose attachments > insert with full selection,compose-attach.test.ts,,7,2026-12-24T00:11:53.350Z,skipped,0,
+20261224_001145_RANDOM_2_s102,compose-attach.test.ts > compose attachments > insert at the beginning with partial selection,compose-attach.test.ts,,7,2026-12-24T00:11:53.350Z,skipped,0,
+20261224_001145_RANDOM_2_s102,compose-attach.test.ts > compose attachments > insert at the end with partial selection,compose-attach.test.ts,,7,2026-12-24T00:11:53.350Z,skipped,0,
+20261224_001145_RANDOM_2_s102,compose-attach.test.ts > compose attachments > insert at the middle with partial selection,compose-attach.test.ts,,7,2026-12-24T00:11:53.350Z,skipped,0,
+20261224_001145_RANDOM_2_s102,compose-attach.test.ts > compose attachments > insert in the middle with no selection,compose-attach.test.ts,,7,2026-12-24T00:11:53.350Z,skipped,0,
+20261224_001145_RANDOM_1_s101,compose-draft-save.test.ts > save compose draft > opens,compose-draft-save.test.ts,,1,2026-12-24T00:11:46.745Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001145_RANDOM_1_s101,compose-draft-save.test.ts > save compose draft > input post content,compose-draft-save.test.ts,,1,2026-12-24T00:11:46.779Z,skipped,0,
+20261224_001145_RANDOM_1_s101,compose-draft-save.test.ts > save compose draft > compose button visually indicates draft existence,compose-draft-save.test.ts,,1,2026-12-24T00:11:46.779Z,skipped,0,
+20261224_001145_RANDOM_1_s101,compose-draft-save.test.ts > save compose draft > can see saved draft content,compose-draft-save.test.ts,,1,2026-12-24T00:11:46.779Z,skipped,0,
+20261224_001145_RANDOM_1_s101,central.test.ts > central > public tab,central.test.ts,,2,2026-12-24T00:11:47.853Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001145_RANDOM_1_s101,central.test.ts > central > private tab,central.test.ts,,2,2026-12-24T00:11:47.886Z,skipped,0,
+20261224_001145_RANDOM_1_s101,central.test.ts > central > activity tab,central.test.ts,,2,2026-12-24T00:11:47.886Z,skipped,0,
+20261224_001145_RANDOM_1_s101,central.test.ts > central > connections tab,central.test.ts,,2,2026-12-24T00:11:47.886Z,skipped,0,
+20261224_001145_RANDOM_1_s101,central.test.ts > central > back to public tab,central.test.ts,,2,2026-12-24T00:11:47.886Z,skipped,0,
+20261224_001145_RANDOM_1_s101,rogue-post.test.ts > resilient to rogue post msg with .text missing > renders post author,rogue-post.test.ts,,3,2026-12-24T00:11:48.959Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001145_RANDOM_1_s101,compose-content-warning.test.ts > compose with content warning > opens,compose-content-warning.test.ts,,4,2026-12-24T00:11:50.068Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001145_RANDOM_1_s101,compose-content-warning.test.ts > compose with content warning > can write on the text field,compose-content-warning.test.ts,,4,2026-12-24T00:11:50.100Z,skipped,0,
+20261224_001145_RANDOM_1_s101,compose-content-warning.test.ts > compose with content warning > can add content warning,compose-content-warning.test.ts,,4,2026-12-24T00:11:50.100Z,skipped,0,
+20261224_001145_RANDOM_1_s101,compose-content-warning.test.ts > compose with content warning > compose screen indicates existence of content warning,compose-content-warning.test.ts,,4,2026-12-24T00:11:50.100Z,skipped,0,
+20261224_001145_RANDOM_1_s101,compose-content-warning.test.ts > compose with content warning > can publish,compose-content-warning.test.ts,,4,2026-12-24T00:11:50.100Z,skipped,0,
+20261224_001145_RANDOM_1_s101,compose-content-warning.test.ts > compose with content warning > can see my post on the feed and read it,compose-content-warning.test.ts,,4,2026-12-24T00:11:50.100Z,skipped,0,
+20261224_001145_RANDOM_1_s101,welcome.test.ts > welcome > overview,welcome.test.ts,,5,2026-12-24T00:11:51.165Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001145_RANDOM_1_s101,welcome.test.ts > welcome > off the grid,welcome.test.ts,,5,2026-12-24T00:11:51.199Z,skipped,0,
+20261224_001145_RANDOM_1_s101,welcome.test.ts > welcome > connections,welcome.test.ts,,5,2026-12-24T00:11:51.199Z,skipped,0,
+20261224_001145_RANDOM_1_s101,welcome.test.ts > welcome > moderation,welcome.test.ts,,5,2026-12-24T00:11:51.199Z,skipped,0,
+20261224_001145_RANDOM_1_s101,welcome.test.ts > welcome > permanence,welcome.test.ts,,5,2026-12-24T00:11:51.200Z,skipped,0,
+20261224_001145_RANDOM_1_s101,welcome.test.ts > welcome > in construction,welcome.test.ts,,5,2026-12-24T00:11:51.200Z,skipped,0,
+20261224_001145_RANDOM_1_s101,welcome.test.ts > welcome > account,welcome.test.ts,,5,2026-12-24T00:11:51.200Z,skipped,0,
+20261224_001145_RANDOM_1_s101,compose-attach.test.ts > compose attachments > opens,compose-attach.test.ts,,6,2026-12-24T00:11:52.267Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001145_RANDOM_1_s101,compose-attach.test.ts > compose attachments > insert when empty,compose-attach.test.ts,,6,2026-12-24T00:11:52.299Z,skipped,0,
+20261224_001145_RANDOM_1_s101,compose-attach.test.ts > compose attachments > insert at the beginning with no selection,compose-attach.test.ts,,6,2026-12-24T00:11:52.299Z,skipped,0,
+20261224_001145_RANDOM_1_s101,compose-attach.test.ts > compose attachments > insert at the end with no selection,compose-attach.test.ts,,6,2026-12-24T00:11:52.299Z,skipped,0,
+20261224_001145_RANDOM_1_s101,compose-attach.test.ts > compose attachments > insert with full selection,compose-attach.test.ts,,6,2026-12-24T00:11:52.299Z,skipped,0,
+20261224_001145_RANDOM_1_s101,compose-attach.test.ts > compose attachments > insert at the beginning with partial selection,compose-attach.test.ts,,6,2026-12-24T00:11:52.299Z,skipped,0,
+20261224_001145_RANDOM_1_s101,compose-attach.test.ts > compose attachments > insert at the end with partial selection,compose-attach.test.ts,,6,2026-12-24T00:11:52.299Z,skipped,0,
+20261224_001145_RANDOM_1_s101,compose-attach.test.ts > compose attachments > insert at the middle with partial selection,compose-attach.test.ts,,6,2026-12-24T00:11:52.299Z,skipped,0,
+20261224_001145_RANDOM_1_s101,compose-attach.test.ts > compose attachments > insert in the middle with no selection,compose-attach.test.ts,,6,2026-12-24T00:11:52.299Z,skipped,0,
+20261224_001145_RANDOM_1_s101,compose.test.ts > compose > opens,compose.test.ts,,7,2026-12-24T00:11:53.363Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001145_RANDOM_1_s101,compose.test.ts > compose > can write on the text field,compose.test.ts,,7,2026-12-24T00:11:53.398Z,skipped,0,
+20261224_001145_RANDOM_1_s101,compose.test.ts > compose > can see my post on the feed,compose.test.ts,,7,2026-12-24T00:11:53.398Z,skipped,0,
+20261224_001155_RANDOM_3_s103,compose.test.ts > compose > opens,compose.test.ts,,1,2026-12-24T00:11:56.358Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001155_RANDOM_3_s103,compose.test.ts > compose > can write on the text field,compose.test.ts,,1,2026-12-24T00:11:56.391Z,skipped,0,
+20261224_001155_RANDOM_3_s103,compose.test.ts > compose > can see my post on the feed,compose.test.ts,,1,2026-12-24T00:11:56.391Z,skipped,0,
+20261224_001155_RANDOM_3_s103,welcome.test.ts > welcome > overview,welcome.test.ts,,2,2026-12-24T00:11:57.428Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001155_RANDOM_3_s103,welcome.test.ts > welcome > off the grid,welcome.test.ts,,2,2026-12-24T00:11:57.461Z,skipped,0,
+20261224_001155_RANDOM_3_s103,welcome.test.ts > welcome > connections,welcome.test.ts,,2,2026-12-24T00:11:57.461Z,skipped,0,
+20261224_001155_RANDOM_3_s103,welcome.test.ts > welcome > moderation,welcome.test.ts,,2,2026-12-24T00:11:57.462Z,skipped,0,
+20261224_001155_RANDOM_3_s103,welcome.test.ts > welcome > permanence,welcome.test.ts,,2,2026-12-24T00:11:57.462Z,skipped,0,
+20261224_001155_RANDOM_3_s103,welcome.test.ts > welcome > in construction,welcome.test.ts,,2,2026-12-24T00:11:57.462Z,skipped,0,
+20261224_001155_RANDOM_3_s103,welcome.test.ts > welcome > account,welcome.test.ts,,2,2026-12-24T00:11:57.462Z,skipped,0,
+20261224_001155_RANDOM_3_s103,compose-content-warning.test.ts > compose with content warning > opens,compose-content-warning.test.ts,,3,2026-12-24T00:11:58.513Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001155_RANDOM_3_s103,compose-content-warning.test.ts > compose with content warning > can write on the text field,compose-content-warning.test.ts,,3,2026-12-24T00:11:58.545Z,skipped,0,
+20261224_001155_RANDOM_3_s103,compose-content-warning.test.ts > compose with content warning > can add content warning,compose-content-warning.test.ts,,3,2026-12-24T00:11:58.545Z,skipped,0,
+20261224_001155_RANDOM_3_s103,compose-content-warning.test.ts > compose with content warning > compose screen indicates existence of content warning,compose-content-warning.test.ts,,3,2026-12-24T00:11:58.545Z,skipped,0,
+20261224_001155_RANDOM_3_s103,compose-content-warning.test.ts > compose with content warning > can publish,compose-content-warning.test.ts,,3,2026-12-24T00:11:58.545Z,skipped,0,
+20261224_001155_RANDOM_3_s103,compose-content-warning.test.ts > compose with content warning > can see my post on the feed and read it,compose-content-warning.test.ts,,3,2026-12-24T00:11:58.545Z,skipped,0,
+20261224_001155_RANDOM_3_s103,central.test.ts > central > public tab,central.test.ts,,4,2026-12-24T00:11:59.587Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001155_RANDOM_3_s103,central.test.ts > central > private tab,central.test.ts,,4,2026-12-24T00:11:59.619Z,skipped,0,
+20261224_001155_RANDOM_3_s103,central.test.ts > central > activity tab,central.test.ts,,4,2026-12-24T00:11:59.619Z,skipped,0,
+20261224_001155_RANDOM_3_s103,central.test.ts > central > connections tab,central.test.ts,,4,2026-12-24T00:11:59.619Z,skipped,0,
+20261224_001155_RANDOM_3_s103,central.test.ts > central > back to public tab,central.test.ts,,4,2026-12-24T00:11:59.619Z,skipped,0,
+20261224_001155_RANDOM_3_s103,compose-attach.test.ts > compose attachments > opens,compose-attach.test.ts,,5,2026-12-24T00:12:00.668Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001155_RANDOM_3_s103,compose-attach.test.ts > compose attachments > insert when empty,compose-attach.test.ts,,5,2026-12-24T00:12:00.700Z,skipped,0,
+20261224_001155_RANDOM_3_s103,compose-attach.test.ts > compose attachments > insert at the beginning with no selection,compose-attach.test.ts,,5,2026-12-24T00:12:00.700Z,skipped,0,
+20261224_001155_RANDOM_3_s103,compose-attach.test.ts > compose attachments > insert at the end with no selection,compose-attach.test.ts,,5,2026-12-24T00:12:00.700Z,skipped,0,
+20261224_001155_RANDOM_3_s103,compose-attach.test.ts > compose attachments > insert with full selection,compose-attach.test.ts,,5,2026-12-24T00:12:00.700Z,skipped,0,
+20261224_001155_RANDOM_3_s103,compose-attach.test.ts > compose attachments > insert at the beginning with partial selection,compose-attach.test.ts,,5,2026-12-24T00:12:00.700Z,skipped,0,
+20261224_001155_RANDOM_3_s103,compose-attach.test.ts > compose attachments > insert at the end with partial selection,compose-attach.test.ts,,5,2026-12-24T00:12:00.700Z,skipped,0,
+20261224_001155_RANDOM_3_s103,compose-attach.test.ts > compose attachments > insert at the middle with partial selection,compose-attach.test.ts,,5,2026-12-24T00:12:00.700Z,skipped,0,
+20261224_001155_RANDOM_3_s103,compose-attach.test.ts > compose attachments > insert in the middle with no selection,compose-attach.test.ts,,5,2026-12-24T00:12:00.700Z,skipped,0,
+20261224_001155_RANDOM_3_s103,compose-draft-save.test.ts > save compose draft > opens,compose-draft-save.test.ts,,6,2026-12-24T00:12:01.751Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"
+20261224_001155_RANDOM_3_s103,compose-draft-save.test.ts > save compose draft > input post content,compose-draft-save.test.ts,,6,2026-12-24T00:12:01.784Z,skipped,0,
+20261224_001155_RANDOM_3_s103,compose-draft-save.test.ts > save compose draft > compose button visually indicates draft existence,compose-draft-save.test.ts,,6,2026-12-24T00:12:01.784Z,skipped,0,
+20261224_001155_RANDOM_3_s103,compose-draft-save.test.ts > save compose draft > can see saved draft content,compose-draft-save.test.ts,,6,2026-12-24T00:12:01.784Z,skipped,0,
+20261224_001155_RANDOM_3_s103,rogue-post.test.ts > resilient to rogue post msg with .text missing > renders post author,rogue-post.test.ts,,7,2026-12-24T00:12:02.824Z,failed,1,"ENOENT: no such file or directory, scandir '/app/desktop/outputs'"

@@ -1,0 +1,15 @@
+{
+  "repo_name": "microsoftgraph_microsoft-graph-explorer-v4",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-graph-explorer",
+  "container": "e2e-graph-explorer",
+  "app_cwd": "/app",
+  "app_start_cmd": "npm run start-server",
+  "app_url": "http://127.0.0.1:3000",
+  "test_workdir": "/app",
+  "test_cmd": "npx playwright test src/tests/ui/ --project=Chrome --workers=1 --retries=0",
+  "single_test_timeout_s": 120,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 120
+}

@@ -1,0 +1,12 @@
+{
+  "repo_name": "react-cosmos_react-cosmos",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-react-cosmos",
+  "container": "e2e-react-cosmos",
+  "test_workdir": "/app",
+  "test_cmd": "npx playwright test --workers=1 --retries=0",
+  "single_test_timeout_s": 180,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 60
+}

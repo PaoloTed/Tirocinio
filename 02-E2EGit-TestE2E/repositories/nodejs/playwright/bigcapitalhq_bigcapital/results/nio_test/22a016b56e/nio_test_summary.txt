@@ -1,0 +1,21 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 22a016b56e ===
+Run registrate: 1 | Test unici: 13 | NIO Candidate Rate: 0.00% | Durata totale: 29.0s
+
+  - IDEMPOTENT_PASS : 3
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 10
+  - MIXED_FLAKY     : 0
+  - OTHER           : 0
+
+[ALWAYS_FAIL] (10):
+  * [Desktop Chrome] authentication.spec.ts :: authentication.spec.ts > authentication > login > should email and password be required. | pairs=[('FAIL', 'FAIL')] | err=browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1071/chrome-linux/chrome
+  * [Desktop Chrome] authentication.spec.ts :: authentication.spec.ts > authentication > login > should go to the register page when click on sign up link | pairs=[('FAIL', 'FAIL')] | err=browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1071/chrome-linux/chrome
+  * [Desktop Chrome] authentication.spec.ts :: authentication.spec.ts > authentication > login > should show the login page. | pairs=[('FAIL', 'FAIL')] | err=browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1071/chrome-linux/chrome
+  * [Desktop Chrome] authentication.spec.ts :: authentication.spec.ts > authentication > login > should the email or password is not correct. | pairs=[('FAIL', 'FAIL')] | err=browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1071/chrome-linux/chrome
+  * [Desktop Chrome] authentication.spec.ts :: authentication.spec.ts > authentication > register > should first name, last name, email and password be required. | pairs=[('FAIL', 'FAIL')] | err=browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1071/chrome-linux/chrome
+  * [Desktop Chrome] authentication.spec.ts :: authentication.spec.ts > authentication > register > should signup successfully. | pairs=[('FAIL', 'FAIL')] | err=browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1071/chrome-linux/chrome
+  * [Desktop Chrome] authentication.spec.ts :: authentication.spec.ts > authentication > reset password > should email be required. | pairs=[('FAIL', 'FAIL')] | err=browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1071/chrome-linux/chrome
+  * [Desktop Chrome] onboarding.spec.ts :: onboarding.spec.ts > onboarding > after onboarding > should go to the dashboard after clicking on "Go to dashboard" button. | pairs=[('FAIL', 'FAIL')] | err=browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1071/chrome-linux/chrome
+  * [Desktop Chrome] onboarding.spec.ts :: onboarding.spec.ts > onboarding > after onboarding > should onboarding process success | pairs=[('FAIL', 'FAIL')] | err=browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1071/chrome-linux/chrome
+  * [Desktop Chrome] onboarding.spec.ts :: onboarding.spec.ts > onboarding > should validation catch all required fields | pairs=[('FAIL', 'FAIL')] | err=browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1071/chrome-linux/chrome
