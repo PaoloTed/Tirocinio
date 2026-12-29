@@ -1,0 +1,16 @@
+{
+  "machine": "pc-fisso",
+  "num_container": 2,
+  "min_free_gb": 10,
+  "repos": [
+    {
+      "name": "pinterest_gestalt",
+      "url": "https://github.com/pinterest/gestalt.git",
+      "sha": "530bea360961b87033772e7d9affc495e99c0865",
+      "image": "e2e-gestalt",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    }
+  ]
+}

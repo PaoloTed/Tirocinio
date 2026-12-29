@@ -1,0 +1,16 @@
+{
+  "machine": "azure-vm1",
+  "num_container": 2,
+  "min_free_gb": 12,
+  "repos": [
+    {
+      "name": "getumbrel_umbrel",
+      "url": "https://github.com/getumbrel/umbrel.git",
+      "sha": "49d37581c8233f808fc5a79c2cd38810c6cd1b0b",
+      "image": "e2e-umbrel",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    }
+  ]
+}

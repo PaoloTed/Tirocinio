@@ -1,0 +1,8 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261224_083325_NORMAL_1,podkrepi-bg_frontend,cd17003402,NORMAL,,25,0,6,19,6563
+20261224_083333_NORMAL_2,podkrepi-bg_frontend,cd17003402,NORMAL,,25,0,6,19,6545
+20261224_083342_NORMAL_3,podkrepi-bg_frontend,cd17003402,NORMAL,,25,0,6,19,7107
+20261224_083351_REVERSE,podkrepi-bg_frontend,cd17003402,REVERSE,,25,0,6,19,6535
+20261224_083359_RANDOM_1_s101,podkrepi-bg_frontend,cd17003402,RANDOM,101,25,0,6,19,6547
+20261224_083407_RANDOM_2_s102,podkrepi-bg_frontend,cd17003402,RANDOM,102,25,0,6,19,6547
+20261224_083415_RANDOM_3_s103,podkrepi-bg_frontend,cd17003402,RANDOM,103,25,0,6,19,6526

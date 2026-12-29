@@ -1,0 +1,15 @@
+{
+  "repo_name": "getumbrel_umbrel",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-umbrel",
+  "container": "e2e-umbrel",
+  "app_cwd": "/app/packages/ui",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app/packages/ui",
+  "test_cmd": "npx playwright test --workers=1 --retries=0",
+  "single_test_timeout_s": 120,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 120
+}

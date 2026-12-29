@@ -1,0 +1,25 @@
+{
+  "machine": "azure-vm1",
+  "num_container": 2,
+  "min_free_gb": 12,
+  "repos": [
+    {
+      "name": "guardian_dotcom-rendering",
+      "url": "https://github.com/guardian/dotcom-rendering.git",
+      "sha": "700604360b6e6e8a3d4a18be5747c2d58ff3c10c",
+      "image": "e2e-dotcom-rendering",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    },
+    {
+      "name": "oneirocom_magick",
+      "url": "https://github.com/Oneirocom/Magick.git",
+      "sha": "f8e6d7cab5a8876dbbbe80e7545c2c8e7cb2d436",
+      "image": "e2e-magick",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    }
+  ]
+}

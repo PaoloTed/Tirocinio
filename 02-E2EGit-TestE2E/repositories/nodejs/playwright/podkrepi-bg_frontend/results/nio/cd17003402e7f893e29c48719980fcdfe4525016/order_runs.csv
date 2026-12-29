@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261228_222511_SELF_REPEAT_1,podkrepi-bg_frontend,cd17003402e7f893e29c48719980fcdfe4525016,SELF_REPEAT,,50,0,12,38,13567

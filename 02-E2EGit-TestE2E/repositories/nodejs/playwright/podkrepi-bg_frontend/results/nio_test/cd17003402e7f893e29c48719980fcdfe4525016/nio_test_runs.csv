@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261228_222527_ENTIRE_SUITE,podkrepi-bg_frontend,cd17003402e7f893e29c48719980fcdfe4525016,ENTIRE_SUITE,25,50,0,0,0,25,0,40095

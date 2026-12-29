@@ -1,0 +1,15 @@
+{
+  "repo_name": "azerothcore_keira3",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-keira3",
+  "container": "e2e-keira3",
+  "app_cwd": "/app",
+  "app_start_cmd": "npx nx serve keira --host 0.0.0.0 --port 4200",
+  "app_url": "http://localhost:4200",
+  "test_workdir": "/app",
+  "test_cmd": "npx playwright test -c apps/keira-e2e/playwright.config.ts apps/keira-e2e/ --workers=1 --retries=0",
+  "single_test_timeout_s": 120,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 180
+}

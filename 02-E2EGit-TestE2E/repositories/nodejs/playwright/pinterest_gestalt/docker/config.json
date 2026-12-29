@@ -1,0 +1,15 @@
+{
+  "repo_name": "pinterest_gestalt",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-gestalt",
+  "container": "e2e-gestalt",
+  "app_cwd": "/app/docs",
+  "app_start_cmd": "yarn start",
+  "app_url": "http://localhost:8888",
+  "test_workdir": "/app",
+  "test_cmd": "npx playwright test playwright/accessibility/ playwright/masonry/ --config=playwright/playwright.config.js --workers=1 --retries=0",
+  "single_test_timeout_s": 120,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 180
+}

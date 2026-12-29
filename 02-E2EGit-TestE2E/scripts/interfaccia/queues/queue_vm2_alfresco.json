@@ -1,0 +1,16 @@
+{
+  "machine": "azure-vm2",
+  "num_container": 2,
+  "min_free_gb": 15,
+  "repos": [
+    {
+      "name": "alfresco_alfresco-content-app",
+      "url": "https://github.com/Alfresco/alfresco-content-app.git",
+      "sha": "38050d108113610cd09eab14b1bad94c5e559f05",
+      "image": "e2e-alfresco",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    }
+  ]
+}

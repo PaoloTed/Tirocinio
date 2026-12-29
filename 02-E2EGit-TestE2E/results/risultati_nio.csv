@@ -9,11 +9,13 @@ playwright,documenso_documenso,369357aadd290ab705f141a79ccd40c9ddb70dca,1,921.62
 playwright,duckduckgo_duckduckgo-privacy-extension,289872fecf233b40a46d3a75921b186546218a37,1,794.92,66,57,0,0,8,1,0.0
 playwright,dxos_dxos,1ada56e1267f33f81433fbc19d807fcd33870e0d,1,984.03,26,20,0,0,5,1,0.0
 playwright,eclipse-theia_theia,52ac2a4855874fbf4661f591c3c72f8b28e24e99,1,385.23,77,75,0,0,1,1,0.0
+playwright,epam_ketcher,ebe4f8d697fc2639f67a79063bbb4f8de3a0cde7,1,41062.85,1589,1478,1,2,108,0,0.06
 playwright,exogee-technology_graphweaver,bba86f63ac271e97516d9acd6f2caab6a550ea0c,1,79.43,9,6,3,0,0,0,33.33
 playwright,fabricjs_fabric.js,2953be4cb35dca41bedce9115673be1ced561d32,1,151.92,20,18,0,0,1,1,0.0
 playwright,facebook_lexical,4c37c107fd,1,616.57,417,394,0,0,1,22,0.0
 playwright,flipt-io_flipt,7578c102814de2d47cebb3184fd4456f36107884,1,339.0,48,36,12,0,0,0,25.0
 playwright,floating-ui_floating-ui,25bba7d2d7a4366ab94964680b09ab3c83fc513b,1,602.82,854,849,0,0,0,5,0.0
+playwright,headlamp-k8s_headlamp,6e2809c231e5da188e5da73844c4cbe52f16a266,1,17.5,17,0,0,0,17,0,0.0
 playwright,ianstormtaylor_slate,e71e6ce2473a62b807104b1f2ea7bb2b1b5c6135,1,134.5,38,36,0,1,0,1,0.0
 playwright,ionic-team_ionic-framework,c23be1befd33ac48e10afda57776039c7c413900,1,3252.07,2687,2656,0,1,0,30,0.0
 playwright,jupyterlab_jupyterlab,f42ef9daf27d95dba542b54b3bcc93843d3acbc8,1,7092.8,435,207,3,2,220,3,0.69
@@ -32,6 +34,7 @@ playwright,nocodb_nocodb,65797c01c6b32ddef7bec4f4aaf29ca2fd9b9b97,1,3491.23,158,
 playwright,oasisprotocol_oasis-wallet-web,338485e1c15ab6b9cdd74503fd940c29abef71bd,1,310.54,52,45,0,0,6,1,0.0
 playwright,opensumi_core,6e1d394b9fc6e035399cd5c34d901df268adfaed,1,1754.07,54,38,0,0,16,0,0.0
 playwright,osrd-project_osrd,965f94fe5f1fa4f9cb5417acd8a533bf51150599,1,550.62,14,0,0,0,14,0,0.0
+playwright,patternfly_patternfly-elements,8e52f627cb,1,108.7,30,0,0,0,30,0,0.0
 playwright,porsche-design-system_porsche-design-system,902dc7969d81617c1965bd8812737b9b81ec8e49,1,7859.35,851,699,0,0,127,25,0.0
 playwright,primer_react,e421f32002ad07582d0221862f7afb6e8afbbc51,1,598.89,415,413,0,0,0,2,0.0
 playwright,pulsejet_memories,49e32fe65489dcaaf2f0f802c416602d1c21e578,1,47.83,5,5,0,0,0,0,0.0

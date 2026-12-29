@@ -1,0 +1,16 @@
+{
+  "machine": "portatile",
+  "num_container": 1,
+  "min_free_gb": 4,
+  "repos": [
+    {
+      "name": "azerothcore_keira3",
+      "url": "https://github.com/azerothcore/keira3.git",
+      "sha": "a16f3ba49d10fb348b79810b4ed55ceebaaf1c56",
+      "image": "e2e-keira3",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 1
+    }
+  ]
+}

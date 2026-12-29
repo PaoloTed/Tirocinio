@@ -1,0 +1,16 @@
+{
+  "machine": "pc-fisso",
+  "num_container": 2,
+  "min_free_gb": 10,
+  "repos": [
+    {
+      "name": "redwoodjs_redwood",
+      "url": "https://github.com/redwoodjs/redwood.git",
+      "sha": "e359e1c3d03c3b21d064aeb1db1d41eb6b38b426",
+      "image": "e2e-redwood",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    }
+  ]
+}

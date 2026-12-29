@@ -1,0 +1,25 @@
+{
+  "machine": "azure-vm2",
+  "num_container": 2,
+  "min_free_gb": 15,
+  "repos": [
+    {
+      "name": "getstream_stream-chat-react",
+      "url": "https://github.com/GetStream/stream-chat-react.git",
+      "sha": "b05169877fc5b28e4cfb6e527cd62ce5de06bd1d",
+      "image": "e2e-stream-chat-react",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    },
+    {
+      "name": "tagspaces_tagspaces",
+      "url": "https://github.com/tagspaces/tagspaces.git",
+      "sha": "2601a6eb7b02088bbc18c54e8720b1790cf514ac",
+      "image": "e2e-tagspaces",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    }
+  ]
+}

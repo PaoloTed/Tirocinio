@@ -1,0 +1,16 @@
+{
+  "machine": "azure-vm2",
+  "num_container": 2,
+  "min_free_gb": 15,
+  "repos": [
+    {
+      "name": "builderio_builder",
+      "url": "https://github.com/BuilderIO/builder.git",
+      "sha": "de01b05c3ec3cd049f2741b2f6adff75a9072f56",
+      "image": "e2e-builder",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff"],
+      "num_container": 2
+    }
+  ]
+}

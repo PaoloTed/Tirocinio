@@ -1,0 +1,11 @@
+=== Analisi Ordine: cd17003402 ===
+Run: 7 | Test unici: 25 | OD Rate: 0.00%
+
+  - CLEAN        : 0
+  - ALWAYS_FAIL  : 6
+  - NOD_FLAKY    : 0
+  - OD_VICTIM    : 0
+  - OD_BRITTLE   : 0
+  - OD_CANDIDATE : 0
+  - SKIPPED      : 19
+  - OTHER        : 0
