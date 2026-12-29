@@ -1,0 +1,5 @@
+run_id,test_rank,repeat_idx,test_id,file,project,start_time,status,duration_ms,error_summary
+20261224_080356_ENTIRE_SUITE,1,1,auth.setup.ts > E2E Login Test,auth.setup.ts,setup,2026-12-24T08:03:57.135Z,failed,21,Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1091/chrome-linux/chrome
+20261224_080356_ENTIRE_SUITE,1,2,auth.setup.ts > E2E Login Test,auth.setup.ts,setup,2026-12-24T08:03:57.359Z,failed,20,Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1091/chrome-linux/chrome
+20261224_080356_ENTIRE_SUITE,2,1,navigation.spec.ts > Basic Navigation Check across different resources,navigation.spec.ts,chromium,,skipped,0,
+20261224_080356_ENTIRE_SUITE,2,2,navigation.spec.ts > Basic Navigation Check across different resources,navigation.spec.ts,chromium,,skipped,0,

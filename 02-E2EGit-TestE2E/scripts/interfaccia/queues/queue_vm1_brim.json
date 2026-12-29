@@ -1,0 +1,16 @@
+{
+  "machine": "azure-vm1",
+  "num_container": 2,
+  "min_free_gb": 12,
+  "repos": [
+    {
+      "name": "brimdata_brim",
+      "url": "https://github.com/brimdata/brim.git",
+      "sha": "6eaaa5407af792d5eb8c32c897efba582194daf7",
+      "image": "e2e-brim",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    }
+  ]
+}

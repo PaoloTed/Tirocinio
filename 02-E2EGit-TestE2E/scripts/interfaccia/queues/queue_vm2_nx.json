@@ -1,0 +1,16 @@
+{
+  "machine": "azure-vm2-spot",
+  "num_container": 2,
+  "min_free_gb": 12,
+  "repos": [
+    {
+      "name": "nrwl_nx",
+      "url": "https://github.com/nrwl/nx.git",
+      "sha": "ef81455b6492fee266c0d6ddfc41a79dc2041f8b",
+      "image": "e2e-nx",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    }
+  ]
+}

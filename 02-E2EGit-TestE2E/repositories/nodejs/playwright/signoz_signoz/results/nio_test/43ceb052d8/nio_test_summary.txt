@@ -1,0 +1,15 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 43ceb052d8 ===
+Run registrate: 1 | Test unici: 2 | NIO Candidate Rate: 0.00% | Durata totale: 1.6s
+
+  - IDEMPOTENT_PASS : 0
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 1
+  - MIXED_FLAKY     : 0
+  - OTHER           : 1
+
+[ALWAYS_FAIL] (1):
+  * [setup] auth.setup.ts :: auth.setup.ts > E2E Login Test | pairs=[('FAIL', 'FAIL')] | err=Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1091/chrome-linux/chrome
+
+[OTHER] (1):
+  * [chromium] navigation.spec.ts :: navigation.spec.ts > Basic Navigation Check across different resources | pairs=[('SKIP', 'SKIP')] | note=

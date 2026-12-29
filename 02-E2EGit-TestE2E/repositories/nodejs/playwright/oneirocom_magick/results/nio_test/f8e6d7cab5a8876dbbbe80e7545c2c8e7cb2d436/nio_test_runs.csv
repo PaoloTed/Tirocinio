@@ -1,0 +1,3 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261229_090459_ENTIRE_SUITE,oneirocom_magick,f8e6d7cab5a8876dbbbe80e7545c2c8e7cb2d436,ENTIRE_SUITE,0,0,0,0,0,0,0,0
+20261229_121447_ENTIRE_SUITE,oneirocom_magick,f8e6d7cab5a8876dbbbe80e7545c2c8e7cb2d436,ENTIRE_SUITE,0,0,0,0,0,0,0,0

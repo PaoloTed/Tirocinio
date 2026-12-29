@@ -1,0 +1,8 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261229_181456_NORMAL_2,artilleryio_artillery,f0fd4055ac8f181dfb8e61a8ece8397200caeee2,NORMAL,,1,0,1,0,62344
+20261229_181456_NORMAL_1,artilleryio_artillery,f0fd4055ac8f181dfb8e61a8ece8397200caeee2,NORMAL,,1,0,1,0,62348
+20261229_181601_NORMAL_3,artilleryio_artillery,f0fd4055ac8f181dfb8e61a8ece8397200caeee2,NORMAL,,1,0,1,0,62323
+20261229_181601_REVERSE,artilleryio_artillery,f0fd4055ac8f181dfb8e61a8ece8397200caeee2,REVERSE,,1,0,1,0,62439
+20261229_181707_RANDOM_1_s101,artilleryio_artillery,f0fd4055ac8f181dfb8e61a8ece8397200caeee2,RANDOM,101,1,0,1,0,62481
+20261229_181707_RANDOM_2_s102,artilleryio_artillery,f0fd4055ac8f181dfb8e61a8ece8397200caeee2,RANDOM,102,1,0,1,0,62438
+20261229_181811_RANDOM_3_s103,artilleryio_artillery,f0fd4055ac8f181dfb8e61a8ece8397200caeee2,RANDOM,103,1,0,1,0,61425

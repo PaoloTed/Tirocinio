@@ -1,0 +1,16 @@
+{
+  "machine": "portatile",
+  "num_container": 1,
+  "min_free_gb": 4,
+  "repos": [
+    {
+      "name": "vercel_vercel",
+      "url": "https://github.com/vercel/vercel.git",
+      "sha": "8a16e8eb6531d354a4708a778345f3fb0262fc0e",
+      "image": "e2e-vercel",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 1
+    }
+  ]
+}

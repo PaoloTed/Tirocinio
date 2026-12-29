@@ -1,0 +1,16 @@
+{
+  "machine": "portatile",
+  "num_container": 1,
+  "min_free_gb": 4,
+  "repos": [
+    {
+      "name": "chia-network_chia-blockchain-gui",
+      "url": "https://github.com/Chia-Network/chia-blockchain-gui.git",
+      "sha": "b668340fd1d6058900519ce14a279fe2fcf422b1",
+      "image": "e2e-chia-gui",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 1
+    }
+  ]
+}

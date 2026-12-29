@@ -1,0 +1,8 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261229_170839_NORMAL_1,laboratoria_curriculum,ed0367b481db5b6b1e251aed51a0f835cbf40898,NORMAL,,14,0,13,1,791594
+20261229_172152_NORMAL_2,laboratoria_curriculum,ed0367b481db5b6b1e251aed51a0f835cbf40898,NORMAL,,14,0,13,1,791372
+20261229_172358_NORMAL_3,laboratoria_curriculum,ed0367b481db5b6b1e251aed51a0f835cbf40898,NORMAL,,14,0,13,1,790328
+20261229_173505_REVERSE,laboratoria_curriculum,ed0367b481db5b6b1e251aed51a0f835cbf40898,REVERSE,,14,0,13,1,791728
+20261229_173710_RANDOM_1_s101,laboratoria_curriculum,ed0367b481db5b6b1e251aed51a0f835cbf40898,RANDOM,101,14,0,13,1,790261
+20261229_174819_RANDOM_2_s102,laboratoria_curriculum,ed0367b481db5b6b1e251aed51a0f835cbf40898,RANDOM,102,14,0,13,1,791055
+20261229_175022_RANDOM_3_s103,laboratoria_curriculum,ed0367b481db5b6b1e251aed51a0f835cbf40898,RANDOM,103,14,0,13,1,790481

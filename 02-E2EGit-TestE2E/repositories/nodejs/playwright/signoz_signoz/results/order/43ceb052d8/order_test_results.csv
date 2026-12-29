@@ -1,0 +1,22 @@
+run_id,test_id,file,project,requested_rank,start_time,status,duration_ms,error_summary
+20261224_080334_NORMAL_1,auth.setup.ts > E2E Login Test,auth.setup.ts,setup,1,2026-12-24T08:03:35.408Z,failed,37,Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1091/chrome-linux/chrome
+20261224_080334_NORMAL_1,auth.setup.ts > E2E Login Test,navigation.spec.ts,setup,2,2026-12-24T08:03:36.445Z,failed,37,Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1091/chrome-linux/chrome
+20261224_080334_NORMAL_1,navigation.spec.ts > Basic Navigation Check across different resources,navigation.spec.ts,chromium,2,,skipped,0,
+20261224_080334_NORMAL_2,auth.setup.ts > E2E Login Test,auth.setup.ts,setup,1,2026-12-24T08:03:35.408Z,failed,37,Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1091/chrome-linux/chrome
+20261224_080334_NORMAL_2,auth.setup.ts > E2E Login Test,navigation.spec.ts,setup,2,2026-12-24T08:03:36.443Z,failed,38,Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1091/chrome-linux/chrome
+20261224_080334_NORMAL_2,navigation.spec.ts > Basic Navigation Check across different resources,navigation.spec.ts,chromium,2,,skipped,0,
+20261224_080338_NORMAL_3,auth.setup.ts > E2E Login Test,auth.setup.ts,setup,1,2026-12-24T08:03:39.578Z,failed,39,Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1091/chrome-linux/chrome
+20261224_080338_NORMAL_3,auth.setup.ts > E2E Login Test,navigation.spec.ts,setup,2,2026-12-24T08:03:40.646Z,failed,39,Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1091/chrome-linux/chrome
+20261224_080338_NORMAL_3,navigation.spec.ts > Basic Navigation Check across different resources,navigation.spec.ts,chromium,2,,skipped,0,
+20261224_080338_REVERSE,auth.setup.ts > E2E Login Test,navigation.spec.ts,setup,1,2026-12-24T08:03:39.690Z,failed,36,Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1091/chrome-linux/chrome
+20261224_080338_REVERSE,navigation.spec.ts > Basic Navigation Check across different resources,navigation.spec.ts,chromium,1,,skipped,0,
+20261224_080338_REVERSE,auth.setup.ts > E2E Login Test,auth.setup.ts,setup,2,2026-12-24T08:03:40.745Z,failed,38,Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1091/chrome-linux/chrome
+20261224_080342_RANDOM_1_s101,auth.setup.ts > E2E Login Test,navigation.spec.ts,setup,1,2026-12-24T08:03:43.886Z,failed,38,Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1091/chrome-linux/chrome
+20261224_080342_RANDOM_1_s101,navigation.spec.ts > Basic Navigation Check across different resources,navigation.spec.ts,chromium,1,,skipped,0,
+20261224_080342_RANDOM_1_s101,auth.setup.ts > E2E Login Test,auth.setup.ts,setup,2,2026-12-24T08:03:44.936Z,failed,45,Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1091/chrome-linux/chrome
+20261224_080342_RANDOM_2_s102,auth.setup.ts > E2E Login Test,navigation.spec.ts,setup,1,2026-12-24T08:03:43.950Z,failed,37,Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1091/chrome-linux/chrome
+20261224_080342_RANDOM_2_s102,navigation.spec.ts > Basic Navigation Check across different resources,navigation.spec.ts,chromium,1,,skipped,0,
+20261224_080342_RANDOM_2_s102,auth.setup.ts > E2E Login Test,auth.setup.ts,setup,2,2026-12-24T08:03:45.006Z,failed,34,Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1091/chrome-linux/chrome
+20261224_080346_RANDOM_3_s103,auth.setup.ts > E2E Login Test,auth.setup.ts,setup,1,2026-12-24T08:03:47.299Z,failed,21,Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1091/chrome-linux/chrome
+20261224_080346_RANDOM_3_s103,auth.setup.ts > E2E Login Test,navigation.spec.ts,setup,2,2026-12-24T08:03:47.978Z,failed,21,Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1091/chrome-linux/chrome
+20261224_080346_RANDOM_3_s103,navigation.spec.ts > Basic Navigation Check across different resources,navigation.spec.ts,chromium,2,,skipped,0,

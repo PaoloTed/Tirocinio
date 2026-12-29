@@ -6,7 +6,7 @@
   "container": "e2e-gestalt",
   "app_cwd": "/app/docs",
   "app_start_cmd": "yarn start",
-  "app_url": "http://localhost:8888",
+  "app_url": "http://localhost:3000",
   "test_workdir": "/app",
   "test_cmd": "npx playwright test playwright/accessibility/ playwright/masonry/ --config=playwright/playwright.config.js --workers=1 --retries=0",
   "single_test_timeout_s": 120,

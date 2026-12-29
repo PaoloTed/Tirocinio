@@ -1,0 +1,4 @@
+test,file,class,20261224_080334_NORMAL_1,20261224_080334_NORMAL_2,20261224_080338_NORMAL_3,20261224_080338_REVERSE,20261224_080342_RANDOM_1_s101,20261224_080342_RANDOM_2_s102,20261224_080346_RANDOM_3_s103
+[chromium] navigation.spec.ts :: navigation.spec.ts > Basic Navigation Check across different resources,navigation.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[setup] auth.setup.ts :: auth.setup.ts > E2E Login Test,auth.setup.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[setup] navigation.spec.ts :: auth.setup.ts > E2E Login Test,navigation.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL

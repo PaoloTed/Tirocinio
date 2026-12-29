@@ -1,0 +1,7 @@
+run_id,test_rank,repeat_idx,test_id,file,project,start_time,status,duration_ms,error_summary
+20261229_193600_ENTIRE_SUITE,1,1,browser-compatibility.e2e.ts > Should detect nx on the root,browser-compatibility.e2e.ts,chromium,2026-12-29T19:36:02.818Z,passed,719,
+20261229_193600_ENTIRE_SUITE,1,2,browser-compatibility.e2e.ts > Should detect nx on the root,browser-compatibility.e2e.ts,chromium,2026-12-29T19:36:04.020Z,passed,570,
+20261229_193600_ENTIRE_SUITE,2,1,browser-compatibility.e2e.ts > Should detect the package manager,browser-compatibility.e2e.ts,chromium,2026-12-29T19:36:07.331Z,passed,474,
+20261229_193600_ENTIRE_SUITE,2,2,browser-compatibility.e2e.ts > Should detect the package manager,browser-compatibility.e2e.ts,chromium,2026-12-29T19:36:08.490Z,passed,221,
+20261229_193600_ENTIRE_SUITE,3,1,browser-compatibility.e2e.ts > Should detect js workspaces,browser-compatibility.e2e.ts,chromium,2026-12-29T19:36:10.728Z,passed,555,
+20261229_193600_ENTIRE_SUITE,3,2,browser-compatibility.e2e.ts > Should detect js workspaces,browser-compatibility.e2e.ts,chromium,2026-12-29T19:36:11.732Z,passed,434,

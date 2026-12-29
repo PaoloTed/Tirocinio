@@ -1,0 +1,113 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 700604360b6e6e8a3d4a18be5747c2d58ff3c10c ===
+Run registrate: 1 | Test unici: 102 | NIO Candidate Rate: 0.00% | Durata totale: 82.3s
+
+  - IDEMPOTENT_PASS : 0
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 0
+  - MIXED_FLAKY     : 0
+  - OTHER           : 102
+
+[OTHER] (102):
+  * [chromium] article.e2e.spec.ts :: article.e2e.spec.ts > E2E Page rendering > for AMP > It should load render an AMP page | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.e2e.spec.ts :: article.e2e.spec.ts > E2E Page rendering > for WEB > It should load an article and make the expected network requests for dynamic content | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.embeds.e2e.spec.ts :: article.embeds.e2e.spec.ts > Embeds > AMP > should render the corona interactive atom embed | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.embeds.e2e.spec.ts :: article.embeds.e2e.spec.ts > Embeds > AMP > should render the counted interactive embed | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.embeds.e2e.spec.ts :: article.embeds.e2e.spec.ts > Embeds > WEB > should render the affiliate disclaimer block | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.embeds.e2e.spec.ts :: article.embeds.e2e.spec.ts > Embeds > WEB > should render the click to view overlay revealing the embed when clicked | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.embeds.e2e.spec.ts :: article.embeds.e2e.spec.ts > Embeds > WEB > should render the football embed | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.embeds.e2e.spec.ts :: article.embeds.e2e.spec.ts > Embeds > WEB > should render the interactive 1 | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.embeds.e2e.spec.ts :: article.embeds.e2e.spec.ts > Embeds > WEB > should render the interactive 2 | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.embeds.e2e.spec.ts :: article.embeds.e2e.spec.ts > Embeds > WEB > should render the soundcloud embed | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.interactivity.e2e.spec.ts :: article.interactivity.e2e.spec.ts > Interactivity > Most viewed > should change the list of most viewed items when a tab is clicked | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.interactivity.e2e.spec.ts :: article.interactivity.e2e.spec.ts > Interactivity > Navigating the pillar menu > On mobile > should expand the mobile pillar menu when the VeggieBurger is clicked | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.interactivity.e2e.spec.ts :: article.interactivity.e2e.spec.ts > Interactivity > Navigating the pillar menu > On mobile > should expand the subnav when "More" is clicked | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.interactivity.e2e.spec.ts :: article.interactivity.e2e.spec.ts > Interactivity > Navigating the pillar menu > On mobile > should immediately focus on the News menu item when the menu first opens | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.interactivity.e2e.spec.ts :: article.interactivity.e2e.spec.ts > Interactivity > Navigating the pillar menu > On mobile > should let reader traverse section titles using keyboard | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.interactivity.e2e.spec.ts :: article.interactivity.e2e.spec.ts > Interactivity > Navigating the pillar menu > On mobile > should transfer focus to sub menu items when tabbing from section header | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.interactivity.e2e.spec.ts :: article.interactivity.e2e.spec.ts > Interactivity > Navigating the pillar menu > On mobile > should transfer focus to the sub nav when tabbing from the veggie burger without opening the menu | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.interactivity.e2e.spec.ts :: article.interactivity.e2e.spec.ts > Interactivity > Navigating the pillar menu > should expand and close the desktop pillar menu when More is clicked | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.interactivity.e2e.spec.ts :: article.interactivity.e2e.spec.ts > Interactivity > Verify elements have been hydrated > loads the discussion immediately when you use a permalink | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.interactivity.e2e.spec.ts :: article.interactivity.e2e.spec.ts > Interactivity > Verify elements have been hydrated > loads the discussion immediately when you use a url ending in #comments | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.interactivity.e2e.spec.ts :: article.interactivity.e2e.spec.ts > Interactivity > Verify elements have been hydrated > loads the discussion when you click the comment count | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.interactivity.e2e.spec.ts :: article.interactivity.e2e.spec.ts > Interactivity > Verify elements have been hydrated > loads the most viewed list only after starting to scroll the page | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.interactivity.e2e.spec.ts :: article.interactivity.e2e.spec.ts > Interactivity > Verify elements have been hydrated > should display and hydrate all the rich links for an article | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.interactivity.e2e.spec.ts :: article.interactivity.e2e.spec.ts > Interactivity > Verify elements have been hydrated > should open the edition dropdown menu when clicked and hide when expected | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.interactivity.e2e.spec.ts :: article.interactivity.e2e.spec.ts > Interactivity > Verify elements have been hydrated > should render the reader revenue links in the header | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.metaAndOphan.e2e.spec.ts :: article.metaAndOphan.e2e.spec.ts > The web document renders with the correct meta and analytics elements and attributes > Meta ophan data-attributes exist, content and attributes are correct | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.metaAndOphan.e2e.spec.ts :: article.metaAndOphan.e2e.spec.ts > The web document renders with the correct meta and analytics elements and attributes > Section, Footer and Series ophan data-attributes exist | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.metaAndOphan.e2e.spec.ts :: article.metaAndOphan.e2e.spec.ts > The web document renders with the correct meta and analytics elements and attributes > Subnav links exists with correct values | pairs=[] | note=missing_repeat_execution
+  * [chromium] article.metaAndOphan.e2e.spec.ts :: article.metaAndOphan.e2e.spec.ts > The web document renders with the correct meta and analytics elements and attributes > The page is structured as expected | pairs=[] | note=missing_repeat_execution
+  * [chromium] atom.interactivity.e2e.spec.ts :: atom.interactivity.e2e.spec.ts > Why do wombats do square poos? > when I get the answer right, it should commend my skills when I click Reveal | pairs=[] | note=missing_repeat_execution
+  * [chromium] atom.interactivity.e2e.spec.ts :: atom.interactivity.e2e.spec.ts > Why do wombats do square poos? > when I get the answer wrong, it should display the right answer when I click Reveal | pairs=[] | note=missing_repeat_execution
+  * [chromium] atom.interactivity.e2e.spec.ts :: atom.interactivity.e2e.spec.ts > chart > should render | pairs=[] | note=missing_repeat_execution
+  * [chromium] atom.interactivity.e2e.spec.ts :: atom.interactivity.e2e.spec.ts > guide > should render, expand on click, contract on second click | pairs=[] | note=missing_repeat_execution
+  * [chromium] atom.interactivity.e2e.spec.ts :: atom.interactivity.e2e.spec.ts > guide > should show feedback message when dislike is clicked | pairs=[] | note=missing_repeat_execution
+  * [chromium] atom.interactivity.e2e.spec.ts :: atom.interactivity.e2e.spec.ts > guide > should show feedback message when like is clicked | pairs=[] | note=missing_repeat_execution
+  * [chromium] atom.interactivity.e2e.spec.ts :: atom.interactivity.e2e.spec.ts > profile > should render, expand on click, contract on second click | pairs=[] | note=missing_repeat_execution
+  * [chromium] atom.interactivity.e2e.spec.ts :: atom.interactivity.e2e.spec.ts > profile > should show feedback message when dislike is clicked | pairs=[] | note=missing_repeat_execution
+  * [chromium] atom.interactivity.e2e.spec.ts :: atom.interactivity.e2e.spec.ts > profile > should show feedback message when like is clicked | pairs=[] | note=missing_repeat_execution
+  * [chromium] atom.interactivity.e2e.spec.ts :: atom.interactivity.e2e.spec.ts > qanda > should render, expand on click, contract on second click | pairs=[] | note=missing_repeat_execution
+  * [chromium] atom.interactivity.e2e.spec.ts :: atom.interactivity.e2e.spec.ts > qanda > should show feedback message when dislike is clicked | pairs=[] | note=missing_repeat_execution
+  * [chromium] atom.interactivity.e2e.spec.ts :: atom.interactivity.e2e.spec.ts > qanda > should show feedback message when like is clicked | pairs=[] | note=missing_repeat_execution
+  * [chromium] atom.interactivity.e2e.spec.ts :: atom.interactivity.e2e.spec.ts > timeline > should render, expand on click, contract on second click | pairs=[] | note=missing_repeat_execution
+  * [chromium] atom.interactivity.e2e.spec.ts :: atom.interactivity.e2e.spec.ts > timeline > should show feedback message when dislike is clicked | pairs=[] | note=missing_repeat_execution
+  * [chromium] atom.interactivity.e2e.spec.ts :: atom.interactivity.e2e.spec.ts > timeline > should show feedback message when like is clicked | pairs=[] | note=missing_repeat_execution
+  * [chromium] atom.video.e2e.spec.ts :: atom.video.e2e.spec.ts > YouTube Atom > each video plays when the same video exists both in body and in main media of a blog | pairs=[] | note=missing_repeat_execution
+  * [chromium] atom.video.e2e.spec.ts :: atom.video.e2e.spec.ts > YouTube Atom > plays in body video | pairs=[] | note=missing_repeat_execution
+  * [chromium] atom.video.e2e.spec.ts :: atom.video.e2e.spec.ts > YouTube Atom > plays main media video | pairs=[] | note=missing_repeat_execution
+  * [chromium] atom.video.e2e.spec.ts :: atom.video.e2e.spec.ts > YouTube Atom > plays the video if the reader rejects consent | pairs=[] | note=missing_repeat_execution
+  * [chromium] atom.video.e2e.spec.ts :: atom.video.e2e.spec.ts > YouTube Atom > video is sticky when the user plays a video then scrolls the video out of the viewport | pairs=[] | note=missing_repeat_execution
+  * [chromium] banner.e2e.spec.ts :: banner.e2e.spec.ts > The banner > makes a request to the support-dotcom-components service | pairs=[] | note=missing_repeat_execution
+  * [chromium] braze.e2e.spec.ts :: braze.e2e.spec.ts > Braze messaging > clears Braze data when a user logs out | pairs=[] | note=missing_repeat_execution
+  * [chromium] braze.e2e.spec.ts :: braze.e2e.spec.ts > Braze messaging > records in local storage that the Braze SDK was loaded | pairs=[] | note=missing_repeat_execution
+  * [chromium] commercial.e2e.spec.ts :: commercial.e2e.spec.ts > Commercial E2E tests > It should load the expected number of ad slots | pairs=[] | note=missing_repeat_execution
+  * [chromium] consent.e2e.spec.ts :: consent.e2e.spec.ts > Consent tests > should make calls to Google Analytics after the reader consents | pairs=[] | note=missing_repeat_execution
+  * [chromium] consent.e2e.spec.ts :: consent.e2e.spec.ts > Consent tests > should not add GA tracking scripts onto the window object after the reader rejects consent | pairs=[] | note=missing_repeat_execution
+  * [chromium] epic.interactivity.e2e.spec.ts :: epic.interactivity.e2e.spec.ts > Epics > should render the liveblog epic in the list of blocks | pairs=[] | note=missing_repeat_execution
+  * [chromium] lightbox.e2e.spec.ts :: lightbox.e2e.spec.ts > Lightbox > should be possible to navigate by scrolling | pairs=[] | note=missing_repeat_execution
+  * [chromium] lightbox.e2e.spec.ts :: lightbox.e2e.spec.ts > Lightbox > should download adjacent images before they are viewed | pairs=[] | note=missing_repeat_execution
+  * [chromium] lightbox.e2e.spec.ts :: lightbox.e2e.spec.ts > Lightbox > should navigate to the original block when clicking links in captions | pairs=[] | note=missing_repeat_execution
+  * [chromium] lightbox.e2e.spec.ts :: lightbox.e2e.spec.ts > Lightbox > should open the lightbox when an expand button is clicked | pairs=[] | note=missing_repeat_execution
+  * [chromium] lightbox.e2e.spec.ts :: lightbox.e2e.spec.ts > Lightbox > should open the lightbox when an image is clicked | pairs=[] | note=missing_repeat_execution
+  * [chromium] lightbox.e2e.spec.ts :: lightbox.e2e.spec.ts > Lightbox > should remember my preference for showing the caption | pairs=[] | note=missing_repeat_execution
+  * [chromium] lightbox.e2e.spec.ts :: lightbox.e2e.spec.ts > Lightbox > should respond to keyboard shortcuts and image clicks | pairs=[] | note=missing_repeat_execution
+  * [chromium] lightbox.e2e.spec.ts :: lightbox.e2e.spec.ts > Lightbox > should trap focus | pairs=[] | note=missing_repeat_execution
+  * [chromium] lightbox.e2e.spec.ts :: lightbox.e2e.spec.ts > Lightbox > should trigger the lightbox to close or open if the user navigates back and forward | pairs=[] | note=missing_repeat_execution
+  * [chromium] lightbox.e2e.spec.ts :: lightbox.e2e.spec.ts > Lightbox > should use the url to maintain lightbox position | pairs=[] | note=missing_repeat_execution
+  * [chromium] liveblog.interactivity.e2e.spec.ts :: liveblog.interactivity.e2e.spec.ts > Liveblogs > should enhance tweets after they have been inserted | pairs=[] | note=missing_repeat_execution
+  * [chromium] liveblog.interactivity.e2e.spec.ts :: liveblog.interactivity.e2e.spec.ts > Liveblogs > should handle when the toast is clicked from the second page | pairs=[] | note=missing_repeat_execution
+  * [chromium] liveblog.interactivity.e2e.spec.ts :: liveblog.interactivity.e2e.spec.ts > Liveblogs > should initially hide new blocks, only revealing them when the top of blog is in view | pairs=[] | note=missing_repeat_execution
+  * [chromium] liveblog.interactivity.e2e.spec.ts :: liveblog.interactivity.e2e.spec.ts > Liveblogs > should insert the html from the update call | pairs=[] | note=missing_repeat_execution
+  * [chromium] liveblog.interactivity.e2e.spec.ts :: liveblog.interactivity.e2e.spec.ts > Liveblogs > should render live score updates to a cricketblog | pairs=[] | note=missing_repeat_execution
+  * [chromium] liveblog.interactivity.e2e.spec.ts :: liveblog.interactivity.e2e.spec.ts > Liveblogs > should scroll the page to the top and reveal content when the toast is clicked | pairs=[] | note=missing_repeat_execution
+  * [chromium] liveblog.interactivity.e2e.spec.ts :: liveblog.interactivity.e2e.spec.ts > Liveblogs > should show the toast, incrementing the count as new updates are sent | pairs=[] | note=missing_repeat_execution
+  * [chromium] liveblog.interactivity.e2e.spec.ts :: liveblog.interactivity.e2e.spec.ts > Liveblogs > should use the right block id when polling from the second page | pairs=[] | note=missing_repeat_execution
+  * [chromium] ophan.e2e.spec.ts :: ophan.e2e.spec.ts > Ophan requests > should make a view request on a front | pairs=[] | note=missing_repeat_execution
+  * [chromium] ophan.e2e.spec.ts :: ophan.e2e.spec.ts > Ophan requests > should make a view request on an article when consent is accepted | pairs=[] | note=missing_repeat_execution
+  * [chromium] ophan.e2e.spec.ts :: ophan.e2e.spec.ts > Ophan requests > should make a view request on an article when consent is rejected | pairs=[] | note=missing_repeat_execution
+  * [chromium] ophan.e2e.spec.ts :: ophan.e2e.spec.ts > Ophan requests > should make an event request on a front | pairs=[] | note=missing_repeat_execution
+  * [chromium] ophan.e2e.spec.ts :: ophan.e2e.spec.ts > Ophan requests > should make event requests on an article | pairs=[] | note=missing_repeat_execution
+  * [chromium] paid.content.e2e.spec.ts :: paid.content.e2e.spec.ts > Paid content tests > should send Google Analytics message on click of sponsor logo in metadata | pairs=[] | note=missing_repeat_execution
+  * [chromium] paid.content.e2e.spec.ts :: paid.content.e2e.spec.ts > Paid content tests > should send Google Analytics message on click of sponsor logo in onwards section | pairs=[] | note=missing_repeat_execution
+  * [chromium] sign-in-gate.e2e.spec.ts :: sign-in-gate.e2e.spec.ts > Sign In Gate Tests > SignInGate > do NOT load the sign in gate if the article is a paid article | pairs=[] | note=missing_repeat_execution
+  * [chromium] sign-in-gate.e2e.spec.ts :: sign-in-gate.e2e.spec.ts > Sign In Gate Tests > SignInGate > do NOT load the sign in gate if the article is not a valid section (membership) | pairs=[] | note=missing_repeat_execution
+  * [chromium] sign-in-gate.e2e.spec.ts :: sign-in-gate.e2e.spec.ts > Sign In Gate Tests > SignInGate > do NOT load the sign in gate if the user has already dismissed the gate | pairs=[] | note=missing_repeat_execution
+  * [chromium] sign-in-gate.e2e.spec.ts :: sign-in-gate.e2e.spec.ts > Sign In Gate Tests > SignInGate > do NOT load the sign in gate if the user has not read at least 3 article in a day | pairs=[] | note=missing_repeat_execution
+  * [chromium] sign-in-gate.e2e.spec.ts :: sign-in-gate.e2e.spec.ts > Sign In Gate Tests > SignInGate > do NOT load the sign in gate if the user is signed in | pairs=[] | note=missing_repeat_execution
+  * [chromium] sign-in-gate.e2e.spec.ts :: sign-in-gate.e2e.spec.ts > Sign In Gate Tests > SignInGate > do NOT load the sign in gate on a device with an ios9 user agent string | pairs=[] | note=missing_repeat_execution
+  * [chromium] sign-in-gate.e2e.spec.ts :: sign-in-gate.e2e.spec.ts > Sign In Gate Tests > SignInGate > load the sign in gate | pairs=[] | note=missing_repeat_execution
+  * [chromium] sign-in-gate.e2e.spec.ts :: sign-in-gate.e2e.spec.ts > Sign In Gate Tests > SignInGate > register CTA button should contain correct profile.theguardian.com href | pairs=[] | note=missing_repeat_execution
+  * [chromium] sign-in-gate.e2e.spec.ts :: sign-in-gate.e2e.spec.ts > Sign In Gate Tests > SignInGate > remove gate when the dismiss button is clicked | pairs=[] | note=missing_repeat_execution
+  * [chromium] sign-in-gate.e2e.spec.ts :: sign-in-gate.e2e.spec.ts > Sign In Gate Tests > SignInGate > show cmp ui when privacy settings link is clicked | pairs=[] | note=missing_repeat_execution
+  * [chromium] sign-in-gate.e2e.spec.ts :: sign-in-gate.e2e.spec.ts > Sign In Gate Tests > SignInGate > sign in link should contain correct profile.theguardian.com href | pairs=[] | note=missing_repeat_execution
+  * [chromium] sign-in-gate.e2e.spec.ts :: sign-in-gate.e2e.spec.ts > Sign In Gate Tests > SignInGate Personalised > show personalised copy when when GU_CO_COMPLETE is present and has correct value | pairs=[] | note=missing_repeat_execution
+  * [chromium] sign-in-gate.e2e.spec.ts :: sign-in-gate.e2e.spec.ts > Sign In Gate Tests > SignInGate Personalised > show the main sign in gate if GU_CO_COMPLETE is not present | pairs=[] | note=missing_repeat_execution
+  * [chromium] sign-in-gate.e2e.spec.ts :: sign-in-gate.e2e.spec.ts > Sign In Gate Tests > SignInGate Personalised > show the main sign in gate if GU_CO_COMPLETE is present but flag is false | pairs=[] | note=missing_repeat_execution
+  * [chromium] sign-in-gate.e2e.spec.ts :: sign-in-gate.e2e.spec.ts > Sign In Gate Tests > SignInGate Personalised > show the main sign in gate when GU_CO_COMPLETE is present but with invalid contents | pairs=[] | note=missing_repeat_execution
+  * [chromium] signedin.e2e.spec.ts :: signedin.e2e.spec.ts > Signed in readers > should display the correct page state for signed in users | pairs=[] | note=missing_repeat_execution
+  * [chromium] signedin.e2e.spec.ts :: signedin.e2e.spec.ts > Signed in readers > should have the correct urls for the header links | pairs=[] | note=missing_repeat_execution
+  * [chromium] signedin.e2e.spec.ts :: signedin.e2e.spec.ts > Signed in readers > should not display signed in texts when users are not signed in | pairs=[] | note=missing_repeat_execution
+  * [chromium] user.features.e2e.spec.ts :: user.features.e2e.spec.ts > User cookies tests > Existing old cookie data is deleted when the user is signed out | pairs=[] | note=missing_repeat_execution
+  * [chromium] user.features.e2e.spec.ts :: user.features.e2e.spec.ts > User cookies tests > Request to user features API is sent when no user features expiry cookie | pairs=[] | note=missing_repeat_execution
+  * [chromium] user.features.e2e.spec.ts :: user.features.e2e.spec.ts > User cookies tests > Request to user features API is sent when user features cookie has expired | pairs=[] | note=missing_repeat_execution

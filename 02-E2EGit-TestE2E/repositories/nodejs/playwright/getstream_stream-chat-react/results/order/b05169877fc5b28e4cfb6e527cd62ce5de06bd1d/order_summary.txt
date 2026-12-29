@@ -1,5 +1,5 @@
 === Analisi Ordine: b05169877fc5b28e4cfb6e527cd62ce5de06bd1d ===
-Run: 7 | Test unici: 37 | OD Rate: 0.00%
+Run: 4 | Test unici: 37 | OD Rate: 0.00%
 
   - CLEAN        : 0
   - ALWAYS_FAIL  : 37

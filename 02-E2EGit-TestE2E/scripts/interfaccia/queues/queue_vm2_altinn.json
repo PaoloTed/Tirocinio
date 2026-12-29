@@ -1,0 +1,16 @@
+{
+  "machine": "azure-vm2-spot",
+  "num_container": 2,
+  "min_free_gb": 12,
+  "repos": [
+    {
+      "name": "altinn_altinn-studio",
+      "url": "https://github.com/Altinn/altinn-studio.git",
+      "sha": "e99cde32165085db1880ecc94869aa8334b3b1ab",
+      "image": "e2e-altinn",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    }
+  ]
+}

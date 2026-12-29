@@ -1,0 +1,15 @@
+{
+  "repo_name": "microsoft_playwright",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-ms-playwright",
+  "container": "e2e-ms-playwright",
+  "app_cwd": "/app/examples/mock-battery",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app/examples/mock-battery",
+  "test_cmd": "npx playwright test --project=chromium --workers=1 --retries=0",
+  "single_test_timeout_s": 120,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 120
+}

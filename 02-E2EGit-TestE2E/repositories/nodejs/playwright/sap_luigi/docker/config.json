@@ -1,0 +1,15 @@
+{
+  "repo_name": "sap_luigi",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-luigi",
+  "container": "e2e-luigi",
+  "app_cwd": "/app/website/docs",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app/website/docs",
+  "test_cmd": "npx playwright test --workers=1 --retries=0",
+  "single_test_timeout_s": 120,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 120
+}

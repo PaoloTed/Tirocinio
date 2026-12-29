@@ -1,0 +1,16 @@
+{
+  "machine": "azure-vm1",
+  "num_container": 2,
+  "min_free_gb": 12,
+  "repos": [
+    {
+      "name": "parabolinc_parabol",
+      "url": "https://github.com/ParabolInc/parabol.git",
+      "sha": "538c95ce4dc7d4839b3e813006cb20e1b7d1d1c8",
+      "image": "e2e-parabol",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "repo_name": "artilleryio_artillery",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-artillery",
+  "container": "e2e-artillery",
+  "app_cwd": "/app/examples/browser-playwright-reuse-typescript/e2e",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app/examples/browser-playwright-reuse-typescript/e2e",
+  "test_cmd": "npx playwright test --workers=1 --retries=0",
+  "single_test_timeout_s": 120,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 120
+}

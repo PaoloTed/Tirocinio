@@ -1,0 +1,3 @@
+run_id,test_id,file,project,requested_rank,start_time,status,duration_ms,error_summary
+20261229_181916_SELF_REPEAT_1,get-issues.spec.ts > search and go to doc page,get-issues.spec.ts,chromium,1,2026-12-29T18:19:17.969Z,timedOut,60000,Test timeout of 60000ms exceeded.
+20261229_181916_SELF_REPEAT_1,get-issues.spec.ts > search and go to doc page,get-issues.spec.ts,chromium,2,2026-12-29T18:20:19.420Z,timedOut,59999,Test timeout of 60000ms exceeded.

@@ -1,0 +1,16 @@
+{
+  "machine": "azure-vm2-spot",
+  "num_container": 2,
+  "min_free_gb": 12,
+  "repos": [
+    {
+      "name": "artilleryio_artillery",
+      "url": "https://github.com/artilleryio/artillery.git",
+      "sha": "f0fd4055ac8f181dfb8e61a8ece8397200caeee2",
+      "image": "e2e-artillery",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    }
+  ]
+}

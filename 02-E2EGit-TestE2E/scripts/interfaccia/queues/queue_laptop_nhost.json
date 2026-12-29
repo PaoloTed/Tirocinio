@@ -1,0 +1,16 @@
+{
+  "machine": "portatile",
+  "num_container": 1,
+  "min_free_gb": 4,
+  "repos": [
+    {
+      "name": "nhost_nhost",
+      "url": "https://github.com/nhost/nhost.git",
+      "sha": "943831fe2e13f0669a12d95288157b7bb769242a",
+      "image": "e2e-nhost",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 1
+    }
+  ]
+}

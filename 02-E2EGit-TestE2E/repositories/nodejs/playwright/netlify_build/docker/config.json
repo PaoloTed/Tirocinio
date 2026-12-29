@@ -1,0 +1,15 @@
+{
+  "repo_name": "netlify_build",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-netlify-build",
+  "container": "e2e-netlify-build",
+  "app_cwd": "/app/packages/build-info",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app/packages/build-info",
+  "test_cmd": "npx playwright test --workers=1 --retries=0",
+  "single_test_timeout_s": 120,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 120
+}

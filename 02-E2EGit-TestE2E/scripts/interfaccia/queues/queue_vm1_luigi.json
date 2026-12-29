@@ -1,0 +1,16 @@
+{
+  "machine": "azure-vm1",
+  "num_container": 2,
+  "min_free_gb": 12,
+  "repos": [
+    {
+      "name": "sap_luigi",
+      "url": "https://github.com/SAP/luigi.git",
+      "sha": "b924fe01d117378e6d877a201b5d0407cb27e7ea",
+      "image": "e2e-luigi",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    }
+  ]
+}

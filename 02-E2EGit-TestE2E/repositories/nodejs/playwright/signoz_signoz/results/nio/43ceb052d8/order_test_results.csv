@@ -1,0 +1,7 @@
+run_id,test_id,file,project,requested_rank,start_time,status,duration_ms,error_summary
+20261224_080350_SELF_REPEAT_1,auth.setup.ts > E2E Login Test,auth.setup.ts,setup,1,2026-12-24T08:03:51.450Z,failed,21,Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1091/chrome-linux/chrome
+20261224_080350_SELF_REPEAT_1,auth.setup.ts > E2E Login Test,auth.setup.ts,setup,2,2026-12-24T08:03:52.127Z,failed,21,Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1091/chrome-linux/chrome
+20261224_080350_SELF_REPEAT_1,auth.setup.ts > E2E Login Test,navigation.spec.ts,setup,3,2026-12-24T08:03:52.808Z,failed,21,Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1091/chrome-linux/chrome
+20261224_080350_SELF_REPEAT_1,navigation.spec.ts > Basic Navigation Check across different resources,navigation.spec.ts,chromium,3,,skipped,0,
+20261224_080350_SELF_REPEAT_1,auth.setup.ts > E2E Login Test,navigation.spec.ts,setup,4,2026-12-24T08:03:53.484Z,failed,21,Error: browserType.launch: Executable doesn't exist at /ms-playwright/chromium-1091/chrome-linux/chrome
+20261224_080350_SELF_REPEAT_1,navigation.spec.ts > Basic Navigation Check across different resources,navigation.spec.ts,chromium,4,,skipped,0,

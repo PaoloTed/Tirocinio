@@ -1,0 +1,16 @@
+{
+  "machine": "azure-vm2-spot",
+  "num_container": 2,
+  "min_free_gb": 12,
+  "repos": [
+    {
+      "name": "web-infra-dev_modern.js",
+      "url": "https://github.com/web-infra-dev/modern.js.git",
+      "sha": "6e15311d3380dd4cce1843d1d3ceac8497f476a2",
+      "image": "e2e-modernjs",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261228_235424_SELF_REPEAT_1,guardian_dotcom-rendering,700604360b6e6e8a3d4a18be5747c2d58ff3c10c,SELF_REPEAT,,0,0,0,0,29093
+20261229_084911_SELF_REPEAT_1,guardian_dotcom-rendering,700604360b6e6e8a3d4a18be5747c2d58ff3c10c,SELF_REPEAT,,0,0,0,0,28910
+20261229_120213_SELF_REPEAT_1,guardian_dotcom-rendering,700604360b6e6e8a3d4a18be5747c2d58ff3c10c,SELF_REPEAT,,0,0,0,0,29205

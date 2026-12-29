@@ -1,0 +1,15 @@
+test,file,class,20261229_170839_NORMAL_1,20261229_172152_NORMAL_2,20261229_172358_NORMAL_3,20261229_173505_REVERSE,20261229_173710_RANDOM_1_s101,20261229_174819_RANDOM_2_s102,20261229_175022_RANDOM_3_s103
+[chromium] app.spec.js :: app.spec.js > Botón: > Limpia caja de texto,app.spec.js,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] app.spec.js :: app.spec.js > Opcional:,app.spec.js,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP
+[chromium] app.spec.js :: app.spec.js > Para un texto con números: > Números: 2,app.spec.js,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] app.spec.js :: app.spec.js > Para un texto con números: > Suma números: 10,app.spec.js,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] app.spec.js :: app.spec.js > Para un texto con sólo palábras: > Caracteres Sin Espacios: 102,app.spec.js,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] app.spec.js :: app.spec.js > Para un texto con sólo palábras: > Caracteres: 123,app.spec.js,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] app.spec.js :: app.spec.js > Para un texto con sólo palábras: > Longitud promedio palabra: 5.53,app.spec.js,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] app.spec.js :: app.spec.js > Para un texto con sólo palábras: > Números: 0,app.spec.js,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] app.spec.js :: app.spec.js > Para un texto con sólo palábras: > Palabras: 19,app.spec.js,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] app.spec.js :: app.spec.js > Para un texto con sólo palábras: > Suma números: 0,app.spec.js,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] app.spec.js :: app.spec.js > Para un texto números decimales: > Números: 3,app.spec.js,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] app.spec.js :: app.spec.js > Para un texto números decimales: > Suma números: 2.9,app.spec.js,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] app.spec.js :: app.spec.js > Para un texto sin números válidos: > Números: 0,app.spec.js,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[chromium] app.spec.js :: app.spec.js > Para un texto sin números válidos: > Suma números: 0,app.spec.js,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL

@@ -1,0 +1,28 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): b668340fd1d6058900519ce14a279fe2fcf422b1 ===
+Run registrate: 1 | Test unici: 17 | NIO Candidate Rate: 0.00% | Durata totale: 24.5s
+
+  - IDEMPOTENT_PASS : 0
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 17
+  - MIXED_FLAKY     : 0
+  - OTHER           : 0
+
+[ALWAYS_FAIL] (17):
+  * [chromium] offers/offer_created_via_nft.spec.ts :: offers/offer_created_via_nft.spec.ts > Verify that an Offer can created via the NFT page | pairs=[('FAIL', 'FAIL')] | err=electron.launch: Process failed to launch!
+  * [chromium] offers/offer_transfer_via_nft.spec.ts :: offers/offer_transfer_via_nft.spec.ts > Verify that an NFT can be Transfer to another account | pairs=[('FAIL', 'FAIL')] | err=electron.launch: Process failed to launch!
+  * [chromium] plots/cancel_create_plot.spec.ts :: plots/cancel_create_plot.spec.ts > Confirm can Create and Delete a Plot.  | pairs=[('FAIL', 'FAIL')] | err=electron.launch: Process failed to launch!
+  * [chromium] select_key_page/create_delete_wallet.spec.ts :: select_key_page/create_delete_wallet.spec.ts > Create a new Wallet , logout and Delete new Wallet | pairs=[('FAIL', 'FAIL')] | err=electron.launch: Process failed to launch!
+  * [chromium] select_key_page/key_import_negative_test.spec.ts :: select_key_page/key_import_negative_test.spec.ts > Read data from Json file | pairs=[('FAIL', 'FAIL')] | err=electron.launch: Process failed to launch!
+  * [chromium] select_key_page/paste_key_import_negative_test.spec.ts :: select_key_page/paste_key_import_negative_test.spec.ts > Read data from Json file and Paste in Mnemonic | pairs=[('FAIL', 'FAIL')] | err=electron.launch: Process failed to launch!
+  * [chromium] select_key_page/rename_wallet.spec.ts :: select_key_page/rename_wallet.spec.ts > Verify that renaming work and canceling the renaming wallet flow works. | pairs=[('FAIL', 'FAIL')] | err=electron.launch: Process failed to launch!
+  * [chromium] select_key_page/rename_wallet_existing_name.spec.ts :: select_key_page/rename_wallet_existing_name.spec.ts > Verify that renaming a wallet to an existing wallet name should throw an error. | pairs=[('FAIL', 'FAIL')] | err=electron.launch: Process failed to launch!
+  * [chromium] settings/auto_login.spec.ts :: settings/auto_login.spec.ts > Confirm Enable Auto Login feature works as expected.  | pairs=[('FAIL', 'FAIL')] | err=electron.launch: Process failed to launch!
+  * [chromium] settings/data_layer_test.spec.ts :: settings/data_layer_test.spec.ts > Confirm user can navigate and interact with the Settings page in user acceptable manner.  | pairs=[('FAIL', 'FAIL')] | err=electron.launch: Process failed to launch!
+  * [chromium] settings/passphrase_test.spec.ts :: settings/passphrase_test.spec.ts > Confirm user can add and remove passphrase  | pairs=[('FAIL', 'FAIL')] | err=electron.launch: Process failed to launch!
+  * [chromium] settings/settings_test.spec.ts :: settings/settings_test.spec.ts > Confirm user can navigate and interact with the Settings page in user acceptable manner.  | pairs=[('FAIL', 'FAIL')] | err=electron.launch: Process failed to launch!
+  * [chromium] tokens/receive_generatenew_address.spec.ts :: tokens/receive_generatenew_address.spec.ts > Verify that new address button creates new address | pairs=[('FAIL', 'FAIL')] | err=electron.launch: Process failed to launch!
+  * [chromium] tokens/receive_txch.spec.ts :: tokens/receive_txch.spec.ts > Verify that a recipient wallet receives funds from sending wallet! | pairs=[('FAIL', 'FAIL')] | err=electron.launch: Process failed to launch!
+  * [chromium] tokens/send_amount_greater.spec.ts :: tokens/send_amount_greater.spec.ts > Confirm that User cannot send a TXCH amount greater then in Wallet | pairs=[('FAIL', 'FAIL')] | err=electron.launch: Process failed to launch!
+  * [chromium] tokens/send_error_page.spec.ts :: tokens/send_error_page.spec.ts > Confirm Error Dialog when wrong data is entered on Send Page for 1922132445 ID | pairs=[('FAIL', 'FAIL')] | err=electron.launch: Process failed to launch!
+  * [chromium] tokens/send_fee_txch.spec.ts :: tokens/send_fee_txch.spec.ts > Verify that a recipient wallet receives funds from sending wallet! | pairs=[('FAIL', 'FAIL')] | err=electron.launch: Process failed to launch!

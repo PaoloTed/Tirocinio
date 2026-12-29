@@ -1,0 +1,25 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): ed0367b481db5b6b1e251aed51a0f835cbf40898 ===
+Run registrate: 1 | Test unici: 14 | NIO Candidate Rate: 0.00% | Durata totale: 1562.3s
+
+  - IDEMPOTENT_PASS : 0
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 0
+  - MIXED_FLAKY     : 0
+  - OTHER           : 14
+
+[OTHER] (14):
+  * [chromium] app.spec.js :: app.spec.js > Botón: > Limpia caja de texto | pairs=[] | note=missing_repeat_execution
+  * [chromium] app.spec.js :: app.spec.js > Opcional: | pairs=[('SKIP', 'SKIP')] | note=
+  * [chromium] app.spec.js :: app.spec.js > Para un texto con números: > Números: 2 | pairs=[] | note=missing_repeat_execution
+  * [chromium] app.spec.js :: app.spec.js > Para un texto con números: > Suma números: 10 | pairs=[] | note=missing_repeat_execution
+  * [chromium] app.spec.js :: app.spec.js > Para un texto con sólo palábras: > Caracteres Sin Espacios: 102 | pairs=[] | note=missing_repeat_execution
+  * [chromium] app.spec.js :: app.spec.js > Para un texto con sólo palábras: > Caracteres: 123 | pairs=[] | note=missing_repeat_execution
+  * [chromium] app.spec.js :: app.spec.js > Para un texto con sólo palábras: > Longitud promedio palabra: 5.53 | pairs=[] | note=missing_repeat_execution
+  * [chromium] app.spec.js :: app.spec.js > Para un texto con sólo palábras: > Números: 0 | pairs=[] | note=missing_repeat_execution
+  * [chromium] app.spec.js :: app.spec.js > Para un texto con sólo palábras: > Palabras: 19 | pairs=[] | note=missing_repeat_execution
+  * [chromium] app.spec.js :: app.spec.js > Para un texto con sólo palábras: > Suma números: 0 | pairs=[] | note=missing_repeat_execution
+  * [chromium] app.spec.js :: app.spec.js > Para un texto números decimales: > Números: 3 | pairs=[] | note=missing_repeat_execution
+  * [chromium] app.spec.js :: app.spec.js > Para un texto números decimales: > Suma números: 2.9 | pairs=[] | note=missing_repeat_execution
+  * [chromium] app.spec.js :: app.spec.js > Para un texto sin números válidos: > Números: 0 | pairs=[] | note=missing_repeat_execution
+  * [chromium] app.spec.js :: app.spec.js > Para un texto sin números válidos: > Suma números: 0 | pairs=[] | note=missing_repeat_execution

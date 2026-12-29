@@ -1,0 +1,16 @@
+{
+  "machine": "portatile",
+  "num_container": 1,
+  "min_free_gb": 4,
+  "repos": [
+    {
+      "name": "netlify_build",
+      "url": "https://github.com/netlify/build.git",
+      "sha": "5532a6654b3b644da7b7f348a7b71ed2f7285494",
+      "image": "e2e-netlify-build",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 1
+    }
+  ]
+}

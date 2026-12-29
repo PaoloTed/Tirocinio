@@ -1,0 +1,15 @@
+{
+  "repo_name": "parabolinc_parabol",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-parabol",
+  "container": "e2e-parabol",
+  "app_cwd": "/app/packages/integration-tests",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app/packages/integration-tests",
+  "test_cmd": "npx playwright test --workers=1 --retries=0",
+  "single_test_timeout_s": 120,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 120
+}

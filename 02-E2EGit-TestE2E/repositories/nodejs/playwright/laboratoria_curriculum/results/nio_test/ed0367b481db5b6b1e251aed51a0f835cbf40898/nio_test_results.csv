@@ -1,0 +1,16 @@
+run_id,test_rank,repeat_idx,test_id,file,project,start_time,status,duration_ms,error_summary
+20261229_180335_ENTIRE_SUITE,1,1,app.spec.js > Opcional:,app.spec.js,chromium,2026-12-29T18:03:37.409Z,skipped,0,
+20261229_180335_ENTIRE_SUITE,1,2,app.spec.js > Opcional:,app.spec.js,chromium,2026-12-29T18:03:37.410Z,skipped,0,
+20261229_180335_ENTIRE_SUITE,2,1,app.spec.js > Para un texto con sólo palábras: > Caracteres: 123,app.spec.js,chromium,,timedOut,120000,Single test timeout exceeded (120s)
+20261229_180335_ENTIRE_SUITE,3,1,app.spec.js > Para un texto con sólo palábras: > Caracteres Sin Espacios: 102,app.spec.js,chromium,,timedOut,120000,Single test timeout exceeded (120s)
+20261229_180335_ENTIRE_SUITE,4,1,app.spec.js > Para un texto con sólo palábras: > Palabras: 19,app.spec.js,chromium,,timedOut,120000,Single test timeout exceeded (120s)
+20261229_180335_ENTIRE_SUITE,5,1,app.spec.js > Para un texto con sólo palábras: > Números: 0,app.spec.js,chromium,,timedOut,120000,Single test timeout exceeded (120s)
+20261229_180335_ENTIRE_SUITE,6,1,app.spec.js > Para un texto con sólo palábras: > Suma números: 0,app.spec.js,chromium,,timedOut,120000,Single test timeout exceeded (120s)
+20261229_180335_ENTIRE_SUITE,7,1,app.spec.js > Para un texto con sólo palábras: > Longitud promedio palabra: 5.53,app.spec.js,chromium,,timedOut,120000,Single test timeout exceeded (120s)
+20261229_180335_ENTIRE_SUITE,8,1,app.spec.js > Para un texto con números: > Números: 2,app.spec.js,chromium,,timedOut,120000,Single test timeout exceeded (120s)
+20261229_180335_ENTIRE_SUITE,9,1,app.spec.js > Para un texto con números: > Suma números: 10,app.spec.js,chromium,,timedOut,120000,Single test timeout exceeded (120s)
+20261229_180335_ENTIRE_SUITE,10,1,app.spec.js > Para un texto números decimales: > Números: 3,app.spec.js,chromium,,timedOut,120000,Single test timeout exceeded (120s)
+20261229_180335_ENTIRE_SUITE,11,1,app.spec.js > Para un texto números decimales: > Suma números: 2.9,app.spec.js,chromium,,timedOut,120000,Single test timeout exceeded (120s)
+20261229_180335_ENTIRE_SUITE,12,1,app.spec.js > Para un texto sin números válidos: > Números: 0,app.spec.js,chromium,,timedOut,120000,Single test timeout exceeded (120s)
+20261229_180335_ENTIRE_SUITE,13,1,app.spec.js > Para un texto sin números válidos: > Suma números: 0,app.spec.js,chromium,,timedOut,120000,Single test timeout exceeded (120s)
+20261229_180335_ENTIRE_SUITE,14,1,app.spec.js > Botón: > Limpia caja de texto,app.spec.js,chromium,,timedOut,120000,Single test timeout exceeded (120s)

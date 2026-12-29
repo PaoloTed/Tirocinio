@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,mode,total_tests,total_executions,idempotent_pass,nio_candidate,fail_then_pass,always_fail,other,duration_ms
+20261229_182122_ENTIRE_SUITE,artilleryio_artillery,f0fd4055ac8f181dfb8e61a8ece8397200caeee2,ENTIRE_SUITE,1,1,0,0,0,0,1,120066

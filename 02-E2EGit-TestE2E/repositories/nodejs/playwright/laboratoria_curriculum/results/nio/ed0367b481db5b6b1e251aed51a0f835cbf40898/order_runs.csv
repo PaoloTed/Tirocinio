@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261229_180132_SELF_REPEAT_1,laboratoria_curriculum,ed0367b481db5b6b1e251aed51a0f835cbf40898,SELF_REPEAT,,28,0,26,2,1580682

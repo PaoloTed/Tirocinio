@@ -1,0 +1,12 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): 4af2eca531333d78435667d7d2ffbd38aef7c081 ===
+Run registrate: 1 | Test unici: 1 | NIO Candidate Rate: 0.00% | Durata totale: 2.7s
+
+  - IDEMPOTENT_PASS : 0
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 1
+  - MIXED_FLAKY     : 0
+  - OTHER           : 0
+
+[ALWAYS_FAIL] (1):
+  * [] test/runner.spec.ts :: test/runner.spec.ts > should load the example | pairs=[('FAIL', 'FAIL')] | err=expect(received).toEqual(expected) // deep equality

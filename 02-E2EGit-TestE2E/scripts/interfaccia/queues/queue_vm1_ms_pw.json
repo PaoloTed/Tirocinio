@@ -1,0 +1,16 @@
+{
+  "machine": "azure-vm1",
+  "num_container": 2,
+  "min_free_gb": 12,
+  "repos": [
+    {
+      "name": "microsoft_playwright",
+      "url": "https://github.com/microsoft/playwright.git",
+      "sha": "a950a7b86b3977e98ef9f2bcfc90817039e38808",
+      "image": "e2e-ms-playwright",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    }
+  ]
+}

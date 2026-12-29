@@ -1,0 +1,15 @@
+{
+  "repo_name": "altinn_altinn-studio",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-altinn",
+  "container": "e2e-altinn",
+  "app_cwd": "/app/frontend/testing/playwright",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app/frontend/testing/playwright",
+  "test_cmd": "npx playwright test --workers=1 --retries=0",
+  "single_test_timeout_s": 120,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 120
+}

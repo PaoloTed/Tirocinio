@@ -1,0 +1,16 @@
+{
+  "machine": "azure-vm1",
+  "num_container": 2,
+  "min_free_gb": 12,
+  "repos": [
+    {
+      "name": "immich-app_immich",
+      "url": "https://github.com/immich-app/immich.git",
+      "sha": "9b705e445076db9206bc7ee4b0a878372819de60",
+      "image": "e2e-immich",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    }
+  ]
+}

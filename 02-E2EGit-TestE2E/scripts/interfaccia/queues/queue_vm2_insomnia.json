@@ -1,0 +1,16 @@
+{
+  "machine": "azure-vm2-spot",
+  "num_container": 2,
+  "min_free_gb": 12,
+  "repos": [
+    {
+      "name": "kong_insomnia",
+      "url": "https://github.com/Kong/insomnia.git",
+      "sha": "3feef4c85be961dc2ef9d3f3ac95c6a4bd44f526",
+      "image": "e2e-insomnia",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+run_id,test_rank,repeat_idx,test_id,file,project,start_time,status,duration_ms,error_summary
+20261217_132203_ENTIRE_SUITE,1,1,API/api-set-get-molecule.spec.ts > Tests for API setMolecule/getMolecule > Add molecule through API ketcher.setMolecule,API/api-set-get-molecule.spec.ts,chromium,2026-12-17T13:22:05.178Z,passed,3681,
+20261217_132203_ENTIRE_SUITE,1,2,API/api-set-get-molecule.spec.ts > Tests for API setMolecule/getMolecule > Add molecule through API ketcher.setMolecule,API/api-set-get-molecule.spec.ts,chromium,2026-12-17T13:22:09.245Z,passed,3656,

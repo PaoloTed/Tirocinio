@@ -1,0 +1,9 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): ebe4f8d697fc2639f67a79063bbb4f8de3a0cde7 ===
+Run registrate: 1 | Test unici: 1 | NIO Candidate Rate: 0.00% | Durata totale: 9.2s
+
+  - IDEMPOTENT_PASS : 1
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 0
+  - MIXED_FLAKY     : 0
+  - OTHER           : 0

@@ -1,0 +1,2 @@
+run_id,repo,commit_sha,strategy,seed,total_tests,passed,failed,skipped,duration_ms
+20261229_195044_SELF_REPEAT_1,brimdata_brim,6eaaa5407af792d5eb8c32c897efba582194daf7,SELF_REPEAT,,0,0,0,0,0
