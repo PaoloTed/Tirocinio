@@ -1,0 +1,15 @@
+{
+  "repo_name": "rolling-scopes_rsschool-app",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-rsschool-app",
+  "container": "e2e-rsschool-app",
+  "app_cwd": "/app/client",
+  "app_start_cmd": "npx next start -p 3000",
+  "app_url": "http://localhost:3000",
+  "test_workdir": "/app/client",
+  "test_cmd": "npx playwright test --project=chromium --workers=1 --retries=0",
+  "single_test_timeout_s": 120,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 90
+}

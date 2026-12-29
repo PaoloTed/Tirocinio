@@ -1,0 +1,13 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): a16f3ba49d10fb348b79810b4ed55ceebaaf1c56 ===
+Run registrate: 1 | Test unici: 2 | NIO Candidate Rate: 0.00% | Durata totale: 48.0s
+
+  - IDEMPOTENT_PASS : 0
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 2
+  - MIXED_FLAKY     : 0
+  - OTHER           : 0
+
+[ALWAYS_FAIL] (2):
+  * [] main.spec.ts :: main.spec.ts > Check Home Page > Launch electron app | pairs=[('FAIL', 'FAIL')] | err=Error: electron.launch: Electron failed to install correctly, please delete node_modules/electron and try installing aga
+  * [] main.spec.ts :: main.spec.ts > Check Home Page > sqlite should correctly work | pairs=[('FAIL', 'FAIL')] | err=Error: electron.launch: Electron failed to install correctly, please delete node_modules/electron and try installing aga

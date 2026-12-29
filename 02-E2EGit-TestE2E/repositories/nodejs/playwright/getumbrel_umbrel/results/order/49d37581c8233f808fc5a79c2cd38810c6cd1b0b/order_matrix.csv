@@ -1,0 +1,4 @@
+test,file,class,20261229_113205_NORMAL_1,20261229_113205_NORMAL_2,20261229_113511_NORMAL_3,20261229_113511_REVERSE,20261229_113817_RANDOM_1_s101,20261229_113817_RANDOM_2_s102,20261229_114122_RANDOM_3_s103
+[chromium] happy-path.spec.ts :: happy-path.spec.ts > happy path,happy-path.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[firefox] happy-path.spec.ts :: happy-path.spec.ts > happy path,happy-path.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[webkit] happy-path.spec.ts :: happy-path.spec.ts > happy path,happy-path.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL

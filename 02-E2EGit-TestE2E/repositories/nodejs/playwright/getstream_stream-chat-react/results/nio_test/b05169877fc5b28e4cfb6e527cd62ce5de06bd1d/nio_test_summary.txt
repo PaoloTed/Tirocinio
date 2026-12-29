@@ -1,0 +1,48 @@
+=== Analisi NIO Singolo Test (<t, t>, Wei et al. ICSE '22): b05169877fc5b28e4cfb6e527cd62ce5de06bd1d ===
+Run registrate: 1 | Test unici: 37 | NIO Candidate Rate: 0.00% | Durata totale: 258.6s
+
+  - IDEMPOTENT_PASS : 0
+  - NIO_CANDIDATE   : 0
+  - FAIL_THEN_PASS  : 0
+  - ALWAYS_FAIL     : 0
+  - MIXED_FLAKY     : 0
+  - OTHER           : 37
+
+[OTHER] (37):
+  * [] add-message.test.ts :: add-message.test.ts > add text message > message list and preview button should be clear | pairs=[] | note=missing_repeat_execution
+  * [] add-message.test.ts :: add-message.test.ts > add text message > message list should update for current user | pairs=[('SKIP', 'SKIP')] | note=
+  * [] add-message.test.ts :: add-message.test.ts > receive a message > channel list should update for channel members and show unread | pairs=[('SKIP', 'SKIP')] | note=
+  * [] add-message.test.ts :: add-message.test.ts > receive a message > message list should update for different users on the channel | pairs=[('SKIP', 'SKIP')] | note=
+  * [] add-message.test.ts :: add-message.test.ts > receive the reply > the other user sees that reply to a message appeared at the bottom of the thread and in channel preview | pairs=[('SKIP', 'SKIP')] | note=
+  * [] add-message.test.ts :: add-message.test.ts > reply to a message > reply to a message should appear at the bottom of the thread and in channel preview | pairs=[] | note=missing_repeat_execution
+  * [] add-message.test.ts :: add-message.test.ts > reply to a message > thread with no replies contains only parent message | pairs=[('SKIP', 'SKIP')] | note=
+  * [] attachment-sizing.test.ts :: attachment-sizing.test.ts > add height to video and image attachments > should add height for gallery image attachments | pairs=[('SKIP', 'SKIP')] | note=
+  * [] attachment-sizing.test.ts :: attachment-sizing.test.ts > add height to video and image attachments > should add height for single image attachments | pairs=[('SKIP', 'SKIP')] | note=
+  * [] attachment-sizing.test.ts :: attachment-sizing.test.ts > add height to video and image attachments > should add height for video attachments | pairs=[('SKIP', 'SKIP')] | note=
+  * [] autocomplete-mention.test.ts :: autocomplete-mention.test.ts > autocomplete a mention > should fill in textarea with username | pairs=[('SKIP', 'SKIP')] | note=
+  * [] edit-message.test.ts :: edit-message.test.ts > edit text message > edit button does nothing if there are no attachments and text input is empty | pairs=[('SKIP', 'SKIP')] | note=
+  * [] edit-message.test.ts :: edit-message.test.ts > edit text message > gallery attachment changes to image attachment after removing one image attachment | pairs=[('SKIP', 'SKIP')] | note=
+  * [] edit-message.test.ts :: edit-message.test.ts > edit text message > message has 2 attachments (1 card and 1 gallery) after updating text | pairs=[('SKIP', 'SKIP')] | note=
+  * [] edit-message.test.ts :: edit-message.test.ts > edit text message > message has 3 attachments (2 cards and 1 gallery) | pairs=[('SKIP', 'SKIP')] | note=
+  * [] edit-message.test.ts :: edit-message.test.ts > edit text message > message has only 1 attachment after removing all of the links from the message | pairs=[('SKIP', 'SKIP')] | note=
+  * [] jump-to-message.test.ts :: jump-to-message.test.ts > jump to message - dataset > only the current message set is loaded | pairs=[('SKIP', 'SKIP')] | note=
+  * [] jump-to-message.test.ts :: jump-to-message.test.ts > jump to message - regular > regular jumps to message 29 and then back to bottom | pairs=[('SKIP', 'SKIP')] | note=
+  * [] jump-to-message.test.ts :: jump-to-message.test.ts > jump to message - regular > regular jumps to quoted message | pairs=[('SKIP', 'SKIP')] | note=
+  * [] jump-to-message.test.ts :: jump-to-message.test.ts > jump to message - virtualized > virtualized jumps to message 29 and then back to bottom | pairs=[('SKIP', 'SKIP')] | note=
+  * [] jump-to-message.test.ts :: jump-to-message.test.ts > jump to message - virtualized > virtualized jumps to quoted message | pairs=[('SKIP', 'SKIP')] | note=
+  * [] mark-read.test.ts :: mark-read.test.ts > mark read > unread count changes to 0 after setting "mr-channel-1" channel as active | pairs=[('SKIP', 'SKIP')] | note=
+  * [] mark-read.test.ts :: mark-read.test.ts > mark read > unread count in "mr-channel-1" channel is 1 | pairs=[('SKIP', 'SKIP')] | note=
+  * [] mark-read.test.ts :: mark-read.test.ts > mark read > unread count stays 0 after switching channels | pairs=[('SKIP', 'SKIP')] | note=
+  * [] mark-read.test.ts :: mark-read.test.ts > mark read > unread count stays 0 after switching channels and reloading page | pairs=[('SKIP', 'SKIP')] | note=
+  * [] navigate-long-message-lists.test.ts :: navigate-long-message-lists.test.ts > pagination > does not lead to the viewport content change | pairs=[('SKIP', 'SKIP')] | note=
+  * [] navigate-long-message-lists.test.ts :: navigate-long-message-lists.test.ts > scroll to the bottom > after loading more messages on new message notification click | pairs=[('SKIP', 'SKIP')] | note=
+  * [] navigate-long-message-lists.test.ts :: navigate-long-message-lists.test.ts > scroll to the bottom > without loading more messages on new message notification click | pairs=[('SKIP', 'SKIP')] | note=
+  * [] navigate-long-message-lists.test.ts :: navigate-long-message-lists.test.ts > thread autoscroll > on new message > not if I receive a message | pairs=[('SKIP', 'SKIP')] | note=
+  * [] navigate-long-message-lists.test.ts :: navigate-long-message-lists.test.ts > thread autoscroll > on new message > only if I send a message | pairs=[('SKIP', 'SKIP')] | note=
+  * [] navigate-long-message-lists.test.ts :: navigate-long-message-lists.test.ts > thread autoscroll > on thread open > if I do not scroll primary msg list | pairs=[('SKIP', 'SKIP')] | note=
+  * [] navigate-long-message-lists.test.ts :: navigate-long-message-lists.test.ts > thread autoscroll > on thread open > if I load more messages by scrolling primary msg list | pairs=[('SKIP', 'SKIP')] | note=
+  * [] navigate-long-message-lists.test.ts :: navigate-long-message-lists.test.ts > thread autoscroll > on thread open > if I scroll primary message list by clicking a quoted message already loaded in state | pairs=[('SKIP', 'SKIP')] | note=
+  * [] navigate-long-message-lists.test.ts :: navigate-long-message-lists.test.ts > thread autoscroll > on thread open > if I scroll primary message list by clicking a quoted message that has to be loaded in state | pairs=[('SKIP', 'SKIP')] | note=
+  * [] pin-message.test.ts :: pin-message.test.ts > pin message > pin message list loads with one pinned message | pairs=[('SKIP', 'SKIP')] | note=
+  * [] pin-message.test.ts :: pin-message.test.ts > pin message > pin message list updates on pin | pairs=[('SKIP', 'SKIP')] | note=
+  * [] pin-message.test.ts :: pin-message.test.ts > pin message > pin message list updates on unpin | pairs=[('SKIP', 'SKIP')] | note=

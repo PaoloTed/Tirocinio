@@ -8,7 +8,8 @@ COPY repo/ .
 ARG T0_COMMIT
 ENV T0_COMMIT=${T0_COMMIT}
 
-RUN apt-get update && apt-get install -y xz-utils && rm -rf /var/lib/apt/lists/* && \
+RUN rm -f /etc/apt/sources.list.d/nodesource.list && \
+    apt-get update && apt-get install -y xz-utils && rm -rf /var/lib/apt/lists/* && \
     git config --global --add safe.directory /app && \
     git checkout -f "$T0_COMMIT" && \
     yarn install --network-timeout 600000 --ignore-engines && \

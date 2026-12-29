@@ -1,0 +1,16 @@
+{
+  "machine": "portatile",
+  "num_container": 1,
+  "min_free_gb": 4,
+  "repos": [
+    {
+      "name": "jupyterlab_lumino",
+      "url": "https://github.com/jupyterlab/lumino.git",
+      "sha": "4af2eca531333d78435667d7d2ffbd38aef7c081",
+      "image": "e2e-lumino",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 1
+    }
+  ]
+}

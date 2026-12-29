@@ -1,0 +1,15 @@
+{
+  "repo_name": "jupyterlab_lumino",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-lumino",
+  "container": "e2e-lumino",
+  "app_cwd": "/app/examples/example-dockpanel-amd",
+  "app_start_cmd": "",
+  "app_url": "",
+  "test_workdir": "/app/examples/example-dockpanel-amd",
+  "test_cmd": "npx playwright test --workers=1 --retries=0",
+  "single_test_timeout_s": 120,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 60
+}

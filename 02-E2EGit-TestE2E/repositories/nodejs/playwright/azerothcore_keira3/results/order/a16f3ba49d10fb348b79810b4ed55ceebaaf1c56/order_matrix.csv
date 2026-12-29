@@ -1,0 +1,3 @@
+test,file,class,20261229_112906_NORMAL_1,20261229_112942_NORMAL_2,20261229_113019_NORMAL_3,20261229_113057_REVERSE,20261229_113136_RANDOM_1_s101,20261229_113213_RANDOM_2_s102,20261229_113250_RANDOM_3_s103
+[] main.spec.ts :: main.spec.ts > Check Home Page > Launch electron app,main.spec.ts,ALWAYS_FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL,FAIL
+[] main.spec.ts :: main.spec.ts > Check Home Page > sqlite should correctly work,main.spec.ts,SKIPPED,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP,SKIP

@@ -1,0 +1,16 @@
+{
+  "machine": "portatile",
+  "num_container": 1,
+  "min_free_gb": 4,
+  "repos": [
+    {
+      "name": "laboratoria_curriculum",
+      "url": "https://github.com/Laboratoria/curriculum.git",
+      "sha": "ed0367b481db5b6b1e251aed51a0f835cbf40898",
+      "image": "e2e-laboratoria-curriculum",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 1
+    }
+  ]
+}

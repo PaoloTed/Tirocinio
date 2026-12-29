@@ -1,0 +1,16 @@
+{
+  "machine": "portatile",
+  "num_container": 1,
+  "min_free_gb": 4,
+  "repos": [
+    {
+      "name": "headlamp-k8s_headlamp",
+      "url": "https://github.com/headlamp-k8s/headlamp.git",
+      "sha": "6e2809c231e5da188e5da73844c4cbe52f16a266",
+      "image": "e2e-headlamp",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 1
+    }
+  ]
+}

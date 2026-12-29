@@ -1,0 +1,15 @@
+{
+  "repo_name": "laboratoria_curriculum",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-laboratoria-curriculum",
+  "container": "e2e-laboratoria-curriculum",
+  "app_cwd": "/app/projects/01-text-analyzer",
+  "app_start_cmd": "npx serve ./src -l 3000",
+  "app_url": "http://localhost:3000",
+  "test_workdir": "/app/projects/01-text-analyzer",
+  "test_cmd": "npx playwright test read-only/test/e2e/app.spec.js --workers=1 --retries=0",
+  "single_test_timeout_s": 120,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 60
+}

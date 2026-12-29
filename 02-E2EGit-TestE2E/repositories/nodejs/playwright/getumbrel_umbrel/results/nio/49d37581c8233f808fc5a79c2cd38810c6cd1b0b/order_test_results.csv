@@ -1,0 +1,7 @@
+run_id,test_id,file,project,requested_rank,start_time,status,duration_ms,error_summary
+20261229_114428_SELF_REPEAT_1,happy-path.spec.ts > happy path,happy-path.spec.ts,chromium,1,2026-12-29T11:44:29.698Z,timedOut,0,"""beforeAll"" hook timeout of 60000ms exceeded."
+20261229_114428_SELF_REPEAT_1,happy-path.spec.ts > happy path,happy-path.spec.ts,firefox,1,2026-12-29T11:45:30.187Z,timedOut,0,"""beforeAll"" hook timeout of 60000ms exceeded."
+20261229_114428_SELF_REPEAT_1,happy-path.spec.ts > happy path,happy-path.spec.ts,webkit,1,2026-12-29T11:46:30.735Z,timedOut,0,"""beforeAll"" hook timeout of 60000ms exceeded."
+20261229_114428_SELF_REPEAT_1,happy-path.spec.ts > happy path,happy-path.spec.ts,chromium,2,2026-12-29T11:47:32.177Z,timedOut,0,"""beforeAll"" hook timeout of 60000ms exceeded."
+20261229_114428_SELF_REPEAT_1,happy-path.spec.ts > happy path,happy-path.spec.ts,firefox,2,2026-12-29T11:48:32.701Z,timedOut,0,"""beforeAll"" hook timeout of 60000ms exceeded."
+20261229_114428_SELF_REPEAT_1,happy-path.spec.ts > happy path,happy-path.spec.ts,webkit,2,2026-12-29T11:49:33.250Z,timedOut,0,"""beforeAll"" hook timeout of 60000ms exceeded."

@@ -1,0 +1,15 @@
+{
+  "repo_name": "royal-navy_design-system",
+  "framework": "playwright",
+  "browser": "chromium",
+  "image": "e2e-royal-navy-ds",
+  "container": "e2e-royal-navy-ds",
+  "app_cwd": "/app/packages/react-component-library",
+  "app_start_cmd": "npx http-server .static_storybook --port 6006 --silent",
+  "app_url": "http://localhost:6006",
+  "test_workdir": "/app/packages/react-component-library",
+  "test_cmd": "npx playwright test --project=chromium --workers=1 --retries=0",
+  "single_test_timeout_s": 120,
+  "test_timeout_ms": 60000,
+  "server_timeout_s": 90
+}

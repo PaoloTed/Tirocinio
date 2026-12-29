@@ -1,0 +1,34 @@
+{
+  "machine": "azure-vm2",
+  "num_container": 2,
+  "min_free_gb": 15,
+  "repos": [
+    {
+      "name": "pinterest_gestalt",
+      "url": "https://github.com/pinterest/gestalt.git",
+      "sha": "530bea360961b87033772e7d9affc495e99c0865",
+      "image": "e2e-gestalt",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    },
+    {
+      "name": "royal-navy_design-system",
+      "url": "https://github.com/Royal-Navy/design-system.git",
+      "sha": "2c0b601ae18f47cf89050e739943c4ced006fbf9",
+      "image": "e2e-royal-navy-ds",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    },
+    {
+      "name": "rolling-scopes_rsschool-app",
+      "url": "https://github.com/rolling-scopes/rsschool-app.git",
+      "sha": "45532e10421505072dd6d97bd250adc1ee58946d",
+      "image": "e2e-rsschool-app",
+      "build_context": "repo",
+      "steps": ["od", "ddmin", "nio_ff", "nio_es", "nio_iso"],
+      "num_container": 2
+    }
+  ]
+}
